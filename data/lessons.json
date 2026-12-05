@@ -232,6 +232,110 @@
               "vi": "Tôi là giáo viên."
             }
           ]
+        },
+        {
+          "id": "g1_13",
+          "title": "Tiền tố 小— / 第—",
+          "formula": "小—、第—",
+          "note": "小— ghép trước tên gọi thân mật (小明, 小王); 第— ghép trước số chỉ thứ tự (第一, 第二).",
+          "examples": [
+            {
+              "zh": "小明是第一个。",
+              "py": "Xiǎo Míng shì dì yī gè.",
+              "vi": "Tiểu Minh là người đầu tiên."
+            }
+          ]
+        },
+        {
+          "id": "g1_22",
+          "title": "Đại từ chỉ thị (HSK1)",
+          "formula": "这、那、这儿、那儿、这里、那里、这些、那些、有的、这个、那个、有些",
+          "note": "导示: 这/那/这儿/那儿/这里/那里/这些/那些/有的/这个/那个.",
+          "examples": [
+            {
+              "zh": "这个是我的。",
+              "py": "Zhège shì wǒ de.",
+              "vi": "Cái này là của tôi."
+            }
+          ]
+        },
+        {
+          "id": "g1_31",
+          "title": "Phó từ liên kết 还 (1) / 也",
+          "formula": "还1、也",
+          "note": "还/也 chỉ thêm (vẫn, cũng) vào thông tin.",
+          "examples": [
+            {
+              "zh": "我也是学生。",
+              "py": "Wǒ yě shì xuésheng.",
+              "vi": "Tôi cũng là học sinh."
+            }
+          ]
+        },
+        {
+          "id": "g1_40",
+          "title": "Cụm liên hợp (đẳng lập)",
+          "formula": "（1）联合短语",
+          "note": "Liên hợp hai thành phần ngang vai (我和你, 老师和学生).",
+          "examples": [
+            {
+              "zh": "我和老师都去。",
+              "py": "Wǒ hé lǎoshī dōu qù.",
+              "vi": "Tôi và thầy đều đi."
+            }
+          ]
+        },
+        {
+          "id": "g1_49",
+          "title": "Vị ngữ: động/tính từ",
+          "formula": "动词或动词性短语、形容词或形容词性短语作谓语",
+          "note": "Vị ngữ có thể là động từ, tính từ hoặc cụm của chúng.",
+          "examples": [
+            {
+              "zh": "他学习很努力。",
+              "py": "Tā xuéxí hěn nǔlì.",
+              "vi": "Anh ấy học rất chăm."
+            }
+          ]
+        },
+        {
+          "id": "g1_58",
+          "title": "Câu trần thuật",
+          "formula": "陈述句",
+          "note": "Câu dùng để thông báo/kể tả.",
+          "examples": [
+            {
+              "zh": "今天我学习。",
+              "py": "Jīntiān wǒ xuéxí.",
+              "vi": "Hôm nay tôi học."
+            }
+          ]
+        },
+        {
+          "id": "g1_67",
+          "title": "Câu tồn hiện 1(2): nơi + 有 + số-lượng + danh",
+          "formula": "（2）处所+有+数量短语+名词",
+          "note": "Nơi chốn + 有 + (số lượng) + danh từ (桌上有两本书).",
+          "examples": [
+            {
+              "zh": "桌上有两本书。",
+              "py": "Zhuō shàng yǒu liǎng běn shū.",
+              "vi": "Trên bàn có hai quyển sách."
+            }
+          ]
+        },
+        {
+          "id": "g1_76",
+          "title": "Thể tiến hành (1): 在/正在 + V",
+          "formula": "（1）……在/正在+动词",
+          "note": "在/正在 trước động từ chỉ hành động đang diễn ra.",
+          "examples": [
+            {
+              "zh": "他正在吃饭呢。",
+              "py": "Tā zhèngzài chī fàn ne.",
+              "vi": "Anh ấy đang ăn cơm."
+            }
+          ]
         }
       ],
       "dialogue": [
@@ -506,6 +610,110 @@
               "zh": "这是什么？",
               "py": "Zhè shì shénme?",
               "vi": "Đây là cái gì?"
+            }
+          ]
+        },
+        {
+          "id": "g1_14",
+          "title": "Hậu tố —们 / —边",
+          "formula": "—们、—边",
+          "note": "—们 chỉ số nhiều sau nhân xưng (我们, 他们); —边 ghép sau phương vị tạo cụm (上边, 里边).",
+          "examples": [
+            {
+              "zh": "我们看一边。",
+              "py": "Wǒmen kàn yì bān.",
+              "vi": "Chúng tôi nhìn một bên."
+            }
+          ]
+        },
+        {
+          "id": "g1_23",
+          "title": "Số từ cơ bản (HSK1)",
+          "formula": "一、二/两、三、四、五、六、七、八、九、零、十、百、半、千",
+          "note": "Hệ thống số: 一/二(两)/三/…/九/零/十/百/半/千.",
+          "examples": [
+            {
+              "zh": "我三百块钱。",
+              "py": "Wǒ sān bǎi kuài qián.",
+              "vi": "Tôi có 300 đồng."
+            }
+          ]
+        },
+        {
+          "id": "g1_32",
+          "title": "Phó từ phủ định 不 / 没(有) / 不要",
+          "formula": "不、没（有）、不要",
+          "note": "不 phủ định hiện tại/tương lai; 没(有) phủ định quá khứ/“có”; 不要 dạng cầu khiến phủ định.",
+          "examples": [
+            {
+              "zh": "我今天不太饿。",
+              "py": "Wǒ jīntiān bú tài è.",
+              "vi": "Hôm nay tôi không quá đói."
+            }
+          ]
+        },
+        {
+          "id": "g1_41",
+          "title": "Cụm thiên chính (định-trung)",
+          "formula": "（2）偏正短语",
+          "note": "Trung tâm được định/trạng ngữ bổ nghĩa (我的书, 大桌子).",
+          "examples": [
+            {
+              "zh": "这是一朵红色的花。",
+              "py": "Zhè shì yì duǒ hóngsè de huā.",
+              "vi": "Đây là một bông hoa đỏ."
+            }
+          ]
+        },
+        {
+          "id": "g1_50",
+          "title": "Tân ngữ: danh/đại/cụm danh-từ",
+          "formula": "名词、代词或名词性短语作宾语",
+          "note": "Sau động từ có thể là danh từ, đại từ hoặc cụm danh từ.",
+          "examples": [
+            {
+              "zh": "我在看书呢。",
+              "py": "Wǒ zài kàn shū ne.",
+              "vi": "Tôi đang đọc sách."
+            }
+          ]
+        },
+        {
+          "id": "g1_59",
+          "title": "Câu hỏi đúng-sai (có 吗)",
+          "formula": "（1）是非问句",
+          "note": "Trần thuật + 吗 → câu hỏi đúng-sai.",
+          "examples": [
+            {
+              "zh": "你是老师吗？",
+              "py": "Nǐ shì lǎoshī ma?",
+              "vi": "Bạn là giáo viên à?"
+            }
+          ]
+        },
+        {
+          "id": "g1_68",
+          "title": "Câu liên động 1(1): V₂ mục đích của V₁",
+          "formula": "（1）前后动作先后发生，后一动作是前一动作的目的",
+          "note": "Hành động sau là mục đích (去吃饭, 来上学).",
+          "examples": [
+            {
+              "zh": "我去食堂吃饭。",
+              "py": "Wǒ qù shítáng chī fàn.",
+              "vi": "Tôi đi căng tin ăn cơm."
+            }
+          ]
+        },
+        {
+          "id": "g1_77",
+          "title": "Thể tiến hành (2): 在/正在 + V + ……呢",
+          "formula": "（2）……在/正在+动词……+呢",
+          "note": "Thêm 呢 cuối câu nhấn mạnh tiếp diễn (我正做作业呢).",
+          "examples": [
+            {
+              "zh": "我正做作业呢。",
+              "py": "Wǒ zhèng zuò zuòyè ne.",
+              "vi": "Tôi đang làm bài tập."
             }
           ]
         }
@@ -861,6 +1069,110 @@
               "zh": "我明天八点上班。",
               "py": "Wǒ míngtiān bā diǎn shàngbān.",
               "vi": "Ngày mai tôi đi làm lúc 8 giờ."
+            }
+          ]
+        },
+        {
+          "id": "g1_15",
+          "title": "Phương vị: 上/下/里/外/前/后",
+          "formula": "上、下、里、外、前、后",
+          "note": "Sáu phương vị cơ bản chỉ vị trí: trên/dưới/trong/ngoài/trước/sau, ghép sau danh từ chỉ nơi chốn.",
+          "examples": [
+            {
+              "zh": "书在桌子上。",
+              "py": "Shū zài zhuōzi shàng.",
+              "vi": "Sách ở trên bàn."
+            }
+          ]
+        },
+        {
+          "id": "g1_24",
+          "title": "Danh lượng từ chuyên dụng: 本/个/家/口/块/件/只/元",
+          "formula": "（1）专用名量词：本、个、家、口、块、件、只、元",
+          "note": "Mỗi lượng từ đi với nhóm danh từ phù hợp (一本书, 一个人, 一家店).",
+          "examples": [
+            {
+              "zh": "这是一本书。",
+              "py": "Zhè shì yì běn shū.",
+              "vi": "Đây là một quyển sách."
+            }
+          ]
+        },
+        {
+          "id": "g1_33",
+          "title": "Giới từ 在 dẫn ra nơi chốn/thời gian",
+          "formula": "在",
+          "note": "在 + nơi chốn làm trạng ngữ địa điểm (我在家吃饭).",
+          "examples": [
+            {
+              "zh": "我在家学习。",
+              "py": "Wǒ zài jiā xuéxí.",
+              "vi": "Tôi học ở nhà."
+            }
+          ]
+        },
+        {
+          "id": "g1_42",
+          "title": "Cụm động-tân (V-O)",
+          "formula": "（3）动宾短语",
+          "note": "Động từ + tân ngữ (吃饭, 看书).",
+          "examples": [
+            {
+              "zh": "我喜欢看书。",
+              "py": "Wǒ xǐhuan kàn shū.",
+              "vi": "Tôi thích đọc sách."
+            }
+          ]
+        },
+        {
+          "id": "g1_51",
+          "title": "Định ngữ + 的 + trung tâm",
+          "formula": "名词性词语、形容词性短语、数量短语作定语",
+          "note": "Định ngữ có thể là cụm danh, tính từ, hoặc cụm số lượng.",
+          "examples": [
+            {
+              "zh": "这是我的书。",
+              "py": "Zhè shì wǒ de shū.",
+              "vi": "Đây là sách của tôi."
+            }
+          ]
+        },
+        {
+          "id": "g1_60",
+          "title": "Câu hỏi đặc chỉ (đại từ nghi vấn)",
+          "formula": "（2）特指问句",
+          "note": "Dùng đại từ nghi vấn đặt tại vị trí nghi vấn (谁/什么/哪儿/怎么…).",
+          "examples": [
+            {
+              "zh": "今天你去哪儿？",
+              "py": "Jīntiān nǐ qù nǎr?",
+              "vi": "Hôm nay bạn đi đâu?"
+            }
+          ]
+        },
+        {
+          "id": "g1_69",
+          "title": "Câu liên động 1(2): V₁ là phương thức của V₂",
+          "formula": "（2）前一动作是后一动作的方式",
+          "note": "Hành động trước chỉ phương thức (用笔写字).",
+          "examples": [
+            {
+              "zh": "我用笔写字。",
+              "py": "Wǒ yòng bǐ xiě zì.",
+              "vi": "Tôi dùng bút viết chữ."
+            }
+          ]
+        },
+        {
+          "id": "g1_78",
+          "title": "Thể tiến hành (3): ……呢",
+          "formula": "（3）……呢",
+          "note": "呢 cuối câu chỉ hành động đang tiếp diễn (他看电视呢).",
+          "examples": [
+            {
+              "zh": "我看电视呢。",
+              "py": "Wǒ kàn diànshì ne.",
+              "vi": "Tôi đang xem TV."
             }
           ]
         }
@@ -1246,6 +1558,110 @@
               "vi": "Tôi muốn ăn bánh bao."
             }
           ]
+        },
+        {
+          "id": "g1_16",
+          "title": "Động từ năng nguyện 会 / 能",
+          "formula": "会、能",
+          "note": "会 chỉ kỹ năng đã học được hoặc phán đoán; 能 chỉ khả năng khách quan.",
+          "examples": [
+            {
+              "zh": "我很会游泳。",
+              "py": "Wǒ hěn huì yóuyǒng.",
+              "vi": "Tôi bơi rất giỏi."
+            }
+          ]
+        },
+        {
+          "id": "g1_25",
+          "title": "Danh lượng từ mượn: 杯",
+          "formula": "（2）借用名量词：杯",
+          "note": "杯 mượn làm lượng từ cho đồ uống (一杯茶).",
+          "examples": [
+            {
+              "zh": "我要一杯茶。",
+              "py": "Wǒ yào yì bēi chá.",
+              "vi": "Tôi muốn một cốc trà."
+            }
+          ]
+        },
+        {
+          "id": "g1_34",
+          "title": "Giới từ 和 / 对 dẫn ra đối tượng",
+          "formula": "和1、对",
+          "note": "和 — “cùng với”; 对 — “hướng về phía”.",
+          "examples": [
+            {
+              "zh": "我对他说了。",
+              "py": "Wǒ duì tā shuō le.",
+              "vi": "Tôi đã nói với anh ấy."
+            }
+          ]
+        },
+        {
+          "id": "g1_43",
+          "title": "Cụm chủ-vị (S-P)",
+          "formula": "（4）主谓短语",
+          "note": "Chủ ngữ + vị ngữ (我们学习, 他高兴).",
+          "examples": [
+            {
+              "zh": "他学习很努力。",
+              "py": "Tā xuéxí hěn nǔlì.",
+              "vi": "Anh ấy học rất chăm."
+            }
+          ]
+        },
+        {
+          "id": "g1_52",
+          "title": "Trạng ngữ: phó/tính/thời gian/nơi chốn + V",
+          "formula": "副词、形容词作状语表示时间、处所的词语作状语",
+          "note": "Trạng ngữ bổ nghĩa cho động/tính từ (很努力, 明天去, 在家吃).",
+          "examples": [
+            {
+              "zh": "明天我去学校。",
+              "py": "Míngtiān wǒ qù xuéxiào.",
+              "vi": "Ngày mai tôi đi tới trường."
+            }
+          ]
+        },
+        {
+          "id": "g1_61",
+          "title": "Câu hỏi chính phản (V不V / V没V)",
+          "formula": "（3）正反问句",
+          "note": "Động từ trùng lặp phủ định (去不去, 是不是).",
+          "examples": [
+            {
+              "zh": "今天你去不去？",
+              "py": "Jīntiān nǐ qù bu qù?",
+              "vi": "Hôm nay bạn có đi không?"
+            }
+          ]
+        },
+        {
+          "id": "g1_70",
+          "title": "Câu hai tân ngữ: 主 + V + T₁ + T₂",
+          "formula": "主语+动词+宾语1+宾语2",
+          "note": "Động từ cho/nhận có thể mang hai tân ngữ (我给他一本书).",
+          "examples": [
+            {
+              "zh": "我给他一本书。",
+              "py": "Wǒ gěi tā yì běn shū.",
+              "vi": "Tôi cho anh ấy một quyển sách."
+            }
+          ]
+        },
+        {
+          "id": "g1_79",
+          "title": "Cách biểu đạt số tiền",
+          "formula": "钱数表示法",
+          "note": "Biểu đạt tiền: số + 块 + (角/分) — 三块五.",
+          "examples": [
+            {
+              "zh": "这本书三块五。",
+              "py": "Zhè běn shū sān kuài wǔ.",
+              "vi": "Cuốn sách này giá 3 đồng 5."
+            }
+          ]
         }
       ],
       "dialogue": [
@@ -1620,6 +2036,110 @@
               "zh": "我在家看书。",
               "py": "Wǒ zài jiā kànshū.",
               "vi": "Tôi đọc sách ở nhà."
+            }
+          ]
+        },
+        {
+          "id": "g1_17",
+          "title": "Động từ 能 nguyện 想 / 要",
+          "formula": "想、要",
+          "note": "想 = muốn (ý muốn); 要 = định/sắp/đòi hỏi. Vị trí trước động từ chính.",
+          "examples": [
+            {
+              "zh": "我要喝水了。",
+              "py": "Wǒ yào hē shuǐ le.",
+              "vi": "Tôi muốn uống nước rồi."
+            }
+          ]
+        },
+        {
+          "id": "g1_26",
+          "title": "Thời lượng từ: 日/号/岁/点/分/年/天",
+          "formula": "日、号、岁、点、分、年、天",
+          "note": "日/号 — ngày tháng; 岁 — tuổi; 点/分 — giờ/phút; 年 — năm; 天 — ngày (khoảng).",
+          "examples": [
+            {
+              "zh": "今天二十五号。",
+              "py": "Jīntiān èr shí wǔ hào.",
+              "vi": "Hôm nay là ngày 25."
+            }
+          ]
+        },
+        {
+          "id": "g1_35",
+          "title": "Liên từ 和 nối từ/cụm",
+          "formula": "和2",
+          "note": "和 nối hai thành phần đẳng lập (我和你, 苹果和香蕉).",
+          "examples": [
+            {
+              "zh": "我和你一起。",
+              "py": "Wǒ hé nǐ yìqǐ.",
+              "vi": "Tôi và bạn cùng nhau."
+            }
+          ]
+        },
+        {
+          "id": "g1_44",
+          "title": "Cụm số lượng",
+          "formula": "（1）数量短语",
+          "note": "Số từ + lượng từ tạo cụm (三个人, 五块钱).",
+          "examples": [
+            {
+              "zh": "三个人在那儿。",
+              "py": "Sān ge rén zài nàr.",
+              "vi": "Ba người ở đằng kia."
+            }
+          ]
+        },
+        {
+          "id": "g1_53",
+          "title": "Bổ ngữ động lượng",
+          "formula": "动词+动量补语",
+          "note": "Động từ + động lượng (看一下, 看一次) chỉ số lần/thời lượng.",
+          "examples": [
+            {
+              "zh": "我看了一下。",
+              "py": "Wǒ kàn le yí xià.",
+              "vi": "Tôi đã xem một lát."
+            }
+          ]
+        },
+        {
+          "id": "g1_62",
+          "title": "Câu cầu khiến",
+          "formula": "祈使句",
+          "note": "Dùng để yêu cầu/ra lệnh (请坐, 别走).",
+          "examples": [
+            {
+              "zh": "请你坐下来。",
+              "py": "Qǐng nǐ zuò xiàlái.",
+              "vi": "Bạn cứ ngồi xuống đi."
+            }
+          ]
+        },
+        {
+          "id": "g1_71",
+          "title": "Câu phức không liên từ",
+          "formula": "不用关联词语的复句",
+          "note": "Hai vế không có liên từ nhưng quan hệ ngữ nghĩa rõ (下雨了, 我不去).",
+          "examples": [
+            {
+              "zh": "下雨了，我不去。",
+              "py": "Xiàyǔ le, wǒ bú qù.",
+              "vi": "Trời mưa rồi, tôi không đi."
+            }
+          ]
+        },
+        {
+          "id": "g1_80",
+          "title": "Biểu đạt thứ tự: 第 + số từ",
+          "formula": "序数表达法1：第+数词",
+          "note": "序数 bằng 第 trước số từ (第一, 第二).",
+          "examples": [
+            {
+              "zh": "这是第一个。",
+              "py": "Zhè shì dì yī gè.",
+              "vi": "Đây là cái đầu tiên."
             }
           ]
         }
@@ -1998,6 +2518,110 @@
               "vi": "Mỗi ngày tôi đi tàu điện ngầm đến công ty."
             }
           ]
+        },
+        {
+          "id": "g1_18",
+          "title": "Động từ năng nguyện 可以",
+          "formula": "可以",
+          "note": "可以 chỉ có thể / được phép (có khả năng hoặc sự cho phép).",
+          "examples": [
+            {
+              "zh": "我可以进来吗？",
+              "py": "Wǒ kěyǐ jìnlái ma?",
+              "vi": "Tôi vào được không?"
+            }
+          ]
+        },
+        {
+          "id": "g1_27",
+          "title": "Phó từ trình độ: 非常/很/太/真/有(一)点儿",
+          "formula": "非常、很、太、真、有（一）点儿",
+          "note": "Trước tính từ chỉ mức độ. 很/非常 — rất; 太/真 — cảm thán; 有点儿 — hơi/khá (thường kèm nghĩa tiêu cực).",
+          "examples": [
+            {
+              "zh": "我今天很高兴。",
+              "py": "Wǒ jīntiān hěn gāoxìng.",
+              "vi": "Hôm nay tôi rất vui."
+            }
+          ]
+        },
+        {
+          "id": "g1_36",
+          "title": "Trợ từ kết cấu 的",
+          "formula": "的1",
+          "note": "的 nối định ngữ với trung tâm (我的书, 红色的花).",
+          "examples": [
+            {
+              "zh": "这是我的书。",
+              "py": "Zhè shì wǒ de shū.",
+              "vi": "Đây là sách của tôi."
+            }
+          ]
+        },
+        {
+          "id": "g1_45",
+          "title": "Cụm giới-tân",
+          "formula": "（2）介宾短语",
+          "note": "Giới từ + tân ngữ (在家里, 跟我).",
+          "examples": [
+            {
+              "zh": "在家里吃饭。",
+              "py": "Zài jiālǐ chī fàn.",
+              "vi": "Ăn cơm ở trong nhà."
+            }
+          ]
+        },
+        {
+          "id": "g1_54",
+          "title": "Câu S-P với vị ngữ động từ",
+          "formula": "主谓句1：动词谓语句",
+          "note": "Vị ngữ là động từ — dạng phổ biến nhất HSK 1.",
+          "examples": [
+            {
+              "zh": "他学习汉语。",
+              "py": "Tā xuéxí Hànyǔ.",
+              "vi": "Anh ấy học Hán ngữ."
+            }
+          ]
+        },
+        {
+          "id": "g1_63",
+          "title": "Câu cảm thán",
+          "formula": "感叹句",
+          "note": "Thường dùng 太…了! 或 真…!",
+          "examples": [
+            {
+              "zh": "这里真是太美了！",
+              "py": "Zhèlǐ zhēnshi tài měi le!",
+              "vi": "Nơi đây quả thật đẹp quá!"
+            }
+          ]
+        },
+        {
+          "id": "g1_72",
+          "title": "Câu phức song song: ……，也……",
+          "formula": "……，也……",
+          "note": "Hai vế song song với 也.",
+          "examples": [
+            {
+              "zh": "他也想去吗？",
+              "py": "Tā yě xiǎng qù ma?",
+              "vi": "Anh ấy cũng muốn đi à?"
+            }
+          ]
+        },
+        {
+          "id": "g1_81",
+          "title": "Biểu đạt năm/tháng/ngày/thứ",
+          "formula": "（1）年、月、日、星期表示法",
+          "note": "Thứ tự: năm → tháng → ngày → thứ, từ lớn đến nhỏ.",
+          "examples": [
+            {
+              "zh": "二〇二四年一月一日。",
+              "py": "Èr líng èr sì nián yī yuè yī rì.",
+              "vi": "Ngày 1 tháng 1 năm 2024."
+            }
+          ]
         }
       ],
       "dialogue": [
@@ -2374,6 +2998,110 @@
               "vi": "Hôm nay nóng quá!"
             }
           ]
+        },
+        {
+          "id": "g1_19",
+          "title": "Từ tách hợp HSK1: 看病/睡觉/说话/上课…",
+          "formula": "看病、睡觉、说话、上课、下课、上班、下班、生病",
+          "note": "Từ tách hợp có thể chèn thành phần ở giữa (上了一节课, 睡了一个觉).",
+          "examples": [
+            {
+              "zh": "我上了一节课。",
+              "py": "Wǒ shàng le yì jié kè.",
+              "vi": "Tôi đã học một tiết."
+            }
+          ]
+        },
+        {
+          "id": "g1_28",
+          "title": "Phó từ phạm vi 都",
+          "formula": "都1",
+          "note": "都 — “tất cả đều”, sau chủ ngữ, trước động từ.",
+          "examples": [
+            {
+              "zh": "我们都要去。",
+              "py": "Wǒmen dōu yào qù.",
+              "vi": "Chúng tôi đều phải đi."
+            }
+          ]
+        },
+        {
+          "id": "g1_37",
+          "title": "Trợ từ động thái 了₁",
+          "formula": "了1",
+          "note": "了 ngay sau động từ chỉ hành động đã hoàn thành (吃/看了).",
+          "examples": [
+            {
+              "zh": "我吃了晚饭。",
+              "py": "Wǒ chī le wǎnfàn.",
+              "vi": "Tôi đã ăn tối."
+            }
+          ]
+        },
+        {
+          "id": "g1_46",
+          "title": "Cụm phương vị",
+          "formula": "（3）方位短语",
+          "note": "Danh từ + phương vị (桌子上面, 房间里).",
+          "examples": [
+            {
+              "zh": "桌子里有书。",
+              "py": "Zhuōzi lǐ yǒu shū.",
+              "vi": "Trong bàn có sách."
+            }
+          ]
+        },
+        {
+          "id": "g1_55",
+          "title": "Câu S-P với vị ngữ tính từ",
+          "formula": "主谓句2：形容词谓语句",
+          "note": "Vị ngữ là tính từ.",
+          "examples": [
+            {
+              "zh": "今天天气很好。",
+              "py": "Jīntiān tiānqì hěn hǎo.",
+              "vi": "Hôm nay thời tiết rất đẹp."
+            }
+          ]
+        },
+        {
+          "id": "g1_64",
+          "title": "Câu chữ 是₁ (đồng đẳng / loại thuộc)",
+          "formula": "表示等同或类属",
+          "note": "是 đặt giữa chủ-tân chỉ đồng đẳng hoặc loại thuộc (我是学生).",
+          "examples": [
+            {
+              "zh": "我是一个学生。",
+              "py": "Wǒ shì yí ge xuésheng.",
+              "vi": "Tôi là một học sinh."
+            }
+          ]
+        },
+        {
+          "id": "g1_73",
+          "title": "Câu phức song song: ……，还……",
+          "formula": "……，还……",
+          "note": "Hai vế song song thêm với 还.",
+          "examples": [
+            {
+              "zh": "我还吃水果。",
+              "py": "Wǒ hái chī shuǐguǒ.",
+              "vi": "Tôi còn ăn trái cây nữa."
+            }
+          ]
+        },
+        {
+          "id": "g1_82",
+          "title": "Biểu đạt giờ: 点 / 分",
+          "formula": "（2）钟点表示法",
+          "note": "Giờ = 点, phút = 分, nửa = 半 (两点三分, 三点半).",
+          "examples": [
+            {
+              "zh": "现在两点三分。",
+              "py": "Xiànzài liǎng diǎn sān fēn.",
+              "vi": "Bây giờ là 2 giờ 3 phút."
+            }
+          ]
         }
       ],
       "dialogue": [
@@ -2742,6 +3470,97 @@
               "zh": "十一点了，该睡觉了。",
               "py": "Shíyī diǎn le, gāi shuìjiào le.",
               "vi": "11 giờ rồi, đến lúc đi ngủ rồi."
+            }
+          ]
+        },
+        {
+          "id": "g1_20",
+          "title": "Đại từ nghi vấn (HSK1)",
+          "formula": "多、多少、几、哪、哪儿、哪里、哪些、什么、谁、怎么、怎么样",
+          "note": "Bộ hỏi: 多/多少/几/哪/哪儿/哪里/什么/谁/怎么/怎么样, đặt tại vị trí nghi vấn.",
+          "examples": [
+            {
+              "zh": "那个人是谁？",
+              "py": "Nà ge rén shì shuí?",
+              "vi": "Người kia là ai?"
+            }
+          ]
+        },
+        {
+          "id": "g1_29",
+          "title": "Phó từ thời gian 在 / 正在",
+          "formula": "在、正在",
+          "note": "在/正在 chỉ hành động đang tiến hành, đặt trước động từ.",
+          "examples": [
+            {
+              "zh": "他正在吃饭呢。",
+              "py": "Tā zhèngzài chī fàn ne.",
+              "vi": "Anh ấy đang ăn cơm."
+            }
+          ]
+        },
+        {
+          "id": "g1_38",
+          "title": "Trợ từ ngữ khí 吧/了₂/吗/呢",
+          "formula": "吧1、了2 、吗、呢1、呢2、呢3",
+          "note": "吧 đoán, 了₂ biến đổi, 吗 hỏi đúng-sai, 呢 hỏi nghi vấn/tiếp ý.",
+          "examples": [
+            {
+              "zh": "今天你去吗？",
+              "py": "Jīntiān nǐ qù ma?",
+              "vi": "Hôm nay bạn đi không?"
+            }
+          ]
+        },
+        {
+          "id": "g1_47",
+          "title": "Chủ ngữ: danh/đại/cụm danh-từ",
+          "formula": "名词、代词或名词性短语作主语",
+          "note": "Chủ ngữ có thể là danh từ, đại từ hoặc cụm danh từ.",
+          "examples": [
+            {
+              "zh": "老师今天很忙。",
+              "py": "Lǎoshī jīntiān hěn máng.",
+              "vi": "Thầy hôm nay rất bận."
+            }
+          ]
+        },
+        {
+          "id": "g1_56",
+          "title": "Câu S-P với vị ngữ danh từ",
+          "formula": "主谓句3：名词谓语句",
+          "note": "Vị ngữ là danh từ / cụm số lượng.",
+          "examples": [
+            {
+              "zh": "今天星期一。",
+              "py": "Jīntiān xīngqīyī.",
+              "vi": "Hôm nay là thứ Hai."
+            }
+          ]
+        },
+        {
+          "id": "g1_65",
+          "title": "Câu chữ 有₁ (sở hữu)",
+          "formula": "表示领有",
+          "note": "有 chỉ sự sở hữu/quyền lĩnh (我有书).",
+          "examples": [
+            {
+              "zh": "我有一本好书。",
+              "py": "Wǒ yǒu yì běn hǎo shū.",
+              "vi": "Tôi có một quyển sách hay."
+            }
+          ]
+        },
+        {
+          "id": "g1_74",
+          "title": "Thể hoàn thành (了₁)",
+          "formula": "用动态助词“了1”表示",
+          "note": "了₁ sau động từ chỉ hành động đã hoàn thành.",
+          "examples": [
+            {
+              "zh": "你吃饭了吗？",
+              "py": "Nǐ chī fàn le ma?",
+              "vi": "Bạn ăn cơm chưa?"
             }
           ]
         }
@@ -3124,6 +3943,97 @@
               "vi": "Mỗi tối tôi học tiếng Trung 1 tiếng ở nhà."
             }
           ]
+        },
+        {
+          "id": "g1_21",
+          "title": "Đại từ nhân xưng (HSK1)",
+          "formula": "我、你、您、他、她、我们、你们、他们、她们、它、它们、大家",
+          "note": "Nhân xưng: 我/你/您/他/她/我们/你们/他们/大家.",
+          "examples": [
+            {
+              "zh": "我们是大家。",
+              "py": "Wǒmen shì dàjiā.",
+              "vi": "Chúng tôi là mọi người."
+            }
+          ]
+        },
+        {
+          "id": "g1_30",
+          "title": "Phó từ tần suất 再 (1)",
+          "formula": "再1",
+          "note": "再 chỉ hành động lặp lại trong tương lai (明天再来).",
+          "examples": [
+            {
+              "zh": "明天再来看看。",
+              "py": "Míngtiān zài lái kànkan.",
+              "vi": "Ngày mai lại đến xem."
+            }
+          ]
+        },
+        {
+          "id": "g1_39",
+          "title": "Thán từ 喂",
+          "formula": "喂",
+          "note": "喂 — gọi điện thoại hoặc để gọi chú ý.",
+          "examples": [
+            {
+              "zh": "喂，我是小明。",
+              "py": "Wèi, wǒ shì Xiǎomíng.",
+              "vi": "A-lô, tôi là Tiểu Minh."
+            }
+          ]
+        },
+        {
+          "id": "g1_48",
+          "title": "Vị ngữ: danh/đại/số lượng",
+          "formula": "名词、代词、数词或数量短语作谓语",
+          "note": "Vị ngữ có thể là cụm danh/số lượng (今天星期天, 我二十岁).",
+          "examples": [
+            {
+              "zh": "今天星期天。",
+              "py": "Jīntiān xīngqītiān.",
+              "vi": "Hôm nay là Chủ nhật."
+            }
+          ]
+        },
+        {
+          "id": "g1_57",
+          "title": "Câu phi chủ-vị",
+          "formula": "非主谓句",
+          "note": "Câu không có chủ ngữ rõ ràng (下雨了, 出太阳了).",
+          "examples": [
+            {
+              "zh": "今天下雨了。",
+              "py": "Jīntiān xiàyǔ le.",
+              "vi": "Hôm nay trời đã mưa."
+            }
+          ]
+        },
+        {
+          "id": "g1_66",
+          "title": "Câu tồn hiện 1(1): nơi + 是 + danh",
+          "formula": "（1）所处+是+名词",
+          "note": "Cấu trúc nơi chốn + 是 + danh từ chỉ tồn tại (桌子上是书).",
+          "examples": [
+            {
+              "zh": "桌上有一本书。",
+              "py": "Zhuō shàng yǒu yì běn shū.",
+              "vi": "Trên bàn có một quyển sách."
+            }
+          ]
+        },
+        {
+          "id": "g1_75",
+          "title": "Thể biến đổi (了₂)",
+          "formula": "用动态助词“了2”表示",
+          "note": "了₂ cuối câu chỉ sự thay đổi trạng thái (下雨了).",
+          "examples": [
+            {
+              "zh": "已经下雨了。",
+              "py": "Yǐjīng xiàyǔ le.",
+              "vi": "Đã mưa rồi."
+            }
+          ]
         }
       ],
       "dialogue": [
@@ -3400,6 +4310,162 @@
               "vi": "Anh ấy viết chữ Hán rất đẹp."
             }
           ]
+        },
+        {
+          "id": "g2_08",
+          "title": "Hậu tố —面",
+          "formula": "面",
+          "note": "—面 ghép sau danh từ phương vị tạo 上/下/里/外面 (上面, 里面, 外面).",
+          "examples": [
+            {
+              "zh": "书在桌上面。",
+              "py": "Shū zài zhuō shàngmiàn.",
+              "vi": "Sách ở trên mặt bàn."
+            }
+          ]
+        },
+        {
+          "id": "g2_15",
+          "title": "Đại từ chỉ thị: 那么/那样/这么/这样/每",
+          "formula": "那么、那样、这么、这样、每",
+          "note": "那么/这么 — mức độ; 这样/那样 — cách thức; 每 — mỗi.",
+          "examples": [
+            {
+              "zh": "我们每人都来。",
+              "py": "Wǒmen měi rén dōu lái.",
+              "vi": "Chúng tôi mỗi người đều đến."
+            }
+          ]
+        },
+        {
+          "id": "g2_22",
+          "title": "Phó từ phạm vi: 一起",
+          "formula": "一起",
+          "note": "一起 chỉ cùng nhau (我们一起去).",
+          "examples": [
+            {
+              "zh": "我们一起去。",
+              "py": "Wǒmen yìqǐ qù.",
+              "vi": "Chúng ta cùng đi."
+            }
+          ]
+        },
+        {
+          "id": "g2_29",
+          "title": "Giới từ 往 dẫn ra hướng đi",
+          "formula": "往",
+          "note": "往 + hướng phương vị chỉ hướng dịch chuyển (往南, 往前).",
+          "examples": [
+            {
+              "zh": "大家一直往前走。",
+              "py": "Dàjiā yìzhí wǎng qián zǒu.",
+              "vi": "Mọi người cứ đi thẳng về phía trước."
+            }
+          ]
+        },
+        {
+          "id": "g2_36",
+          "title": "Liên từ nối vế: 但/虽然/还是₂/因为₂/所以",
+          "formula": "但、但是、那、虽然、还是2、因为2、所以",
+          "note": "Các liên từ nối vế câu phức: chuyển (但/但是); nhân quả (因为…所以); kết (那).",
+          "examples": [
+            {
+              "zh": "虽然累但是快乐。",
+              "py": "Suīrán lèi dànshì kuàilè.",
+              "vi": "Tuy mệt nhưng vui."
+            }
+          ]
+        },
+        {
+          "id": "g2_43",
+          "title": "Cụm liên vị (liên động)",
+          "formula": "（2）连谓短语",
+          "note": "Hai động từ nối tiếp nhau (我去吃饭).",
+          "examples": [
+            {
+              "zh": "我去食堂吃饭。",
+              "py": "Wǒ qù shítáng chī fàn.",
+              "vi": "Tôi đi căng tin ăn cơm."
+            }
+          ]
+        },
+        {
+          "id": "g2_50",
+          "title": "要/快要/就要……了",
+          "formula": "要/快要/就要……了",
+          "note": "Chỉ hành động sắp diễn ra trong tương lai gần (火车要开了).",
+          "examples": [
+            {
+              "zh": "火车要开了。",
+              "py": "Huǒchē yào kāi le.",
+              "vi": "Tàu sắp khởi hành rồi."
+            }
+          ]
+        },
+        {
+          "id": "g2_57",
+          "title": "Bổ ngữ xu hướng đơn (2): V + 上/下/进/出/过/回",
+          "formula": "（2）动词+上/下/进/出/过/回",
+          "note": "Các xu hướng vị trí cơ bản (上去, 下来, 进来).",
+          "examples": [
+            {
+              "zh": "把书拿进来吧。",
+              "py": "Bǎ shū ná jìnlái ba.",
+              "vi": "Đưa sách vào đây đi."
+            }
+          ]
+        },
+        {
+          "id": "g2_64",
+          "title": "Câu cầu khiến phủ định với 别",
+          "formula": "用“别”的祈使句",
+          "note": "别 + V (+ 了) chỉ yêu cầu không làm (别说话了).",
+          "examples": [
+            {
+              "zh": "你们别说话了。",
+              "py": "Nǐmen bié shuō huà le.",
+              "vi": "Các bạn đừng nói chuyện nữa."
+            }
+          ]
+        },
+        {
+          "id": "g2_71",
+          "title": "Câu so sánh 1(4): A 比 B + V + 得 + tính từ",
+          "formula": "（4）A比B+动词+得+形容词/A+动词+得+比+B+形容词",
+          "note": "Động từ được đưa vào so sánh (他比我跑得快).",
+          "examples": [
+            {
+              "zh": "他比我跑得快。",
+              "py": "Tā bǐ wǒ pǎo de kuài.",
+              "vi": "Anh ấy chạy nhanh hơn tôi."
+            }
+          ]
+        },
+        {
+          "id": "g2_78",
+          "title": "Câu phức cô đặc: 一……就……",
+          "formula": "一……就……",
+          "note": "Tức thì liền (一来就走, 一下雨就冷).",
+          "examples": [
+            {
+              "zh": "他一来就走了。",
+              "py": "Tā yì lái jiù zǒu le.",
+              "vi": "Anh ấy đến rồi đi ngay."
+            }
+          ]
+        },
+        {
+          "id": "g2_85",
+          "title": "Biểu đạt ước chừng 1(3): Số + lượng từ + 多",
+          "formula": "（3）数词+量词+多",
+          "note": "Số từ + lượng từ + 多 (二十个多).",
+          "examples": [
+            {
+              "zh": "二十个多小时。",
+              "py": "Èrshí ge duō xiǎoshí.",
+              "vi": "Hơn hai mươi tiếng."
+            }
+          ]
         }
       ],
       "dialogue": [
@@ -3666,6 +4732,149 @@
               "zh": "我已经订好酒店了。",
               "py": "Wǒ yǐjīng dìng hǎo jiǔdiàn le.",
               "vi": "Tôi đã đặt xong khách sạn rồi."
+            }
+          ]
+        },
+        {
+          "id": "g2_09",
+          "title": "Phương vị 左 / 右",
+          "formula": "左、右",
+          "note": "左 = trái, 右 = phải (左边, 右边).",
+          "examples": [
+            {
+              "zh": "书在桌子左边。",
+              "py": "Shū zài zhuōzi zuǒbǐan.",
+              "vi": "Sách ở bên trái bàn."
+            }
+          ]
+        },
+        {
+          "id": "g2_16",
+          "title": "Tính từ trùng lặp: AA / AABB",
+          "formula": "AA、AABB",
+          "note": "AA chỉ nhẹ (轻轻); AABB chỉ sự phân phối (高高兴兴).",
+          "examples": [
+            {
+              "zh": "他高高兴兴地走。",
+              "py": "Tā gāogāoxìngxìng de zǒu.",
+              "vi": "Anh ấy vui vẻ bước đi."
+            }
+          ]
+        },
+        {
+          "id": "g2_23",
+          "title": "Phó từ thời gian: 还₂/已经/有时(候)/快/快要/正",
+          "formula": "还2、已经、有时（候）、快、快要、正",
+          "note": "还₂ = vẫn; 已经 = đã; 有时 = đôi khi; 快/快要 = sắp; 正 = đang.",
+          "examples": [
+            {
+              "zh": "他已经走了。",
+              "py": "Tā yǐjīng zǒu le.",
+              "vi": "Anh ấy đã đi rồi."
+            }
+          ]
+        },
+        {
+          "id": "g2_30",
+          "title": "Giới từ 从₂ dẫn ra nơi xuất phát",
+          "formula": "从2",
+          "note": "从 + nơi chốn chỉ nơi khởi đầu của dịch chuyển (从学校走).",
+          "examples": [
+            {
+              "zh": "他从学校走回家。",
+              "py": "Tā cóng xuéxiào zǒu huí jiā.",
+              "vi": "Anh ấy đi từ trường về nhà."
+            }
+          ]
+        },
+        {
+          "id": "g2_37",
+          "title": "Trợ từ kết cấu 得 / 地",
+          "formula": "得、地",
+          "note": "得 nối bổ ngữ trạng thái (跑得快); 地 sau trạng ngữ cách thức (很快地走).",
+          "examples": [
+            {
+              "zh": "他跑得很快。",
+              "py": "Tā pǎo de hěn kuài.",
+              "vi": "Anh ấy chạy rất nhanh."
+            }
+          ]
+        },
+        {
+          "id": "g2_44",
+          "title": "Cụm kiêm ngữ",
+          "formula": "（3）兼语短语",
+          "note": "Động từ + đối象 1 + động từ 2 (请他来, 让他吃饭).",
+          "examples": [
+            {
+              "zh": "我请他今天来。",
+              "py": "Wǒ qǐng tā jīntiān lái.",
+              "vi": "Tôi mời anh ấy hôm nay đến."
+            }
+          ]
+        },
+        {
+          "id": "g2_51",
+          "title": "都……了",
+          "formula": "都……了",
+          "note": "都 + … + 了 chỉ đã đến lúc/mức độ, thường có sắc thái cảm thán (都八点了).",
+          "examples": [
+            {
+              "zh": "都准备好了。",
+              "py": "Dōu zhǔnbèi hǎo le.",
+              "vi": "Tất cả đã chuẩn bị xong."
+            }
+          ]
+        },
+        {
+          "id": "g2_58",
+          "title": "Bổ ngữ xu hướng kép: V + 出来/回来/起来…",
+          "formula": "复合趋向补语的趋向意义用法：动词+出来/出去/过来/过去/回来/回去/进来/进去/起来/上来/上去/下来/下去",
+          "note": "Bổ ngữ xu hướng phức hợp (拿出来, 走回来, 上起来).",
+          "examples": [
+            {
+              "zh": "把书拿出来吧。",
+              "py": "Bǎ shū ná chūlái ba.",
+              "vi": "Lấy sách ra đi."
+            }
+          ]
+        },
+        {
+          "id": "g2_65",
+          "title": "Câu chữ 是₂: chỉ giải thích/đặc trưng",
+          "formula": "表示说明或特征",
+          "note": "是 đặt giữa chủ-tân chỉ đặc trưng hoặc giải thích (他是个好人).",
+          "examples": [
+            {
+              "zh": "他是个好人。",
+              "py": "Tā shì ge hǎo rén.",
+              "vi": "Anh ấy là người tốt."
+            }
+          ]
+        },
+        {
+          "id": "g2_72",
+          "title": "Câu 是……的 1: nhấn mạnh Tg/Nơi/Cách/Người",
+          "formula": "强调时间、地点、方式、动作者",
+          "note": "Nhấn mạnh thông tin của hành động đã qua (我是昨天去的).",
+          "examples": [
+            {
+              "zh": "我是昨天去的。",
+              "py": "Wǒ shì zuótiān qù de.",
+              "vi": "Tôi đã đi hôm qua."
+            }
+          ]
+        },
+        {
+          "id": "g2_79",
+          "title": "Thể kéo dài (1): V + 着 chỉ trạng thái",
+          "formula": "动词+着：（1）表示状态的持续",
+          "note": "V + 着 chỉ trạng thái ổn định (门开着).",
+          "examples": [
+            {
+              "zh": "房间的门开着。",
+              "py": "Fángjiān de mén kāi zhe.",
+              "vi": "Cửa phòng đang mở."
             }
           ]
         }
@@ -3936,6 +5145,149 @@
               "vi": "Nhờ bạn gửi giúp mình cái email nhé."
             }
           ]
+        },
+        {
+          "id": "g2_10",
+          "title": "Động từ trùng lặp: AA / A一A / A了A / ABAB",
+          "formula": "AA、A一A、A了A、ABAB",
+          "note": "Hình thức trùng lặp chỉ nhẹ/đề nghị (看看, 看一看, 学一学, 学习学习).",
+          "examples": [
+            {
+              "zh": "请你看一看。",
+              "py": "Qǐng nǐ kàn yí kàn.",
+              "vi": "Bạn xem thử đi."
+            }
+          ]
+        },
+        {
+          "id": "g2_17",
+          "title": "Số từ: 万/好多/多",
+          "formula": "万、好多、多",
+          "note": "万 = 10.000; 好多 = nhiều; 多 = thêm/so sánh.",
+          "examples": [
+            {
+              "zh": "我有好多书。",
+              "py": "Wǒ yǒu hǎoduō shū.",
+              "vi": "Tôi có rất nhiều sách."
+            }
+          ]
+        },
+        {
+          "id": "g2_24",
+          "title": "Phó từ tần suất: 常 / 经常",
+          "formula": "常、经常",
+          "note": "常/经常 chỉ tần độ thường xuyên (经常看, 常去).",
+          "examples": [
+            {
+              "zh": "我经常看书。",
+              "py": "Wǒ jīngcháng kàn shū.",
+              "vi": "Tôi thường xuyên đọc sách."
+            }
+          ]
+        },
+        {
+          "id": "g2_31",
+          "title": "Giới từ 给 dẫn ra đối tượng nhận",
+          "formula": "给",
+          "note": "给 + người nhận (给我一本书, 给他打电话).",
+          "examples": [
+            {
+              "zh": "给我一本书。",
+              "py": "Gěi wǒ yì běn shū.",
+              "vi": "Cho tôi một quyển sách."
+            }
+          ]
+        },
+        {
+          "id": "g2_38",
+          "title": "Trợ từ động thái 过",
+          "formula": "过",
+          "note": "过 sau động từ chỉ kinh nghiệm đã qua (去过北京, 学过汉语).",
+          "examples": [
+            {
+              "zh": "我去过北京。",
+              "py": "Wǒ qù guo Běijīng.",
+              "vi": "Tôi từng đến Bắc Kinh."
+            }
+          ]
+        },
+        {
+          "id": "g2_45",
+          "title": "Cụm danh từ (chức năng)",
+          "formula": "名词性短语",
+          "note": "Cụm danh từ đóng vai trò tân ngữ/định ngữ/chủ ngữ (三个苹果).",
+          "examples": [
+            {
+              "zh": "我买三个苹果。",
+              "py": "Wǒ mǎi sān ge píngguǒ.",
+              "vi": "Tôi mua ba quả táo."
+            }
+          ]
+        },
+        {
+          "id": "g2_52",
+          "title": "Chủ ngữ thụ sự",
+          "formula": "受事主语",
+          "note": "Đối tượng thụ sự đứng đầu câu (饭吃完了, 衣服洗干净了).",
+          "examples": [
+            {
+              "zh": "我的饭吃完了。",
+              "py": "Wǒ de fàn chī wán le.",
+              "vi": "Cơm của tôi đã ăn hết."
+            }
+          ]
+        },
+        {
+          "id": "g2_59",
+          "title": "Bổ ngữ trạng thái 1: V + 得 + cụm tính từ",
+          "formula": "动词+得+形容词性短语",
+          "note": "Đánh giá chất lượng của hành động (做得好, 跑得快).",
+          "examples": [
+            {
+              "zh": "他跑得很快。",
+              "py": "Tā pǎo de hěn kuài.",
+              "vi": "Anh ấy chạy rất nhanh."
+            }
+          ]
+        },
+        {
+          "id": "g2_66",
+          "title": "Câu chữ 有₂: 达到",
+          "formula": "表示达到",
+          "note": "有 chỉ mức đạt tới (他有一米八).",
+          "examples": [
+            {
+              "zh": "他有一米八。",
+              "py": "Tā yǒu yī mǐ bā.",
+              "vi": "Anh ấy cao 1m8."
+            }
+          ]
+        },
+        {
+          "id": "g2_73",
+          "title": "Câu kiêm ngữ 1: 主 + 请/叫/让 + O₁ + V + O₂",
+          "formula": "表使令：主语+请/叫/让……+宾语1+动词+宾语2",
+          "note": "Động từ sai khiến (老师让学生写作业).",
+          "examples": [
+            {
+              "zh": "老师让学生写作业。",
+              "py": "Lǎoshī ràng xuésheng xiě zuòyè.",
+              "vi": "Thầy yêu cầu học sinh làm bài."
+            }
+          ]
+        },
+        {
+          "id": "g2_80",
+          "title": "Thể kéo dài (2): V + 着 chỉ hành động",
+          "formula": "（2）表示动作的持续",
+          "note": "V + 着 chỉ trạng thái đang duy trì (他笑着说话).",
+          "examples": [
+            {
+              "zh": "他笑着对我说。",
+              "py": "Tā xiàozhe duì wǒ shuō.",
+              "vi": "Anh ấy cười nói với tôi."
+            }
+          ]
         }
       ],
       "dialogue": [
@@ -4202,6 +5554,149 @@
               "zh": "你喝茶还是喝咖啡？",
               "py": "Nǐ hē chá háishì hē kāfēi?",
               "vi": "Bạn uống trà hay cà phê?"
+            }
+          ]
+        },
+        {
+          "id": "g2_11",
+          "title": "Động từ năng nguyện 可能",
+          "formula": "可能",
+          "note": "可能 chỉ khả năng hoặc phán đoán (可能会下雨).",
+          "examples": [
+            {
+              "zh": "可能会下雨。",
+              "py": "Kěnéng huì xiàyǔ.",
+              "vi": "Có thể trời sẽ mưa."
+            }
+          ]
+        },
+        {
+          "id": "g2_18",
+          "title": "Danh lượng từ chuyên dụng: 条/位/间/名",
+          "formula": "（1）专用名量词：条、位、间、名",
+          "note": "条 — vật dài (一条鱼); 位 — người trang trọng; 间 — phòng; 名 — người với chức vụ.",
+          "examples": [
+            {
+              "zh": "这条鱼很好吃。",
+              "py": "Zhè tiáo yú hěn hǎo chī.",
+              "vi": "Con cá này ăn rất ngon."
+            }
+          ]
+        },
+        {
+          "id": "g2_25",
+          "title": "Phó từ phủ định cầu khiến: 别",
+          "formula": "别",
+          "note": "别 + V (+ 了) chỉ yêu cầu không làm (别去, 别说话).",
+          "examples": [
+            {
+              "zh": "你今天别走了。",
+              "py": "Nǐ jīntiān bié zǒu le.",
+              "vi": "Hôm nay bạn đừng đi nhé."
+            }
+          ]
+        },
+        {
+          "id": "g2_32",
+          "title": "Giới từ 比 dẫn ra so sánh",
+          "formula": "比",
+          "note": "比 + đối tượng (A比B好).",
+          "examples": [
+            {
+              "zh": "今天比昨天冷。",
+              "py": "Jīntiān bǐ zuótiān lěng.",
+              "vi": "Hôm nay lạnh hơn hôm qua."
+            }
+          ]
+        },
+        {
+          "id": "g2_39",
+          "title": "Trợ từ động thái 着",
+          "formula": "着",
+          "note": "着 sau động từ chỉ trạng thái kéo dài (门开着, 桌上放着书).",
+          "examples": [
+            {
+              "zh": "房间门一直开着。",
+              "py": "Fángjiān mén yìzhí kāi zhe.",
+              "vi": "Cửa phòng vẫn mở."
+            }
+          ]
+        },
+        {
+          "id": "g2_46",
+          "title": "Cụm động từ (chức năng)",
+          "formula": "动词性短语",
+          "note": "Cụm động từ dùng làm vị ngữ hoặc tân ngữ (好好学习汉语).",
+          "examples": [
+            {
+              "zh": "好好学习汉语。",
+              "py": "Hǎohao xuéxí Hànyǔ.",
+              "vi": "Học Hán ngữ chăm chỉ."
+            }
+          ]
+        },
+        {
+          "id": "g2_53",
+          "title": "Vị ngữ là cụm danh từ",
+          "formula": "名词性短语作谓语",
+          "note": "Vị ngữ có thể là cụm danh từ (今天三月一号 / 那人高个子).",
+          "examples": [
+            {
+              "zh": "今天三月一号。",
+              "py": "Jīntiān sān yuè yī hào.",
+              "vi": "Hôm nay 1 tháng 3."
+            }
+          ]
+        },
+        {
+          "id": "g2_60",
+          "title": "Bổ ngữ số lượng 2(1): thời lượng kéo dài",
+          "formula": "（1）表示动作持续的时间",
+          "note": "V + thời lượng chỉ thời gian kéo dài (学习一个小时).",
+          "examples": [
+            {
+              "zh": "学习一个小时。",
+              "py": "Xuéxí yí ge xiǎoshí.",
+              "vi": "Học trong một tiếng."
+            }
+          ]
+        },
+        {
+          "id": "g2_67",
+          "title": "Câu tồn hiện 2: Nơi + V + 着 + (số-lượng) + danh",
+          "formula": "处所+动词+着(+数量短语)+名词",
+          "note": "处所 + động từ + 着 + (số lượng) + danh từ (桌上放着两本书).",
+          "examples": [
+            {
+              "zh": "桌上放着书。",
+              "py": "Zhuō shàng fàng zhe shū.",
+              "vi": "Trên bàn đặt sách."
+            }
+          ]
+        },
+        {
+          "id": "g2_74",
+          "title": "Câu hai tân ngữ 2: 主 + V + 给 + T₁ + T₂",
+          "formula": "主语+动词+给+宾语1+宾语2",
+          "note": "Động từ + 给 + tân 1 + tân 2 (我送给他一本书).",
+          "examples": [
+            {
+              "zh": "我送给他一本书。",
+              "py": "Wǒ sòng gěi tā yì běn shū.",
+              "vi": "Tôi tặng anh ấy một quyển sách."
+            }
+          ]
+        },
+        {
+          "id": "g2_81",
+          "title": "Thể trải qua: 用 过",
+          "formula": "用动态助词“过”表示",
+          "note": "过 chỉ kinh nghiệm đã trải (我学过汉语).",
+          "examples": [
+            {
+              "zh": "我学过汉语。",
+              "py": "Wǒ xué guo Hànyǔ.",
+              "vi": "Tôi từng học Hán ngữ."
             }
           ]
         }
@@ -4472,6 +5967,149 @@
               "vi": "Đừng mệt quá, nghỉ ngơi sớm đi."
             }
           ]
+        },
+        {
+          "id": "g2_12",
+          "title": "Từ tách hợp HSK2: 帮忙/游泳/跳舞/跑步",
+          "formula": "帮忙、游泳、跳舞、跑步",
+          "note": "Có thể chèn thành phần ở giữa (帮了我一个忙, 游了两次泳).",
+          "examples": [
+            {
+              "zh": "我帮了他一个忙。",
+              "py": "Wǒ bāng le tā yí ge máng.",
+              "vi": "Tôi đã giúp anh ấy một việc."
+            }
+          ]
+        },
+        {
+          "id": "g2_19",
+          "title": "Danh lượng từ mượn: 包",
+          "formula": "（2）借用名量词：包",
+          "note": "包 mượn làm lượng từ cho đồ đóng gói (一包糖).",
+          "examples": [
+            {
+              "zh": "我买一包糖。",
+              "py": "Wǒ mǎi yì bāo táng.",
+              "vi": "Tôi mua một bao kẹo."
+            }
+          ]
+        },
+        {
+          "id": "g2_26",
+          "title": "Phó từ liên kết: 再₂ / 就₁",
+          "formula": "再2、就1",
+          "note": "再₂ = tiếp/lại; 就₁ = tức thì/sau điều kiện.",
+          "examples": [
+            {
+              "zh": "我先吃再走。",
+              "py": "Wǒ xiān chī zài zǒu.",
+              "vi": "Tôi ăn trước rồi đi."
+            }
+          ]
+        },
+        {
+          "id": "g2_33",
+          "title": "Giới từ 跟₁ dẫn ra đồng hành",
+          "formula": "跟1",
+          "note": "跟 + đối tượng chỉ cùng với (跟我一起去).",
+          "examples": [
+            {
+              "zh": "跟我一起去。",
+              "py": "Gēn wǒ yìqǐ qù.",
+              "vi": "Đi cùng với tôi."
+            }
+          ]
+        },
+        {
+          "id": "g2_40",
+          "title": "Trợ từ ngữ khí: 呢₄/吧₂/的₂/啊₁",
+          "formula": "呢4、吧2、的2、啊1",
+          "note": "呢 bồi hỏi chủ ý; 吧 chỉ đoán; 的₂ khẳng định; 啊 cảm thán.",
+          "examples": [
+            {
+              "zh": "今天的怎么样？",
+              "py": "Jīntiān de zěnmeyàng?",
+              "vi": "Cái hôm nay thì sao?"
+            }
+          ]
+        },
+        {
+          "id": "g2_47",
+          "title": "Cụm tính từ (chức năng)",
+          "formula": "形容词性短语",
+          "note": "Cụm tính từ làm định ngữ/vị ngữ (很漂亮的房子).",
+          "examples": [
+            {
+              "zh": "很漂亮的房子。",
+              "py": "Hěn piàoliang de fángzi.",
+              "vi": "Ngôi nhà rất đẹp."
+            }
+          ]
+        },
+        {
+          "id": "g2_54",
+          "title": "Định ngữ động/cụm S-P",
+          "formula": "动词或动词性短语、主谓短语作定语",
+          "note": "Định ngữ có thể là cụm động từ hoặc mệnh đề (看的那本书, 我写的信).",
+          "examples": [
+            {
+              "zh": "这是我写的信。",
+              "py": "Zhè shì wǒ xiě de xìn.",
+              "vi": "Đây là lá thư tôi viết."
+            }
+          ]
+        },
+        {
+          "id": "g2_61",
+          "title": "Bổ ngữ số lượng 2(2): tính từ + bổ ngữ số lượng",
+          "formula": "（2）形容词+数量补语",
+          "note": "Tính từ + bổ ngữ số lượng chỉ mức chênh lệch (大两岁).",
+          "examples": [
+            {
+              "zh": "我比她大两岁。",
+              "py": "Wǒ bǐ tā dà liǎng suì.",
+              "vi": "Tôi to hơn cô ấy hai tuổi."
+            }
+          ]
+        },
+        {
+          "id": "g2_68",
+          "title": "Câu so sánh 1(1): A 比 B + tính từ",
+          "formula": "（1）A比B+形容词",
+          "note": "So sánh hơn cơ bản (我比你高).",
+          "examples": [
+            {
+              "zh": "我比你高一点。",
+              "py": "Wǒ bǐ nǐ gāo yìdiǎn.",
+              "vi": "Tôi cao hơn bạn một chút."
+            }
+          ]
+        },
+        {
+          "id": "g2_75",
+          "title": "Câu phức lựa chọn: (是)……，还是……",
+          "formula": "（是）……，还是……",
+          "note": "Hai khả năng lựa chọn (是你去，还是我去?).",
+          "examples": [
+            {
+              "zh": "是你去还是我？",
+              "py": "Shì nǐ qù háishì wǒ?",
+              "vi": "Là bạn đi hay tôi?"
+            }
+          ]
+        },
+        {
+          "id": "g2_82",
+          "title": "Biểu đạt thứ tự 2: Số từ + lượng từ",
+          "formula": "序数表示法2：数词+量词",
+          "note": "Số từ + lượng từ cũng đóng vai trò thứ tự (一班, 二组).",
+          "examples": [
+            {
+              "zh": "我是一班的学生。",
+              "py": "Wǒ shì yì bān de xuésheng.",
+              "vi": "Tôi là học sinh lớp 1."
+            }
+          ]
         }
       ],
       "dialogue": [
@@ -4740,6 +6378,149 @@
               "vi": "Tuy mỗi ngày đi làm rất bận, nhưng mình vẫn kiên trì học tiếng Trung."
             }
           ]
+        },
+        {
+          "id": "g2_13",
+          "title": "Đại từ nghi vấn 为什么",
+          "formula": "为什么",
+          "note": "为什么 — hỏi nguyên nhân, đặt trước hoặc sau vế.",
+          "examples": [
+            {
+              "zh": "你为什么不去？",
+              "py": "Nǐ wèishénme bú qù?",
+              "vi": "Tại sao bạn không đi?"
+            }
+          ]
+        },
+        {
+          "id": "g2_20",
+          "title": "Động lượng từ: 次",
+          "formula": "次",
+          "note": "次 chỉ số lần của hành động (看一次, 去一次).",
+          "examples": [
+            {
+              "zh": "我看过一次。",
+              "py": "Wǒ kàn guo yí cì.",
+              "vi": "Tôi đã xem một lần."
+            }
+          ]
+        },
+        {
+          "id": "g2_27",
+          "title": "Phó từ ngữ khí: 都₂/就₂/还是₁",
+          "formula": "都2、就2、还是1",
+          "note": "都₂ = “tất cả đều”; 就₂ = chỉ/thì; 还是₁ = vẫn là / đổi ý giữ nguyên.",
+          "examples": [
+            {
+              "zh": "他还是没来。",
+              "py": "Tā háishi méi lái.",
+              "vi": "Anh ấy vẫn không đến."
+            }
+          ]
+        },
+        {
+          "id": "g2_34",
+          "title": "Giới từ 因为₁ dẫn ra nguyên nhân",
+          "formula": "因为1",
+          "note": "因为 + nguyên do (因为他生病了).",
+          "examples": [
+            {
+              "zh": "因为他病了。",
+              "py": "Yīnwèi tā bìng le.",
+              "vi": "Vì anh ấy ốm rồi."
+            }
+          ]
+        },
+        {
+          "id": "g2_41",
+          "title": "Cụm động-bổ",
+          "formula": "动补短语1",
+          "note": "Động từ + bổ ngữ kết quả/hướng (看完, 走进去).",
+          "examples": [
+            {
+              "zh": "我已经看完了。",
+              "py": "Wǒ yǐjīng kàn wán le.",
+              "vi": "Tôi đã xem xong rồi."
+            }
+          ]
+        },
+        {
+          "id": "g2_48",
+          "title": "Cụm cố định: 什么的",
+          "formula": "什么的",
+          "note": "什么的 cuối liệt kê chỉ “vân vân, các thứ” (苹果什么的).",
+          "examples": [
+            {
+              "zh": "我吃了苹果什么的。",
+              "py": "Wǒ chī le píngguǒ shénme de.",
+              "vi": "Tôi ăn táo với các thứ."
+            }
+          ]
+        },
+        {
+          "id": "g2_55",
+          "title": "Bổ ngữ kết quả 1: V + 错/懂/好/会/完",
+          "formula": "动词+错/懂/好/会/完",
+          "note": "Chỉ kết quả của hành động (听懂, 学会, 做完).",
+          "examples": [
+            {
+              "zh": "我做完了作业。",
+              "py": "Wǒ zuò wán le zuòyè.",
+              "vi": "Tôi làm xong bài tập rồi."
+            }
+          ]
+        },
+        {
+          "id": "g2_62",
+          "title": "Câu đơn S-P-P (chủ-vị-vị)",
+          "formula": "主谓句4：主谓谓语句",
+          "note": "Vị ngữ là một cụm chủ-vị (他身体很好).",
+          "examples": [
+            {
+              "zh": "他身体很好。",
+              "py": "Tā shēntǐ hěn hǎo.",
+              "vi": "Cơ thể anh ấy rất tốt."
+            }
+          ]
+        },
+        {
+          "id": "g2_69",
+          "title": "Câu so sánh 1(2): A 比 B + tính từ + bổ ngữ",
+          "formula": "（2）A比B+形容词+数量补语/程度补语",
+          "note": "Thêm bổ ngữ số lượng/trình độ sau (大两岁, 高得多).",
+          "examples": [
+            {
+              "zh": "他比姐姐大两岁。",
+              "py": "Tā bǐ jiějie dà liǎng suì.",
+              "vi": "Anh ấy to hơn chị hai tuổi."
+            }
+          ]
+        },
+        {
+          "id": "g2_76",
+          "title": "Câu phức chuyển: 虽然……，但是……",
+          "formula": "虽然……，但是……",
+          "note": "Vế chuyển (虽然累，但是快乐).",
+          "examples": [
+            {
+              "zh": "虽然累但是快乐。",
+              "py": "Suīrán lèi dànshì kuàilè.",
+              "vi": "Tuy mệt nhưng vui."
+            }
+          ]
+        },
+        {
+          "id": "g2_83",
+          "title": "Biểu đạt ước chừng 1(1): 用 几",
+          "formula": "概数表达法1：（1）用“几”表示概数",
+          "note": "几 chỉ ước chừng trong khoảng 1-9 (十几, 二十几).",
+          "examples": [
+            {
+              "zh": "这里十几个人。",
+              "py": "Zhèlǐ shí jǐ ge rén.",
+              "vi": "Ở đây có chục người."
+            }
+          ]
         }
       ],
       "dialogue": [
@@ -5006,6 +6787,149 @@
               "zh": "我的汉语比去年好多了。",
               "py": "Wǒ de Hànyǔ bǐ qùnián hǎo duō le.",
               "vi": "Tiếng Trung của mình tốt hơn năm ngoái nhiều rồi."
+            }
+          ]
+        },
+        {
+          "id": "g2_14",
+          "title": "Đại từ nhân xưng 自己",
+          "formula": "自己",
+          "note": "自己 = bản thân người / sự vật (我自己做, 他自己).",
+          "examples": [
+            {
+              "zh": "这件事我自己做。",
+              "py": "Zhè jiàn shì wǒ zìjǐ zuò.",
+              "vi": "Việc này tôi tự làm."
+            }
+          ]
+        },
+        {
+          "id": "g2_21",
+          "title": "Phó từ trình độ: 多/好/最",
+          "formula": "多、好、最",
+          "note": "多/好 — mức độ mạnh (多好, 好漂亮); 最 — cao nhất (最好).",
+          "examples": [
+            {
+              "zh": "他学习最好。",
+              "py": "Tā xuéxí zuì hǎo.",
+              "vi": "Anh ấy học giỏi nhất."
+            }
+          ]
+        },
+        {
+          "id": "g2_28",
+          "title": "Giới từ 从₁ dẫn ra thời gian/nơi chốn",
+          "formula": "从1",
+          "note": "从 + thời gian/nơi chốn chỉ điểm khởi đầu (从八点, 从北京).",
+          "examples": [
+            {
+              "zh": "他从北京来。",
+              "py": "Tā cóng Běijīng lái.",
+              "vi": "Anh ấy đến từ Bắc Kinh."
+            }
+          ]
+        },
+        {
+          "id": "g2_35",
+          "title": "Liên từ 跟₂ nối từ/cụm",
+          "formula": "跟2",
+          "note": "跟 (=h和) nối hai thành phần đẳng lập.",
+          "examples": [
+            {
+              "zh": "我今天跟你去。",
+              "py": "Wǒ jīntiān gēn nǐ qù.",
+              "vi": "Hôm nay tôi đi cùng bạn."
+            }
+          ]
+        },
+        {
+          "id": "g2_42",
+          "title": "Cụm 的",
+          "formula": "（1）“的”字短语",
+          "note": "Cụm 的 có thể thay thế cho danh từ đã rõ (红的, 我的).",
+          "examples": [
+            {
+              "zh": "我只要红色的。",
+              "py": "Wǒ zhǐ yào hóngsè de.",
+              "vi": "Tôi chỉ cần cái màu đỏ."
+            }
+          ]
+        },
+        {
+          "id": "g2_49",
+          "title": "还是……吧",
+          "formula": "还是……吧",
+          "note": "还是……吧 chỉ khuyên nên (我们还是走吧).",
+          "examples": [
+            {
+              "zh": "我们还是走吧。",
+              "py": "Wǒmen háishi zǒu ba.",
+              "vi": "Chúng ta vẫn nên đi thôi."
+            }
+          ]
+        },
+        {
+          "id": "g2_56",
+          "title": "Bổ ngữ xu hướng đơn (1): V + 来/去",
+          "formula": "简单趋向补语的趋向意义用法：（1）动词+来/去",
+          "note": "来/去 chỉ hướng tới/ra (进来, 出去).",
+          "examples": [
+            {
+              "zh": "你们都进来吧。",
+              "py": "Nǐmen dōu jìnlái ba.",
+              "vi": "Các bạn vào cả đi."
+            }
+          ]
+        },
+        {
+          "id": "g2_63",
+          "title": "Câu hỏi lựa chọn với 还是",
+          "formula": "用“还是”连接的选择问句",
+          "note": "A 还是 B dùng để hỏi lựa chọn (你喝茶还是喝咖啡?).",
+          "examples": [
+            {
+              "zh": "你喝茶还是咖啡？",
+              "py": "Nǐ hē chá háishì kāfēi?",
+              "vi": "Bạn uống trà hay cà phê?"
+            }
+          ]
+        },
+        {
+          "id": "g2_70",
+          "title": "Câu so sánh 1(3): A 有/没有 B + tính từ",
+          "formula": "（3）A有/没有B（+这么/那么）+形容词",
+          "note": "Có/không có mức độ bằng (他没有我高).",
+          "examples": [
+            {
+              "zh": "他没有我高。",
+              "py": "Tā méiyǒu wǒ gāo.",
+              "vi": "Anh ấy không cao bằng tôi."
+            }
+          ]
+        },
+        {
+          "id": "g2_77",
+          "title": "Câu phức nhân quả: 因为……，所以……",
+          "formula": "因为……，所以……",
+          "note": "Vế nhân quả (因为他病了，所以没来).",
+          "examples": [
+            {
+              "zh": "因为病所以没来。",
+              "py": "Yīnwèi bìng suǒyǐ méi lái.",
+              "vi": "Vì ốm nên không đến."
+            }
+          ]
+        },
+        {
+          "id": "g2_84",
+          "title": "Biểu đạt ước chừng 1(2): Số + 多 + lượng từ",
+          "formula": "（2）数词+多+量词",
+          "note": "Số từ + 多 + lượng từ (二十多个).",
+          "examples": [
+            {
+              "zh": "这里有二十多个人。",
+              "py": "Zhèlǐ yǒu èrshí duō ge rén.",
+              "vi": "Ở đây có hơn hai mươi người."
             }
           ]
         }
@@ -5625,6 +7549,188 @@
               "vi": "Điện thoại của tôi bị đồng nghiệp cầm nhầm rồi."
             }
           ]
+        },
+        {
+          "id": "g3_10",
+          "title": "Tiền tố 老—",
+          "formula": "老—",
+          "note": "老- trước tên họ/từ chỉ người (老师, 老王, 老婆).",
+          "examples": [
+            {
+              "zh": "老师您好啊！",
+              "py": "Lǎoshī nín hǎo a!",
+              "vi": "Em chào thầy ạ!"
+            }
+          ]
+        },
+        {
+          "id": "g3_17",
+          "title": "Đại từ nghi vấn: cách dụng 任指 (① 疑问 + 都 / ② 疑问 + 疑问)",
+          "formula": "疑问代词的非疑问用法：（1）任指用法：①疑问代词+都……②疑问代词+疑问代词",
+          "note": "Đại từ nghi vấn mang nghĩa “bất kỳ” (谁都知道, 什么也没说).",
+          "examples": [
+            {
+              "zh": "这件事谁都知道。",
+              "py": "Zhè jiàn shì shuí dōu zhīdào.",
+              "vi": "Việc này ai cũng biết."
+            }
+          ]
+        },
+        {
+          "id": "g3_24",
+          "title": "Lượng từ trùng lặp: 个个/张张",
+          "formula": "个个、张张",
+          "note": "Lượng từ trùng lặp chỉ “từng/mỗi/mọi cái” (个个都好).",
+          "examples": [
+            {
+              "zh": "苹果个个都很好。",
+              "py": "Píngguǒ gège dōu hěn hǎo.",
+              "vi": "Táo nào cũng rất ngon."
+            }
+          ]
+        },
+        {
+          "id": "g3_31",
+          "title": "Phó từ ngữ khí HSK3: 当然/其实/终于/就₄…",
+          "formula": "当然、其实、终于、才2、才3、就4",
+          "note": "当然=đương nhiên; 其实=thật ra; 终于=cuối cùng; 就₄=thì/chính là.",
+          "examples": [
+            {
+              "zh": "其实我也知道。",
+              "py": "Qíshí wǒ yě zhīdào.",
+              "vi": "Thật ra tôi cũng biết."
+            }
+          ]
+        },
+        {
+          "id": "g3_38",
+          "title": "Liên từ 或 / 或者",
+          "formula": "或、或者",
+          "note": "或/或者 nối hai khả năng (吃或喝, 学习或工作).",
+          "examples": [
+            {
+              "zh": "我们吃或者喝。",
+              "py": "Wǒmen chī huòzhě hē.",
+              "vi": "Chúng ta ăn hoặc uống."
+            }
+          ]
+        },
+        {
+          "id": "g3_45",
+          "title": "Cụm cố định: 不一会儿",
+          "formula": "不一会儿",
+          "note": "不一会儿 chỉ “không lâu sau” (不一会儿天就亮了).",
+          "examples": [
+            {
+              "zh": "不一会儿就到了。",
+              "py": "Bù yíhuìr jiù dào le.",
+              "vi": "Một lúc sau đã đến."
+            }
+          ]
+        },
+        {
+          "id": "g3_52",
+          "title": "Cụm cố định: 不怎么样",
+          "formula": "不怎么样",
+          "note": "不怎么样 = “không đến đâu / bình thường” (做得不怎么样).",
+          "examples": [
+            {
+              "zh": "做得不怎么样。",
+              "py": "Zuò de bù zěnmeyàng.",
+              "vi": "Làm không tới đâu."
+            }
+          ]
+        },
+        {
+          "id": "g3_59",
+          "title": "（在）……以前/以后/前/后",
+          "formula": "（在）……以前/以后/前/后",
+          "note": "Trước/sau (về thời gian) (吃饭以前, 在我走以后).",
+          "examples": [
+            {
+              "zh": "吃完饭以前。",
+              "py": "Chī wán fàn yǐqián.",
+              "vi": "Trước khi ăn xong."
+            }
+          ]
+        },
+        {
+          "id": "g3_66",
+          "title": "Bổ ngữ kết quả 2: V + 到/住/走/上",
+          "formula": "动词+到/住/走/上",
+          "note": "Bổ ngữ kết quả cấp 3 (找到, 记住, 拿走).",
+          "examples": [
+            {
+              "zh": "我终于找到了。",
+              "py": "Wǒ zhōngyú zhǎo dào le.",
+              "vi": "Cuối cùng tôi đã tìm thấy."
+            }
+          ]
+        },
+        {
+          "id": "g3_73",
+          "title": "Bổ ngữ số lượng 3: thời gian kéo dài đến điểm thời gian",
+          "formula": "表示动作结束到某个时间点的间隔时间",
+          "note": "Chỉ khoảng thời gian từ hành động đến mốc (学三个月了).",
+          "examples": [
+            {
+              "zh": "学了三个月了。",
+              "py": "Xué le sān ge yuè le.",
+              "vi": "Đã học ba tháng rồi."
+            }
+          ]
+        },
+        {
+          "id": "g3_80",
+          "title": "Câu bị động 1(2): 主 + 被 + V + thành phần khác",
+          "formula": "（2）主语+被+动词+其他成分",
+          "note": "Bị động không nêu người thực hiện (书被拿走了).",
+          "examples": [
+            {
+              "zh": "书被拿走了。",
+              "py": "Shū bèi ná zǒu le.",
+              "vi": "Sách đã bị lấy mất."
+            }
+          ]
+        },
+        {
+          "id": "g3_87",
+          "title": "Câu tồn hiện 3(1): Nơi + V + bổ hướng/kết + 了 + số lượng + vật/người",
+          "formula": "（1）表示出现：处所词+动词+趋向补语/结果补语+动态助词（了）+数量短语+人/物",
+          "note": "Chỉ sự xuất hiện (来了一个人).",
+          "examples": [
+            {
+              "zh": "来了一个人。",
+              "py": "Lái le yí ge rén.",
+              "vi": "Đã có một người đến."
+            }
+          ]
+        },
+        {
+          "id": "g3_94",
+          "title": "Câu phức song song: 又……，又……",
+          "formula": "又……，又……",
+          "note": "Hai đặc điểm cùng tồn tại (他又聪明又努力).",
+          "examples": [
+            {
+              "zh": "他又聪明又努力。",
+              "py": "Tā yòu cōngming yòu nǔlì.",
+              "vi": "Anh ấy vừa thông minh vừa nỗ lực."
+            }
+          ]
+        },
+        {
+          "id": "g3_101",
+          "title": "Câu phức điều kiện: 只要……，就……",
+          "formula": "只要……，就……",
+          "note": "Miễn là A là B (只要努力，就能成功).",
+          "examples": [
+            {
+              "zh": "只要努力就能成功。",
+              "py": "Zhǐyào nǔlì jiù néng chénggōng.",
+              "vi": "Chỉ cần nỗ lực là có thể thành công."
+            }
+          ]
         }
       ],
       "dialogue": [
@@ -6229,6 +8335,188 @@
               "vi": "Anh ấy không những thông minh mà còn rất chăm chỉ."
             }
           ]
+        },
+        {
+          "id": "g3_11",
+          "title": "Hậu tố —家/—子/—员",
+          "formula": "—家、—子、—员",
+          "note": "家 chỉ người/nhà; 子 chỉ vật nhỏ; 员 chỉ người với chức vụ.",
+          "examples": [
+            {
+              "zh": "椅子一大把。",
+              "py": "Yǐzi yí dà bǎ.",
+              "vi": "Một chiếc ghế lớn."
+            }
+          ]
+        },
+        {
+          "id": "g3_18",
+          "title": "Đại từ nghi vấn: bất định chỉ",
+          "formula": "（2）不定指用法",
+          "note": "Đại từ nghi vấn mang nghĩa bất định (想吃点什么, 喝点什么).",
+          "examples": [
+            {
+              "zh": "我想吃点什么。",
+              "py": "Wǒ xiǎng chī diǎn shénme.",
+              "vi": "Tôi muốn ăn chút gì đó."
+            }
+          ]
+        },
+        {
+          "id": "g3_25",
+          "title": "Phó từ trình độ HSK3: 比较/更/特别/挺/越/极…",
+          "formula": "比较、还3、更、特别、挺、有些、越、极",
+          "note": "So sánh/đặc biệt: 比较 (khá), 更 (hơn), 特别 (đặc biệt), 挺 (khá), 越 (càng), 极 (cực).",
+          "examples": [
+            {
+              "zh": "他比以前更高了。",
+              "py": "Tā bǐ yǐqián gèng gāo le.",
+              "vi": "Anh ấy cao hơn trước rồi."
+            }
+          ]
+        },
+        {
+          "id": "g3_32",
+          "title": "Phó từ phủ định HSK3: 不必 / 不用",
+          "formula": "不必、不用",
+          "note": "不必/不用 chỉ không cần (Không cần làm vậy).",
+          "examples": [
+            {
+              "zh": "真的不用谢我。",
+              "py": "Zhēn de búyòng xiè wǒ.",
+              "vi": "Thật sự không cần cảm ơn tôi."
+            }
+          ]
+        },
+        {
+          "id": "g3_39",
+          "title": "Liên từ nối vế HSK3: 只有/只要/不但/而且/如果/可是/然后…",
+          "formula": "只有、只要、不但、而且、如果、可1、可是、然后",
+          "note": "Bộ liên từ 仅 cấp 3 (只有...才, 只要...就, 不但...而且, 如果...就, 可是..., 然后...).",
+          "examples": [
+            {
+              "zh": "如果你不来，我去。",
+              "py": "Rúguǒ nǐ bù lái, wǒ qù.",
+              "vi": "Nếu bạn không đến, tôi đến."
+            }
+          ]
+        },
+        {
+          "id": "g3_46",
+          "title": "Cụm cố định: 看来",
+          "formula": "看来",
+          "note": "看来 chỉ “xem ra, có vẻ” (看来他不会来了).",
+          "examples": [
+            {
+              "zh": "看来他不会来了。",
+              "py": "Kànlái tā bú huì lái le.",
+              "vi": "Xem ra anh ấy sẽ không đến."
+            }
+          ]
+        },
+        {
+          "id": "g3_53",
+          "title": "除了……（以外），还/也/都……",
+          "formula": "除了 ……（以外），……还/也/都……",
+          "note": "除了 A (以外), B 还/也/都 — ngoài A ra, còn B (除了汉语，还会英语).",
+          "examples": [
+            {
+              "zh": "除了汉语还会英语。",
+              "py": "Chúle Hànyǔ hái huì Yīngyǔ.",
+              "vi": "Ngoài Hán ngữ ra còn biết Anh ngữ."
+            }
+          ]
+        },
+        {
+          "id": "g3_60",
+          "title": "X什么（啊）",
+          "formula": "X什么（啊）",
+          "note": "X 什么 啊 chỉ cảm thán khi X không hợp ý (忙什么啊!).",
+          "examples": [
+            {
+              "zh": "你忙什么啊。",
+              "py": "Nǐ máng shénme a.",
+              "vi": "Bạn bận rộn gì đâu."
+            }
+          ]
+        },
+        {
+          "id": "g3_67",
+          "title": "Bổ ngữ xu hướng 2(1): V + 出/起/下 (kết quả)",
+          "formula": "趋向补语的引申用法：（1）表示结果意义：动词+出/起/下",
+          "note": "Ý nghĩa dẫn sinh kết quả (想出, 拿起, 放下).",
+          "examples": [
+            {
+              "zh": "他拿起了笔。",
+              "py": "Tā ná qǐ le bǐ.",
+              "vi": "Anh ấy nhấc bút lên."
+            }
+          ]
+        },
+        {
+          "id": "g3_74",
+          "title": "Câu hỏi đặc chỉ: 怎样 + V",
+          "formula": "“怎样+动词”的特指问句",
+          "note": "怎样 + V chỉ hỏi về phương cách (怎样写?).",
+          "examples": [
+            {
+              "zh": "这个字怎样写？",
+              "py": "Zhè ge zì zěnyàng xiě?",
+              "vi": "Chữ này viết thế nào?"
+            }
+          ]
+        },
+        {
+          "id": "g3_81",
+          "title": "Câu liên động 2: V₁ + 着 + V₂",
+          "formula": "“着”表示动作的伴随：动词1+着+动词2",
+          "note": "着 chỉ sự đi kèm hành động (笑着说, 哭着说).",
+          "examples": [
+            {
+              "zh": "我笑着说再见。",
+              "py": "Wǒ xiàozhe shuō zàijiàn.",
+              "vi": "Tôi vừa cười vừa nói tạm biệt."
+            }
+          ]
+        },
+        {
+          "id": "g3_88",
+          "title": "Câu tồn hiện 3(2): Nơi + V + bổ kết + 了 + số lượng + vật/người",
+          "formula": "（2）表示消失：处所词+动词+结果补语+动态助词（了）+数量短语+人/物",
+          "note": "Chỉ sự biến mất (少了两本书).",
+          "examples": [
+            {
+              "zh": "去了三个人。",
+              "py": "Qù le sān ge rén.",
+              "vi": "Đã đi ba người."
+            }
+          ]
+        },
+        {
+          "id": "g3_95",
+          "title": "Câu phức song song: 一边……，一边……",
+          "formula": "一边……，一边……",
+          "note": "Hai hành động đồng thời (一边吃一边说).",
+          "examples": [
+            {
+              "zh": "一边吃一边说话。",
+              "py": "Yìbiān chī yìbiān shuō huà.",
+              "vi": "Vừa ăn vừa nói chuyện."
+            }
+          ]
+        },
+        {
+          "id": "g3_102",
+          "title": "Câu phức mục đích: 为了……，……",
+          "formula": "为了……，……",
+          "note": "Mục đích (为了学习，我每天早起).",
+          "examples": [
+            {
+              "zh": "为了学习我早起。",
+              "py": "Wèile xuéxí wǒ zǎo qǐ.",
+              "vi": "Vì học nên tôi dậy sớm."
+            }
+          ]
         }
       ],
       "dialogue": [
@@ -6831,6 +9119,188 @@
               "zh": "其实这个工具用起来很简单。",
               "py": "Qíshí zhège gōngjù yòng qǐlái hěn jiǎndān.",
               "vi": "Thật ra công cụ này dùng rất đơn giản."
+            }
+          ]
+        },
+        {
+          "id": "g3_12",
+          "title": "Phương vị 8 hướng: 东/南/西/北/中间…",
+          "formula": "东、南、西、北、北方、东方、南方、西方、中间",
+          "note": "Đông/Tây/Nam/Bắc và dẫn sinh (东方, 北方, 中间).",
+          "examples": [
+            {
+              "zh": "东边有学校。",
+              "py": "Dōngbiān yǒu xuéxiào.",
+              "vi": "Phía đông có trường."
+            }
+          ]
+        },
+        {
+          "id": "g3_19",
+          "title": "Đại từ nhân xưng: 别人 / 咱们",
+          "formula": "别人、咱们",
+          "note": "别人 = người khác; 咱们 = chúng ta (tồn tại người nghe).",
+          "examples": [
+            {
+              "zh": "咱们现在走吧。",
+              "py": "Zánmen xiànzài zǒu ba.",
+              "vi": "Chúng ta đi thôi nào."
+            }
+          ]
+        },
+        {
+          "id": "g3_26",
+          "title": "Phó từ phạm vi HSK3: 就₃/一块儿/一共/只/到处…",
+          "formula": "就3、一块儿、一共、只、到处、只是",
+          "note": "就₃=chỉ; 一块儿=cùng; 一共=tổng; 只=chỉ; 到处=khắp nơi.",
+          "examples": [
+            {
+              "zh": "一共十块钱。",
+              "py": "Yígòng shí kuài qián.",
+              "vi": "Tổng cộng 10 đồng."
+            }
+          ]
+        },
+        {
+          "id": "g3_33",
+          "title": "Giới từ 为₁/向₁/关于 dẫn ra đối tượng",
+          "formula": "为1、向1、关于",
+          "note": "为 (vì), 向 (hướng về), 关于 (về).",
+          "examples": [
+            {
+              "zh": "关于学习汉语的事。",
+              "py": "Guānyú xuéxí Hànyǔ de shì.",
+              "vi": "Về chuyện học Hán ngữ."
+            }
+          ]
+        },
+        {
+          "id": "g3_40",
+          "title": "Trợ từ 的话",
+          "formula": "的话",
+          "note": "的话 đặt cuối vế điều kiện/giả thiết (如果...的话).",
+          "examples": [
+            {
+              "zh": "来的话请说。",
+              "py": "Lái de huà qǐng shuō.",
+              "vi": "Nếu đến thì hãy nói."
+            }
+          ]
+        },
+        {
+          "id": "g3_47",
+          "title": "Cụm cố định: 在……看来",
+          "formula": "在……看来",
+          "note": "在...看来 chỉ “xem theo góc của ai” (在我看来).",
+          "examples": [
+            {
+              "zh": "在我看来是这样。",
+              "py": "Zài wǒ kànlái shì zhèyàng.",
+              "vi": "Theo tôi thì như vậy."
+            }
+          ]
+        },
+        {
+          "id": "g3_54",
+          "title": "从……起",
+          "formula": "从……起",
+          "note": "从...起 chỉ từ … trở đi (从现在起, 从明天起).",
+          "examples": [
+            {
+              "zh": "从明天起学习。",
+              "py": "Cóng míngtiān qǐ xuéxí.",
+              "vi": "Từ ngày mai bắt đầu học."
+            }
+          ]
+        },
+        {
+          "id": "g3_61",
+          "title": "该……了",
+          "formula": "该……了",
+          "note": "该…了 chỉ “đã đến lúc / nên … rồi” (该走了, 该睡觉了).",
+          "examples": [
+            {
+              "zh": "我们该走了。",
+              "py": "Wǒmen gāi zǒu le.",
+              "vi": "Đến lúc chúng ta phải đi rồi."
+            }
+          ]
+        },
+        {
+          "id": "g3_68",
+          "title": "Bổ ngữ xu hướng 2(2): V + 上/起来 (bắt đầu)",
+          "formula": "（2）表示动作行为的开始：动词+上/起来",
+          "note": "Chỉ hành động bắt đầu (爱上, 跑起来).",
+          "examples": [
+            {
+              "zh": "他跑起来了。",
+              "py": "Tā pǎo qǐlai le.",
+              "vi": "Anh ấy bắt đầu chạy rồi."
+            }
+          ]
+        },
+        {
+          "id": "g3_75",
+          "title": "Câu hỏi ngược 1: 不是……吗？",
+          "formula": "用反问句表示强调：不是……吗？",
+          "note": "不是…吗? dùng để nhấn mạnh (你不是会吗?).",
+          "examples": [
+            {
+              "zh": "你不是会吗？",
+              "py": "Nǐ búshì huì ma?",
+              "vi": "Bạn không phải biết sao?"
+            }
+          ]
+        },
+        {
+          "id": "g3_82",
+          "title": "Câu so sánh 2(1): A 比 B + 更/还 + A",
+          "formula": "（1）A比B+更/还+形容词",
+          "note": "So sánh hơn với “càng hơn nữa” (他比我更高).",
+          "examples": [
+            {
+              "zh": "他比我更高。",
+              "py": "Tā bǐ wǒ gèng gāo.",
+              "vi": "Anh ấy cao hơn tôi nữa."
+            }
+          ]
+        },
+        {
+          "id": "g3_89",
+          "title": "Câu 是……的 2: Nhấn mạnh ý kiến/thái độ của người nói",
+          "formula": "强调说话人的看法或态度",
+          "note": "Nhấn mạnh mức độ/ý kiến (他是不会去的).",
+          "examples": [
+            {
+              "zh": "他是会去的。",
+              "py": "Tā shì huì qù de.",
+              "vi": "Anh ấy chắc sẽ đi."
+            }
+          ]
+        },
+        {
+          "id": "g3_96",
+          "title": "Câu phức đệ tiến: 不但……，而且……",
+          "formula": "不但……，而且……",
+          "note": "Đệ tiến mức tăng (不但会说, 而且说得很好).",
+          "examples": [
+            {
+              "zh": "不但会说而且好。",
+              "py": "Búdàn huì shuō érqiě shuō de hǎo.",
+              "vi": "Không chỉ biết nói mà nói còn rất tốt."
+            }
+          ]
+        },
+        {
+          "id": "g3_103",
+          "title": "Câu phức cô đặc: ……了……（就）……",
+          "formula": "……了……（就）……",
+          "note": "Một hành động xảy ra rồi tới hành động khác (下了课就走).",
+          "examples": [
+            {
+              "zh": "下了课就走。",
+              "py": "Xià le kè jiù zǒu.",
+              "vi": "Tan học là đi ngay."
             }
           ]
         }
@@ -7450,6 +9920,188 @@
               "vi": "Nếu ngày mai mưa thì tôi không đi."
             }
           ]
+        },
+        {
+          "id": "g3_13",
+          "title": "Động từ năng nguyện: 需要/该/应该/愿意/得",
+          "formula": "需要、该、应该、愿意、得",
+          "note": "需要=cần; 该/应该=nên; 愿意=bằng lòng; 得=phải.",
+          "examples": [
+            {
+              "zh": "应该早点睡。",
+              "py": "Yīnggāi zǎo diǎn shuì.",
+              "vi": "Nên ngủ sớm."
+            }
+          ]
+        },
+        {
+          "id": "g3_20",
+          "title": "Đại từ chỉ thị: 别的 / 其他",
+          "formula": "别的、其他",
+          "note": "别的/其他 chỉ những cái khác.",
+          "examples": [
+            {
+              "zh": "有没有别的？",
+              "py": "Yǒu méiyǒu bié de?",
+              "vi": "Có cái khác không?"
+            }
+          ]
+        },
+        {
+          "id": "g3_27",
+          "title": "Phó từ thời gian HSK3: 才/马上/先/一会儿/刚…",
+          "formula": "才1、马上、先、一会儿、刚、刚刚、一直",
+          "note": "才 = mới (trễ); 马上 = lập tức; 一会儿 = lát nữa; 刚 = vừa mới.",
+          "examples": [
+            {
+              "zh": "我马上回来。",
+              "py": "Wǒ mǎshàng huílái.",
+              "vi": "Tôi về ngay."
+            }
+          ]
+        },
+        {
+          "id": "g3_34",
+          "title": "Giới từ 向₂ dẫn ra hướng đi",
+          "formula": "向2",
+          "note": "向 + hướng (向东走, 向前看).",
+          "examples": [
+            {
+              "zh": "大家请向前看。",
+              "py": "Dàjiā qǐng xiàng qián kàn.",
+              "vi": "Mọi người hãy nhìn về phía trước."
+            }
+          ]
+        },
+        {
+          "id": "g3_41",
+          "title": "Cụm đồng vị",
+          "formula": "同位短语",
+          "note": "Đồng vị là cụm ghép chỉ cùng đối tượng (我的朋友小明).",
+          "examples": [
+            {
+              "zh": "我朋友小明。",
+              "py": "Wǒ péngyou Xiǎomíng.",
+              "vi": "Bạn tôi Tiểu Minh."
+            }
+          ]
+        },
+        {
+          "id": "g3_48",
+          "title": "Cụm cố định: 越来越",
+          "formula": "越来越",
+          "note": "来越… chỉ “càng ngày càng” (越来越好).",
+          "examples": [
+            {
+              "zh": "天气越来越好了。",
+              "py": "Tiānqì yuè lái yuè hǎo le.",
+              "vi": "Thời tiết càng ngày càng đẹp."
+            }
+          ]
+        },
+        {
+          "id": "g3_55",
+          "title": "对……来说",
+          "formula": "对……来说",
+          "note": "对...来说 chỉ “đối với … mà nói” (对我来说).",
+          "examples": [
+            {
+              "zh": "对我来说很难。",
+              "py": "Duì wǒ lái shuō hěn nán.",
+              "vi": "Đối với tôi thì rất khó."
+            }
+          ]
+        },
+        {
+          "id": "g3_62",
+          "title": "在……上/下/中",
+          "formula": "在……上/下/中",
+          "note": "Trong bối cảnh/khía cạnh (在学习上, 在生活中).",
+          "examples": [
+            {
+              "zh": "在学习上努力。",
+              "py": "Zài xuéxí shàng nǔlì.",
+              "vi": "Cố gắng trên phương diện học."
+            }
+          ]
+        },
+        {
+          "id": "g3_69",
+          "title": "Bổ ngữ xu hướng 2(3): V + 下去/下来 (kéo dài)",
+          "formula": "（3）表示动作行为的持续：动词+下去/下来",
+          "note": "Chỉ hành động tiếp tục kéo dài (说下去, 走下去).",
+          "examples": [
+            {
+              "zh": "你说下去吧。",
+              "py": "Nǐ shuō xiàqù ba.",
+              "vi": "Bạn cứ nói tiếp đi."
+            }
+          ]
+        },
+        {
+          "id": "g3_76",
+          "title": "Câu chữ 把 1(1): 主 + 把 + Tân + V + 在/到 + Nơi",
+          "formula": "（1）主语+把+宾语+动词+在/到+处所",
+          "note": "Chỉ xử lý đối tượng đến nơi nào (把书放在桌上).",
+          "examples": [
+            {
+              "zh": "把书放在桌上。",
+              "py": "Bǎ shū fàng zài zhuō shàng.",
+              "vi": "Đặt sách lên bàn."
+            }
+          ]
+        },
+        {
+          "id": "g3_83",
+          "title": "Câu so sánh 2(2): A 跟 B 一样",
+          "formula": "（2）A跟B一样",
+          "note": "Bằng nhau (我和你一样).",
+          "examples": [
+            {
+              "zh": "我和你一样。",
+              "py": "Wǒ hé nǐ yíyàng.",
+              "vi": "Tôi giống bạn."
+            }
+          ]
+        },
+        {
+          "id": "g3_90",
+          "title": "Câu trọng động: 主 + V₁ + Tân + V₁ + Bổ",
+          "formula": "主语+动词+宾语+动词+补语",
+          "note": "Lặp lại động từ để gắn bổ ngữ (看书看了三个小时).",
+          "examples": [
+            {
+              "zh": "看书看了三个小时。",
+              "py": "Kàn shū kàn le sān ge xiǎoshí.",
+              "vi": "Đọc sách ba tiếng đồng hồ."
+            }
+          ]
+        },
+        {
+          "id": "g3_97",
+          "title": "Câu phức chuyển: 虽然……，可是……",
+          "formula": "虽然……，可是……",
+          "note": "Vế chuyển mạnh hơn (虽然难，可是很有意思).",
+          "examples": [
+            {
+              "zh": "虽然难可是有意思。",
+              "py": "Suīrán nán kěshì yǒu yìsi.",
+              "vi": "Tuy khó nhưng thú vị."
+            }
+          ]
+        },
+        {
+          "id": "g3_104",
+          "title": "Biểu đạt ước chừng 2(1): 用 大概",
+          "formula": "概数表达法2：（1）用“大概”表示概数",
+          "note": "大概 trước/sau số từ chỉ ước chừng.",
+          "examples": [
+            {
+              "zh": "大概十个人。",
+              "py": "Dàgài shí ge rén.",
+              "vi": "Khoảng mười người."
+            }
+          ]
         }
       ],
       "dialogue": [
@@ -8054,6 +10706,188 @@
               "vi": "Đối với tôi mà nói, học tiếng Trung rất thú vị."
             }
           ]
+        },
+        {
+          "id": "g3_14",
+          "title": "Từ tách hợp động-tân: 放假/见面/结婚/洗澡",
+          "formula": "动宾式离合词：放假、见面、结婚、洗澡",
+          "note": "Chèn thành phần ở giữa (见了一次面, 请了三天假).",
+          "examples": [
+            {
+              "zh": "我见了一次面。",
+              "py": "Wǒ jiàn le yí cì miàn.",
+              "vi": "Tôi gặp một lần."
+            }
+          ]
+        },
+        {
+          "id": "g3_21",
+          "title": "Danh lượng từ chuyên dụng HSK3 (把/双/张/种/层/封…)",
+          "formula": "（1）专用名量词：把、双、张、种、层、封、页、辆、节、所、班、段、头、句公斤、斤、角、毛、刻、米",
+          "note": "Bộ lượng từ phần đông xuất hiện ở cấp 3: 把, 双, 张, 种, 层, 封, 页, 辆…",
+          "examples": [
+            {
+              "zh": "这是一双鞋。",
+              "py": "Zhè shì yì shuāng xié.",
+              "vi": "Đây là một đôi giày."
+            }
+          ]
+        },
+        {
+          "id": "g3_28",
+          "title": "Phó từ tần suất HSK3: 总/总是/又/常常",
+          "formula": "总、总是、又、常常",
+          "note": "总(sự kiên cố), 又(lần nữa, nguyên do song song), 常常(thường).",
+          "examples": [
+            {
+              "zh": "他今天又来了。",
+              "py": "Tā jīntiān yòu lái le.",
+              "vi": "Hôm nay anh ấy lại đến nữa."
+            }
+          ]
+        },
+        {
+          "id": "g3_35",
+          "title": "Giới từ 为了 / 为₂ dẫn ra mục đích",
+          "formula": "为了、为2",
+          "note": "为了/为 chỉ mục đích (为/为了学习汉语).",
+          "examples": [
+            {
+              "zh": "为了学习汉语。",
+              "py": "Wèile xuéxí Hànyǔ.",
+              "vi": "Để học Hán ngữ."
+            }
+          ]
+        },
+        {
+          "id": "g3_42",
+          "title": "Cụm động-bổ cấp 2",
+          "formula": "动补短语2",
+          "note": "Động từ + bổ ngữ mở rộng (做得很仔细, 写得好).",
+          "examples": [
+            {
+              "zh": "做得很仔细。",
+              "py": "Zuò de hěn zǐxì.",
+              "vi": "Làm rất cẩn thận."
+            }
+          ]
+        },
+        {
+          "id": "g3_49",
+          "title": "Cụm cố định: 看起来",
+          "formula": "看起来",
+          "note": "看起来 = “trông có vẻ” (看起来很好吃).",
+          "examples": [
+            {
+              "zh": "看起来很好吃。",
+              "py": "Kàn qǐlái hěn hǎo chī.",
+              "vi": "Trông có vẻ ngon."
+            }
+          ]
+        },
+        {
+          "id": "g3_56",
+          "title": "一……也/都 + 不/没……",
+          "formula": "一……也/都+不/没……",
+          "note": "一 + đại từ + 也/都 + phủ định chỉ hoàn toàn phủ định (一点也不知道, 一个也没有).",
+          "examples": [
+            {
+              "zh": "一个也没有。",
+              "py": "Yí ge yě méiyǒu.",
+              "vi": "Không có một cái nào."
+            }
+          ]
+        },
+        {
+          "id": "g3_63",
+          "title": "Chủ ngữ động/tính từ",
+          "formula": "动词或动词性短语、形容词或形容词性短语作主语",
+          "note": "Động từ hoặc cụm động từ/tính từ có thể làm chủ ngữ (学习很重要).",
+          "examples": [
+            {
+              "zh": "学习很重要。",
+              "py": "Xuéxí hěn zhòngyào.",
+              "vi": "Học rất quan trọng."
+            }
+          ]
+        },
+        {
+          "id": "g3_70",
+          "title": "Bổ ngữ khả năng: V + 得/不 + V/A",
+          "formula": "动词+得/不+动词/形容词",
+          "note": "Có thể / không thể (看得懂, 做不完).",
+          "examples": [
+            {
+              "zh": "我能看得懂。",
+              "py": "Wǒ néng kàn de dǒng.",
+              "vi": "Tôi có thể nhìn hiểu được."
+            }
+          ]
+        },
+        {
+          "id": "g3_77",
+          "title": "Câu chữ 把 1(2): 主 + 把 + Tân₁ + V (+ 给) + Tân₂",
+          "formula": "（2）主语+把+宾语1+动词（+给）+宾语2",
+          "note": "Chuyển giao cho ai (把书给他).",
+          "examples": [
+            {
+              "zh": "我把书给他。",
+              "py": "Wǒ bǎ shū gěi tā.",
+              "vi": "Tôi đưa sách cho anh ấy."
+            }
+          ]
+        },
+        {
+          "id": "g3_84",
+          "title": "Câu so sánh 2(3): A 跟 B 一样 + A",
+          "formula": "（3）A跟B一样+形容词",
+          "note": "Bằng nhau về một tiêu chí (我和你一样高).",
+          "examples": [
+            {
+              "zh": "我和你一样高。",
+              "py": "Wǒ hé nǐ yíyàng gāo.",
+              "vi": "Tôi cao bằng bạn."
+            }
+          ]
+        },
+        {
+          "id": "g3_91",
+          "title": "Câu phức nối tiếp: 先……，再/然后……",
+          "formula": "先……，再/然后……",
+          "note": "Chỉ trình tự hành động (先吃饭，然后睡觉).",
+          "examples": [
+            {
+              "zh": "先吃饭再睡觉。",
+              "py": "Xiān chī fàn zài shuìjiào.",
+              "vi": "Ăn trước rồi ngủ sau."
+            }
+          ]
+        },
+        {
+          "id": "g3_98",
+          "title": "Câu phức giả thiết: 如果……，就……",
+          "formula": "如果……，就……",
+          "note": "Nếu A thì B (如果下雨，就不去).",
+          "examples": [
+            {
+              "zh": "如果下雨就不去。",
+              "py": "Rúguǒ xiàyǔ jiù bú qù.",
+              "vi": "Nếu mưa thì không đi."
+            }
+          ]
+        },
+        {
+          "id": "g3_105",
+          "title": "Biểu đạt ước chừng 2(2): Số từ kề nhau",
+          "formula": "（2）相邻数词连用表示概数",
+          "note": "Hai số từ kề nhau chỉ ước chừng (三四个, 十几个小时).",
+          "examples": [
+            {
+              "zh": "三四个小时。",
+              "py": "Sān sì ge xiǎoshí.",
+              "vi": "Ba bốn tiếng đồng hồ."
+            }
+          ]
         }
       ],
       "dialogue": [
@@ -8656,6 +11490,175 @@
               "zh": "我先吃饭，然后再去图书馆。",
               "py": "Wǒ xiān chīfàn, ránhòu zài qù túshūguǎn.",
               "vi": "Tôi ăn cơm trước rồi sau đó mới đi thư viện."
+            }
+          ]
+        },
+        {
+          "id": "g3_15",
+          "title": "Từ tách hợp động-bổ: 离开/完成/分开",
+          "formula": "动补式离合词：离开、完成、分开",
+          "note": "Tách hợp động-bổ có thể chèn thành phần (离开了家, 完成了任务).",
+          "examples": [
+            {
+              "zh": "离开了北京。",
+              "py": "Lí kāi le Běijīng.",
+              "vi": "Đã rời Bắc Kinh."
+            }
+          ]
+        },
+        {
+          "id": "g3_22",
+          "title": "Danh lượng từ mượn HSK3: 碗/盘",
+          "formula": "（2）借用名量词：碗、盘",
+          "note": "碗/盘 mượn làm lượng từ cho thức ăn (一碗饭, 一盘菜).",
+          "examples": [
+            {
+              "zh": "我吃一碗饭。",
+              "py": "Wǒ chī yì wǎn fàn.",
+              "vi": "Tôi ăn một bát cơm."
+            }
+          ]
+        },
+        {
+          "id": "g3_29",
+          "title": "Phó từ liên kết: 一边",
+          "formula": "一边",
+          "note": "一边…一边… chỉ sự việc tiến hành đồng thời (一边吃一边说).",
+          "examples": [
+            {
+              "zh": "一边吃一边说。",
+              "py": "Yìbiān chī yìbiān shuō.",
+              "vi": "Vừa ăn vừa nói."
+            }
+          ]
+        },
+        {
+          "id": "g3_36",
+          "title": "Giới từ 把 / 被 dẫn ra đối tượng/thụ sự",
+          "formula": "把、被",
+          "note": "把 chỉ đối tượng xử lý; 被 giới chỉ người/thực hiện trong câu bị động.",
+          "examples": [
+            {
+              "zh": "把书放在桌上。",
+              "py": "Bǎ shū fàng zài zhuō shàng.",
+              "vi": "Đặt sách lên bàn."
+            }
+          ]
+        },
+        {
+          "id": "g3_43",
+          "title": "Cụm trùng lặp số lượng: 数 + 量 + 数 + 量",
+          "formula": "数量重叠：数词+量词+数词+量词",
+          "note": "Số từ + lượng từ + số + lượng chỉ “lần lượt” (一个一个, 一次一次).",
+          "examples": [
+            {
+              "zh": "一个一个看。",
+              "py": "Yí ge yí ge kàn.",
+              "vi": "Xem từng cái một."
+            }
+          ]
+        },
+        {
+          "id": "g3_50",
+          "title": "Cụm cố định: 看上去",
+          "formula": "看上去",
+          "note": "看上去 = “trông (bề ngoài)” (看上去很高).",
+          "examples": [
+            {
+              "zh": "看上去很高。",
+              "py": "Kàn shàngqù hěn gāo.",
+              "vi": "Trông có vẻ cao."
+            }
+          ]
+        },
+        {
+          "id": "g3_57",
+          "title": "一点儿也不",
+          "formula": "一点儿也不",
+          "note": "一点儿也不 = “một chút cũng không” (一点也不累).",
+          "examples": [
+            {
+              "zh": "一点也不累。",
+              "py": "Yì diǎnr yě bú lèi.",
+              "vi": "Không mệt chút nào."
+            }
+          ]
+        },
+        {
+          "id": "g3_64",
+          "title": "Chủ ngữ là cụm chủ-vị",
+          "formula": "主谓短语作主语",
+          "note": "Cụm chủ vị đóng vai trò chủ ngữ (他不去没关系).",
+          "examples": [
+            {
+              "zh": "他不去没关系。",
+              "py": "Tā bú qù méi guānxi.",
+              "vi": "Anh ấy không đi cũng không sao."
+            }
+          ]
+        },
+        {
+          "id": "g3_71",
+          "title": "Bổ ngữ trình độ 1(1): A + 得很",
+          "formula": "（1）形容词+得很",
+          "note": "Adjective + 得很 chỉ mức rất cao (好得很, 多得很).",
+          "examples": [
+            {
+              "zh": "这本书好得很。",
+              "py": "Zhè běn shū hǎo de hěn.",
+              "vi": "Cuốn sách này tốt lắm."
+            }
+          ]
+        },
+        {
+          "id": "g3_78",
+          "title": "Câu chữ 把 1(3): 主 + 把 + Tân + V + bổ ngữ kết quả/xu hướng/trạng thái",
+          "formula": "（3）主语+把+宾语+动词+结果补语/趋向补语/状态补语",
+          "note": "Chỉ kết quả của xử lý (把作业做完了).",
+          "examples": [
+            {
+              "zh": "把作业做完了。",
+              "py": "Bǎ zuòyè zuò wán le.",
+              "vi": "Đã làm xong bài tập."
+            }
+          ]
+        },
+        {
+          "id": "g3_85",
+          "title": "Câu so sánh 2(4): A 不比 B + A",
+          "formula": "（4）A不比B+形容词",
+          "note": "Không đến mức bằng (我不比他差).",
+          "examples": [
+            {
+              "zh": "我不比他差。",
+              "py": "Wǒ bù bǐ tā chà.",
+              "vi": "Tôi không kém anh ấy."
+            }
+          ]
+        },
+        {
+          "id": "g3_92",
+          "title": "Câu phức lựa chọn: 或者……，或者……",
+          "formula": "或者……，或者……",
+          "note": "Hoặc … hoặc … (或者喝茶，或者喝咖啡).",
+          "examples": [
+            {
+              "zh": "或者喝茶或者咖啡。",
+              "py": "Huòzhě hē chá huòzhě kāfēi.",
+              "vi": "Hoặc uống trà hoặc cà phê."
+            }
+          ]
+        },
+        {
+          "id": "g3_99",
+          "title": "Câu phức giả thiết: ……的话，就……",
+          "formula": "……的话，就……",
+          "note": "Phụ trợ cho giả thiết (下雨的话就不去).",
+          "examples": [
+            {
+              "zh": "下雨的话就不去。",
+              "py": "Xiàyǔ de huà jiù bú qù.",
+              "vi": "Nếu mưa thì không đi."
             }
           ]
         }
@@ -9268,6 +12271,175 @@
               "zh": "只要按计划坚持，一定能顺利通过三级。",
               "py": "Zhǐyào àn jìhuà jiānchí, yídìng néng shùnlì tōngguò sānjí.",
               "vi": "Chỉ cần kiên trì theo kế hoạch, chắc chắn sẽ vượt qua HSK 3 suôn sẻ."
+            }
+          ]
+        },
+        {
+          "id": "g3_16",
+          "title": "Đại từ nghi vấn: 怎样 / 怎么样",
+          "formula": "怎样",
+          "note": "怎样/怎么样 chỉ phương cách hoặc trạng thái (你要怎么样?).",
+          "examples": [
+            {
+              "zh": "最近怎么样了？",
+              "py": "Zuìjìn zěnmeyàng le?",
+              "vi": "Dạo này thế nào rồi?"
+            }
+          ]
+        },
+        {
+          "id": "g3_23",
+          "title": "Động lượng từ HSK3: 口/回/遍/声",
+          "formula": "口、回、遍、声",
+          "note": "Các động lượng từ cấp 3 (吃一口, 说一声, 看一遍).",
+          "examples": [
+            {
+              "zh": "请你再说一声。",
+              "py": "Qǐng nǐ zài shuō yì shēng.",
+              "vi": "Bạn hãy nói thêm một tiếng nữa."
+            }
+          ]
+        },
+        {
+          "id": "g3_30",
+          "title": "Phó từ tình thái: 大概/必须/差不多/一定/好像/几乎",
+          "formula": "大概、必须、差不多、一定、好像、几乎",
+          "note": "大概=chắc có lẽ; 必须=bắt buộc; 差不多=gần; 一定=nhất định; 好像=như; 几乎=hầu như.",
+          "examples": [
+            {
+              "zh": "我一定会去的。",
+              "py": "Wǒ yí dìng huì qù de.",
+              "vi": "Tôi chắc chắn sẽ đi."
+            }
+          ]
+        },
+        {
+          "id": "g3_37",
+          "title": "Giới từ 根据 dẫn ra căn cứ",
+          "formula": "根据",
+          "note": "根据 + cơ sở (根据说明做).",
+          "examples": [
+            {
+              "zh": "根据说明做。",
+              "py": "Gēnjù shuōmíng zuò.",
+              "vi": "Làm theo hướng dẫn."
+            }
+          ]
+        },
+        {
+          "id": "g3_44",
+          "title": "Cụm bốn chữ: 不A不B",
+          "formula": "不A 不 B",
+          "note": "不A不B chỉ “không … không …” (不大不小, 不冷不热).",
+          "examples": [
+            {
+              "zh": "东西不大不小。",
+              "py": "Dōngxī bú dà bú xiǎo.",
+              "vi": "Đồ vật không to không nhỏ."
+            }
+          ]
+        },
+        {
+          "id": "g3_51",
+          "title": "Cụm cố định: 一般来说",
+          "formula": "一般来说",
+          "note": "一般来说 = “nói chung” (一般来说，...).",
+          "examples": [
+            {
+              "zh": "一般来说没关系。",
+              "py": "Yībān lái shuō méi guānxi.",
+              "vi": "Nói chung không sao."
+            }
+          ]
+        },
+        {
+          "id": "g3_58",
+          "title": "越……越……",
+          "formula": "越……越……",
+          "note": "越……越…… chỉ đệ tăng (越多越好, 越走越快).",
+          "examples": [
+            {
+              "zh": "东西越多越好。",
+              "py": "Dōngxī yuè duō yuè hǎo.",
+              "vi": "Đồ càng nhiều càng tốt."
+            }
+          ]
+        },
+        {
+          "id": "g3_65",
+          "title": "Đa định ngữ",
+          "formula": "多项定语",
+          "note": "Nhiều định ngữ xếp theo trật tự cố định (我的两个好朋友 — 从属 + số lượng + tính từ).",
+          "examples": [
+            {
+              "zh": "我的好朋友来了。",
+              "py": "Wǒ de hǎo péngyou lái le.",
+              "vi": "Bạn tốt của tôi đến rồi."
+            }
+          ]
+        },
+        {
+          "id": "g3_72",
+          "title": "Bổ ngữ trình độ 1(2): A/V + 极了/坏了",
+          "formula": "（2）形容词/动词+极了/坏了",
+          "note": "…极了, …坏了 chỉ mức cực cao (漂亮极了, 饿坏了).",
+          "examples": [
+            {
+              "zh": "她漂亮极了。",
+              "py": "Tā piàoliang jí le.",
+              "vi": "Cô ấy đẹp cực kỳ."
+            }
+          ]
+        },
+        {
+          "id": "g3_79",
+          "title": "Câu bị động 1(1): 主 + 被 + Tân + V + thành phần khác",
+          "formula": "（1）主语+被+宾语+动词+其他成分",
+          "note": "Bị động với người thực hiện rõ (我被老师表扬了).",
+          "examples": [
+            {
+              "zh": "我被老师表扬了。",
+              "py": "Wǒ bèi lǎoshī biǎoyáng le.",
+              "vi": "Tôi đã được thầy giáo khen."
+            }
+          ]
+        },
+        {
+          "id": "g3_86",
+          "title": "Câu so sánh 2(5): A 比 B + 多/少/早/晚 + V + số lượng",
+          "formula": "（5）A比B+多/少/早/晚+动词+数量短语",
+          "note": "So sánh cụ thể về số lượng (我比他大两岁).",
+          "examples": [
+            {
+              "zh": "我比他大两岁。",
+              "py": "Wǒ bǐ tā dà liǎng suì.",
+              "vi": "Tôi to hơn anh ấy 2 tuổi."
+            }
+          ]
+        },
+        {
+          "id": "g3_93",
+          "title": "Câu phức song song: 一会儿……，一会儿……",
+          "formula": "一会儿……，一会儿……",
+          "note": "Trạng thái thay đổi liên tục (一会儿哭，一会儿笑).",
+          "examples": [
+            {
+              "zh": "一会儿哭一会儿笑。",
+              "py": "Yíhuìr kū yíhuìr xiào.",
+              "vi": "Lát khóc lát cười."
+            }
+          ]
+        },
+        {
+          "id": "g3_100",
+          "title": "Câu phức điều kiện: 只有……，才……",
+          "formula": "只有……，才……",
+          "note": "Chỉ khi A mới B (只有练习，才能学好).",
+          "examples": [
+            {
+              "zh": "只有练习才能学好。",
+              "py": "Zhǐyǒu liànxí cái néng xué hǎo.",
+              "vi": "Chỉ khi luyện tập mới học tốt được."
             }
           ]
         }
