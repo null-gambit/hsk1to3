@@ -5,9 +5,9 @@
  *  - stale-while-revalidate for cross-origin CDN (Tailwind/lucide/confetti) and Google Fonts
  *  - fallback to cached shell for navigation
  */
-const VERSION = 'hsk30-v1';
+const VERSION = 'hsk30-v2';
 const APP_SHELL = [
-  'hsk_3_0_nightly_iphone_17_pro_max_edition.html',
+  'hsk_3_nightly.html',
   'manifest.webmanifest',
   'icon.svg',
   'maskable-icon.svg',
@@ -46,10 +46,10 @@ self.addEventListener('fetch', e => {
       fetch(req).then(r => {
         if (r && r.ok) {
           const copy = r.clone();
-          caches.open(VERSION).then(cache => cache.put('hsk_3_0_nightly_iphone_17_pro_max_edition.html', copy));
+          caches.open(VERSION).then(cache => cache.put('hsk_3_nightly.html', copy));
         }
         return r;
-      }).catch(() => caches.match('hsk_3_0_nightly_iphone_17_pro_max_edition.html'))
+      }).catch(() => caches.match('hsk_3_nightly.html'))
     );
     return;
   }
