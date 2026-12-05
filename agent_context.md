@@ -267,7 +267,87 @@ Script đã có sẵn và chạy được (cần /tmp/hskvenv):
 
 Backup files: `data/*.bak.pre-fix` (pre-phase-1), `data/*.bak.pre-hvfix` (pre-phase-4).
 
-## 11. Khi mở rộng HSK4+
+## 11. Phối hợp nhiều Agent song song (multi-agent coordination)
+
+Dự án này thường xuyên có ≥2 agent chạy đồng thời (user spawn song song). Nếu không chia boundary rõ, các agent sẽ giẫm chân nhau — đặc biệt tại `hsk_3_nightly.html` vì file này chứa nhiều inline JSON lớn (BUILTIN_LESSONS, BUILTIN_EXTRA_CARDS, BUILTIN_WINDDOWN) mà mọi agent đều phải re-sync.
+
+### 11.1. Lịch sử xung đột đã gặp
+
+| Commit | Vấn đề |
+|---|---|
+| `1e2ea82`, `4844f10` | Subagent tự commit `hsk_3_nightly.html` ngoài scope → agent khác phải re-sync, làm mất dấu `=` (`let lessonsPack BUILTIN_LESSONS`) → app trắng trang cho đến khi `node --check` phát hiện. |
+| Phase B 2026-12-05 | Agent A fix broken refs trong `data/lessons.json`, nhưng inline `BUILTIN_LESSONS` trong `hsk_3_nightly.html` vẫn STALE broken refs → học viên file:// vẫn gặp lỗi. |
+
+Bài học: **agent phải verify tác động không chỉ ở file chỉnh sửa mà cả file phụ thuộc**.
+
+### 11.2. Phân chia theo FILE (chính, dùng khi có thể)
+
+| Agent phụ trách | File được edit | File KHÔNG được chạm |
+|---|---|---|
+| Deck/Lessons | `data/hsk1-3.json`, `data/lessons.json`, `data/winddown.json` (nếu sửa lesson vocab) | `hsk_3_nightly.html`, `sw.js` |
+| UI/Sync | `hsk_3_nightly.html` (toàn bộ inline blocks), `sw.js` | `data/*.json` |
+| Review/Cleanup | chỉ ghi audit reports, KHÔNG sửa file data | chỉ ghi reports/*.md |
+
+### 11.3. Quy ước boundary cho `hsk_3_nightly.html`
+
+File này cần coordination cao vì các inline block. Khi một agent sửa `data/lessons.json` → phải báo rõ trong commit message để "UI agent" pick-up re-sync `const BUILTIN_LESSONS = {...};` block. Anchor block là:
+
+```
+const BUILTIN_LESSONS = {...};\n  let lessonsPack = BUILTIN_LESSONS;
+const BUILTIN_EXTRA_CARDS = [...];
+const BUILTIN_WINDDOWN = {...};\n  let winddownPack = BUILTIN_WINDDOWN;
+```
+
+Nếu UI agent đến sau:
+- Đọc `data/lessons.json` → serialize with `json.dumps(lessons, ensure_ascii=False, separators=(',',':'))`
+- Replace toàn bộ block `const BUILTIN_LESSONS = ...; let lessonsPack = BUILTIN_LESSONS;` bằng chuỗi mới
+- Sau khi write xong, **bắt buộc** chạy `node --check` trên trích xuất `<script>` cuối file để bắt syntax error (như 案例 `let lessonsPack BUILTIN_LESSONS` thiếu `=`)
+- Chi tiết workflow: `<execute_code>` → đọc HTML → regex replace → write → extract script[5] → `node --check`
+
+### 11.4. Khi bắt buộc chạy song song trong cùng file
+
+Nếu hai agent đều phải sửa `hsk_3_nightly.html`, dùng **anchor substring** chứ không "rewrite toàn file":
+- Agent A chỉ patch một số `<tbody>` được định danh bằng id
+- Agent B chỉ patch phần gồm `TIMER_MODES = {...}`
+- Cả hai dùng `patch` (find-replace) thay vì `write_file`
+
+KHÔNG dùng `write_file` trên file 4000+ dòng — sẽ đè lên edit của agent khác.
+
+### 11.5. User đóng vai merge coordinator
+
+User/agent duy nhất được phép:
+- `git commit` lên branch `main`
+- Review `git diff` trước commit, đảm bảo không có file ngoài scope
+- Báo cho các agent khác biết boundary đã thay đổi (vd "phase B đã sync inline")
+
+Subagent (delegate_task) **KHÔNG** được git commit ngoài scope đã được giao. User CÓ THỂ dùng `delegate_task` với `toolsets=['file','terminal']` nhưng phải ghi workflow kiểm tra commit trong context của subagent.
+
+### 11.6. Prompt mẫu cho user khi spawn nhiều agent
+
+Template gợi ý (đưa vào `context` của delegate_task hoặc prompt):
+
+```
+Phạm vi (scope): bạn chỉ edit <file_list>.
+KHÔNG chạm file ngoài scope, kể cả inline JSON trong hsk_3_nightly.html.
+KHÔNG git commit ngoài scope — báo tôi để tôi merge.
+Khi commit xong, ghi rõ trong message:
+  - file đã chạm
+  - lý do
+  - flag "NEEDS_INLINE_SYNC" nếu trực/indirect chạm lessons.json/deck
+Sau khi sửa, verify độc lập bằng script (KHÔNG tin self-report). Ví dụ:
+  - phase A deck fix → script check 0 pinyin-split, 0 short câu
+  - phase B lessons fix → script check 0 broken refs, 0 lệch cấp
+  - inline sync → `node --check` PASS + so obj của nội tuyến = obj của file data
+```
+
+### 11.7. Quy trình tối ưu recommend
+
+1. **Single-agent theo task**: nếu task < 10 phút, đừng tách.
+2. **Multi-agent theo file**: chia theo §11.2; báo trong prompt mỗi agent "agent khác đang sửa file X, đừng chạm".
+3. **Lock file** (cách mount-breaker): tạo `/tmp/hsk_project.lock` chứa agent ID/session ID, agent khác `cat` xem → chờ 30s và thử lại. Lưu ý cuối vòng xoá lock. Đơn giản nhưng chỉ đáng tin khi agents chạy cùng git branch và có khả năng giao tiếp ngoại tuyến (out-of-band).
+4. **Git worktree** (cách cô lập mạnh nhất): `git worktree add ../HSK-deck-fix agent-deck-fix` → mỗi agent có working dir riêng → commit lên branch riêng → user merge. Không chạy inline sync trừ khi coordinator yêu cầu.
+
+## 12. Khi mở rộng HSK4+
 
 1. Tạo thêm `data/hsk4.json` (gọn hơn một file khổng lồ) HOẶC tiếp tục append vào `hsk1-3.json` (dễ hơn cho SRS hiện có). Quyết định theo UX; file `hsk1-3.json` đã được hardcode tên trong `hsk_3_nightly.html` và `sw.js` precache.
 2. ID prefix `x4` cho card HSK4, bắt đầu `x41` → `xnNN` (n=4). Tránh id collission: dùng `x4NNN` 3-digit vì HSK4 ≈ 600+ từ.
