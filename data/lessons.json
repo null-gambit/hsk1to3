@@ -2,9 +2,9 @@
   "schema": 1,
   "name": "HSK 3.0 Nightly — Bộ bài giảng Chặng 2 (23 chặng HSK 1–3)",
   "grammarTotals": {
-    "hsk1": 66,
-    "hsk2": 141,
-    "hsk3": 237
+    "hsk1": 70,
+    "hsk2": 148,
+    "hsk3": 244
   },
   "lessons": {
     "h1_u1": {
@@ -568,7 +568,7 @@
           "hanzi": "包子",
           "pinyin": "bāozi",
           "meaning": "Bánh bao",
-          "hanviet": "Bánh có vỏ bọc",
+          "hanviet": "Bao tử",
           "example": "早上我吃了两个包子。"
         },
         {
@@ -1604,28 +1604,28 @@
       "title": "Đọc đoạn 150 chữ & +50 chữ viết",
       "vocab": [
         {
-          "id": "x33",
-          "hanzi": "过程",
-          "pinyin": "guòchéng",
-          "meaning": "Quá trình",
-          "hanviet": "Quá trình",
-          "example": "学习是一个长期的过程。"
+          "id": "x343",
+          "hanzi": "变化",
+          "pinyin": "biàn huà",
+          "meaning": "Sự thay đổi, biến đổi",
+          "hanviet": "Biến hóa",
+          "example": "天气变化很大。"
         },
         {
-          "id": "x34",
-          "hanzi": "结果",
-          "pinyin": "jiéguǒ",
-          "meaning": "Kết quả",
-          "hanviet": "Kết quả",
-          "example": "坚持下去，结果一定不错。"
+          "id": "x335",
+          "hanzi": "后来",
+          "pinyin": "hòu lái",
+          "meaning": "Sau đó, về sau",
+          "hanviet": "Hậu lai",
+          "example": "我们先吃了饭，后来去看电影。"
         },
         {
-          "id": "x310",
-          "hanzi": "理解",
-          "pinyin": "lǐjiě",
-          "meaning": "Hiểu, lý giải",
-          "hanviet": "Lý giải",
-          "example": "我完全理解这篇文章的意思。"
+          "id": "x341",
+          "hanzi": "了解",
+          "pinyin": "liǎo jiě",
+          "meaning": "Hiểu, biết rõ",
+          "hanviet": "Liễu giải",
+          "example": "我不太了解他。"
         }
       ],
       "grammar": [
@@ -1672,20 +1672,20 @@
       "title": "Công việc, công nghệ & kiểm tra 3A",
       "vocab": [
         {
-          "id": "x31",
-          "hanzi": "经验",
-          "pinyin": "jīngyàn",
-          "meaning": "Kinh nghiệm",
-          "hanviet": "Kinh nghiệm",
-          "example": "他有很多项目管理经验。"
+          "id": "x339",
+          "hanzi": "以前",
+          "pinyin": "yǐ qián",
+          "meaning": "Trước đây, trước kia",
+          "hanviet": "Dĩ tiền",
+          "example": "我以前不认识他。"
         },
         {
-          "id": "x38",
-          "hanzi": "考虑",
-          "pinyin": "kǎolǜ",
-          "meaning": "Cân nhắc",
-          "hanviet": "Khảo lự",
-          "example": "我考虑一下再决定。"
+          "id": "x340",
+          "hanzi": "认为",
+          "pinyin": "rèn wéi",
+          "meaning": "Cho rằng, nhận định",
+          "hanviet": "Nhận vi",
+          "example": "我认为这个办法不错。"
         },
         {
           "id": "x39",
@@ -1740,28 +1740,28 @@
       "title": "Câu phức & viết câu theo tranh",
       "vocab": [
         {
-          "id": "x311",
-          "hanzi": "表达",
-          "pinyin": "biǎodá",
-          "meaning": "Biểu đạt",
-          "hanviet": "Biểu đạt",
-          "example": "请用完整的句子表达。"
+          "id": "x332",
+          "hanzi": "别人",
+          "pinyin": "bié rén",
+          "meaning": "Người khác",
+          "hanviet": "Biệt nhân",
+          "example": "别人都走了。"
         },
         {
-          "id": "x312",
-          "hanzi": "说明",
-          "pinyin": "shuōmíng",
-          "meaning": "Giải thích, chứng tỏ",
-          "hanviet": "Thuyết minh",
-          "example": "这张图说明了一个道理。"
+          "id": "x342",
+          "hanzi": "不同",
+          "pinyin": "bù tóng",
+          "meaning": "Khác nhau, không giống",
+          "hanviet": "Bất đồng",
+          "example": "我们是不同的人。"
         },
         {
-          "id": "x319",
-          "hanzi": "尤其",
-          "pinyin": "yóuqí",
-          "meaning": "Đặc biệt là",
-          "hanviet": "Vưu kỳ",
-          "example": "我喜欢运动，尤其是跑步。"
+          "id": "x344",
+          "hanzi": "差不多",
+          "pinyin": "chà bu duō",
+          "meaning": "Gần như, hầu như",
+          "hanviet": "Sai bất đa",
+          "example": "时间差不多了。"
         }
       ],
       "grammar": [
@@ -1808,12 +1808,12 @@
       "title": "Văn hóa & đủ 1.000 từ, 250 chữ viết",
       "vocab": [
         {
-          "id": "x318",
-          "hanzi": "印象",
-          "pinyin": "yìnxiàng",
-          "meaning": "Ấn tượng",
-          "hanviet": "Ấn tượng",
-          "example": "我对中国的茶文化印象很深。"
+          "id": "x331",
+          "hanzi": "一般",
+          "pinyin": "yì bān",
+          "meaning": "Nói chung, đại khái",
+          "hanviet": "Nhất ban",
+          "example": "我一般早上七点起床。"
         },
         {
           "id": "x35",
@@ -1944,20 +1944,20 @@
       "title": "Thi thử trọn bộ Viết + Nói (HSK Mock)",
       "vocab": [
         {
-          "id": "x317",
-          "hanzi": "自豪",
-          "pinyin": "zìháo",
-          "meaning": "Tự hào",
-          "hanviet": "Tự hào",
-          "example": "坚持十四个月，我为自己感到自豪。"
+          "id": "x338",
+          "hanzi": "总是",
+          "pinyin": "zǒng shì",
+          "meaning": "Luôn luôn",
+          "hanviet": "Tổng thị",
+          "example": "他总是很忙。"
         },
         {
-          "id": "x313",
-          "hanzi": "感谢",
-          "pinyin": "gǎnxiè",
-          "meaning": "Cảm ơn",
-          "hanviet": "Cảm tạ",
-          "example": "感谢每天坚持学习的自己。"
+          "id": "x333",
+          "hanzi": "比如",
+          "pinyin": "bǐ rú",
+          "meaning": "Ví dụ như",
+          "hanviet": "Tỷ như",
+          "example": "比如，我喜欢吃米饭。"
         }
       ],
       "grammar": [

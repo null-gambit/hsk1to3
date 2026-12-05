@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "name": "HSK 3.0 Nightly — Bộ từ mở rộng (mẫu)",
   "cards": [
     {
@@ -9,7 +9,7 @@
       "pinyin": "nǐ",
       "meaning": "Bạn (ngôi hai)",
       "hanviet": "Nhĩ",
-      "example": "你好,我是学生。"
+      "example": "你好，我是学生。"
     },
     {
       "id": "x12",
@@ -81,7 +81,43 @@
       "pinyin": "shénme",
       "meaning": "Gì, cái gì",
       "hanviet": "Thập ma",
-      "example": "你想吃什么?"
+      "example": "你想吃什么？"
+    },
+    {
+      "id": "x21",
+      "level": "hsk1",
+      "hanzi": "学习",
+      "pinyin": "xuéxí",
+      "meaning": "Học tập",
+      "hanviet": "Học tập",
+      "example": "每天晚上我学习汉语。"
+    },
+    {
+      "id": "x24",
+      "level": "hsk1",
+      "hanzi": "觉得",
+      "pinyin": "juéde",
+      "meaning": "Cảm thấy, nghĩ",
+      "hanviet": "Giác đắc",
+      "example": "我觉得很有意思。"
+    },
+    {
+      "id": "x27",
+      "level": "hsk1",
+      "hanzi": "要",
+      "pinyin": "yào",
+      "meaning": "Sắp, muốn",
+      "hanviet": "Yếu",
+      "example": "我要去超市。"
+    },
+    {
+      "id": "x28",
+      "level": "hsk1",
+      "hanzi": "可以",
+      "pinyin": "kěyǐ",
+      "meaning": "Có thể",
+      "hanviet": "Khả dĩ",
+      "example": "你可以帮帮我吗？"
     },
     {
       "id": "x110",
@@ -89,8 +125,8 @@
       "hanzi": "怎么",
       "pinyin": "zěnme",
       "meaning": "Như thế nào",
-      "hanviet": "Tử ma",
-      "example": "去火车站怎么走?"
+      "hanviet": "Chẩm ma",
+      "example": "你怎么了？"
     },
     {
       "id": "x111",
@@ -99,7 +135,7 @@
       "pinyin": "nǎr",
       "meaning": "Ở đâu",
       "hanviet": "Na nhi",
-      "example": "你在哪儿住?"
+      "example": "你在哪儿住？"
     },
     {
       "id": "x112",
@@ -108,7 +144,7 @@
       "pinyin": "shíhou",
       "meaning": "Lúc, thời điểm",
       "hanviet": "Thì hầu",
-      "example": "什么时候下班?"
+      "example": "什么时候下班？"
     },
     {
       "id": "x113",
@@ -143,7 +179,7 @@
       "hanzi": "看",
       "pinyin": "kàn",
       "meaning": "Nhìn, xem",
-      "hanviet": "Khan",
+      "hanviet": "Khán",
       "example": "我在看书。"
     },
     {
@@ -216,7 +252,7 @@
       "pinyin": "xiànzài",
       "meaning": "Bây giờ",
       "hanviet": "Hiện tại",
-      "example": "现在几点?"
+      "example": "现在几点？"
     },
     {
       "id": "x125",
@@ -225,25 +261,16 @@
       "pinyin": "jǐ diǎn",
       "meaning": "Mấy giờ",
       "hanviet": "Kỷ điểm",
-      "example": "现在几点?"
-    },
-    {
-      "id": "x126",
-      "level": "hsk1",
-      "hanzi": "为什么",
-      "pinyin": "wèi shénme",
-      "meaning": "Vì sao, tại sao",
-      "hanviet": "Vị thập ma",
-      "example": "你为什么不吃饭?"
+      "example": "现在几点？"
     },
     {
       "id": "x127",
       "level": "hsk1",
       "hanzi": "谁",
-      "pinyin": "shuí",
+      "pinyin": "shéi",
       "meaning": "Ai",
       "hanviet": "Thùy",
-      "example": "那个人是谁?"
+      "example": "你是谁？"
     },
     {
       "id": "x128",
@@ -252,7 +279,7 @@
       "pinyin": "duōshao qián",
       "meaning": "Bao nhiêu tiền",
       "hanviet": "Đa thiểu tiền",
-      "example": "这个多少钱?"
+      "example": "这个多少钱？"
     },
     {
       "id": "x129",
@@ -269,44 +296,17 @@
       "hanzi": "叫",
       "pinyin": "jiào",
       "meaning": "Gọi, tên là",
-      "hanviet": "Giáo",
-      "example": "我叫小明。"
+      "hanviet": "Khiêu",
+      "example": "我叫大卫。"
     },
     {
-      "id": "x21",
-      "level": "hsk2",
-      "hanzi": "学习",
-      "pinyin": "xuéxí",
-      "meaning": "Học tập",
-      "hanviet": "Học tập",
-      "example": "每天晚上我学习汉语。"
-    },
-    {
-      "id": "x22",
-      "level": "hsk2",
-      "hanzi": "能力",
-      "pinyin": "nénglì",
-      "meaning": "Năng lực",
-      "hanviet": "Năng lực",
-      "example": "他工作能力很强。"
-    },
-    {
-      "id": "x23",
-      "level": "hsk2",
-      "hanzi": "发现",
-      "pinyin": "fāxiàn",
-      "meaning": "Phát hiện",
-      "hanviet": "Phát hiện",
-      "example": "我发现一个问题。"
-    },
-    {
-      "id": "x24",
-      "level": "hsk2",
-      "hanzi": "觉得",
-      "pinyin": "juéde",
-      "meaning": "Cảm thấy, nghĩ",
-      "hanviet": "Giác đắc",
-      "example": "我觉得很有意思。"
+      "id": "x223",
+      "level": "hsk1",
+      "hanzi": "问题",
+      "pinyin": "wèntí",
+      "meaning": "Vấn đề, câu hỏi",
+      "hanviet": "Vấn đề",
+      "example": "他问我一个问题。"
     },
     {
       "id": "x25",
@@ -327,31 +327,13 @@
       "example": "他已经回家了。"
     },
     {
-      "id": "x27",
+      "id": "x126",
       "level": "hsk2",
-      "hanzi": "要",
-      "pinyin": "yào",
-      "meaning": "Sắp, muốn",
-      "hanviet": "Yêu",
-      "example": "我要去超市。"
-    },
-    {
-      "id": "x28",
-      "level": "hsk2",
-      "hanzi": "可以",
-      "pinyin": "kěyǐ",
-      "meaning": "Có thể",
-      "hanviet": "Khả dĩ",
-      "example": "你可以帮帮我吗?"
-    },
-    {
-      "id": "x29",
-      "level": "hsk2",
-      "hanzi": "如果",
-      "pinyin": "rúguǒ",
-      "meaning": "Nếu, nếu như",
-      "hanviet": "Như quả",
-      "example": "如果下雨我就不去了。"
+      "hanzi": "为什么",
+      "pinyin": "wèi shénme",
+      "meaning": "Vì sao, tại sao",
+      "hanviet": "Vị thập ma",
+      "example": "你为什么不吃饭？"
     },
     {
       "id": "x210",
@@ -360,7 +342,7 @@
       "pinyin": "yīnwèi",
       "meaning": "Bởi vì",
       "hanviet": "Nhân vị",
-      "example": "因为忙,我没去。"
+      "example": "因为忙，我没去。"
     },
     {
       "id": "x211",
@@ -369,16 +351,16 @@
       "pinyin": "suǒyǐ",
       "meaning": "Vì vậy, cho nên",
       "hanviet": "Sở dĩ",
-      "example": "他累了,所以早睡了。"
+      "example": "他累了，所以早睡了。"
     },
     {
       "id": "x212",
       "level": "hsk2",
       "hanzi": "虽然",
       "pinyin": "suīrán",
-      "meaning": "Tuy nhiên",
+      "meaning": "Tuy rằng, mặc dù",
       "hanviet": "Tuy nhiên",
-      "example": "虽然难,我也要学。"
+      "example": "虽然难，我也要学。"
     },
     {
       "id": "x213",
@@ -387,7 +369,7 @@
       "pinyin": "dànshì",
       "meaning": "Nhưng",
       "hanviet": "Đãn thị",
-      "example": "我想去,但是没时间。"
+      "example": "我想去，但是没时间。"
     },
     {
       "id": "x214",
@@ -408,60 +390,6 @@
       "example": "我们一起吃饭吧。"
     },
     {
-      "id": "x216",
-      "level": "hsk2",
-      "hanzi": "办法",
-      "pinyin": "bànfǎ",
-      "meaning": "Cách thức, biện pháp",
-      "hanviet": "Biện pháp",
-      "example": "这个办法很好。"
-    },
-    {
-      "id": "x217",
-      "level": "hsk2",
-      "hanzi": "简单",
-      "pinyin": "jiǎndān",
-      "meaning": "Đơn giản",
-      "hanviet": "Giản đan",
-      "example": "这道题很简单。"
-    },
-    {
-      "id": "x218",
-      "level": "hsk2",
-      "hanzi": "容易",
-      "pinyin": "róngyì",
-      "meaning": "Dễ dàng",
-      "hanviet": "Dung dị",
-      "example": "学汉语容易吗?"
-    },
-    {
-      "id": "x219",
-      "level": "hsk2",
-      "hanzi": "认真",
-      "pinyin": "rènzhēn",
-      "meaning": "Nghiêm túc, chăm chỉ",
-      "hanviet": "Nhận chân",
-      "example": "他工作很认真。"
-    },
-    {
-      "id": "x220",
-      "level": "hsk2",
-      "hanzi": "重要",
-      "pinyin": "zhòngyào",
-      "meaning": "Quan trọng",
-      "hanviet": "Trọng yếu",
-      "example": "身体健康很重要。"
-    },
-    {
-      "id": "x221",
-      "level": "hsk2",
-      "hanzi": "换",
-      "pinyin": "huàn",
-      "meaning": "Đổi, thay đổi",
-      "hanviet": "Hoán",
-      "example": "我想换一件衣服。"
-    },
-    {
       "id": "x222",
       "level": "hsk2",
       "hanzi": "告诉",
@@ -469,24 +397,6 @@
       "meaning": "Báo cho, kể cho",
       "hanviet": "Cáo tố",
       "example": "请告诉我你的名字。"
-    },
-    {
-      "id": "x223",
-      "level": "hsk2",
-      "hanzi": "问题",
-      "pinyin": "wèntí",
-      "meaning": "Vấn đề, câu hỏi",
-      "hanviet": "Vấn đề",
-      "example": "他问我一个问题。"
-    },
-    {
-      "id": "x224",
-      "level": "hsk2",
-      "hanzi": "回答",
-      "pinyin": "huídá",
-      "meaning": "Trả lời",
-      "hanviet": "Hồi đáp",
-      "example": "请回答我的问题。"
     },
     {
       "id": "x225",
@@ -498,13 +408,40 @@
       "example": "会议开始了。"
     },
     {
-      "id": "x31",
+      "id": "x314",
+      "level": "hsk2",
+      "hanzi": "快乐",
+      "pinyin": "kuàilè",
+      "meaning": "Vui vẻ, hạnh phúc",
+      "hanviet": "Khoái lạc",
+      "example": "祝你生日快乐！"
+    },
+    {
+      "id": "x321",
+      "level": "hsk2",
+      "hanzi": "最",
+      "pinyin": "zuì",
+      "meaning": "Nhất, hơn hết",
+      "hanviet": "Tối",
+      "example": "这是我最喜欢的书。"
+    },
+    {
+      "id": "x23",
       "level": "hsk3",
-      "hanzi": "经验",
-      "pinyin": "jīngyàn",
-      "meaning": "Kinh nghiệm",
-      "hanviet": "Kinh nghiệm",
-      "example": "他有很多工作经验。"
+      "hanzi": "发现",
+      "pinyin": "fāxiàn",
+      "meaning": "Phát hiện, tìm ra",
+      "hanviet": "Phát hiện",
+      "example": "我发现一个问题。"
+    },
+    {
+      "id": "x29",
+      "level": "hsk3",
+      "hanzi": "如果",
+      "pinyin": "rúguǒ",
+      "meaning": "Nếu, nếu như",
+      "hanviet": "Như quả",
+      "example": "如果下雨我就不去了。"
     },
     {
       "id": "x32",
@@ -516,24 +453,6 @@
       "example": "环境对人有很大影响。"
     },
     {
-      "id": "x33",
-      "level": "hsk3",
-      "hanzi": "过程",
-      "pinyin": "guòchéng",
-      "meaning": "Quá trình",
-      "hanviet": "Quá trình",
-      "example": "学习是一个过程。"
-    },
-    {
-      "id": "x34",
-      "level": "hsk3",
-      "hanzi": "结果",
-      "pinyin": "jiéguǒ",
-      "meaning": "Kết quả",
-      "hanviet": "Kết quả",
-      "example": "最后的结果很好。"
-    },
-    {
       "id": "x35",
       "level": "hsk3",
       "hanzi": "关系",
@@ -541,15 +460,6 @@
       "meaning": "Mối quan hệ",
       "hanviet": "Quan hệ",
       "example": "他们关系很好。"
-    },
-    {
-      "id": "x36",
-      "level": "hsk3",
-      "hanzi": "发现",
-      "pinyin": "fāxiàn",
-      "meaning": "Phát hiện, tìm thấy",
-      "hanviet": "Phát hiện",
-      "example": "科学家发现了新方法。"
     },
     {
       "id": "x37",
@@ -561,15 +471,6 @@
       "example": "解决问题需要时间。"
     },
     {
-      "id": "x38",
-      "level": "hsk3",
-      "hanzi": "考虑",
-      "pinyin": "kǎolǜ",
-      "meaning": "Cân nhắc",
-      "hanviet": "Khảo lự",
-      "example": "我考虑一下再决定。"
-    },
-    {
       "id": "x39",
       "level": "hsk3",
       "hanzi": "决定",
@@ -579,49 +480,67 @@
       "example": "我决定去中国留学。"
     },
     {
-      "id": "x310",
+      "id": "x216",
       "level": "hsk3",
-      "hanzi": "理解",
-      "pinyin": "lǐjiě",
-      "meaning": "Hiểu, lý giải",
-      "hanviet": "Lý giải",
-      "example": "我理解你的意思。"
+      "hanzi": "办法",
+      "pinyin": "bànfǎ",
+      "meaning": "Cách thức, biện pháp",
+      "hanviet": "Biện pháp",
+      "example": "这个办法很好。"
     },
     {
-      "id": "x311",
+      "id": "x217",
       "level": "hsk3",
-      "hanzi": "表达",
-      "pinyin": "biǎodá",
-      "meaning": "Biểu đạt",
-      "hanviet": "Biểu đạt",
-      "example": "请用汉语表达。"
+      "hanzi": "简单",
+      "pinyin": "jiǎndān",
+      "meaning": "Đơn giản",
+      "hanviet": "Giản đơn",
+      "example": "这道题很简单。"
     },
     {
-      "id": "x312",
+      "id": "x218",
       "level": "hsk3",
-      "hanzi": "说明",
-      "pinyin": "shuōmíng",
-      "meaning": "Giải thích, thuyết minh",
-      "hanviet": "Thuyết minh",
-      "example": "请说明原因。"
+      "hanzi": "容易",
+      "pinyin": "róngyì",
+      "meaning": "Dễ dàng",
+      "hanviet": "Dung dị",
+      "example": "学汉语容易吗？"
     },
     {
-      "id": "x313",
+      "id": "x219",
       "level": "hsk3",
-      "hanzi": "感谢",
-      "pinyin": "gǎnxiè",
-      "meaning": "Cảm tạ, cảm ơn",
-      "hanviet": "Cảm tạ",
-      "example": "感谢你的帮助。"
+      "hanzi": "认真",
+      "pinyin": "rènzhēn",
+      "meaning": "Nghiêm túc, chăm chỉ",
+      "hanviet": "Nhận chân",
+      "example": "他工作很认真。"
     },
     {
-      "id": "x314",
+      "id": "x220",
       "level": "hsk3",
-      "hanzi": "快乐",
-      "pinyin": "kuàilè",
-      "meaning": "Vui vẻ, hạnh phúc",
-      "hanviet": "Khoái lạc",
-      "example": "祝你生日快乐!"
+      "hanzi": "重要",
+      "pinyin": "zhòngyào",
+      "meaning": "Quan trọng",
+      "hanviet": "Trọng yếu",
+      "example": "身体健康很重要。"
+    },
+    {
+      "id": "x221",
+      "level": "hsk3",
+      "hanzi": "换",
+      "pinyin": "huàn",
+      "meaning": "Đổi, thay đổi",
+      "hanviet": "Hoán",
+      "example": "我想换一件衣服。"
+    },
+    {
+      "id": "x224",
+      "level": "hsk3",
+      "hanzi": "回答",
+      "pinyin": "huídá",
+      "meaning": "Trả lời",
+      "hanviet": "Hồi đáp",
+      "example": "请回答我的问题。"
     },
     {
       "id": "x315",
@@ -633,42 +552,6 @@
       "example": "我对服务很满意。"
     },
     {
-      "id": "x316",
-      "level": "hsk3",
-      "hanzi": "失望",
-      "pinyin": "shīwàng",
-      "meaning": "Thất vọng",
-      "hanviet": "Thất vọng",
-      "example": "他对结果很失望。"
-    },
-    {
-      "id": "x317",
-      "level": "hsk3",
-      "hanzi": "自豪",
-      "pinyin": "zìháo",
-      "meaning": "Tự hào",
-      "hanviet": "Tự hào",
-      "example": "我为我的国家自豪。"
-    },
-    {
-      "id": "x318",
-      "level": "hsk3",
-      "hanzi": "印象",
-      "pinyin": "yìnxiàng",
-      "meaning": "Ấn tượng",
-      "hanviet": "Ấn tượng",
-      "example": "我对中国印象很深。"
-    },
-    {
-      "id": "x319",
-      "level": "hsk3",
-      "hanzi": "尤其",
-      "pinyin": "yóuqí",
-      "meaning": "Đặc biệt là",
-      "hanviet": "Vưu kỳ",
-      "example": "我喜欢水果,尤其是苹果。"
-    },
-    {
       "id": "x320",
       "level": "hsk3",
       "hanzi": "更",
@@ -676,15 +559,6 @@
       "meaning": "Hơn, càng",
       "hanviet": "Cánh",
       "example": "她比我更高。"
-    },
-    {
-      "id": "x321",
-      "level": "hsk3",
-      "hanzi": "最",
-      "pinyin": "zuì",
-      "meaning": "Nhất, hơn hết",
-      "hanviet": "Tối",
-      "example": "这是我最喜欢的书。"
     },
     {
       "id": "x322",
@@ -707,11 +581,11 @@
     {
       "id": "x324",
       "level": "hsk3",
-      "hanzi": "其它",
+      "hanzi": "其他",
       "pinyin": "qítā",
-      "meaning": "Khác (đồ vật)",
-      "hanviet": "Kì tha",
-      "example": "还有其它问题吗?"
+      "meaning": "Khác (người hoặc vật)",
+      "hanviet": "Kỳ tha",
+      "example": "还有其他问题吗？"
     },
     {
       "id": "x325",
@@ -721,6 +595,132 @@
       "meaning": "Trình độ",
       "hanviet": "Thủy bình",
       "example": "他的汉语水平提高了。"
+    },
+    {
+      "id": "x331",
+      "level": "hsk3",
+      "hanzi": "一般",
+      "pinyin": "yì bān",
+      "hanviet": "Nhất ban",
+      "meaning": "Nói chung, đại khái",
+      "example": "我一般早上七点起床。"
+    },
+    {
+      "id": "x332",
+      "level": "hsk3",
+      "hanzi": "别人",
+      "pinyin": "bié rén",
+      "hanviet": "Biệt nhân",
+      "meaning": "Người khác",
+      "example": "别人都走了。"
+    },
+    {
+      "id": "x333",
+      "level": "hsk3",
+      "hanzi": "比如",
+      "pinyin": "bǐ rú",
+      "hanviet": "Tỷ như",
+      "meaning": "Ví dụ như",
+      "example": "比如，我喜欢吃米饭。"
+    },
+    {
+      "id": "x334",
+      "level": "hsk3",
+      "hanzi": "必须",
+      "pinyin": "bì xū",
+      "hanviet": "Tất tu",
+      "meaning": "Phải, bắt buộc",
+      "example": "我们必须现在走。"
+    },
+    {
+      "id": "x335",
+      "level": "hsk3",
+      "hanzi": "后来",
+      "pinyin": "hòu lái",
+      "hanviet": "Hậu lai",
+      "meaning": "Sau đó, về sau",
+      "example": "我们先吃了饭，后来去看电影。"
+    },
+    {
+      "id": "x336",
+      "level": "hsk3",
+      "hanzi": "马上",
+      "pinyin": "mǎ shàng",
+      "hanviet": "Mã thượng",
+      "meaning": "Ngay, ngay lập tức",
+      "example": "我马上来。"
+    },
+    {
+      "id": "x337",
+      "level": "hsk3",
+      "hanzi": "突然",
+      "pinyin": "tū rán",
+      "hanviet": "Đột nhiên",
+      "meaning": "Đột nhiên",
+      "example": "突然下雨了。"
+    },
+    {
+      "id": "x338",
+      "level": "hsk3",
+      "hanzi": "总是",
+      "pinyin": "zǒng shì",
+      "hanviet": "Tổng thị",
+      "meaning": "Luôn luôn",
+      "example": "他总是很忙。"
+    },
+    {
+      "id": "x339",
+      "level": "hsk3",
+      "hanzi": "以前",
+      "pinyin": "yǐ qián",
+      "hanviet": "Dĩ tiền",
+      "meaning": "Trước đây, trước kia",
+      "example": "我以前不认识他。"
+    },
+    {
+      "id": "x340",
+      "level": "hsk3",
+      "hanzi": "认为",
+      "pinyin": "rèn wéi",
+      "hanviet": "Nhận vi",
+      "meaning": "Cho rằng, nhận định",
+      "example": "我认为这个办法不错。"
+    },
+    {
+      "id": "x341",
+      "level": "hsk3",
+      "hanzi": "了解",
+      "pinyin": "liǎo jiě",
+      "hanviet": "Liễu giải",
+      "meaning": "Hiểu, biết rõ",
+      "example": "我不太了解他。"
+    },
+    {
+      "id": "x342",
+      "level": "hsk3",
+      "hanzi": "不同",
+      "pinyin": "bù tóng",
+      "hanviet": "Bất đồng",
+      "meaning": "Khác nhau, không giống",
+      "example": "我们是不同的人。"
+    },
+    {
+      "id": "x343",
+      "level": "hsk3",
+      "hanzi": "变化",
+      "pinyin": "biàn huà",
+      "hanviet": "Biến hóa",
+      "meaning": "Sự thay đổi, biến đổi",
+      "example": "天气变化很大。"
+    },
+    {
+      "id": "x344",
+      "level": "hsk3",
+      "hanzi": "差不多",
+      "pinyin": "chà bu duō",
+      "hanviet": "Sai bất đa",
+      "meaning": "Gần như, hầu như",
+      "example": "时间差不多了。"
     }
   ]
 }

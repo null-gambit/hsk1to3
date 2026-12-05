@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "name": "HSK 3.0 Nightly — Gói nghe thả lỏng trước khi ngủ",
   "passages": [
     {
@@ -90,6 +90,92 @@
           "hanzi": "感谢今天认真努力的自己，现在可以安心睡觉了。",
           "pinyin": "Gǎnxiè jīntiān rènzhēn nǔlì de zìjǐ, xiànzài kěyǐ ānxīn shuìjiào le.",
           "meaning": "Cảm ơn bản thân hôm nay đã nỗ lực nghiêm túc, giờ có thể yên tâm đi ngủ rồi."
+        }
+      ]
+    },
+    {
+      "id": "wd_h1_2",
+      "level": "hsk1",
+      "title": "Ngày mai cuối tuần rồi",
+      "lines": [
+        {
+          "hanzi": "今天星期五，我六点就下班回家了。",
+          "pinyin": "Jīntiān xīngqīwǔ, wǒ liù diǎn jiù xiàbān huíjiā le.",
+          "meaning": "Hôm nay là thứ Sáu, 6 giờ tôi đã tan làm về nhà."
+        },
+        {
+          "hanzi": "晚饭我做了一点儿菜，很好吃。",
+          "pinyin": "Wǎnfàn wǒ zuò le yìdiǎnr cài, hěn hǎochī.",
+          "meaning": "Bữa tối tôi nấu một ít món ăn, rất ngon."
+        },
+        {
+          "hanzi": "明天是星期六，早上不用早起。",
+          "pinyin": "Míngtiān shì xīngqīliù, zǎoshang búyòng zǎoqǐ.",
+          "meaning": "Ngày mai là thứ Bảy, buổi sáng không cần dậy sớm."
+        },
+        {
+          "hanzi": "我想在家看书、听音乐，好好休息。",
+          "pinyin": "Wǒ xiǎng zài jiā kànshū, tīng yīnyuè, hǎohāo xiūxi.",
+          "meaning": "Tôi muốn ở nhà đọc sách, nghe nhạc và nghỉ ngơi thật tốt."
+        },
+        {
+          "hanzi": "现在关上灯，祝你做一个好梦。",
+          "pinyin": "Xiànzài guānshang dēng, zhù nǐ zuò yí gè hǎomèng.",
+          "meaning": "Giờ hãy tắt đèn nhé, chúc bạn có một giấc mơ đẹp."
+        }
+      ]
+    },
+    {
+      "id": "wd_h2_2",
+      "level": "hsk2",
+      "title": "Cơn mưa nhỏ ngoài cửa sổ",
+      "lines": [
+        {
+          "hanzi": "晚上开始下雨了，窗外的空气非常凉快。",
+          "pinyin": "Wǎnshang kāishǐ xiàyǔ le, chuāngwài de kōngqì fēicháng liángkuai.",
+          "meaning": "Buổi tối trời bắt đầu mưa, không khí ngoài cửa sổ vô cùng mát mẻ."
+        },
+        {
+          "hanzi": "如果明天天晴，我想和朋友一起去公园走走。",
+          "pinyin": "Rúguǒ míngtiān tiānqíng, wǒ xiǎng hé péngyou yìqǐ qù gōngyuán zǒuzou.",
+          "meaning": "Nếu ngày mai trời tạnh, tôi muốn cùng bạn ra công viên đi dạo."
+        },
+        {
+          "hanzi": "因为今天已经完成了学习计划，所以心里很轻松。",
+          "pinyin": "Yīnwèi jīntiān yǐjīng wánchéng le xuéxí jìhuà, suǒyǐ xīnlǐ hěn qīngsōng.",
+          "meaning": "Vì hôm nay đã hoàn thành kế hoạch học tập nên trong lòng rất nhẹ nhõm."
+        },
+        {
+          "hanzi": "别再想工作的事了，闭上眼睛听听雨声吧。",
+          "pinyin": "Bié zài xiǎng gōngzuò de shì le, bìshang yǎnjing tīngting yǔshēng ba.",
+          "meaning": "Đừng nghĩ chuyện công việc nữa, hãy nhắm mắt lại và lắng nghe tiếng mưa nhé."
+        }
+      ]
+    },
+    {
+      "id": "wd_h3_2",
+      "level": "hsk3",
+      "title": "Nhịp sống chậm lại lúc cuối ngày",
+      "lines": [
+        {
+          "hanzi": "白天在办公室里，我们总是忙着解决各种问题。",
+          "pinyin": "Báitiān zài bàngōngshì lǐ, wǒmen zǒngshì mángzhe jiějué gèzhǒng wèntí.",
+          "meaning": "Ban ngày ở văn phòng, chúng ta luôn bận rộn giải quyết đủ loại vấn đề."
+        },
+        {
+          "hanzi": "到了晚上，把手机放在一边，房间立刻安静下来。",
+          "pinyin": "Dào le wǎnshang, bǎ shǒujī fàng zài yìbiān, fángjiān lìkè ānjìng xiàlái.",
+          "meaning": "Đến buổi tối, đặt điện thoại sang một bên, căn phòng lập tức yên tĩnh lại."
+        },
+        {
+          "hanzi": "哪怕每天只进步一点点，时间久了也会看到明显的变化。",
+          "pinyin": "Nǎpà měitiān zhǐ jìnbù yìdiǎndiǎn, shíjiān jiǔ le yě huì kàndào míngxiǎn de biànhuà.",
+          "meaning": "Cho dù mỗi ngày chỉ tiến bộ một chút thôi, lâu dần cũng sẽ thấy sự thay đổi rõ rệt."
+        },
+        {
+          "hanzi": "深呼吸三次，让身体完全放松，晚安。",
+          "pinyin": "Shēnhūxī sān cì, ràng shēntǐ wánquán fàngsōng, wǎn'ān.",
+          "meaning": "Hít thở sâu ba nhịp, để cơ thể hoàn toàn thả lỏng, chúc ngủ ngon."
         }
       ]
     }

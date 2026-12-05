@@ -197,14 +197,14 @@
           <div class="flex items-center gap-0.5 px-2 py-1 rounded-full bg-[#2E8B6E]/12 border border-[#2E8B6E]/30 text-[#247259] dark:text-[#2E8B6E] text-[11px] font-semibold tabular-nums" title="Điểm XP">
             <span id="stat-xp">0</span><span>XP</span>
           </div>
-          <button id="btn-sound-toggle" type="button" class="w-8 h-8 rounded-xl flex items-center justify-center hover:bg-[#EAE6DD] dark:hover:bg-[#1C2320] text-muted transition" title="Chuông báo">
+          <button id="btn-sound-toggle" type="button" aria-label="Bật hoặc tắt chuông báo" class="w-9 h-9 rounded-xl flex items-center justify-center hover:bg-[#EAE6DD] dark:hover:bg-[#1C2320] text-muted transition" title="Chuông báo">
             <i data-lucide="volume-2" class="w-4 h-4"></i>
           </button>
-          <button id="btn-theme-toggle" type="button" class="w-8 h-8 rounded-xl flex items-center justify-center hover:bg-[#EAE6DD] dark:hover:bg-[#1C2320] text-muted transition" title="Giao diện Sáng / Tối">
+          <button id="btn-theme-toggle" type="button" aria-label="Đổi giao diện Sáng hoặc Tối" class="w-9 h-9 rounded-xl flex items-center justify-center hover:bg-[#EAE6DD] dark:hover:bg-[#1C2320] text-muted transition" title="Giao diện Sáng / Tối">
             <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
             <i data-lucide="moon" class="w-4 h-4 block dark:hidden"></i>
           </button>
-          <button id="btn-open-settings" type="button" class="w-8 h-8 rounded-xl flex items-center justify-center hover:bg-[#EAE6DD] dark:hover:bg-[#1C2320] text-muted transition" title="Sao lưu & Tài nguyên">
+          <button id="btn-open-settings" type="button" aria-label="Sao lưu và Tài nguyên" class="w-9 h-9 rounded-xl flex items-center justify-center hover:bg-[#EAE6DD] dark:hover:bg-[#1C2320] text-muted transition" title="Sao lưu & Tài nguyên">
             <i data-lucide="settings" class="w-4 h-4"></i>
           </button>
         </div>
@@ -215,7 +215,7 @@
     <main class="flex-1 px-4 pt-4 pb-24 space-y-4 overflow-y-auto">
 
       <!-- TAB 1: TODAY -->
-      <section id="panel-today" class="tab-panel space-y-4">
+      <section id="panel-today" role="tabpanel" aria-labelledby="tab-today" class="tab-panel space-y-4">
 
         <!-- 1. Focus Timer Card -->
         <div class="rounded-3xl lacquer-card p-5">
@@ -252,14 +252,14 @@
             </p>
 
             <div class="flex items-center justify-center gap-2.5 mt-4 w-full">
-              <button type="button" id="btn-timer-reset" class="w-11 h-11 rounded-2xl border border-[#D8D2C5] dark:border-[#262F2B] active:scale-95 flex items-center justify-center text-muted transition" title="Đặt lại chặng">
+              <button type="button" id="btn-timer-reset" aria-label="Đặt lại chặng" class="w-11 h-11 rounded-2xl border border-[#D8D2C5] dark:border-[#262F2B] active:scale-95 flex items-center justify-center text-muted transition" title="Đặt lại chặng">
                 <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
               </button>
               <button type="button" id="btn-timer-toggle" class="flex-1 max-w-[190px] h-11 inline-flex items-center justify-center gap-2 rounded-2xl bg-[#2E8B6E] active:scale-[0.98] text-[#EAE6DF] font-bold text-sm shadow-[inset_0_1px_0_rgba(234,230,223,0.2)] transition">
                 <i data-lucide="play" class="w-4 h-4"></i>
                 <span>Bắt đầu</span>
               </button>
-              <button type="button" id="btn-timer-next" class="w-11 h-11 rounded-2xl border border-[#D8D2C5] dark:border-[#262F2B] active:scale-95 flex items-center justify-center text-muted transition" title="Chuyển chặng kế">
+              <button type="button" id="btn-timer-next" aria-label="Chuyển chặng kế" class="w-11 h-11 rounded-2xl border border-[#D8D2C5] dark:border-[#262F2B] active:scale-95 flex items-center justify-center text-muted transition" title="Chuyển chặng kế">
                 <i data-lucide="skip-forward" class="w-4 h-4"></i>
               </button>
             </div>
@@ -356,7 +356,7 @@
       </section>
 
       <!-- TAB 2: MOBILE ROADMAP -->
-      <section id="panel-roadmap" class="tab-panel hidden space-y-4">
+      <section id="panel-roadmap" role="tabpanel" aria-labelledby="tab-roadmap" class="tab-panel hidden space-y-4">
         <div class="rounded-3xl lacquer-card p-5">
           <div class="grid grid-cols-3 rounded-2xl lacquer-inset p-1 text-xs font-semibold mb-4">
             <button type="button" data-level="hsk1" class="level-btn py-2 rounded-xl transition">HSK 1</button>
@@ -405,7 +405,7 @@
       </section>
 
       <!-- TAB 3: MOBILE FLASHCARDS -->
-      <section id="panel-flashcards" class="tab-panel hidden space-y-4">
+      <section id="panel-flashcards" role="tabpanel" aria-labelledby="tab-flashcards" class="tab-panel hidden space-y-4">
         <div class="rounded-3xl lacquer-card p-5">
           <div class="flex items-center justify-between gap-2 mb-4">
             <div class="inline-flex rounded-xl lacquer-inset p-0.5 text-[11px] font-semibold">
@@ -457,16 +457,16 @@
           <div class="text-center text-[11px] text-muted mt-3">
             Đã ôn phiên này: <span id="fc-reviewed-count" class="font-mono font-semibold text-[#181F1C] dark:text-[#EAE6DF]">0</span> thẻ
           </div>
-          <div id="due-today-fc" class="hidden text-center text-[11px] mt-3 pt-2.5 border-t border-[#D8D2C5]/70 dark:border-[#262F2B] flex items-center justify-center gap-1.5 text-[#A67934] dark:text-[#D4A359] font-semibold">
+          <div id="due-today-fc" class="text-center text-[11px] mt-3 pt-2.5 border-t border-[#D8D2C5]/70 dark:border-[#262F2B] flex items-center justify-center gap-1.5 text-[#A67934] dark:text-[#D4A359] font-semibold">
             <i data-lucide="layers" class="w-3.5 h-3.5"></i>
-            <span>Cần ôn hôm nay: <span id="due-today-fc-count" class="font-mono">0</span> thẻ</span>
+            <span id="due-today-fc-label">Cần ôn hôm nay: <span id="due-today-fc-count" class="font-mono">0</span> thẻ</span>
           </div>
           <div class="text-center text-[10px] text-muted mt-2">Phím tắt: 1 Quên · 2 Khó · 3 Tốt · 4 Dễ · P nghe · ← → chuyển thẻ</div>
         </div>
       </section>
 
       <!-- TAB 2: STUDY ROOM (PHÒNG HỌC: CHẶNG 2–4) -->
-      <section id="panel-study" class="tab-panel hidden space-y-3.5">
+      <section id="panel-study" role="tabpanel" aria-labelledby="tab-study" class="tab-panel hidden space-y-3.5">
         <!-- Compact Sticky Mini-Timer Bar -->
         <div class="rounded-2xl lacquer-card px-3.5 py-2.5 flex items-center justify-between gap-2">
           <div class="flex items-center gap-2.5 min-w-0">
@@ -497,19 +497,19 @@
     <!-- Native iOS Bottom Tab Bar (Synced to 520px breakpoint via .bottom-nav) -->
     <nav class="bottom-nav z-30 safe-bottom px-3 pt-2 border-t border-[#D8D2C5]/80 dark:border-[#262F2B] bg-[#FCFBF8]/92 dark:bg-[#161B19]/92 backdrop-blur-xl" aria-label="Điều hướng chính">
       <div class="grid grid-cols-4 gap-1" role="tablist">
-        <button type="button" data-tab="today" role="tab" aria-selected="false" class="tab-btn flex flex-col items-center justify-center py-1.5 rounded-2xl gap-1 transition">
+        <button id="tab-today" type="button" data-tab="today" role="tab" aria-controls="panel-today" aria-selected="false" class="tab-btn flex flex-col items-center justify-center py-1.5 rounded-2xl gap-1 transition">
           <i data-lucide="timer" class="w-5 h-5"></i>
           <span class="text-[10px] font-semibold">Hôm nay</span>
         </button>
-        <button type="button" data-tab="study" role="tab" aria-selected="false" class="tab-btn flex flex-col items-center justify-center py-1.5 rounded-2xl gap-1 transition">
+        <button id="tab-study" type="button" data-tab="study" role="tab" aria-controls="panel-study" aria-selected="false" class="tab-btn flex flex-col items-center justify-center py-1.5 rounded-2xl gap-1 transition">
           <i data-lucide="book-open" class="w-5 h-5"></i>
           <span class="text-[10px] font-semibold">Phòng học</span>
         </button>
-        <button type="button" data-tab="flashcards" role="tab" aria-selected="false" class="tab-btn flex flex-col items-center justify-center py-1.5 rounded-2xl gap-1 transition">
+        <button id="tab-flashcards" type="button" data-tab="flashcards" role="tab" aria-controls="panel-flashcards" aria-selected="false" class="tab-btn flex flex-col items-center justify-center py-1.5 rounded-2xl gap-1 transition">
           <i data-lucide="layers" class="w-5 h-5"></i>
           <span class="text-[10px] font-semibold">Thẻ SRS</span>
         </button>
-        <button type="button" data-tab="roadmap" role="tab" aria-selected="false" class="tab-btn flex flex-col items-center justify-center py-1.5 rounded-2xl gap-1 transition">
+        <button id="tab-roadmap" type="button" data-tab="roadmap" role="tab" aria-controls="panel-roadmap" aria-selected="false" class="tab-btn flex flex-col items-center justify-center py-1.5 rounded-2xl gap-1 transition">
           <i data-lucide="map" class="w-5 h-5"></i>
           <span class="text-[10px] font-semibold">Lộ trình</span>
         </button>
@@ -726,44 +726,58 @@
 
   const BUILTIN_CARD_IDS = new Set(FLASHCARDS.map(c => c.id));
 
-  /* Optional expanded card pack (data/hsk1-3.json, precached by sw.js). Loaded once on first run
-     and stored in state.extraCards; refreshed if file changes (schema bump). */
-  function mergeExtraCards(items) {
+  /* Expanded card pack (data/hsk1-3.json, precached by sw.js + inline fallback for file://).
+     Refreshes canonical metadata when EXTRA_PACK_KEY bumps while preserving SRS & custom overrides. */
+  const BUILTIN_EXTRA_CARDS = [{"id":"x11","level":"hsk1","hanzi":"你","pinyin":"nǐ","meaning":"Bạn (ngôi hai)","hanviet":"Nhĩ","example":"你好，我是学生。"},{"id":"x12","level":"hsk1","hanzi":"好","pinyin":"hǎo","meaning":"Tốt, được, hay","hanviet":"Hảo","example":"今天天气很好。"},{"id":"x13","level":"hsk1","hanzi":"我","pinyin":"wǒ","meaning":"Tôi, ta","hanviet":"Ngã","example":"我去上班。"},{"id":"x14","level":"hsk1","hanzi":"是","pinyin":"shì","meaning":"Là","hanviet":"Thị","example":"他是老师。"},{"id":"x15","level":"hsk1","hanzi":"不","pinyin":"bù","meaning":"Không","hanviet":"Bất","example":"我不喝茶。"},{"id":"x16","level":"hsk1","hanzi":"他","pinyin":"tā","meaning":"Anh ấy, ông ấy","hanviet":"Tha","example":"他很喜欢打球。"},{"id":"x17","level":"hsk1","hanzi":"这","pinyin":"zhè","meaning":"Đây, này","hanviet":"Giá","example":"这是我的书。"},{"id":"x18","level":"hsk1","hanzi":"那","pinyin":"nà","meaning":"Đó, kia","hanviet":"Na","example":"那个人是我的朋友。"},{"id":"x19","level":"hsk1","hanzi":"什么","pinyin":"shénme","meaning":"Gì, cái gì","hanviet":"Thập ma","example":"你想吃什么？"},{"id":"x110","level":"hsk1","hanzi":"怎么","pinyin":"zěnme","meaning":"Như thế nào","hanviet":"Tử ma","example":"去火车站怎么走？"},{"id":"x111","level":"hsk1","hanzi":"哪儿","pinyin":"nǎr","meaning":"Ở đâu","hanviet":"Na nhi","example":"你在哪儿住？"},{"id":"x112","level":"hsk1","hanzi":"时候","pinyin":"shíhou","meaning":"Lúc, thời điểm","hanviet":"Thì hầu","example":"什么时候下班？"},{"id":"x113","level":"hsk1","hanzi":"今天","pinyin":"jīntiān","meaning":"Hôm nay","hanviet":"Kim thiên","example":"今天我很忙。"},{"id":"x114","level":"hsk1","hanzi":"明天","pinyin":"míngtiān","meaning":"Ngày mai","hanviet":"Minh thiên","example":"明天我们开会。"},{"id":"x115","level":"hsk1","hanzi":"昨天","pinyin":"zuótiān","meaning":"Hôm qua","hanviet":"Tạc thiên","example":"昨天下雨了。"},{"id":"x116","level":"hsk1","hanzi":"看","pinyin":"kàn","meaning":"Nhìn, xem","hanviet":"Khán","example":"我在看书。"},{"id":"x117","level":"hsk1","hanzi":"听","pinyin":"tīng","meaning":"Nghe","hanviet":"Thính","example":"请听我说。"},{"id":"x118","level":"hsk1","hanzi":"说","pinyin":"shuō","meaning":"Nói","hanviet":"Thuyết","example":"你说汉语说得好。"},{"id":"x119","level":"hsk1","hanzi":"吃","pinyin":"chī","meaning":"Ăn","hanviet":"Ngật","example":"我吃早饭。"},{"id":"x120","level":"hsk1","hanzi":"喝","pinyin":"hē","meaning":"Uống","hanviet":"Hát","example":"他喝咖啡。"},{"id":"x121","level":"hsk1","hanzi":"来","pinyin":"lái","meaning":"Đến, tới","hanviet":"Lai","example":"请来这里坐。"},{"id":"x122","level":"hsk1","hanzi":"去","pinyin":"qù","meaning":"Đi","hanviet":"Khứ","example":"我去学校。"},{"id":"x123","level":"hsk1","hanzi":"买","pinyin":"mǎi","meaning":"Mua","hanviet":"Mãi","example":"她买东西。"},{"id":"x124","level":"hsk1","hanzi":"现在","pinyin":"xiànzài","meaning":"Bây giờ","hanviet":"Hiện tại","example":"现在几点？"},{"id":"x125","level":"hsk1","hanzi":"几点","pinyin":"jǐ diǎn","meaning":"Mấy giờ","hanviet":"Kỷ điểm","example":"现在几点？"},{"id":"x126","level":"hsk1","hanzi":"为什么","pinyin":"wèi shénme","meaning":"Vì sao, tại sao","hanviet":"Vị thập ma","example":"你为什么不吃饭？"},{"id":"x127","level":"hsk1","hanzi":"谁","pinyin":"shuí","meaning":"Ai","hanviet":"Thùy","example":"那个人是谁？"},{"id":"x128","level":"hsk1","hanzi":"多少钱","pinyin":"duōshao qián","meaning":"Bao nhiêu tiền","hanviet":"Đa thiểu tiền","example":"这个多少钱？"},{"id":"x129","level":"hsk1","hanzi":"认识","pinyin":"rènshi","meaning":"Nhận biết, quen","hanviet":"Nhận thức","example":"我认识他。"},{"id":"x130","level":"hsk1","hanzi":"叫","pinyin":"jiào","meaning":"Gọi, tên là","hanviet":"Giáo","example":"我叫小明。"},{"id":"x21","level":"hsk2","hanzi":"学习","pinyin":"xuéxí","meaning":"Học tập","hanviet":"Học tập","example":"每天晚上我学习汉语。"},{"id":"x22","level":"hsk2","hanzi":"能力","pinyin":"nénglì","meaning":"Năng lực","hanviet":"Năng lực","example":"他工作能力很强。"},{"id":"x23","level":"hsk2","hanzi":"发现","pinyin":"fāxiàn","meaning":"Phát hiện, tìm ra","hanviet":"Phát hiện","example":"我发现一个问题。"},{"id":"x24","level":"hsk2","hanzi":"觉得","pinyin":"juéde","meaning":"Cảm thấy, nghĩ","hanviet":"Giác đắc","example":"我觉得很有意思。"},{"id":"x25","level":"hsk2","hanzi":"希望","pinyin":"xīwàng","meaning":"Hy vọng","hanviet":"Hy vọng","example":"我希望去中国。"},{"id":"x26","level":"hsk2","hanzi":"已经","pinyin":"yǐjīng","meaning":"Đã (thì hoàn thành)","hanviet":"Dĩ kinh","example":"他已经回家了。"},{"id":"x27","level":"hsk2","hanzi":"要","pinyin":"yào","meaning":"Sắp, muốn","hanviet":"Yếu","example":"我要去超市。"},{"id":"x28","level":"hsk2","hanzi":"可以","pinyin":"kěyǐ","meaning":"Có thể","hanviet":"Khả dĩ","example":"你可以帮帮我吗？"},{"id":"x29","level":"hsk2","hanzi":"如果","pinyin":"rúguǒ","meaning":"Nếu, nếu như","hanviet":"Như quả","example":"如果下雨我就不去了。"},{"id":"x210","level":"hsk2","hanzi":"因为","pinyin":"yīnwèi","meaning":"Bởi vì","hanviet":"Nhân vị","example":"因为忙，我没去。"},{"id":"x211","level":"hsk2","hanzi":"所以","pinyin":"suǒyǐ","meaning":"Vì vậy, cho nên","hanviet":"Sở dĩ","example":"他累了，所以早睡了。"},{"id":"x212","level":"hsk2","hanzi":"虽然","pinyin":"suīrán","meaning":"Tuy rằng, mặc dù","hanviet":"Tuy nhiên","example":"虽然难，我也要学。"},{"id":"x213","level":"hsk2","hanzi":"但是","pinyin":"dànshì","meaning":"Nhưng","hanviet":"Đãn thị","example":"我想去，但是没时间。"},{"id":"x214","level":"hsk2","hanzi":"别","pinyin":"bié","meaning":"Đừng, chớ","hanviet":"Biệt","example":"别担心。"},{"id":"x215","level":"hsk2","hanzi":"一起","pinyin":"yìqǐ","meaning":"Cùng nhau","hanviet":"Nhất khởi","example":"我们一起吃饭吧。"},{"id":"x216","level":"hsk2","hanzi":"办法","pinyin":"bànfǎ","meaning":"Cách thức, biện pháp","hanviet":"Biện pháp","example":"这个办法很好。"},{"id":"x217","level":"hsk2","hanzi":"简单","pinyin":"jiǎndān","meaning":"Đơn giản","hanviet":"Giản đơn","example":"这道题很简单。"},{"id":"x218","level":"hsk2","hanzi":"容易","pinyin":"róngyì","meaning":"Dễ dàng","hanviet":"Dung dị","example":"学汉语容易吗？"},{"id":"x219","level":"hsk2","hanzi":"认真","pinyin":"rènzhēn","meaning":"Nghiêm túc, chăm chỉ","hanviet":"Nhận chân","example":"他工作很认真。"},{"id":"x220","level":"hsk2","hanzi":"重要","pinyin":"zhòngyào","meaning":"Quan trọng","hanviet":"Trọng yếu","example":"身体健康很重要。"},{"id":"x221","level":"hsk2","hanzi":"换","pinyin":"huàn","meaning":"Đổi, thay đổi","hanviet":"Hoán","example":"我想换一件衣服。"},{"id":"x222","level":"hsk2","hanzi":"告诉","pinyin":"gàosu","meaning":"Báo cho, kể cho","hanviet":"Cáo tố","example":"请告诉我你的名字。"},{"id":"x223","level":"hsk2","hanzi":"问题","pinyin":"wèntí","meaning":"Vấn đề, câu hỏi","hanviet":"Vấn đề","example":"他问我一个问题。"},{"id":"x224","level":"hsk2","hanzi":"回答","pinyin":"huídá","meaning":"Trả lời","hanviet":"Hồi đáp","example":"请回答我的问题。"},{"id":"x225","level":"hsk2","hanzi":"开始","pinyin":"kāishǐ","meaning":"Bắt đầu","hanviet":"Khai thủy","example":"会议开始了。"},{"id":"x31","level":"hsk3","hanzi":"经验","pinyin":"jīngyàn","meaning":"Kinh nghiệm","hanviet":"Kinh nghiệm","example":"他有很多工作经验。"},{"id":"x32","level":"hsk3","hanzi":"影响","pinyin":"yǐngxiǎng","meaning":"Ảnh hưởng","hanviet":"Ảnh hưởng","example":"环境对人有很大影响。"},{"id":"x33","level":"hsk3","hanzi":"过程","pinyin":"guòchéng","meaning":"Quá trình","hanviet":"Quá trình","example":"学习是一个过程。"},{"id":"x34","level":"hsk3","hanzi":"结果","pinyin":"jiéguǒ","meaning":"Kết quả","hanviet":"Kết quả","example":"最后的结果很好。"},{"id":"x35","level":"hsk3","hanzi":"关系","pinyin":"guānxi","meaning":"Mối quan hệ","hanviet":"Quan hệ","example":"他们关系很好。"},{"id":"x36","level":"hsk3","hanzi":"安排","pinyin":"ānpái","meaning":"Sắp xếp, bố trí","hanviet":"An bài","example":"我已经安排好了明天的工作。"},{"id":"x37","level":"hsk3","hanzi":"解决","pinyin":"jiějué","meaning":"Giải quyết","hanviet":"Giải quyết","example":"解决问题需要时间。"},{"id":"x38","level":"hsk3","hanzi":"考虑","pinyin":"kǎolǜ","meaning":"Cân nhắc","hanviet":"Khảo lự","example":"我考虑一下再决定。"},{"id":"x39","level":"hsk3","hanzi":"决定","pinyin":"juédìng","meaning":"Quyết định","hanviet":"Quyết định","example":"我决定去中国留学。"},{"id":"x310","level":"hsk3","hanzi":"理解","pinyin":"lǐjiě","meaning":"Hiểu, lý giải","hanviet":"Lý giải","example":"我理解你的意思。"},{"id":"x311","level":"hsk3","hanzi":"表达","pinyin":"biǎodá","meaning":"Biểu đạt","hanviet":"Biểu đạt","example":"请用汉语表达。"},{"id":"x312","level":"hsk3","hanzi":"说明","pinyin":"shuōmíng","meaning":"Giải thích, thuyết minh","hanviet":"Thuyết minh","example":"请说明原因。"},{"id":"x313","level":"hsk3","hanzi":"感谢","pinyin":"gǎnxiè","meaning":"Cảm tạ, cảm ơn","hanviet":"Cảm tạ","example":"感谢你的帮助。"},{"id":"x314","level":"hsk3","hanzi":"快乐","pinyin":"kuàilè","meaning":"Vui vẻ, hạnh phúc","hanviet":"Khoái lạc","example":"祝你生日快乐！"},{"id":"x315","level":"hsk3","hanzi":"满意","pinyin":"mǎnyì","meaning":"Hài lòng","hanviet":"Mãn ý","example":"我对服务很满意。"},{"id":"x316","level":"hsk3","hanzi":"失望","pinyin":"shīwàng","meaning":"Thất vọng","hanviet":"Thất vọng","example":"他对结果很失望。"},{"id":"x317","level":"hsk3","hanzi":"自豪","pinyin":"zìháo","meaning":"Tự hào","hanviet":"Tự hào","example":"我为我的国家自豪。"},{"id":"x318","level":"hsk3","hanzi":"印象","pinyin":"yìnxiàng","meaning":"Ấn tượng","hanviet":"Ấn tượng","example":"我对中国印象很深。"},{"id":"x319","level":"hsk3","hanzi":"尤其","pinyin":"yóuqí","meaning":"Đặc biệt là","hanviet":"Vưu kỳ","example":"我喜欢水果，尤其是苹果。"},{"id":"x320","level":"hsk3","hanzi":"更","pinyin":"gèng","meaning":"Hơn, càng","hanviet":"Cánh","example":"她比我更高。"},{"id":"x321","level":"hsk3","hanzi":"最","pinyin":"zuì","meaning":"Nhất, hơn hết","hanviet":"Tối","example":"这是我最喜欢的书。"},{"id":"x322","level":"hsk3","hanzi":"比较","pinyin":"bǐjiào","meaning":"So sánh, khá","hanviet":"Tỉ giảo","example":"这两本书比较厚。"},{"id":"x323","level":"hsk3","hanzi":"其实","pinyin":"qíshí","meaning":"Thật ra, kỳ thực","hanviet":"Kỳ thực","example":"其实我也不知道。"},{"id":"x324","level":"hsk3","hanzi":"其他","pinyin":"qítā","meaning":"Khác (người hoặc vật)","hanviet":"Kỳ tha","example":"还有其他问题吗？"},{"id":"x325","level":"hsk3","hanzi":"水平","pinyin":"shuǐpíng","meaning":"Trình độ","hanviet":"Thủy bình","example":"他的汉语水平提高了。"}];
+
+  function mergeExtraCards(items, refreshExisting) {
     if (!Array.isArray(items)) return 0;
     if (!Array.isArray(state.extraCards)) state.extraCards = [];
-    const have = new Set(FLASHCARDS.map(c => c.id).concat(state.extraCards.map(c => c.id)));
-    let added = 0;
+    const builtinSet = new Set(FLASHCARDS.map(c => c.id));
+    const idxById = new Map();
+    state.extraCards.forEach((c, i) => { if (c && c.id) idxById.set(c.id, i); });
+    let changed = 0;
     items.forEach(it => {
-      if (it && it.id && !have.has(it.id) && it.hanzi) {
-        state.extraCards.push({
-          id: it.id,
-          level: ['hsk1', 'hsk2', 'hsk3'].includes(it.level) ? it.level : 'hsk1',
-          hanzi: it.hanzi,
-          pinyin: it.pinyin || '',
-          meaning: it.meaning || '',
-          hanviet: it.hanviet || '',
-          example: it.example || ''
-        });
-        added += 1;
+      if (!it || !it.id || !it.hanzi || builtinSet.has(it.id)) return;
+      const normalized = {
+        id: it.id,
+        level: ['hsk1', 'hsk2', 'hsk3'].includes(it.level) ? it.level : 'hsk1',
+        hanzi: it.hanzi,
+        pinyin: it.pinyin || '',
+        meaning: it.meaning || '',
+        hanviet: it.hanviet || '',
+        example: it.example || ''
+      };
+      if (!idxById.has(it.id)) {
+        idxById.set(it.id, state.extraCards.length);
+        state.extraCards.push(normalized);
+        changed += 1;
+      } else if (refreshExisting) {
+        const idx = idxById.get(it.id);
+        state.extraCards[idx] = normalized;
+        changed += 1;
       }
     });
-    return added;
+    return changed;
   }
 
   async function ensureExtraCards() {
-    const EXTRA_PACK_KEY = 'hsk30_extra_pack_v1';
-    // Re-load only if flag missing (avoids re-fetch every load). Re-triggered by bumping key.
-    if (localStorage.getItem(EXTRA_PACK_KEY) && Array.isArray(state.extraCards) && state.extraCards.length > 0) return;
+    const EXTRA_PACK_KEY = 'hsk30_extra_pack_v2';
+    const alreadySynced = localStorage.getItem(EXTRA_PACK_KEY) === '1';
+    if (alreadySynced && Array.isArray(state.extraCards) && state.extraCards.length >= BUILTIN_EXTRA_CARDS.length) return;
+    let cards = BUILTIN_EXTRA_CARDS;
     try {
       const res = await fetch('data/hsk1-3.json', { cache: 'force-cache' });
-      if (!res.ok) return;
-      const data = await res.json();
-      const added = mergeExtraCards(data && data.cards ? data.cards : []);
-      if (added > 0) {
-        localStorage.setItem(EXTRA_PACK_KEY, '1');
-        saveState();
+      if (res.ok) {
+        const data = await res.json();
+        if (data && Array.isArray(data.cards) && data.cards.length) cards = data.cards;
       }
     } catch (e) {}
+    const changed = mergeExtraCards(cards, !alreadySynced);
+    if (changed > 0 || !alreadySynced) {
+      try { localStorage.setItem(EXTRA_PACK_KEY, '1'); } catch (e) {}
+      saveState();
+    }
   }
 
   const RESOURCES = [
@@ -807,6 +821,7 @@
     srs: {},
     customCards: [],
     extraCards: [],
+    exampleOverrides: {},
     freezesRemaining: 2,
     xp: 0,
     activeLessonId: 'h1_u1',
@@ -839,7 +854,8 @@
   let speakSecondsRemaining = 90;
   let speakTimerRunning = false;
   let lastBlocksSignature = '';
-  const timerEls = {};
+  let listenedDlgLines = {};
+  let dlgSeqTimer = null;
   let speakInterval = null;
   let speakEndTime = null;
   let speakTopicIdx = 0;
@@ -888,9 +904,9 @@
     ]
   };
 
-  const BUILTIN_LESSONS = {"schema":1,"name":"HSK 3.0 Nightly — Bộ bài giảng Chặng 2 (23 chặng HSK 1–3)","grammarTotals":{"hsk1":66,"hsk2":141,"hsk3":237},"lessons":{"h1_u1":{"id":"h1_u1","level":"hsk1","type":"phonetics","title":"4 thanh điệu, vận mẫu đơn & chào hỏi","pairs":[{"label":"Thanh 1 (ngang cao)","hanzi":"妈","pinyin":"mā","meaning":"mẹ"},{"label":"Thanh 2 (lên dứt khoát)","hanzi":"麻","pinyin":"má","meaning":"tê / cây gai"},{"label":"Thanh 3 (xuống rồi lên)","hanzi":"马","pinyin":"mǎ","meaning":"con ngựa"},{"label":"Thanh 4 (rơi mạnh ngắn)","hanzi":"骂","pinyin":"mà","meaning":"mắng"}],"miniCheck":[{"prompt":"Nghe và chọn đúng thanh điệu của 'mǎ' (con ngựa)","speak":"马","options":["mā","má","mǎ","mà"],"answer":2},{"prompt":"Nghe và chọn đúng thanh điệu của 'mā' (mẹ)","speak":"妈","options":["mā","má","mǎ","mà"],"answer":0},{"prompt":"Nghe và chọn đúng thanh điệu của 'mà' (mắng)","speak":"骂","options":["mā","má","mǎ","mà"],"answer":3},{"prompt":"Nghe và chọn đúng từ 'nǐ hǎo' (xin chào)","speak":"你好","options":["nǐ hǎo","ní háo","nì hào","nī hāo"],"answer":0}],"vocab":[{"id":"x11","hanzi":"你","pinyin":"nǐ","meaning":"Bạn (ngôi hai)","hanviet":"Nhĩ","example":"你好，我是学生。"},{"id":"x12","hanzi":"好","pinyin":"hǎo","meaning":"Tốt, khỏe","hanviet":"Hảo","example":"今天天气很好。"},{"id":"x13","hanzi":"我","pinyin":"wǒ","meaning":"Tôi","hanviet":"Ngã","example":"我叫小明。"},{"id":"x14","hanzi":"是","pinyin":"shì","meaning":"Là","hanviet":"Thị","example":"我是越南人。"},{"id":"x130","hanzi":"叫","pinyin":"jiào","meaning":"Tên là, gọi","hanviet":"Giáo","example":"你叫什么名字？"},{"id":"x129","hanzi":"认识","pinyin":"rènshi","meaning":"Quen biết","hanviet":"Nhận thức","example":"认识你很高兴。"}],"grammar":[{"id":"g1_01","title":"Biến điệu hai thanh 3 đi liền nhau","formula":"3 + 3 → 2 + 3 (nǐ hǎo → ní hǎo)","note":"Chữ viết Pinyin giữ nguyên thanh 3, nhưng khi đọc thanh đầu chuyển thành thanh 2.","examples":[{"zh":"你好！","py":"Nǐ hǎo!","vi":"Xin chào!"}]},{"id":"g1_02","title":"Câu phán đoán với 是 (shì)","formula":"Chủ ngữ + 是 + Danh từ","note":"Phủ định dùng 不是 (bú shì — biến điệu của 不 trước thanh 4).","examples":[{"zh":"我是老师。","py":"Wǒ shì lǎoshī.","vi":"Tôi là giáo viên."}]}],"dialogue":[{"speaker":"A","zh":"你好！你叫什么名字？","py":"Nǐ hǎo! Nǐ jiào shénme míngzi?","vi":"Xin chào! Bạn tên là gì?"},{"speaker":"B","zh":"你好！我叫小明。你是老师吗？","py":"Nǐ hǎo! Wǒ jiào Xiǎomíng. Nǐ shì lǎoshī ma?","vi":"Chào bạn! Mình tên Tiểu Minh. Bạn là giáo viên à?"},{"speaker":"A","zh":"不是，我是公司职员。认识你很高兴。","py":"Bú shì, wǒ shì gōngsī zhíyuán. Rènshi nǐ hěn gāoxìng.","vi":"Không phải, mình là nhân viên công ty. Rất vui được quen bạn."},{"speaker":"B","zh":"认识你我也很高兴！","py":"Rènshi nǐ wǒ yě hěn gāoxìng!","vi":"Mình cũng rất vui được quen bạn!"}],"writeChars":[]},"h1_u2":{"id":"h1_u2","level":"hsk1","type":"phonetics","title":"Thanh mẫu khó (j/q/x, z/c/s, zh/ch/sh)","pairs":[{"label":"z vs zh (đầu lưỡi thẳng vs cong)","hanzi":"早 / 找","pinyin":"zǎo / zhǎo","meaning":"sớm / tìm"},{"label":"s vs sh (xát thẳng vs cong lưỡi)","hanzi":"四 / 十","pinyin":"sì / shí","meaning":"số 4 / số 10"},{"label":"j vs q (không bật hơi vs bật hơi)","hanzi":"七 / 鸡","pinyin":"qī / jī","meaning":"số 7 / con gà"},{"label":"c vs ch (bật hơi thẳng vs cong)","hanzi":"菜 / 吃","pinyin":"cài / chī","meaning":"món ăn / ăn"}],"miniCheck":[{"prompt":"Nghe và phân biệt 'sì' (4) hay 'shí' (10)","speak":"十","options":["sì (四)","shí (十)"],"answer":1},{"prompt":"Nghe và phân biệt 'zǎo' (sớm) hay 'zhǎo' (tìm)","speak":"早","options":["zǎo (早)","zhǎo (找)"],"answer":0},{"prompt":"Nghe và chọn đúng âm bật hơi 'qī' (số 7)","speak":"七","options":["jī (鸡)","qī (七)","xī (西)"],"answer":1},{"prompt":"Nghe và chọn đúng từ 'chī' (ăn)","speak":"吃","options":["cài (菜)","chī (吃)","shì (是)"],"answer":1}],"vocab":[{"id":"x17","hanzi":"这","pinyin":"zhè","meaning":"Đây, này","hanviet":"Giá","example":"这是我的书。"},{"id":"x19","hanzi":"什么","pinyin":"shénme","meaning":"Cái gì","hanviet":"Thập ma","example":"你想吃什么？"},{"id":"x110","hanzi":"怎么","pinyin":"zěnme","meaning":"Như thế nào","hanviet":"Tử ma","example":"这个字怎么读？"},{"id":"x119","hanzi":"吃","pinyin":"chī","meaning":"Ăn","hanviet":"Ngật","example":"我早上吃包子。"},{"id":"x122","hanzi":"去","pinyin":"qù","meaning":"Đi","hanviet":"Khứ","example":"我去公司。"},{"id":"x118","hanzi":"说","pinyin":"shuō","meaning":"Nói","hanviet":"Thuyết","example":"请再说一遍。"}],"grammar":[{"id":"g1_03","title":"Câu hỏi với đại từ nghi vấn 什么 / 怎么","formula":"Chủ ngữ + Động từ + 什么？","note":"Trật tự câu hỏi trong tiếng Trung giữ nguyên như câu trần thuật, chỉ thay từ cần hỏi vào đúng vị trí.","examples":[{"zh":"这是什么？","py":"Zhè shì shénme?","vi":"Đây là cái gì?"}]}],"dialogue":[{"speaker":"A","zh":"早上好！这是什么？","py":"Zǎoshang hǎo! Zhè shì shénme?","vi":"Chào buổi sáng! Đây là cái gì thế?"},{"speaker":"B","zh":"这是包子，很好吃。","py":"Zhè shì bāozi, hěn hǎochī.","vi":"Đây là bánh bao, rất ngon."},{"speaker":"A","zh":"这个字怎么读？","py":"Zhège zì zěnme dú?","vi":"Chữ này đọc như thế nào?"},{"speaker":"B","zh":"读 bāozi，你跟我说一遍。","py":"Dú bāozi, nǐ gēn wǒ shuō yí biàn.","vi":"Đọc là bāozi, bạn nói theo mình một lần nhé."}],"writeChars":[]},"h1_u3":{"id":"h1_u3","level":"hsk1","type":"radicals","title":"Thời gian, ngày tháng & 15 bộ thủ cơ bản","radicals":[{"char":"亻","hv":"Nhân đứng","meaning":"Người","ex":"你, 他"},{"char":"口","hv":"Khẩu","meaning":"Miệng","ex":"吃, 喝"},{"char":"女","hv":"Nữ","meaning":"Phụ nữ","ex":"好, 妈"},{"char":"日","hv":"Nhật","meaning":"Mặt trời / Ngày","ex":"明, 时"},{"char":"月","hv":"Nguyệt","meaning":"Mặt trăng / Tháng","ex":"明, 朋"},{"char":"木","hv":"Mộc","meaning":"Cây cối","ex":"本, 桌"},{"char":"氵","hv":"Chấm thủy","meaning":"Nước","ex":"汉, 没"},{"char":"火","hv":"Hỏa","meaning":"Lửa","ex":"热, 点"},{"char":"土","hv":"Thổ","meaning":"Đất","ex":"在, 坐"},{"char":"忄","hv":"Tâm đứng","meaning":"Tâm trạng","ex":"忙, 慢"},{"char":"扌","hv":"Tài gẩy","meaning":"Tay / Hành động","ex":"打, 找"},{"char":"讠","hv":"Ngôn","meaning":"Lời nói","ex":"说, 话"},{"char":"足","hv":"Túc","meaning":"Chân","ex":"跑, 路"},{"char":"目","hv":"Mục","meaning":"Mắt","ex":"看, 睡"},{"char":"门","hv":"Môn","meaning":"Cửa","ex":"问, 间"}],"vocab":[{"id":"x113","hanzi":"今天","pinyin":"jīntiān","meaning":"Hôm nay","hanviet":"Kim thiên","example":"今天我很忙。"},{"id":"x114","hanzi":"明天","pinyin":"míngtiān","meaning":"Ngày mai","hanviet":"Minh thiên","example":"明天我们开会。"},{"id":"x115","hanzi":"昨天","pinyin":"zuótiān","meaning":"Hôm qua","hanviet":"Tạc thiên","example":"昨天下雨了。"},{"id":"x124","hanzi":"现在","pinyin":"xiànzài","meaning":"Bây giờ","hanviet":"Hiện tại","example":"现在几点？"},{"id":"x125","hanzi":"几点","pinyin":"jǐ diǎn","meaning":"Mấy giờ","hanviet":"Kỷ điểm","example":"你几点下班？"},{"id":"x112","hanzi":"时候","pinyin":"shíhou","meaning":"Lúc, thời điểm","hanviet":"Thì hầu","example":"你什么时候回家？"}],"grammar":[{"id":"g1_04","title":"Trật tự thời gian: Từ LỚN đến NHỎ","formula":"Năm + 月 (tháng) + 号/日 (ngày) + 星期 (thứ) + Giờ","note":"Ngược với tiếng Việt: luôn đặt đơn vị thời gian lớn đứng trước.","examples":[{"zh":"今天十月五号，星期六。","py":"Jīntiān shí yuè wǔ hào, xīngqīliù.","vi":"Hôm nay là thứ Bảy, ngày 5 tháng 10."}]},{"id":"g1_05","title":"Vị trí trạng ngữ chỉ thời gian","formula":"Chủ ngữ + Thời gian + Động từ (hoặc Thời gian + Chủ ngữ + Động từ)","note":"Không bao giờ đặt thời gian ở cuối câu như tiếng Anh.","examples":[{"zh":"我明天八点上班。","py":"Wǒ míngtiān bā diǎn shàngbān.","vi":"Ngày mai tôi đi làm lúc 8 giờ."}]}],"dialogue":[{"speaker":"A","zh":"请问，现在几点了？","py":"Qǐngwèn, xiànzài jǐ diǎn le?","vi":"Xin hỏi bây giờ mấy giờ rồi?"},{"speaker":"B","zh":"现在晚上九点半。","py":"Xiànzài wǎnshang jiǔ diǎn bàn.","vi":"Bây giờ là 9 giờ rưỡi tối."},{"speaker":"A","zh":"你明天几点上班？","py":"Nǐ míngtiān jǐ diǎn shàngbān?","vi":"Ngày mai mấy giờ bạn đi làm?"},{"speaker":"B","zh":"明天星期六，我不上班！","py":"Míngtiān xīngqīliù, wǒ bù shàngbān!","vi":"Ngày mai thứ Bảy, mình không đi làm!"}],"writeChars":[]},"h1_u4":{"id":"h1_u4","level":"hsk1","type":"standard","title":"Ăn uống, hỏi giá + Kiểm tra chặng 1","vocab":[{"id":"c2","hanzi":"包子","pinyin":"bāozi","meaning":"Bánh bao","hanviet":"Bánh có vỏ bọc","example":"早上我吃了两个包子。"},{"id":"x120","hanzi":"喝","pinyin":"hē","meaning":"Uống","hanviet":"Hát","example":"他喝咖啡。"},{"id":"x123","hanzi":"买","pinyin":"mǎi","meaning":"Mua","hanviet":"Mãi","example":"我想买一杯茶。"},{"id":"x128","hanzi":"多少钱","pinyin":"duōshao qián","meaning":"Bao nhiêu tiền","hanviet":"Đa thiểu tiền","example":"这个多少钱？"},{"id":"c6","hanzi":"爱","pinyin":"ài","meaning":"Yêu, thích","hanviet":"Ái","example":"我爱喝热茶。"},{"id":"x15","hanzi":"不","pinyin":"bù","meaning":"Không","hanviet":"Bất","example":"我不喝咖啡。"}],"grammar":[{"id":"g1_06","title":"Hỏi giá tiền với 多少钱","formula":"Danh từ + 多少钱？","note":"Thường đi kèm đơn vị tiền tệ 块 (kuài — tệ/đồng, văn nói).","examples":[{"zh":"一杯茶十块钱。","py":"Yì bēi chá shí kuài qián.","vi":"Một cốc trà 10 tệ."}]},{"id":"g1_07","title":"Động từ năng nguyện 想 (muốn)","formula":"Chủ ngữ + 想 + Động từ + Tân ngữ","note":"Dùng khi diễn đạt mong muốn lịch sự (muốn ăn, muốn mua).","examples":[{"zh":"我想吃包子。","py":"Wǒ xiǎng chī bāozi.","vi":"Tôi muốn ăn bánh bao."}]}],"dialogue":[{"speaker":"A","zh":"你好，你想吃什么？","py":"Nǐ hǎo, nǐ xiǎng chī shénme?","vi":"Xin chào, bạn muốn ăn gì?"},{"speaker":"B","zh":"我想买两个包子和一杯热茶。","py":"Wǒ xiǎng mǎi liǎng gè bāozi hé yì bēi rè chá.","vi":"Tôi muốn mua 2 cái bánh bao và 1 cốc trà nóng."},{"speaker":"A","zh":"一共十五块钱。","py":"Yígòng shíwǔ kuài qián.","vi":"Tổng cộng 15 tệ."},{"speaker":"B","zh":"好的，给你钱，谢谢！","py":"Hǎo de, gěi nǐ qián, xièxie!","vi":"Vâng, gửi bạn tiền, cảm ơn!"}],"writeChars":[]},"h1_u5":{"id":"h1_u5","level":"hsk1","type":"standard","title":"Gia đình, nhà ở & phương hướng","vocab":[{"id":"x111","hanzi":"哪儿","pinyin":"nǎr","meaning":"Ở đâu","hanviet":"Na nhi","example":"你在哪儿住？"},{"id":"x121","hanzi":"来","pinyin":"lái","meaning":"Đến, tới","hanviet":"Lai","example":"请来我家坐。"},{"id":"x18","hanzi":"那","pinyin":"nà","meaning":"Đó, kia","hanviet":"Na","example":"那个人是我的朋友。"},{"id":"x127","hanzi":"谁","pinyin":"shuí","meaning":"Ai","hanviet":"Thùy","example":"他是谁？"},{"id":"x16","hanzi":"他","pinyin":"tā","meaning":"Anh ấy","hanviet":"Tha","example":"他住在我家前面。"}],"grammar":[{"id":"g1_08","title":"Động từ 在 chỉ vị trí","formula":"Chủ ngữ + 在 + Địa điểm","note":"Khi dùng làm giới từ: Chủ ngữ + 在 + Địa điểm + Động từ.","examples":[{"zh":"我在家看书。","py":"Wǒ zài jiā kànshū.","vi":"Tôi đọc sách ở nhà."}]}],"dialogue":[{"speaker":"A","zh":"你家在哪儿？","py":"Nǐ jiā zài nǎr?","vi":"Nhà bạn ở đâu?"},{"speaker":"B","zh":"我家在公司后面，很近。","py":"Wǒ jiā zài gōngsī hòumiàn, hěn jìn.","vi":"Nhà mình ở phía sau công ty, rất gần."},{"speaker":"A","zh":"周末我可以来你家玩吗？","py":"Zhōumò wǒ kěyǐ lái nǐ jiā wán ma?","vi":"Cuối tuần mình qua nhà bạn chơi được không?"},{"speaker":"B","zh":"当然可以，欢迎你来！","py":"Dāngrán kěyǐ, huānyíng nǐ lái!","vi":"Tất nhiên rồi, chào mừng bạn đến!"}],"writeChars":[]},"h1_u6":{"id":"h1_u6","level":"hsk1","type":"standard","title":"Công ty, lịch đi làm & phương tiện","vocab":[{"id":"c1","hanzi":"白天","pinyin":"báitiān","meaning":"Ban ngày","hanviet":"Bạch thiên","example":"我白天在公司工作。"},{"id":"c3","hanzi":"公司","pinyin":"gōngsī","meaning":"Công ty","hanviet":"Công ty","example":"我的公司离家很近。"},{"id":"c4","hanzi":"工作","pinyin":"gōngzuò","meaning":"Công việc / Làm việc","hanviet":"Công tác","example":"你每天工作几个小时？"},{"id":"x126","hanzi":"为什么","pinyin":"wèi shénme","meaning":"Tại sao","hanviet":"Vị thập ma","example":"你为什么今天加班？"}],"grammar":[{"id":"g1_09","title":"Hỏi cách thức / phương tiện với 怎么","formula":"Chủ ngữ + 怎么 + 去 + Địa điểm？","note":"Trả lời bằng 坐 (ngồi xe/tàu) hoặc 骑 (đi xe máy/đạp).","examples":[{"zh":"我每天坐地铁去公司。","py":"Wǒ měitiān zuò dìtiě qù gōngsī.","vi":"Mỗi ngày tôi đi tàu điện ngầm đến công ty."}]}],"dialogue":[{"speaker":"A","zh":"你每天怎么去公司？","py":"Nǐ měitiān zěnme qù gōngsī?","vi":"Mỗi ngày bạn đi làm bằng gì?"},{"speaker":"B","zh":"我的公司离家很近，我骑车去。","py":"Wǒ de gōngsī lí jiā hěn jìn, wǒ qíchē qù.","vi":"Công ty mình gần nhà lắm, mình đi xe đến."},{"speaker":"A","zh":"你白天忙不忙？","py":"Nǐ báitiān máng bu máng?","vi":"Ban ngày bạn có bận không?"},{"speaker":"B","zh":"有点儿忙，晚上我学习汉语。","py":"Yǒudiǎnr máng, wǎnshang wǒ xuéxí Hànyǔ.","vi":"Hơi bận chút, buổi tối mình học tiếng Trung."}],"writeChars":[]},"h1_u7":{"id":"h1_u7","level":"hsk1","type":"standard","title":"Mua sắm, thời tiết & sức khỏe","vocab":[{"id":"x116","hanzi":"看","pinyin":"kàn","meaning":"Xem, nhìn","hanviet":"Khán","example":"我在看天气预报。"},{"id":"x117","hanzi":"听","pinyin":"tīng","meaning":"Nghe","hanviet":"Thính","example":"请听我说。"},{"id":"x12","hanzi":"好","pinyin":"hǎo","meaning":"Khỏe, tốt","hanviet":"Hảo","example":"今天天气太好了！"}],"grammar":[{"id":"g1_10","title":"Cấu trúc cảm thán 太…了","formula":"太 + Tính từ + 了！","note":"Diễn đạt mức độ cao (quá… rồi).","examples":[{"zh":"今天太热了！","py":"Jīntiān tài rè le!","vi":"Hôm nay nóng quá!"}]}],"dialogue":[{"speaker":"A","zh":"今天天气怎么样？","py":"Jīntiān tiānqì zěnmeyàng?","vi":"Thời tiết hôm nay thế nào?"},{"speaker":"B","zh":"今天太热了，多喝水吧。","py":"Jīntiān tài rè le, duō hē shuǐ ba.","vi":"Hôm nay nóng quá, uống nhiều nước vào nhé."},{"speaker":"A","zh":"好，我晚上去买水果。","py":"Hǎo, wǒ wǎnshang qù mǎi shuǐguǒ.","vi":"Ừ, tối mình đi mua trái cây."}],"writeChars":[]},"h1_u8":{"id":"h1_u8","level":"hsk1","type":"standard","title":"Sở thích, điện thoại & đủ 300 từ","vocab":[{"id":"c5","hanzi":"手机","pinyin":"shǒujī","meaning":"Điện thoại di động","hanviet":"Thủ cơ","example":"睡觉前不要一直看手机。"},{"id":"c6","hanzi":"爱","pinyin":"ài","meaning":"Thích, yêu","hanviet":"Ái","example":"我爱听音乐。"},{"id":"x116","hanzi":"看","pinyin":"kàn","meaning":"Đọc, xem","hanviet":"Khán","example":"睡前我喜欢看书。"}],"grammar":[{"id":"g1_11","title":"Trợ từ ngữ khí 了 biểu thị thay đổi","formula":"Câu + 了","note":"Dùng ở cuối câu báo hiệu tình huống mới xuất hiện.","examples":[{"zh":"十一点了，该睡觉了。","py":"Shíyī diǎn le, gāi shuìjiào le.","vi":"11 giờ rồi, đến lúc đi ngủ rồi."}]}],"dialogue":[{"speaker":"A","zh":"你晚上有什么爱好？","py":"Nǐ wǎnshang yǒu shénme àihào?","vi":"Buổi tối bạn có sở thích gì?"},{"speaker":"B","zh":"我喜欢听汉语，睡觉前不看手机。","py":"Wǒ xǐhuan tīng Hànyǔ, shuìjiào qián bú kàn shǒujī.","vi":"Mình thích nghe tiếng Trung, trước khi ngủ không xem điện thoại."}],"writeChars":[]},"h1_u9":{"id":"h1_u9","level":"hsk1","type":"standard","title":"Ôn 66 ngữ pháp & Thi thử HSK 1","vocab":[{"id":"x129","hanzi":"认识","pinyin":"rènshi","meaning":"Nhận biết","hanviet":"Nhận thức","example":"我认识三百个汉语词了。"},{"id":"x118","hanzi":"说","pinyin":"shuō","meaning":"Nói","hanviet":"Thuyết","example":"我现在会说一点儿汉语。"}],"grammar":[{"id":"g1_12","title":"Tổng ôn 4 mẫu câu cốt lõi HSK 1","formula":"是 / 有 / 在 / Động từ + 了","note":"Rà soát câu hỏi chính phản (忙不忙) và trật tự thời gian – địa điểm – hành động.","examples":[{"zh":"我每天晚上在家学习一小时汉语。","py":"Wǒ měitiān wǎnshang zài jiā xuéxí yì xiǎoshí Hànyǔ.","vi":"Mỗi tối tôi học tiếng Trung 1 tiếng ở nhà."}]}],"dialogue":[{"speaker":"A","zh":"你准备好考 HSK 一级了吗？","py":"Nǐ zhǔnbèi hǎo kǎo HSK yī jí le ma?","vi":"Bạn sẵn sàng thi HSK 1 chưa?"},{"speaker":"B","zh":"准备好了！每天坚持一小时很有用。","py":"Zhǔnbèi hǎo le! Měitiān jiānchí yì xiǎoshí hěn yǒuyòng.","vi":"Sẵn sàng rồi! Kiên trì mỗi ngày một tiếng rất hiệu quả."}],"writeChars":[]},"h2_u1":{"id":"h2_u1","level":"hsk2","type":"standard","title":"Viết tay 20 chữ đầu & câu trạng thái","vocab":[{"id":"x21","hanzi":"学习","pinyin":"xuéxí","meaning":"Học tập","hanviet":"Học tập","example":"每天晚上我学习汉语。"},{"id":"x24","hanzi":"觉得","pinyin":"juéde","meaning":"Cảm thấy","hanviet":"Giác đắc","example":"我觉得写汉字很有意思。"},{"id":"x217","hanzi":"简单","pinyin":"jiǎndān","meaning":"Đơn giản","hanviet":"Giản đơn","example":"这个字很简单。"},{"id":"x218","hanzi":"容易","pinyin":"róngyì","meaning":"Dễ dàng","hanviet":"Dung dị","example":"多练就容易记住。"}],"grammar":[{"id":"g2_01","title":"Bổ ngữ trạng thái với 得 (de)","formula":"Động từ + 得 + 很 + Tính từ","note":"Dùng để đánh giá mức độ thực hiện hành động (nói giỏi, viết đẹp).","examples":[{"zh":"他汉字写得很好看。","py":"Tā Hànzì xiě de hěn hǎokàn.","vi":"Anh ấy viết chữ Hán rất đẹp."}]}],"dialogue":[{"speaker":"A","zh":"你觉得写汉字难吗？","py":"Nǐ juéde xiě Hànzì nán ma?","vi":"Bạn thấy viết chữ Hán có khó không?"},{"speaker":"B","zh":"开始有点儿难，每天写五个字就容易多了。","py":"Kāishǐ yǒudiǎnr nán, měitiān xiě wǔ gè zì jiù róngyì duō le.","vi":"Lúc đầu hơi khó, mỗi ngày viết 5 chữ thì dễ hơn nhiều."}],"writeChars":["学","习","人","大","中"]},"h2_u2":{"id":"h2_u2","level":"hsk2","type":"standard","title":"Đặt vé, du lịch & hỏi đường","vocab":[{"id":"x25","hanzi":"希望","pinyin":"xīwàng","meaning":"Hy vọng","hanviet":"Hy vọng","example":"我希望明年去中国旅游。"},{"id":"x26","hanzi":"已经","pinyin":"yǐjīng","meaning":"Đã","hanviet":"Dĩ kinh","example":"我已经买好机票了。"},{"id":"x27","hanzi":"要","pinyin":"yào","meaning":"Sắp, muốn","hanviet":"Yếu","example":"我要去火车站。"}],"grammar":[{"id":"g2_02","title":"Cấu trúc 已经…了","formula":"Chủ ngữ + 已经 + Động từ + 了","note":"Nhấn mạnh hành động đã hoàn thành tính đến hiện tại.","examples":[{"zh":"我已经订好酒店了。","py":"Wǒ yǐjīng dìng hǎo jiǔdiàn le.","vi":"Tôi đã đặt xong khách sạn rồi."}]}],"dialogue":[{"speaker":"A","zh":"请问，去地铁站怎么走？","py":"Qǐngwèn, qù dìtiězhàn zěnme zǒu?","vi":"Xin hỏi đi ra ga tàu điện ngầm đi đường nào?"},{"speaker":"B","zh":"一直往前走，到路口往左拐就到了。","py":"Yìzhí wǎng qián zǒu, dào lùkǒu wǎng zuǒ guǎi jiù dào le.","vi":"Cứ đi thẳng phía trước, đến ngã tư rẽ trái là tới."}],"writeChars":["去","来","东","西","北"]},"h2_u3":{"id":"h2_u3","level":"hsk2","type":"standard","title":"Văn phòng, nhờ giúp đỡ & sắp xếp câu","vocab":[{"id":"c8","hanzi":"帮","pinyin":"bāng","meaning":"Giúp đỡ","hanviet":"Bang","example":"请帮我看看这个句子。"},{"id":"x28","hanzi":"可以","pinyin":"kěyǐ","meaning":"Có thể","hanviet":"Khả dĩ","example":"你可以帮帮我吗？"},{"id":"x223","hanzi":"问题","pinyin":"wèntí","meaning":"Vấn đề, câu hỏi","hanviet":"Vấn đề","example":"我有一个问题想问你。"},{"id":"x224","hanzi":"回答","pinyin":"huídá","meaning":"Trả lời","hanviet":"Hồi đáp","example":"谢谢你的回答。"}],"grammar":[{"id":"g2_03","title":"Nhờ vả lịch sự với 帮 + Người + Động từ","formula":"请(你)帮我 + Động từ","note":"Rất hay xuất hiện trong bài sắp xếp câu HSK 2.","examples":[{"zh":"请你帮我发一下邮件。","py":"Qǐng nǐ bāng wǒ fā yíxià yóujiàn.","vi":"Nhờ bạn gửi giúp mình cái email nhé."}]}],"dialogue":[{"speaker":"A","zh":"你可以帮我看看这份报告吗？","py":"Nǐ kěyǐ bāng wǒ kànkan zhè fèn bàogào ma?","vi":"Bạn xem giúp mình bản báo cáo này được không?"},{"speaker":"B","zh":"没问题，我五分钟后告诉你。","py":"Méi wèntí, wǒ wǔ fēnzhōng hòu gàosu nǐ.","vi":"Không vấn đề gì, 5 phút nữa mình báo bạn."}],"writeChars":["帮","问","题","工","作"]},"h2_u4":{"id":"h2_u4","level":"hsk2","type":"standard","title":"Mua sắm online & cai Pinyin Thứ 6","vocab":[{"id":"x221","hanzi":"换","pinyin":"huàn","meaning":"Đổi","hanviet":"Hoán","example":"我想换一件大一点儿的。"},{"id":"c10","hanzi":"白色","pinyin":"báisè","meaning":"Màu trắng","hanviet":"Bạch sắc","example":"这件白色衬衫很好看。"},{"id":"x216","hanzi":"办法","pinyin":"bànfǎ","meaning":"Cách thức, biện pháp","hanviet":"Biện pháp","example":"这个办法很方便。"}],"grammar":[{"id":"g2_04","title":"Cấu trúc điều kiện 如果…就…","formula":"如果 + Điều kiện, (Chủ ngữ) + 就 + Kết quả","note":"Lưu ý: 就 luôn đứng SAU chủ ngữ của vế 2.","examples":[{"zh":"如果不合适，我就换一件。","py":"Rúguǒ bù héshì, wǒ jiù huàn yí jiàn.","vi":"Nếu không vừa thì tôi đổi một cái khác."}]}],"dialogue":[{"speaker":"A","zh":"这件白色衣服太小了，可以换吗？","py":"Zhè jiàn báisè yīfu tài xiǎo le, kěyǐ huàn ma?","vi":"Chiếc áo trắng này nhỏ quá, có đổi được không?"},{"speaker":"B","zh":"如果还没穿过，七天内可以免费换。","py":"Rúguǒ hái méi chuānguò, qī tiān nèi kěyǐ miǎnfèi huàn.","vi":"Nếu chưa mặc qua, trong 7 ngày có thể đổi miễn phí."}],"writeChars":["买","卖","白","色","换"]},"h2_u5":{"id":"h2_u5","level":"hsk2","type":"standard","title":"Sức khỏe, thể thao & +50 chữ viết","vocab":[{"id":"c9","hanzi":"足球","pinyin":"zúqiú","meaning":"Bóng đá","hanviet":"Túc cầu","example":"周末我和同事去踢足球。"},{"id":"x220","hanzi":"重要","pinyin":"zhòngyào","meaning":"Quan trọng","hanviet":"Trọng yếu","example":"身体健康很重要。"},{"id":"x214","hanzi":"别","pinyin":"bié","meaning":"Đừng, chớ","hanviet":"Biệt","example":"别熬夜太晚。"}],"grammar":[{"id":"g2_05","title":"Câu cầu khiến phủ định với 别","formula":"别 + Động từ (+ 了)","note":"Khuyên ngăn nhẹ nhàng, rất phổ biến trong hội thoại hằng ngày.","examples":[{"zh":"别太累了，早点休息。","py":"Bié tài lèi le, zǎodiǎn xiūxi.","vi":"Đừng mệt quá, nghỉ ngơi sớm đi."}]}],"dialogue":[{"speaker":"A","zh":"你最近怎么经常加班？别太累了。","py":"Nǐ zuìjìn zěnme jīngcháng jiābān? Bié tài lèi le.","vi":"Dạo này sao bạn tăng ca suốt thế? Đừng để mệt quá."},{"speaker":"B","zh":"知道啦，周末我准备去踢足球放松一下。","py":"Zhīdào la, zhōumò wǒ zhǔnbèi qù tī zúqiú fàngsōng yíxià.","vi":"Biết rồi mà, cuối tuần mình định đi đá bóng thư giãn chút."}],"writeChars":["身","体","运","动","别"]},"h2_u6":{"id":"h2_u6","level":"hsk2","type":"standard","title":"Kế hoạch & đủ 500 từ, 100 chữ viết","vocab":[{"id":"x210","hanzi":"因为","pinyin":"yīnwèi","meaning":"Bởi vì","hanviet":"Nhân vị","example":"因为忙，我没去。"},{"id":"x211","hanzi":"所以","pinyin":"suǒyǐ","meaning":"Cho nên","hanviet":"Sở dĩ","example":"他累了，所以早睡了。"},{"id":"x212","hanzi":"虽然","pinyin":"suīrán","meaning":"Tuy rằng","hanviet":"Tuy nhiên","example":"虽然难，我也要学。"},{"id":"x213","hanzi":"但是","pinyin":"dànshì","meaning":"Nhưng","hanviet":"Đãn thị","example":"我想去，但是没时间。"}],"grammar":[{"id":"g2_06","title":"Cặp liên từ nhân quả & chuyển ngoặt","formula":"因为…所以… / 虽然…但是…","note":"Khác tiếng Anh (không dùng both because & so), tiếng Trung thường dùng ĐỦ CẢ CẶP.","examples":[{"zh":"虽然每天工作很忙，但是我还是坚持学汉语。","py":"Suīrán měitiān gōngzuò hěn máng, dànshì wǒ háishi jiānchí xué Hànyǔ.","vi":"Tuy mỗi ngày đi làm rất bận, nhưng mình vẫn kiên trì học tiếng Trung."}]}],"dialogue":[{"speaker":"A","zh":"因为下个月要出差，所以我现在每天加紧复习。","py":"Yīnwèi xià gè yuè yào chūchāi, suǒyǐ wǒ xiànzài měitiān jiājǐn fùxí.","vi":"Vì tháng sau phải đi công tác nên giờ ngày nào mình cũng tranh thủ ôn kỹ."},{"speaker":"B","zh":"虽然时间紧，但是你的计划很清楚。","py":"Suīrán shíjiān jǐn, dànshì nǐ de jìhuà hěn qīngchu.","vi":"Tuy thời gian gấp nhưng kế hoạch của bạn rất rõ ràng."}],"writeChars":["因","为","所","以","但"]},"h2_u7":{"id":"h2_u7","level":"hsk2","type":"standard","title":"Ôn 141 ngữ pháp & 3 đề thi thử HSK 2","vocab":[{"id":"x219","hanzi":"认真","pinyin":"rènzhēn","meaning":"Nghiêm túc","hanviet":"Nhận chân","example":"他复习得很认真。"},{"id":"x225","hanzi":"开始","pinyin":"kāishǐ","meaning":"Bắt đầu","hanviet":"Khai thủy","example":"考试马上开始了。"}],"grammar":[{"id":"g2_07","title":"Tổng ôn ngữ pháp trọng điểm HSK 2","formula":"得 / 过 / 正在 / 比 / 因为…所以…","note":"Chú ý phần thi viết HSK 2 bản 3.0 yêu cầu viết tay chính xác 100 chữ cơ bản.","examples":[{"zh":"我的汉语比去年好多了。","py":"Wǒ de Hànyǔ bǐ qùnián hǎo duō le.","vi":"Tiếng Trung của mình tốt hơn năm ngoái nhiều rồi."}]}],"dialogue":[{"speaker":"A","zh":"你做了几套 HSK 二级模拟题了？","py":"Nǐ zuò le jǐ tào HSK èr jí mónǐtí le?","vi":"Bạn đã làm mấy bộ đề thi thử HSK 2 rồi?"},{"speaker":"B","zh":"已经做了三套，正确率越来越高了。","py":"Yǐjīng zuò le sān tào, zhèngquèlǜ yuèláiyuè gāo le.","vi":"Đã làm 3 bộ rồi, tỷ lệ đúng ngày càng cao."}],"writeChars":["开","始","认","真","比"]},"h3_u1":{"id":"h3_u1","level":"hsk3","type":"standard","title":"Từ vựng mới & câu chữ 把 / 被","vocab":[{"id":"x37","hanzi":"解决","pinyin":"jiějué","meaning":"Giải quyết","hanviet":"Giải quyết","example":"我们把这个问题解决了。"},{"id":"x32","hanzi":"影响","pinyin":"yǐngxiǎng","meaning":"Ảnh hưởng","hanviet":"Ảnh hưởng","example":"环境对人有很大影响。"},{"id":"c13","hanzi":"安静","pinyin":"ānjìng","meaning":"Yên tĩnh","hanviet":"An tĩnh","example":"请把手机调成静音，保持安静。"}],"grammar":[{"id":"g3_01","title":"Câu chữ 把 (Xử lý đối tượng cụ thể)","formula":"Chủ ngữ + 把 + Tân ngữ + Động từ + Thành phần khác (了 / 完 / 好 / 在…)","note":"Động từ trong câu chữ 把 KHÔNG đứng trơ một mình; phải có kết quả hoặc vị trí đi kèm.","examples":[{"zh":"请把今天的单词复习完。","py":"Qǐng bǎ jīntiān de dāncí fùxí wán.","vi":"Hãy ôn xong từ mới hôm nay đi."}]},{"id":"g3_02","title":"Câu bị động chữ 被","formula":"Chủ thể chịu tác động + 被 + (Người thực hiện) + Động từ + Thành phần khác","note":"Có thể lược bỏ tác nhân gây ra hành động nếu không cần nêu rõ.","examples":[{"zh":"我的手机被同事拿错了。","py":"Wǒ de shǒujī bèi tóngshì ná cuò le.","vi":"Điện thoại của tôi bị đồng nghiệp cầm nhầm rồi."}]}],"dialogue":[{"speaker":"A","zh":"你把今天的复习任务完成了吗？","py":"Nǐ bǎ jīntiān de fùxí rènwu wánchéng le ma?","vi":"Bạn đã hoàn thành nhiệm vụ ôn tập hôm nay chưa?"},{"speaker":"B","zh":"完成了，错题也被我重新整理好了。","py":"Wánchéng le, cuòtí yě bèi wǒ chóngxīn zhěnglǐ hǎo le.","vi":"Xong rồi, các câu sai cũng đã được mình sắp xếp lại gọn gàng."}],"writeChars":["把","被","解","决","安"]},"h3_u2":{"id":"h3_u2","level":"hsk3","type":"standard","title":"Đọc đoạn 150 chữ & +50 chữ viết","vocab":[{"id":"x33","hanzi":"过程","pinyin":"guòchéng","meaning":"Quá trình","hanviet":"Quá trình","example":"学习是一个长期的过程。"},{"id":"x34","hanzi":"结果","pinyin":"jiéguǒ","meaning":"Kết quả","hanviet":"Kết quả","example":"坚持下去，结果一定不错。"},{"id":"x310","hanzi":"理解","pinyin":"lǐjiě","meaning":"Hiểu, lý giải","hanviet":"Lý giải","example":"我完全理解这篇文章的意思。"}],"grammar":[{"id":"g3_03","title":"Liên từ bổ sung 不仅…而且…","formula":"不仅 + A, 而且 + B","note":"Dùng nhiều trong đoạn đọc hiểu 150 chữ để mở rộng lập luận.","examples":[{"zh":"读短文不仅能记词，而且能提高语感。","py":"Dú duǎnwén bùjǐn néng jì cí, érqiě néng tígāo yǔgǎn.","vi":"Đọc đoạn văn ngắn không chỉ nhớ từ mà còn tăng cảm ngữ."}]}],"dialogue":[{"speaker":"A","zh":"这篇一百五十字的短文你读懂了吗？","py":"Zhè piān yìbǎi wǔshí zì de duǎnwén nǐ dúdǒng le ma?","vi":"Đoạn văn ngắn 150 chữ này bạn đọc hiểu hết không?"},{"speaker":"B","zh":"大部分都理解了，过程比我想象的顺利。","py":"Dàbùfen dōu lǐjiě le, guòchéng bǐ wǒ xiǎngxiàng de shùnlì.","vi":"Hiểu gần hết rồi, quá trình trôi chảy hơn mình tưởng."}],"writeChars":["过","程","结","果","理"]},"h3_u3":{"id":"h3_u3","level":"hsk3","type":"standard","title":"Công việc, công nghệ & kiểm tra 3A","vocab":[{"id":"x31","hanzi":"经验","pinyin":"jīngyàn","meaning":"Kinh nghiệm","hanviet":"Kinh nghiệm","example":"他有很多项目管理经验。"},{"id":"x38","hanzi":"考虑","pinyin":"kǎolǜ","meaning":"Cân nhắc","hanviet":"Khảo lự","example":"我考虑一下再决定。"},{"id":"x39","hanzi":"决定","pinyin":"juédìng","meaning":"Quyết định","hanviet":"Quyết định","example":"我们决定用新方案。"}],"grammar":[{"id":"g3_04","title":"Phó từ 其实 (thật ra)","formula":"其实 + Mệnh đề đính chính","note":"Dùng để chuyển ý nhẹ nhàng trong giao tiếp công sở.","examples":[{"zh":"其实这个工具用起来很简单。","py":"Qíshí zhège gōngjù yòng qǐlái hěn jiǎndān.","vi":"Thật ra công cụ này dùng rất đơn giản."}]}],"dialogue":[{"speaker":"A","zh":"新系统的方案你考虑得怎么样了？","py":"Xīn xìtǒng de fāng'àn nǐ kǎolǜ de zěnmeyàng le?","vi":"Phương án hệ thống mới bạn cân nhắc thế nào rồi?"},{"speaker":"B","zh":"其实我觉得很可行，明天开会就能做决定。","py":"Qíshí wǒ juéde hěn kěxíng, míngtiān kāihuì jiù néng zuò juédìng.","vi":"Thật ra mình thấy rất khả thi, mai họp là chốt được."}],"writeChars":["经","验","决","定","实"]},"h3_u4":{"id":"h3_u4","level":"hsk3","type":"standard","title":"Câu phức & viết câu theo tranh","vocab":[{"id":"x311","hanzi":"表达","pinyin":"biǎodá","meaning":"Biểu đạt","hanviet":"Biểu đạt","example":"请用完整的句子表达。"},{"id":"x312","hanzi":"说明","pinyin":"shuōmíng","meaning":"Giải thích, chứng tỏ","hanviet":"Thuyết minh","example":"这张图说明了一个道理。"},{"id":"x319","hanzi":"尤其","pinyin":"yóuqí","meaning":"Đặc biệt là","hanviet":"Vưu kỳ","example":"我喜欢运动，尤其是跑步。"}],"grammar":[{"id":"g3_05","title":"Nhấn mạnh trọng tâm với 尤其","formula":"A…, 尤其是 B","note":"Cực hữu ích khi mô tả tranh hoặc mở rộng câu trong bài viết HSK 3.","examples":[{"zh":"大家都很开心，尤其是小朋友。","py":"Dàjiā dōu hěn kāixīn, yóuqí shì xiǎopéngyou.","vi":"Mọi người đều rất vui, đặc biệt là các em nhỏ."}]}],"dialogue":[{"speaker":"A","zh":"看图写句的时候应该注意什么？","py":"Kàntú xiějù de shíhou yīnggāi zhùyì shénme?","vi":"Khi viết câu theo tranh cần chú ý gì?"},{"speaker":"B","zh":"先说人物和动作，再补充时间或地点，尤其是用上刚学的连词。","py":"Xiān shuō rénwù hé dòngzuò, zài bǔchōng shíjiān huò dìdiǎn, yóuqí shì yòngshang gāng xué de liáncí.","vi":"Trước hết nêu nhân vật và hành động, rồi thêm thời gian hoặc địa điểm, nhất là dùng thêm liên từ vừa học."}],"writeChars":["表","达","说","明","尤"]},"h3_u5":{"id":"h3_u5","level":"hsk3","type":"standard","title":"Văn hóa & đủ 1.000 từ, 250 chữ viết","vocab":[{"id":"x318","hanzi":"印象","pinyin":"yìnxiàng","meaning":"Ấn tượng","hanviet":"Ấn tượng","example":"我对中国的茶文化印象很深。"},{"id":"x35","hanzi":"关系","pinyin":"guānxi","meaning":"Mối quan hệ","hanviet":"Quan hệ","example":"语言和文化关系很密切。"},{"id":"x315","hanzi":"满意","pinyin":"mǎnyì","meaning":"Hài lòng","hanviet":"Mãn ý","example":"我对自己的进步很满意。"}],"grammar":[{"id":"g3_06","title":"Cấu trúc 对…印象很深 / 对…满意","formula":"Chủ ngữ + 对 + Đối tượng + 很满意 / 印象很深","note":"Giới từ 对 luôn đặt TRƯỚC tính từ hoặc động từ cảm xúc.","examples":[{"zh":"我对这个学习节奏很满意。","py":"Wǒ duì zhège xuéxí jiézòu hěn mǎnyì.","vi":"Tôi rất hài lòng với nhịp học này."}]}],"dialogue":[{"speaker":"A","zh":"学完一千个词，你印象最深的是什么？","py":"Xuéwán yìqiān gè cí, nǐ yìnxiàng zuì shēn de shì shénme?","vi":"Học xong 1.000 từ rồi, điều bạn ấn tượng nhất là gì?"},{"speaker":"B","zh":"很多汉字的偏旁和意思都有关系，越学越有意思。","py":"Hěnduō Hànzì de piānpáng hé yìsi dōu yǒu guānxi, yuè xué yuè yǒuyìsi.","vi":"Rất nhiều bộ thủ chữ Hán liên quan trực tiếp đến nghĩa, càng học càng thấy thú vị."}],"writeChars":["印","象","关","系","满"]},"h3_u6":{"id":"h3_u6","level":"hsk3","type":"standard","title":"Chuyên sâu Khẩu ngữ 15p (nói 90s)","vocab":[{"id":"c17","hanzi":"习惯","pinyin":"xíguàn","meaning":"Thói quen","hanviet":"Tập quán","example":"我已经习惯睡前学汉语了。"},{"id":"c18","hanzi":"锻炼","pinyin":"duànliàn","meaning":"Rèn luyện","hanviet":"Đoán luyện","example":"工作再忙也要锻炼身体。"},{"id":"x325","hanzi":"水平","pinyin":"shuǐpíng","meaning":"Trình độ","hanviet":"Thủy bình","example":"他的口语水平提高了很多。"}],"grammar":[{"id":"g3_07","title":"Khung trả lời Nói 90 giây (3 bước)","formula":"首先 (Đầu tiên) → 其次 (Thứ hai) → 最后 / 总之 (Cuối cùng)","note":"Dùng khung 3 bước giúp nói mạch lạc đủ 90 giây không bị bí ý trong bài thi HSKK / Khẩu ngữ HSK 3.","examples":[{"zh":"首先，每天坚持一小时；其次，多开口说；最后，睡前听一遍。","py":"Shǒuxiān, měitiān jiānchí yì xiǎoshí; qícì, duō kāikǒu shuō; zuìhòu, shuìqián tīng yí biàn.","vi":"Đầu tiên, kiên trì 1 tiếng mỗi ngày; thứ hai, mở miệng nói nhiều; cuối cùng, nghe lại một lượt trước khi ngủ."}]}],"dialogue":[{"speaker":"A","zh":"口语考试要说九十秒，怎么不紧张？","py":"Kǒuyǔ kǎoshì yào shuō jiǔshí miǎo, zěnme bù jǐnzhāng?","vi":"Thi nói phải nói 90 giây, làm sao để đỡ run?"},{"speaker":"B","zh":"用‘首先、其次、最后’三个词搭好架子，每周五练一次就习惯了。","py":"Yòng 'shǒuxiān, qícì, zuìhòu' sān gè cí dā hǎo jiàzi, měi zhōuwǔ liàn yí cì jiù xíguàn le.","vi":"Dùng 3 từ 'đầu tiên, thứ hai, cuối cùng' dựng khung trước, mỗi thứ Sáu tập một lần là quen ngay."}],"writeChars":["习","惯","水","平","高"]},"h3_u7":{"id":"h3_u7","level":"hsk3","type":"standard","title":"Thi thử trọn bộ Viết + Nói (HSK Mock)","vocab":[{"id":"x317","hanzi":"自豪","pinyin":"zìháo","meaning":"Tự hào","hanviet":"Tự hào","example":"坚持十四个月，我为自己感到自豪。"},{"id":"x313","hanzi":"感谢","pinyin":"gǎnxiè","meaning":"Cảm ơn","hanviet":"Cảm tạ","example":"感谢每天坚持学习的自己。"}],"grammar":[{"id":"g3_08","title":"Chiến lược phân bổ giờ thi HSK 3 (3.0)","formula":"Viết 83 phút (Nghe + Đọc + Viết) + Nói 15 phút","note":"Thi thử đúng đồng hồ đếm ngược, không bật Pinyin và rà lại 250 chữ viết tay trọng tâm.","examples":[{"zh":"只要按计划坚持，一定能顺利通过三级。","py":"Zhǐyào àn jìhuà jiānchí, yídìng néng shùnlì tōngguò sānjí.","vi":"Chỉ cần kiên trì theo kế hoạch, chắc chắn sẽ vượt qua HSK 3 suôn sẻ."}]}],"dialogue":[{"speaker":"A","zh":"恭喜你走到最后一站，准备好正式考试了吗？","py":"Gōngxǐ nǐ zǒudào zuìhòu yí zhàn, zhǔnbèi hǎo zhèngshì kǎoshì le ma?","vi":"Chúc mừng bạn đã đi đến chặng cuối, sẵn sàng thi thật chưa?"},{"speaker":"B","zh":"准备好了，我要去参加 HSK 三级考试！","py":"Zhǔnbèi hǎo le, wǒ yào qù cānjiā HSK sānjí kǎoshì!","vi":"Sẵn sàng rồi, mình sẽ đi thi HSK 3!"}],"writeChars":["自","豪","感","谢","成"]}}};
+  const BUILTIN_LESSONS = {"schema":1,"name":"HSK 3.0 Nightly — Bộ bài giảng Chặng 2 (23 chặng HSK 1–3)","grammarTotals":{"hsk1":66,"hsk2":141,"hsk3":237},"lessons":{"h1_u1":{"id":"h1_u1","level":"hsk1","type":"phonetics","title":"4 thanh điệu, vận mẫu đơn & chào hỏi","pairs":[{"label":"Thanh 1 (ngang cao)","hanzi":"妈","pinyin":"mā","meaning":"mẹ"},{"label":"Thanh 2 (lên dứt khoát)","hanzi":"麻","pinyin":"má","meaning":"tê / cây gai"},{"label":"Thanh 3 (xuống rồi lên)","hanzi":"马","pinyin":"mǎ","meaning":"con ngựa"},{"label":"Thanh 4 (rơi mạnh ngắn)","hanzi":"骂","pinyin":"mà","meaning":"mắng"}],"miniCheck":[{"prompt":"Nghe và chọn đúng thanh điệu của 'mǎ' (con ngựa)","speak":"马","options":["mā","má","mǎ","mà"],"answer":2},{"prompt":"Nghe và chọn đúng thanh điệu của 'mā' (mẹ)","speak":"妈","options":["mā","má","mǎ","mà"],"answer":0},{"prompt":"Nghe và chọn đúng thanh điệu của 'mà' (mắng)","speak":"骂","options":["mā","má","mǎ","mà"],"answer":3},{"prompt":"Nghe và chọn đúng từ 'nǐ hǎo' (xin chào)","speak":"你好","options":["nǐ hǎo","ní háo","nì hào","nī hāo"],"answer":0}],"vocab":[{"id":"x11","hanzi":"你","pinyin":"nǐ","meaning":"Bạn (ngôi hai)","hanviet":"Nhĩ","example":"你好，我是学生。"},{"id":"x12","hanzi":"好","pinyin":"hǎo","meaning":"Tốt, khỏe","hanviet":"Hảo","example":"今天天气很好。"},{"id":"x13","hanzi":"我","pinyin":"wǒ","meaning":"Tôi","hanviet":"Ngã","example":"我叫小明。"},{"id":"x14","hanzi":"是","pinyin":"shì","meaning":"Là","hanviet":"Thị","example":"我是越南人。"},{"id":"x130","hanzi":"叫","pinyin":"jiào","meaning":"Tên là, gọi","hanviet":"Giáo","example":"你叫什么名字？"},{"id":"x129","hanzi":"认识","pinyin":"rènshi","meaning":"Quen biết","hanviet":"Nhận thức","example":"认识你很高兴。"}],"grammar":[{"id":"g1_01","title":"Biến điệu hai thanh 3 đi liền nhau","formula":"3 + 3 → 2 + 3 (nǐ hǎo → ní hǎo)","note":"Chữ viết Pinyin giữ nguyên thanh 3, nhưng khi đọc thanh đầu chuyển thành thanh 2.","examples":[{"zh":"你好！","py":"Nǐ hǎo!","vi":"Xin chào!"}]},{"id":"g1_02","title":"Câu phán đoán với 是 (shì)","formula":"Chủ ngữ + 是 + Danh từ","note":"Phủ định dùng 不是 (bú shì — biến điệu của 不 trước thanh 4).","examples":[{"zh":"我是老师。","py":"Wǒ shì lǎoshī.","vi":"Tôi là giáo viên."}]}],"dialogue":[{"speaker":"A","zh":"你好！你叫什么名字？","py":"Nǐ hǎo! Nǐ jiào shénme míngzi?","vi":"Xin chào! Bạn tên là gì?"},{"speaker":"B","zh":"你好！我叫小明。你是老师吗？","py":"Nǐ hǎo! Wǒ jiào Xiǎomíng. Nǐ shì lǎoshī ma?","vi":"Chào bạn! Mình tên Tiểu Minh. Bạn là giáo viên à?"},{"speaker":"A","zh":"不是，我是公司职员。认识你很高兴。","py":"Bú shì, wǒ shì gōngsī zhíyuán. Rènshi nǐ hěn gāoxìng.","vi":"Không phải, mình là nhân viên công ty. Rất vui được quen bạn."},{"speaker":"B","zh":"认识你我也很高兴！","py":"Rènshi nǐ wǒ yě hěn gāoxìng!","vi":"Mình cũng rất vui được quen bạn!"}],"writeChars":[]},"h1_u2":{"id":"h1_u2","level":"hsk1","type":"phonetics","title":"Thanh mẫu khó (j/q/x, z/c/s, zh/ch/sh)","pairs":[{"label":"z vs zh (đầu lưỡi thẳng vs cong)","hanzi":"早 / 找","pinyin":"zǎo / zhǎo","meaning":"sớm / tìm"},{"label":"s vs sh (xát thẳng vs cong lưỡi)","hanzi":"四 / 十","pinyin":"sì / shí","meaning":"số 4 / số 10"},{"label":"j vs q (không bật hơi vs bật hơi)","hanzi":"七 / 鸡","pinyin":"qī / jī","meaning":"số 7 / con gà"},{"label":"c vs ch (bật hơi thẳng vs cong)","hanzi":"菜 / 吃","pinyin":"cài / chī","meaning":"món ăn / ăn"}],"miniCheck":[{"prompt":"Nghe và phân biệt 'sì' (4) hay 'shí' (10)","speak":"十","options":["sì (四)","shí (十)"],"answer":1},{"prompt":"Nghe và phân biệt 'zǎo' (sớm) hay 'zhǎo' (tìm)","speak":"早","options":["zǎo (早)","zhǎo (找)"],"answer":0},{"prompt":"Nghe và chọn đúng âm bật hơi 'qī' (số 7)","speak":"七","options":["jī (鸡)","qī (七)","xī (西)"],"answer":1},{"prompt":"Nghe và chọn đúng từ 'chī' (ăn)","speak":"吃","options":["cài (菜)","chī (吃)","shì (是)"],"answer":1}],"vocab":[{"id":"x17","hanzi":"这","pinyin":"zhè","meaning":"Đây, này","hanviet":"Giá","example":"这是我的书。"},{"id":"x19","hanzi":"什么","pinyin":"shénme","meaning":"Cái gì","hanviet":"Thập ma","example":"你想吃什么？"},{"id":"x110","hanzi":"怎么","pinyin":"zěnme","meaning":"Như thế nào","hanviet":"Tử ma","example":"这个字怎么读？"},{"id":"x119","hanzi":"吃","pinyin":"chī","meaning":"Ăn","hanviet":"Ngật","example":"我早上吃包子。"},{"id":"x122","hanzi":"去","pinyin":"qù","meaning":"Đi","hanviet":"Khứ","example":"我去公司。"},{"id":"x118","hanzi":"说","pinyin":"shuō","meaning":"Nói","hanviet":"Thuyết","example":"请再说一遍。"}],"grammar":[{"id":"g1_03","title":"Câu hỏi với đại từ nghi vấn 什么 / 怎么","formula":"Chủ ngữ + Động từ + 什么？","note":"Trật tự câu hỏi trong tiếng Trung giữ nguyên như câu trần thuật, chỉ thay từ cần hỏi vào đúng vị trí.","examples":[{"zh":"这是什么？","py":"Zhè shì shénme?","vi":"Đây là cái gì?"}]}],"dialogue":[{"speaker":"A","zh":"早上好！这是什么？","py":"Zǎoshang hǎo! Zhè shì shénme?","vi":"Chào buổi sáng! Đây là cái gì thế?"},{"speaker":"B","zh":"这是包子，很好吃。","py":"Zhè shì bāozi, hěn hǎochī.","vi":"Đây là bánh bao, rất ngon."},{"speaker":"A","zh":"这个字怎么读？","py":"Zhège zì zěnme dú?","vi":"Chữ này đọc như thế nào?"},{"speaker":"B","zh":"读 bāozi，你跟我说一遍。","py":"Dú bāozi, nǐ gēn wǒ shuō yí biàn.","vi":"Đọc là bāozi, bạn nói theo mình một lần nhé."}],"writeChars":[]},"h1_u3":{"id":"h1_u3","level":"hsk1","type":"radicals","title":"Thời gian, ngày tháng & 15 bộ thủ cơ bản","radicals":[{"char":"亻","hv":"Nhân đứng","meaning":"Người","ex":"你, 他"},{"char":"口","hv":"Khẩu","meaning":"Miệng","ex":"吃, 喝"},{"char":"女","hv":"Nữ","meaning":"Phụ nữ","ex":"好, 妈"},{"char":"日","hv":"Nhật","meaning":"Mặt trời / Ngày","ex":"明, 时"},{"char":"月","hv":"Nguyệt","meaning":"Mặt trăng / Tháng","ex":"明, 朋"},{"char":"木","hv":"Mộc","meaning":"Cây cối","ex":"本, 桌"},{"char":"氵","hv":"Chấm thủy","meaning":"Nước","ex":"汉, 没"},{"char":"火","hv":"Hỏa","meaning":"Lửa","ex":"热, 点"},{"char":"土","hv":"Thổ","meaning":"Đất","ex":"在, 坐"},{"char":"忄","hv":"Tâm đứng","meaning":"Tâm trạng","ex":"忙, 慢"},{"char":"扌","hv":"Tài gẩy","meaning":"Tay / Hành động","ex":"打, 找"},{"char":"讠","hv":"Ngôn","meaning":"Lời nói","ex":"说, 话"},{"char":"足","hv":"Túc","meaning":"Chân","ex":"跑, 路"},{"char":"目","hv":"Mục","meaning":"Mắt","ex":"看, 睡"},{"char":"门","hv":"Môn","meaning":"Cửa","ex":"问, 间"}],"vocab":[{"id":"x113","hanzi":"今天","pinyin":"jīntiān","meaning":"Hôm nay","hanviet":"Kim thiên","example":"今天我很忙。"},{"id":"x114","hanzi":"明天","pinyin":"míngtiān","meaning":"Ngày mai","hanviet":"Minh thiên","example":"明天我们开会。"},{"id":"x115","hanzi":"昨天","pinyin":"zuótiān","meaning":"Hôm qua","hanviet":"Tạc thiên","example":"昨天下雨了。"},{"id":"x124","hanzi":"现在","pinyin":"xiànzài","meaning":"Bây giờ","hanviet":"Hiện tại","example":"现在几点？"},{"id":"x125","hanzi":"几点","pinyin":"jǐ diǎn","meaning":"Mấy giờ","hanviet":"Kỷ điểm","example":"你几点下班？"},{"id":"x112","hanzi":"时候","pinyin":"shíhou","meaning":"Lúc, thời điểm","hanviet":"Thì hầu","example":"你什么时候回家？"}],"grammar":[{"id":"g1_04","title":"Trật tự thời gian: Từ LỚN đến NHỎ","formula":"Năm + 月 (tháng) + 号/日 (ngày) + 星期 (thứ) + Giờ","note":"Ngược với tiếng Việt: luôn đặt đơn vị thời gian lớn đứng trước.","examples":[{"zh":"今天十月五号，星期六。","py":"Jīntiān shí yuè wǔ hào, xīngqīliù.","vi":"Hôm nay là thứ Bảy, ngày 5 tháng 10."}]},{"id":"g1_05","title":"Vị trí trạng ngữ chỉ thời gian","formula":"Chủ ngữ + Thời gian + Động từ (hoặc Thời gian + Chủ ngữ + Động từ)","note":"Không bao giờ đặt thời gian ở cuối câu như tiếng Anh.","examples":[{"zh":"我明天八点上班。","py":"Wǒ míngtiān bā diǎn shàngbān.","vi":"Ngày mai tôi đi làm lúc 8 giờ."}]}],"dialogue":[{"speaker":"A","zh":"请问，现在几点了？","py":"Qǐngwèn, xiànzài jǐ diǎn le?","vi":"Xin hỏi bây giờ mấy giờ rồi?"},{"speaker":"B","zh":"现在晚上九点半。","py":"Xiànzài wǎnshang jiǔ diǎn bàn.","vi":"Bây giờ là 9 giờ rưỡi tối."},{"speaker":"A","zh":"你明天几点上班？","py":"Nǐ míngtiān jǐ diǎn shàngbān?","vi":"Ngày mai mấy giờ bạn đi làm?"},{"speaker":"B","zh":"明天星期六，我不上班！","py":"Míngtiān xīngqīliù, wǒ bù shàngbān!","vi":"Ngày mai thứ Bảy, mình không đi làm!"}],"writeChars":[]},"h1_u4":{"id":"h1_u4","level":"hsk1","type":"standard","title":"Ăn uống, hỏi giá + Kiểm tra chặng 1","vocab":[{"id":"c2","hanzi":"包子","pinyin":"bāozi","meaning":"Bánh bao","hanviet":"Bao tử","example":"早上我吃了两个包子。"},{"id":"x120","hanzi":"喝","pinyin":"hē","meaning":"Uống","hanviet":"Hát","example":"他喝咖啡。"},{"id":"x123","hanzi":"买","pinyin":"mǎi","meaning":"Mua","hanviet":"Mãi","example":"我想买一杯茶。"},{"id":"x128","hanzi":"多少钱","pinyin":"duōshao qián","meaning":"Bao nhiêu tiền","hanviet":"Đa thiểu tiền","example":"这个多少钱？"},{"id":"c6","hanzi":"爱","pinyin":"ài","meaning":"Yêu, thích","hanviet":"Ái","example":"我爱喝热茶。"},{"id":"x15","hanzi":"不","pinyin":"bù","meaning":"Không","hanviet":"Bất","example":"我不喝咖啡。"}],"grammar":[{"id":"g1_06","title":"Hỏi giá tiền với 多少钱","formula":"Danh từ + 多少钱？","note":"Thường đi kèm đơn vị tiền tệ 块 (kuài — tệ/đồng, văn nói).","examples":[{"zh":"一杯茶十块钱。","py":"Yì bēi chá shí kuài qián.","vi":"Một cốc trà 10 tệ."}]},{"id":"g1_07","title":"Động từ năng nguyện 想 (muốn)","formula":"Chủ ngữ + 想 + Động từ + Tân ngữ","note":"Dùng khi diễn đạt mong muốn lịch sự (muốn ăn, muốn mua).","examples":[{"zh":"我想吃包子。","py":"Wǒ xiǎng chī bāozi.","vi":"Tôi muốn ăn bánh bao."}]}],"dialogue":[{"speaker":"A","zh":"你好，你想吃什么？","py":"Nǐ hǎo, nǐ xiǎng chī shénme?","vi":"Xin chào, bạn muốn ăn gì?"},{"speaker":"B","zh":"我想买两个包子和一杯热茶。","py":"Wǒ xiǎng mǎi liǎng gè bāozi hé yì bēi rè chá.","vi":"Tôi muốn mua 2 cái bánh bao và 1 cốc trà nóng."},{"speaker":"A","zh":"一共十五块钱。","py":"Yígòng shíwǔ kuài qián.","vi":"Tổng cộng 15 tệ."},{"speaker":"B","zh":"好的，给你钱，谢谢！","py":"Hǎo de, gěi nǐ qián, xièxie!","vi":"Vâng, gửi bạn tiền, cảm ơn!"}],"writeChars":[]},"h1_u5":{"id":"h1_u5","level":"hsk1","type":"standard","title":"Gia đình, nhà ở & phương hướng","vocab":[{"id":"x111","hanzi":"哪儿","pinyin":"nǎr","meaning":"Ở đâu","hanviet":"Na nhi","example":"你在哪儿住？"},{"id":"x121","hanzi":"来","pinyin":"lái","meaning":"Đến, tới","hanviet":"Lai","example":"请来我家坐。"},{"id":"x18","hanzi":"那","pinyin":"nà","meaning":"Đó, kia","hanviet":"Na","example":"那个人是我的朋友。"},{"id":"x127","hanzi":"谁","pinyin":"shuí","meaning":"Ai","hanviet":"Thùy","example":"他是谁？"},{"id":"x16","hanzi":"他","pinyin":"tā","meaning":"Anh ấy","hanviet":"Tha","example":"他住在我家前面。"}],"grammar":[{"id":"g1_08","title":"Động từ 在 chỉ vị trí","formula":"Chủ ngữ + 在 + Địa điểm","note":"Khi dùng làm giới từ: Chủ ngữ + 在 + Địa điểm + Động từ.","examples":[{"zh":"我在家看书。","py":"Wǒ zài jiā kànshū.","vi":"Tôi đọc sách ở nhà."}]}],"dialogue":[{"speaker":"A","zh":"你家在哪儿？","py":"Nǐ jiā zài nǎr?","vi":"Nhà bạn ở đâu?"},{"speaker":"B","zh":"我家在公司后面，很近。","py":"Wǒ jiā zài gōngsī hòumiàn, hěn jìn.","vi":"Nhà mình ở phía sau công ty, rất gần."},{"speaker":"A","zh":"周末我可以来你家玩吗？","py":"Zhōumò wǒ kěyǐ lái nǐ jiā wán ma?","vi":"Cuối tuần mình qua nhà bạn chơi được không?"},{"speaker":"B","zh":"当然可以，欢迎你来！","py":"Dāngrán kěyǐ, huānyíng nǐ lái!","vi":"Tất nhiên rồi, chào mừng bạn đến!"}],"writeChars":[]},"h1_u6":{"id":"h1_u6","level":"hsk1","type":"standard","title":"Công ty, lịch đi làm & phương tiện","vocab":[{"id":"c1","hanzi":"白天","pinyin":"báitiān","meaning":"Ban ngày","hanviet":"Bạch thiên","example":"我白天在公司工作。"},{"id":"c3","hanzi":"公司","pinyin":"gōngsī","meaning":"Công ty","hanviet":"Công ty","example":"我的公司离家很近。"},{"id":"c4","hanzi":"工作","pinyin":"gōngzuò","meaning":"Công việc / Làm việc","hanviet":"Công tác","example":"你每天工作几个小时？"},{"id":"x126","hanzi":"为什么","pinyin":"wèi shénme","meaning":"Tại sao","hanviet":"Vị thập ma","example":"你为什么今天加班？"}],"grammar":[{"id":"g1_09","title":"Hỏi cách thức / phương tiện với 怎么","formula":"Chủ ngữ + 怎么 + 去 + Địa điểm？","note":"Trả lời bằng 坐 (ngồi xe/tàu) hoặc 骑 (đi xe máy/đạp).","examples":[{"zh":"我每天坐地铁去公司。","py":"Wǒ měitiān zuò dìtiě qù gōngsī.","vi":"Mỗi ngày tôi đi tàu điện ngầm đến công ty."}]}],"dialogue":[{"speaker":"A","zh":"你每天怎么去公司？","py":"Nǐ měitiān zěnme qù gōngsī?","vi":"Mỗi ngày bạn đi làm bằng gì?"},{"speaker":"B","zh":"我的公司离家很近，我骑车去。","py":"Wǒ de gōngsī lí jiā hěn jìn, wǒ qíchē qù.","vi":"Công ty mình gần nhà lắm, mình đi xe đến."},{"speaker":"A","zh":"你白天忙不忙？","py":"Nǐ báitiān máng bu máng?","vi":"Ban ngày bạn có bận không?"},{"speaker":"B","zh":"有点儿忙，晚上我学习汉语。","py":"Yǒudiǎnr máng, wǎnshang wǒ xuéxí Hànyǔ.","vi":"Hơi bận chút, buổi tối mình học tiếng Trung."}],"writeChars":[]},"h1_u7":{"id":"h1_u7","level":"hsk1","type":"standard","title":"Mua sắm, thời tiết & sức khỏe","vocab":[{"id":"x116","hanzi":"看","pinyin":"kàn","meaning":"Xem, nhìn","hanviet":"Khán","example":"我在看天气预报。"},{"id":"x117","hanzi":"听","pinyin":"tīng","meaning":"Nghe","hanviet":"Thính","example":"请听我说。"},{"id":"x12","hanzi":"好","pinyin":"hǎo","meaning":"Khỏe, tốt","hanviet":"Hảo","example":"今天天气太好了！"}],"grammar":[{"id":"g1_10","title":"Cấu trúc cảm thán 太…了","formula":"太 + Tính từ + 了！","note":"Diễn đạt mức độ cao (quá… rồi).","examples":[{"zh":"今天太热了！","py":"Jīntiān tài rè le!","vi":"Hôm nay nóng quá!"}]}],"dialogue":[{"speaker":"A","zh":"今天天气怎么样？","py":"Jīntiān tiānqì zěnmeyàng?","vi":"Thời tiết hôm nay thế nào?"},{"speaker":"B","zh":"今天太热了，多喝水吧。","py":"Jīntiān tài rè le, duō hē shuǐ ba.","vi":"Hôm nay nóng quá, uống nhiều nước vào nhé."},{"speaker":"A","zh":"好，我晚上去买水果。","py":"Hǎo, wǒ wǎnshang qù mǎi shuǐguǒ.","vi":"Ừ, tối mình đi mua trái cây."}],"writeChars":[]},"h1_u8":{"id":"h1_u8","level":"hsk1","type":"standard","title":"Sở thích, điện thoại & đủ 300 từ","vocab":[{"id":"c5","hanzi":"手机","pinyin":"shǒujī","meaning":"Điện thoại di động","hanviet":"Thủ cơ","example":"睡觉前不要一直看手机。"},{"id":"c6","hanzi":"爱","pinyin":"ài","meaning":"Thích, yêu","hanviet":"Ái","example":"我爱听音乐。"},{"id":"x116","hanzi":"看","pinyin":"kàn","meaning":"Đọc, xem","hanviet":"Khán","example":"睡前我喜欢看书。"}],"grammar":[{"id":"g1_11","title":"Trợ từ ngữ khí 了 biểu thị thay đổi","formula":"Câu + 了","note":"Dùng ở cuối câu báo hiệu tình huống mới xuất hiện.","examples":[{"zh":"十一点了，该睡觉了。","py":"Shíyī diǎn le, gāi shuìjiào le.","vi":"11 giờ rồi, đến lúc đi ngủ rồi."}]}],"dialogue":[{"speaker":"A","zh":"你晚上有什么爱好？","py":"Nǐ wǎnshang yǒu shénme àihào?","vi":"Buổi tối bạn có sở thích gì?"},{"speaker":"B","zh":"我喜欢听汉语，睡觉前不看手机。","py":"Wǒ xǐhuan tīng Hànyǔ, shuìjiào qián bú kàn shǒujī.","vi":"Mình thích nghe tiếng Trung, trước khi ngủ không xem điện thoại."}],"writeChars":[]},"h1_u9":{"id":"h1_u9","level":"hsk1","type":"standard","title":"Ôn 66 ngữ pháp & Thi thử HSK 1","vocab":[{"id":"x129","hanzi":"认识","pinyin":"rènshi","meaning":"Nhận biết","hanviet":"Nhận thức","example":"我认识三百个汉语词了。"},{"id":"x118","hanzi":"说","pinyin":"shuō","meaning":"Nói","hanviet":"Thuyết","example":"我现在会说一点儿汉语。"}],"grammar":[{"id":"g1_12","title":"Tổng ôn 4 mẫu câu cốt lõi HSK 1","formula":"是 / 有 / 在 / Động từ + 了","note":"Rà soát câu hỏi chính phản (忙不忙) và trật tự thời gian – địa điểm – hành động.","examples":[{"zh":"我每天晚上在家学习一小时汉语。","py":"Wǒ měitiān wǎnshang zài jiā xuéxí yì xiǎoshí Hànyǔ.","vi":"Mỗi tối tôi học tiếng Trung 1 tiếng ở nhà."}]}],"dialogue":[{"speaker":"A","zh":"你准备好考 HSK 一级了吗？","py":"Nǐ zhǔnbèi hǎo kǎo HSK yī jí le ma?","vi":"Bạn sẵn sàng thi HSK 1 chưa?"},{"speaker":"B","zh":"准备好了！每天坚持一小时很有用。","py":"Zhǔnbèi hǎo le! Měitiān jiānchí yì xiǎoshí hěn yǒuyòng.","vi":"Sẵn sàng rồi! Kiên trì mỗi ngày một tiếng rất hiệu quả."}],"writeChars":[]},"h2_u1":{"id":"h2_u1","level":"hsk2","type":"standard","title":"Viết tay 20 chữ đầu & câu trạng thái","vocab":[{"id":"x21","hanzi":"学习","pinyin":"xuéxí","meaning":"Học tập","hanviet":"Học tập","example":"每天晚上我学习汉语。"},{"id":"x24","hanzi":"觉得","pinyin":"juéde","meaning":"Cảm thấy","hanviet":"Giác đắc","example":"我觉得写汉字很有意思。"},{"id":"x217","hanzi":"简单","pinyin":"jiǎndān","meaning":"Đơn giản","hanviet":"Giản đơn","example":"这个字很简单。"},{"id":"x218","hanzi":"容易","pinyin":"róngyì","meaning":"Dễ dàng","hanviet":"Dung dị","example":"多练就容易记住。"}],"grammar":[{"id":"g2_01","title":"Bổ ngữ trạng thái với 得 (de)","formula":"Động từ + 得 + 很 + Tính từ","note":"Dùng để đánh giá mức độ thực hiện hành động (nói giỏi, viết đẹp).","examples":[{"zh":"他汉字写得很好看。","py":"Tā Hànzì xiě de hěn hǎokàn.","vi":"Anh ấy viết chữ Hán rất đẹp."}]}],"dialogue":[{"speaker":"A","zh":"你觉得写汉字难吗？","py":"Nǐ juéde xiě Hànzì nán ma?","vi":"Bạn thấy viết chữ Hán có khó không?"},{"speaker":"B","zh":"开始有点儿难，每天写五个字就容易多了。","py":"Kāishǐ yǒudiǎnr nán, měitiān xiě wǔ gè zì jiù róngyì duō le.","vi":"Lúc đầu hơi khó, mỗi ngày viết 5 chữ thì dễ hơn nhiều."}],"writeChars":["学","习","人","大","中"]},"h2_u2":{"id":"h2_u2","level":"hsk2","type":"standard","title":"Đặt vé, du lịch & hỏi đường","vocab":[{"id":"x25","hanzi":"希望","pinyin":"xīwàng","meaning":"Hy vọng","hanviet":"Hy vọng","example":"我希望明年去中国旅游。"},{"id":"x26","hanzi":"已经","pinyin":"yǐjīng","meaning":"Đã","hanviet":"Dĩ kinh","example":"我已经买好机票了。"},{"id":"x27","hanzi":"要","pinyin":"yào","meaning":"Sắp, muốn","hanviet":"Yếu","example":"我要去火车站。"}],"grammar":[{"id":"g2_02","title":"Cấu trúc 已经…了","formula":"Chủ ngữ + 已经 + Động từ + 了","note":"Nhấn mạnh hành động đã hoàn thành tính đến hiện tại.","examples":[{"zh":"我已经订好酒店了。","py":"Wǒ yǐjīng dìng hǎo jiǔdiàn le.","vi":"Tôi đã đặt xong khách sạn rồi."}]}],"dialogue":[{"speaker":"A","zh":"请问，去地铁站怎么走？","py":"Qǐngwèn, qù dìtiězhàn zěnme zǒu?","vi":"Xin hỏi đi ra ga tàu điện ngầm đi đường nào?"},{"speaker":"B","zh":"一直往前走，到路口往左拐就到了。","py":"Yìzhí wǎng qián zǒu, dào lùkǒu wǎng zuǒ guǎi jiù dào le.","vi":"Cứ đi thẳng phía trước, đến ngã tư rẽ trái là tới."}],"writeChars":["去","来","东","西","北"]},"h2_u3":{"id":"h2_u3","level":"hsk2","type":"standard","title":"Văn phòng, nhờ giúp đỡ & sắp xếp câu","vocab":[{"id":"c8","hanzi":"帮","pinyin":"bāng","meaning":"Giúp đỡ","hanviet":"Bang","example":"请帮我看看这个句子。"},{"id":"x28","hanzi":"可以","pinyin":"kěyǐ","meaning":"Có thể","hanviet":"Khả dĩ","example":"你可以帮帮我吗？"},{"id":"x223","hanzi":"问题","pinyin":"wèntí","meaning":"Vấn đề, câu hỏi","hanviet":"Vấn đề","example":"我有一个问题想问你。"},{"id":"x224","hanzi":"回答","pinyin":"huídá","meaning":"Trả lời","hanviet":"Hồi đáp","example":"谢谢你的回答。"}],"grammar":[{"id":"g2_03","title":"Nhờ vả lịch sự với 帮 + Người + Động từ","formula":"请(你)帮我 + Động từ","note":"Rất hay xuất hiện trong bài sắp xếp câu HSK 2.","examples":[{"zh":"请你帮我发一下邮件。","py":"Qǐng nǐ bāng wǒ fā yíxià yóujiàn.","vi":"Nhờ bạn gửi giúp mình cái email nhé."}]}],"dialogue":[{"speaker":"A","zh":"你可以帮我看看这份报告吗？","py":"Nǐ kěyǐ bāng wǒ kànkan zhè fèn bàogào ma?","vi":"Bạn xem giúp mình bản báo cáo này được không?"},{"speaker":"B","zh":"没问题，我五分钟后告诉你。","py":"Méi wèntí, wǒ wǔ fēnzhōng hòu gàosu nǐ.","vi":"Không vấn đề gì, 5 phút nữa mình báo bạn."}],"writeChars":["帮","问","题","工","作"]},"h2_u4":{"id":"h2_u4","level":"hsk2","type":"standard","title":"Mua sắm online & cai Pinyin Thứ 6","vocab":[{"id":"x221","hanzi":"换","pinyin":"huàn","meaning":"Đổi","hanviet":"Hoán","example":"我想换一件大一点儿的。"},{"id":"c10","hanzi":"白色","pinyin":"báisè","meaning":"Màu trắng","hanviet":"Bạch sắc","example":"这件白色衬衫很好看。"},{"id":"x216","hanzi":"办法","pinyin":"bànfǎ","meaning":"Cách thức, biện pháp","hanviet":"Biện pháp","example":"这个办法很方便。"}],"grammar":[{"id":"g2_04","title":"Cấu trúc điều kiện 如果…就…","formula":"如果 + Điều kiện, (Chủ ngữ) + 就 + Kết quả","note":"Lưu ý: 就 luôn đứng SAU chủ ngữ của vế 2.","examples":[{"zh":"如果不合适，我就换一件。","py":"Rúguǒ bù héshì, wǒ jiù huàn yí jiàn.","vi":"Nếu không vừa thì tôi đổi một cái khác."}]}],"dialogue":[{"speaker":"A","zh":"这件白色衣服太小了，可以换吗？","py":"Zhè jiàn báisè yīfu tài xiǎo le, kěyǐ huàn ma?","vi":"Chiếc áo trắng này nhỏ quá, có đổi được không?"},{"speaker":"B","zh":"如果还没穿过，七天内可以免费换。","py":"Rúguǒ hái méi chuānguò, qī tiān nèi kěyǐ miǎnfèi huàn.","vi":"Nếu chưa mặc qua, trong 7 ngày có thể đổi miễn phí."}],"writeChars":["买","卖","白","色","换"]},"h2_u5":{"id":"h2_u5","level":"hsk2","type":"standard","title":"Sức khỏe, thể thao & +50 chữ viết","vocab":[{"id":"c9","hanzi":"足球","pinyin":"zúqiú","meaning":"Bóng đá","hanviet":"Túc cầu","example":"周末我和同事去踢足球。"},{"id":"x220","hanzi":"重要","pinyin":"zhòngyào","meaning":"Quan trọng","hanviet":"Trọng yếu","example":"身体健康很重要。"},{"id":"x214","hanzi":"别","pinyin":"bié","meaning":"Đừng, chớ","hanviet":"Biệt","example":"别熬夜太晚。"}],"grammar":[{"id":"g2_05","title":"Câu cầu khiến phủ định với 别","formula":"别 + Động từ (+ 了)","note":"Khuyên ngăn nhẹ nhàng, rất phổ biến trong hội thoại hằng ngày.","examples":[{"zh":"别太累了，早点休息。","py":"Bié tài lèi le, zǎodiǎn xiūxi.","vi":"Đừng mệt quá, nghỉ ngơi sớm đi."}]}],"dialogue":[{"speaker":"A","zh":"你最近怎么经常加班？别太累了。","py":"Nǐ zuìjìn zěnme jīngcháng jiābān? Bié tài lèi le.","vi":"Dạo này sao bạn tăng ca suốt thế? Đừng để mệt quá."},{"speaker":"B","zh":"知道啦，周末我准备去踢足球放松一下。","py":"Zhīdào la, zhōumò wǒ zhǔnbèi qù tī zúqiú fàngsōng yíxià.","vi":"Biết rồi mà, cuối tuần mình định đi đá bóng thư giãn chút."}],"writeChars":["身","体","运","动","别"]},"h2_u6":{"id":"h2_u6","level":"hsk2","type":"standard","title":"Kế hoạch & đủ 500 từ, 100 chữ viết","vocab":[{"id":"x210","hanzi":"因为","pinyin":"yīnwèi","meaning":"Bởi vì","hanviet":"Nhân vị","example":"因为忙，我没去。"},{"id":"x211","hanzi":"所以","pinyin":"suǒyǐ","meaning":"Cho nên","hanviet":"Sở dĩ","example":"他累了，所以早睡了。"},{"id":"x212","hanzi":"虽然","pinyin":"suīrán","meaning":"Tuy rằng","hanviet":"Tuy nhiên","example":"虽然难，我也要学。"},{"id":"x213","hanzi":"但是","pinyin":"dànshì","meaning":"Nhưng","hanviet":"Đãn thị","example":"我想去，但是没时间。"}],"grammar":[{"id":"g2_06","title":"Cặp liên từ nhân quả & chuyển ngoặt","formula":"因为…所以… / 虽然…但是…","note":"Khác tiếng Anh (không dùng both because & so), tiếng Trung thường dùng ĐỦ CẢ CẶP.","examples":[{"zh":"虽然每天工作很忙，但是我还是坚持学汉语。","py":"Suīrán měitiān gōngzuò hěn máng, dànshì wǒ háishi jiānchí xué Hànyǔ.","vi":"Tuy mỗi ngày đi làm rất bận, nhưng mình vẫn kiên trì học tiếng Trung."}]}],"dialogue":[{"speaker":"A","zh":"因为下个月要出差，所以我现在每天加紧复习。","py":"Yīnwèi xià gè yuè yào chūchāi, suǒyǐ wǒ xiànzài měitiān jiājǐn fùxí.","vi":"Vì tháng sau phải đi công tác nên giờ ngày nào mình cũng tranh thủ ôn kỹ."},{"speaker":"B","zh":"虽然时间紧，但是你的计划很清楚。","py":"Suīrán shíjiān jǐn, dànshì nǐ de jìhuà hěn qīngchu.","vi":"Tuy thời gian gấp nhưng kế hoạch của bạn rất rõ ràng."}],"writeChars":["因","为","所","以","但"]},"h2_u7":{"id":"h2_u7","level":"hsk2","type":"standard","title":"Ôn 141 ngữ pháp & 3 đề thi thử HSK 2","vocab":[{"id":"x219","hanzi":"认真","pinyin":"rènzhēn","meaning":"Nghiêm túc","hanviet":"Nhận chân","example":"他复习得很认真。"},{"id":"x225","hanzi":"开始","pinyin":"kāishǐ","meaning":"Bắt đầu","hanviet":"Khai thủy","example":"考试马上开始了。"}],"grammar":[{"id":"g2_07","title":"Tổng ôn ngữ pháp trọng điểm HSK 2","formula":"得 / 过 / 正在 / 比 / 因为…所以…","note":"Chú ý phần thi viết HSK 2 bản 3.0 yêu cầu viết tay chính xác 100 chữ cơ bản.","examples":[{"zh":"我的汉语比去年好多了。","py":"Wǒ de Hànyǔ bǐ qùnián hǎo duō le.","vi":"Tiếng Trung của mình tốt hơn năm ngoái nhiều rồi."}]}],"dialogue":[{"speaker":"A","zh":"你做了几套 HSK 二级模拟题了？","py":"Nǐ zuò le jǐ tào HSK èr jí mónǐtí le?","vi":"Bạn đã làm mấy bộ đề thi thử HSK 2 rồi?"},{"speaker":"B","zh":"已经做了三套，正确率越来越高了。","py":"Yǐjīng zuò le sān tào, zhèngquèlǜ yuèláiyuè gāo le.","vi":"Đã làm 3 bộ rồi, tỷ lệ đúng ngày càng cao."}],"writeChars":["开","始","认","真","比"]},"h3_u1":{"id":"h3_u1","level":"hsk3","type":"standard","title":"Từ vựng mới & câu chữ 把 / 被","vocab":[{"id":"x37","hanzi":"解决","pinyin":"jiějué","meaning":"Giải quyết","hanviet":"Giải quyết","example":"我们把这个问题解决了。"},{"id":"x32","hanzi":"影响","pinyin":"yǐngxiǎng","meaning":"Ảnh hưởng","hanviet":"Ảnh hưởng","example":"环境对人有很大影响。"},{"id":"c13","hanzi":"安静","pinyin":"ānjìng","meaning":"Yên tĩnh","hanviet":"An tĩnh","example":"请把手机调成静音，保持安静。"}],"grammar":[{"id":"g3_01","title":"Câu chữ 把 (Xử lý đối tượng cụ thể)","formula":"Chủ ngữ + 把 + Tân ngữ + Động từ + Thành phần khác (了 / 完 / 好 / 在…)","note":"Động từ trong câu chữ 把 KHÔNG đứng trơ một mình; phải có kết quả hoặc vị trí đi kèm.","examples":[{"zh":"请把今天的单词复习完。","py":"Qǐng bǎ jīntiān de dāncí fùxí wán.","vi":"Hãy ôn xong từ mới hôm nay đi."}]},{"id":"g3_02","title":"Câu bị động chữ 被","formula":"Chủ thể chịu tác động + 被 + (Người thực hiện) + Động từ + Thành phần khác","note":"Có thể lược bỏ tác nhân gây ra hành động nếu không cần nêu rõ.","examples":[{"zh":"我的手机被同事拿错了。","py":"Wǒ de shǒujī bèi tóngshì ná cuò le.","vi":"Điện thoại của tôi bị đồng nghiệp cầm nhầm rồi."}]}],"dialogue":[{"speaker":"A","zh":"你把今天的复习任务完成了吗？","py":"Nǐ bǎ jīntiān de fùxí rènwu wánchéng le ma?","vi":"Bạn đã hoàn thành nhiệm vụ ôn tập hôm nay chưa?"},{"speaker":"B","zh":"完成了，错题也被我重新整理好了。","py":"Wánchéng le, cuòtí yě bèi wǒ chóngxīn zhěnglǐ hǎo le.","vi":"Xong rồi, các câu sai cũng đã được mình sắp xếp lại gọn gàng."}],"writeChars":["把","被","解","决","安"]},"h3_u2":{"id":"h3_u2","level":"hsk3","type":"standard","title":"Đọc đoạn 150 chữ & +50 chữ viết","vocab":[{"id":"x33","hanzi":"过程","pinyin":"guòchéng","meaning":"Quá trình","hanviet":"Quá trình","example":"学习是一个长期的过程。"},{"id":"x34","hanzi":"结果","pinyin":"jiéguǒ","meaning":"Kết quả","hanviet":"Kết quả","example":"坚持下去，结果一定不错。"},{"id":"x310","hanzi":"理解","pinyin":"lǐjiě","meaning":"Hiểu, lý giải","hanviet":"Lý giải","example":"我完全理解这篇文章的意思。"}],"grammar":[{"id":"g3_03","title":"Liên từ bổ sung 不仅…而且…","formula":"不仅 + A, 而且 + B","note":"Dùng nhiều trong đoạn đọc hiểu 150 chữ để mở rộng lập luận.","examples":[{"zh":"读短文不仅能记词，而且能提高语感。","py":"Dú duǎnwén bùjǐn néng jì cí, érqiě néng tígāo yǔgǎn.","vi":"Đọc đoạn văn ngắn không chỉ nhớ từ mà còn tăng cảm ngữ."}]}],"dialogue":[{"speaker":"A","zh":"这篇一百五十字的短文你读懂了吗？","py":"Zhè piān yìbǎi wǔshí zì de duǎnwén nǐ dúdǒng le ma?","vi":"Đoạn văn ngắn 150 chữ này bạn đọc hiểu hết không?"},{"speaker":"B","zh":"大部分都理解了，过程比我想象的顺利。","py":"Dàbùfen dōu lǐjiě le, guòchéng bǐ wǒ xiǎngxiàng de shùnlì.","vi":"Hiểu gần hết rồi, quá trình trôi chảy hơn mình tưởng."}],"writeChars":["过","程","结","果","理"]},"h3_u3":{"id":"h3_u3","level":"hsk3","type":"standard","title":"Công việc, công nghệ & kiểm tra 3A","vocab":[{"id":"x31","hanzi":"经验","pinyin":"jīngyàn","meaning":"Kinh nghiệm","hanviet":"Kinh nghiệm","example":"他有很多项目管理经验。"},{"id":"x38","hanzi":"考虑","pinyin":"kǎolǜ","meaning":"Cân nhắc","hanviet":"Khảo lự","example":"我考虑一下再决定。"},{"id":"x39","hanzi":"决定","pinyin":"juédìng","meaning":"Quyết định","hanviet":"Quyết định","example":"我们决定用新方案。"}],"grammar":[{"id":"g3_04","title":"Phó từ 其实 (thật ra)","formula":"其实 + Mệnh đề đính chính","note":"Dùng để chuyển ý nhẹ nhàng trong giao tiếp công sở.","examples":[{"zh":"其实这个工具用起来很简单。","py":"Qíshí zhège gōngjù yòng qǐlái hěn jiǎndān.","vi":"Thật ra công cụ này dùng rất đơn giản."}]}],"dialogue":[{"speaker":"A","zh":"新系统的方案你考虑得怎么样了？","py":"Xīn xìtǒng de fāng'àn nǐ kǎolǜ de zěnmeyàng le?","vi":"Phương án hệ thống mới bạn cân nhắc thế nào rồi?"},{"speaker":"B","zh":"其实我觉得很可行，明天开会就能做决定。","py":"Qíshí wǒ juéde hěn kěxíng, míngtiān kāihuì jiù néng zuò juédìng.","vi":"Thật ra mình thấy rất khả thi, mai họp là chốt được."}],"writeChars":["经","验","决","定","实"]},"h3_u4":{"id":"h3_u4","level":"hsk3","type":"standard","title":"Câu phức & viết câu theo tranh","vocab":[{"id":"x311","hanzi":"表达","pinyin":"biǎodá","meaning":"Biểu đạt","hanviet":"Biểu đạt","example":"请用完整的句子表达。"},{"id":"x312","hanzi":"说明","pinyin":"shuōmíng","meaning":"Giải thích, chứng tỏ","hanviet":"Thuyết minh","example":"这张图说明了一个道理。"},{"id":"x319","hanzi":"尤其","pinyin":"yóuqí","meaning":"Đặc biệt là","hanviet":"Vưu kỳ","example":"我喜欢运动，尤其是跑步。"}],"grammar":[{"id":"g3_05","title":"Nhấn mạnh trọng tâm với 尤其","formula":"A…, 尤其是 B","note":"Cực hữu ích khi mô tả tranh hoặc mở rộng câu trong bài viết HSK 3.","examples":[{"zh":"大家都很开心，尤其是小朋友。","py":"Dàjiā dōu hěn kāixīn, yóuqí shì xiǎopéngyou.","vi":"Mọi người đều rất vui, đặc biệt là các em nhỏ."}]}],"dialogue":[{"speaker":"A","zh":"看图写句的时候应该注意什么？","py":"Kàntú xiějù de shíhou yīnggāi zhùyì shénme?","vi":"Khi viết câu theo tranh cần chú ý gì?"},{"speaker":"B","zh":"先说人物和动作，再补充时间或地点，尤其是用上刚学的连词。","py":"Xiān shuō rénwù hé dòngzuò, zài bǔchōng shíjiān huò dìdiǎn, yóuqí shì yòngshang gāng xué de liáncí.","vi":"Trước hết nêu nhân vật và hành động, rồi thêm thời gian hoặc địa điểm, nhất là dùng thêm liên từ vừa học."}],"writeChars":["表","达","说","明","尤"]},"h3_u5":{"id":"h3_u5","level":"hsk3","type":"standard","title":"Văn hóa & đủ 1.000 từ, 250 chữ viết","vocab":[{"id":"x318","hanzi":"印象","pinyin":"yìnxiàng","meaning":"Ấn tượng","hanviet":"Ấn tượng","example":"我对中国的茶文化印象很深。"},{"id":"x35","hanzi":"关系","pinyin":"guānxi","meaning":"Mối quan hệ","hanviet":"Quan hệ","example":"语言和文化关系很密切。"},{"id":"x315","hanzi":"满意","pinyin":"mǎnyì","meaning":"Hài lòng","hanviet":"Mãn ý","example":"我对自己的进步很满意。"}],"grammar":[{"id":"g3_06","title":"Cấu trúc 对…印象很深 / 对…满意","formula":"Chủ ngữ + 对 + Đối tượng + 很满意 / 印象很深","note":"Giới từ 对 luôn đặt TRƯỚC tính từ hoặc động từ cảm xúc.","examples":[{"zh":"我对这个学习节奏很满意。","py":"Wǒ duì zhège xuéxí jiézòu hěn mǎnyì.","vi":"Tôi rất hài lòng với nhịp học này."}]}],"dialogue":[{"speaker":"A","zh":"学完一千个词，你印象最深的是什么？","py":"Xuéwán yìqiān gè cí, nǐ yìnxiàng zuì shēn de shì shénme?","vi":"Học xong 1.000 từ rồi, điều bạn ấn tượng nhất là gì?"},{"speaker":"B","zh":"很多汉字的偏旁和意思都有关系，越学越有意思。","py":"Hěnduō Hànzì de piānpáng hé yìsi dōu yǒu guānxi, yuè xué yuè yǒuyìsi.","vi":"Rất nhiều bộ thủ chữ Hán liên quan trực tiếp đến nghĩa, càng học càng thấy thú vị."}],"writeChars":["印","象","关","系","满"]},"h3_u6":{"id":"h3_u6","level":"hsk3","type":"standard","title":"Chuyên sâu Khẩu ngữ 15p (nói 90s)","vocab":[{"id":"c17","hanzi":"习惯","pinyin":"xíguàn","meaning":"Thói quen","hanviet":"Tập quán","example":"我已经习惯睡前学汉语了。"},{"id":"c18","hanzi":"锻炼","pinyin":"duànliàn","meaning":"Rèn luyện","hanviet":"Đoán luyện","example":"工作再忙也要锻炼身体。"},{"id":"x325","hanzi":"水平","pinyin":"shuǐpíng","meaning":"Trình độ","hanviet":"Thủy bình","example":"他的口语水平提高了很多。"}],"grammar":[{"id":"g3_07","title":"Khung trả lời Nói 90 giây (3 bước)","formula":"首先 (Đầu tiên) → 其次 (Thứ hai) → 最后 / 总之 (Cuối cùng)","note":"Dùng khung 3 bước giúp nói mạch lạc đủ 90 giây không bị bí ý trong bài thi HSKK / Khẩu ngữ HSK 3.","examples":[{"zh":"首先，每天坚持一小时；其次，多开口说；最后，睡前听一遍。","py":"Shǒuxiān, měitiān jiānchí yì xiǎoshí; qícì, duō kāikǒu shuō; zuìhòu, shuìqián tīng yí biàn.","vi":"Đầu tiên, kiên trì 1 tiếng mỗi ngày; thứ hai, mở miệng nói nhiều; cuối cùng, nghe lại một lượt trước khi ngủ."}]}],"dialogue":[{"speaker":"A","zh":"口语考试要说九十秒，怎么不紧张？","py":"Kǒuyǔ kǎoshì yào shuō jiǔshí miǎo, zěnme bù jǐnzhāng?","vi":"Thi nói phải nói 90 giây, làm sao để đỡ run?"},{"speaker":"B","zh":"用‘首先、其次、最后’三个词搭好架子，每周五练一次就习惯了。","py":"Yòng 'shǒuxiān, qícì, zuìhòu' sān gè cí dā hǎo jiàzi, měi zhōuwǔ liàn yí cì jiù xíguàn le.","vi":"Dùng 3 từ 'đầu tiên, thứ hai, cuối cùng' dựng khung trước, mỗi thứ Sáu tập một lần là quen ngay."}],"writeChars":["习","惯","水","平","高"]},"h3_u7":{"id":"h3_u7","level":"hsk3","type":"standard","title":"Thi thử trọn bộ Viết + Nói (HSK Mock)","vocab":[{"id":"x317","hanzi":"自豪","pinyin":"zìháo","meaning":"Tự hào","hanviet":"Tự hào","example":"坚持十四个月，我为自己感到自豪。"},{"id":"x313","hanzi":"感谢","pinyin":"gǎnxiè","meaning":"Cảm ơn","hanviet":"Cảm tạ","example":"感谢每天坚持学习的自己。"}],"grammar":[{"id":"g3_08","title":"Chiến lược phân bổ giờ thi HSK 3 (3.0)","formula":"Viết 83 phút (Nghe + Đọc + Viết) + Nói 15 phút","note":"Thi thử đúng đồng hồ đếm ngược, không bật Pinyin và rà lại 250 chữ viết tay trọng tâm.","examples":[{"zh":"只要按计划坚持，一定能顺利通过三级。","py":"Zhǐyào àn jìhuà jiānchí, yídìng néng shùnlì tōngguò sānjí.","vi":"Chỉ cần kiên trì theo kế hoạch, chắc chắn sẽ vượt qua HSK 3 suôn sẻ."}]}],"dialogue":[{"speaker":"A","zh":"恭喜你走到最后一站，准备好正式考试了吗？","py":"Gōngxǐ nǐ zǒudào zuìhòu yí zhàn, zhǔnbèi hǎo zhèngshì kǎoshì le ma?","vi":"Chúc mừng bạn đã đi đến chặng cuối, sẵn sàng thi thật chưa?"},{"speaker":"B","zh":"准备好了，我要去参加 HSK 三级考试！","py":"Zhǔnbèi hǎo le, wǒ yào qù cānjiā HSK sānjí kǎoshì!","vi":"Sẵn sàng rồi, mình sẽ đi thi HSK 3!"}],"writeChars":["自","豪","感","谢","成"]}}};
   let lessonsPack = BUILTIN_LESSONS;
-  const BUILTIN_WINDDOWN = {"schema":1,"name":"HSK 3.0 Nightly — Gói nghe thả lỏng trước khi ngủ","passages":[{"id":"wd_h1_1","level":"hsk1","title":"Một buổi tối yên tĩnh","lines":[{"hanzi":"现在晚上十点了，外面的声音很小。","pinyin":"Xiànzài wǎnshang shí diǎn le, wàimiàn de shēngyīn hěn xiǎo.","meaning":"Bây giờ đã 10 giờ tối, bên ngoài rất yên ắng."},{"hanzi":"今天我在公司工作了一天，有点儿累。","pinyin":"Jīntiān wǒ zài gōngsī gōngzuò le yì tiān, yǒudiǎnr lèi.","meaning":"Hôm nay tôi làm việc ở công ty cả ngày, hơi mệt một chút."},{"hanzi":"我喝了一杯热茶，放下手机。","pinyin":"Wǒ hē le yì bēi rè chá, fàngxià shǒujī.","meaning":"Tôi uống một cốc trà nóng, đặt điện thoại xuống."},{"hanzi":"每天睡觉前听十分钟汉语，心里很舒服。","pinyin":"Měitiān shuìjiào qián tīng shí fēnzhōng Hànyǔ, xīnlǐ hěn shūfu.","meaning":"Mỗi ngày trước khi ngủ nghe 10 phút tiếng Trung, trong lòng thấy rất dễ chịu."},{"hanzi":"晚安，明天又是很好的一天。","pinyin":"Wǎn'ān, míngtiān yòu shì hěn hǎo de yì tiān.","meaning":"Chúc ngủ ngon, ngày mai lại là một ngày thật đẹp."}]},{"id":"wd_h2_1","level":"hsk2","title":"Thói quen nhỏ mỗi tối","lines":[{"hanzi":"虽然白天的工作很忙，但是我每天晚上都会留出一点时间给自己。","pinyin":"Suīrán báitiān de gōngzuò hěn máng, dànshì wǒ měitiān wǎnshang dōu huì liúchū yìdiǎn shíjiān gěi zìjǐ.","meaning":"Tuy công việc ban ngày rất bận nhưng tối nào tôi cũng dành chút thời gian cho bản thân."},{"hanzi":"开始学习汉语的时候，我觉得汉字很难记。","pinyin":"Kāishǐ xuéxí Hànyǔ de shíhou, wǒ juéde Hànzì hěn nán jì.","meaning":"Lúc mới bắt đầu học tiếng Trung, tôi thấy chữ Hán rất khó nhớ."},{"hanzi":"后来我发现，只要每天坚持学几个新词，其实并没有那么难。","pinyin":"Hòulái wǒ fāxiàn, zhǐyào měitiān jiānchí xué jǐ gè xīn cí, qíshí bìng méiyǒu nàme nán.","meaning":"Sau này tôi nhận ra, chỉ cần mỗi ngày kiên trì học vài từ mới thì thật ra không khó đến vậy."},{"hanzi":"身体和心情都很重要，别给自己太大压力。","pinyin":"Shēntǐ hé xīnqíng dōu hěn zhòngyào, bié gěi zìjǐ tài dà yālì.","meaning":"Sức khỏe và tâm trạng đều rất quan trọng, đừng tự tạo áp lực quá lớn."},{"hanzi":"慢慢来，早点休息，明天继续加油。","pinyin":"Mànman lái, zǎodiǎn xiūxi, míngtiān jìxù jiāyóu.","meaning":"Cứ từ từ thôi, nghỉ ngơi sớm nhé, ngày mai tiếp tục cố gắng."}]},{"id":"wd_h3_1","level":"hsk3","title":"Quá trình và kết quả","lines":[{"hanzi":"很多人总是在意最后的结果，却忘了享受学习的过程。","pinyin":"Hěnduō rén zǒngshì zàiyì zuìhòu de jiéguǒ, què wàng le xiǎngshòu xuéxí de guòchéng.","meaning":"Nhiều người luôn chỉ để tâm đến kết quả cuối cùng mà quên tận hưởng quá trình học."},{"hanzi":"其实，每天睡前安静地听一段汉语，本身就是一种很好的放松方式。","pinyin":"Qíshí, měitiān shuìqián ānjìng de tīng yí duàn Hànyǔ, běnshēn jiùshì yì zhǒng hěn hǎo de fàngsōng fāngshì.","meaning":"Thật ra, mỗi tối yên tĩnh nghe một đoạn tiếng Trung trước khi ngủ vốn đã là một cách thư giãn tuyệt vời."},{"hanzi":"当你把学习变成一种自然的生活习惯，水平就会在不知不觉中提高。","pinyin":"Dāng nǐ bǎ xuéxí biànchéng yì zhǒng zìrán de shēnghuó xíguàn, shuǐpíng jiù huì zài bùzhībùjué zhōng tígāo.","meaning":"Khi bạn biến việc học thành một thói quen tự nhiên, trình độ sẽ tự nâng lên lúc nào không hay."},{"hanzi":"感谢今天认真努力的自己，现在可以安心睡觉了。","pinyin":"Gǎnxiè jīntiān rènzhēn nǔlì de zìjǐ, xiànzài kěyǐ ānxīn shuìjiào le.","meaning":"Cảm ơn bản thân hôm nay đã nỗ lực nghiêm túc, giờ có thể yên tâm đi ngủ rồi."}]}]};
+  const BUILTIN_WINDDOWN = {"schema":2,"name":"HSK 3.0 Nightly — Gói nghe thả lỏng trước khi ngủ","passages":[{"id":"wd_h1_1","level":"hsk1","title":"Một buổi tối yên tĩnh","lines":[{"hanzi":"现在晚上十点了，外面的声音很小。","pinyin":"Xiànzài wǎnshang shí diǎn le, wàimiàn de shēngyīn hěn xiǎo.","meaning":"Bây giờ đã 10 giờ tối, bên ngoài rất yên ắng."},{"hanzi":"今天我在公司工作了一天，有点儿累。","pinyin":"Jīntiān wǒ zài gōngsī gōngzuò le yì tiān, yǒudiǎnr lèi.","meaning":"Hôm nay tôi làm việc ở công ty cả ngày, hơi mệt một chút."},{"hanzi":"我喝了一杯热茶，放下手机。","pinyin":"Wǒ hē le yì bēi rè chá, fàngxià shǒujī.","meaning":"Tôi uống một cốc trà nóng, đặt điện thoại xuống."},{"hanzi":"每天睡觉前听十分钟汉语，心里很舒服。","pinyin":"Měitiān shuìjiào qián tīng shí fēnzhōng Hànyǔ, xīnlǐ hěn shūfu.","meaning":"Mỗi ngày trước khi ngủ nghe 10 phút tiếng Trung, trong lòng thấy rất dễ chịu."},{"hanzi":"晚安，明天又是很好的一天。","pinyin":"Wǎn'ān, míngtiān yòu shì hěn hǎo de yì tiān.","meaning":"Chúc ngủ ngon, ngày mai lại là một ngày thật đẹp."}]},{"id":"wd_h2_1","level":"hsk2","title":"Thói quen nhỏ mỗi tối","lines":[{"hanzi":"虽然白天的工作很忙，但是我每天晚上都会留出一点时间给自己。","pinyin":"Suīrán báitiān de gōngzuò hěn máng, dànshì wǒ měitiān wǎnshang dōu huì liúchū yìdiǎn shíjiān gěi zìjǐ.","meaning":"Tuy công việc ban ngày rất bận nhưng tối nào tôi cũng dành chút thời gian cho bản thân."},{"hanzi":"开始学习汉语的时候，我觉得汉字很难记。","pinyin":"Kāishǐ xuéxí Hànyǔ de shíhou, wǒ juéde Hànzì hěn nán jì.","meaning":"Lúc mới bắt đầu học tiếng Trung, tôi thấy chữ Hán rất khó nhớ."},{"hanzi":"后来我发现，只要每天坚持学几个新词，其实并没有那么难。","pinyin":"Hòulái wǒ fāxiàn, zhǐyào měitiān jiānchí xué jǐ gè xīn cí, qíshí bìng méiyǒu nàme nán.","meaning":"Sau này tôi nhận ra, chỉ cần mỗi ngày kiên trì học vài từ mới thì thật ra không khó đến vậy."},{"hanzi":"身体和心情都很重要，别给自己太大压力。","pinyin":"Shēntǐ hé xīnqíng dōu hěn zhòngyào, bié gěi zìjǐ tài dà yālì.","meaning":"Sức khỏe và tâm trạng đều rất quan trọng, đừng tự tạo áp lực quá lớn."},{"hanzi":"慢慢来，早点休息，明天继续加油。","pinyin":"Mànman lái, zǎodiǎn xiūxi, míngtiān jìxù jiāyóu.","meaning":"Cứ từ từ thôi, nghỉ ngơi sớm nhé, ngày mai tiếp tục cố gắng."}]},{"id":"wd_h3_1","level":"hsk3","title":"Quá trình và kết quả","lines":[{"hanzi":"很多人总是在意最后的结果，却忘了享受学习的过程。","pinyin":"Hěnduō rén zǒngshì zàiyì zuìhòu de jiéguǒ, què wàng le xiǎngshòu xuéxí de guòchéng.","meaning":"Nhiều người luôn chỉ để tâm đến kết quả cuối cùng mà quên tận hưởng quá trình học."},{"hanzi":"其实，每天睡前安静地听一段汉语，本身就是一种很好的放松方式。","pinyin":"Qíshí, měitiān shuìqián ānjìng de tīng yí duàn Hànyǔ, běnshēn jiùshì yì zhǒng hěn hǎo de fàngsōng fāngshì.","meaning":"Thật ra, mỗi tối yên tĩnh nghe một đoạn tiếng Trung trước khi ngủ vốn đã là một cách thư giãn tuyệt vời."},{"hanzi":"当你把学习变成一种自然的生活习惯，水平就会在不知不觉中提高。","pinyin":"Dāng nǐ bǎ xuéxí biànchéng yì zhǒng zìrán de shēnghuó xíguàn, shuǐpíng jiù huì zài bùzhībùjué zhōng tígāo.","meaning":"Khi bạn biến việc học thành một thói quen tự nhiên, trình độ sẽ tự nâng lên lúc nào không hay."},{"hanzi":"感谢今天认真努力的自己，现在可以安心睡觉了。","pinyin":"Gǎnxiè jīntiān rènzhēn nǔlì de zìjǐ, xiànzài kěyǐ ānxīn shuìjiào le.","meaning":"Cảm ơn bản thân hôm nay đã nỗ lực nghiêm túc, giờ có thể yên tâm đi ngủ rồi."}]},{"id":"wd_h1_2","level":"hsk1","title":"Ngày mai cuối tuần rồi","lines":[{"hanzi":"今天星期五，我六点就下班回家了。","pinyin":"Jīntiān xīngqīwǔ, wǒ liù diǎn jiù xiàbān huíjiā le.","meaning":"Hôm nay là thứ Sáu, 6 giờ tôi đã tan làm về nhà."},{"hanzi":"晚饭我做了一点儿菜，很好吃。","pinyin":"Wǎnfàn wǒ zuò le yìdiǎnr cài, hěn hǎochī.","meaning":"Bữa tối tôi nấu một ít món ăn, rất ngon."},{"hanzi":"明天是星期六，早上不用早起。","pinyin":"Míngtiān shì xīngqīliù, zǎoshang búyòng zǎoqǐ.","meaning":"Ngày mai là thứ Bảy, buổi sáng không cần dậy sớm."},{"hanzi":"我想在家看书、听音乐，好好休息。","pinyin":"Wǒ xiǎng zài jiā kànshū, tīng yīnyuè, hǎohāo xiūxi.","meaning":"Tôi muốn ở nhà đọc sách, nghe nhạc và nghỉ ngơi thật tốt."},{"hanzi":"现在关上灯，祝你做一个好梦。","pinyin":"Xiànzài guānshang dēng, zhù nǐ zuò yí gè hǎomèng.","meaning":"Giờ hãy tắt đèn nhé, chúc bạn có một giấc mơ đẹp."}]},{"id":"wd_h2_2","level":"hsk2","title":"Cơn mưa nhỏ ngoài cửa sổ","lines":[{"hanzi":"晚上开始下雨了，窗外的空气非常凉快。","pinyin":"Wǎnshang kāishǐ xiàyǔ le, chuāngwài de kōngqì fēicháng liángkuai.","meaning":"Buổi tối trời bắt đầu mưa, không khí ngoài cửa sổ vô cùng mát mẻ."},{"hanzi":"如果明天天晴，我想和朋友一起去公园走走。","pinyin":"Rúguǒ míngtiān tiānqíng, wǒ xiǎng hé péngyou yìqǐ qù gōngyuán zǒuzou.","meaning":"Nếu ngày mai trời tạnh, tôi muốn cùng bạn ra công viên đi dạo."},{"hanzi":"因为今天已经完成了学习计划，所以心里很轻松。","pinyin":"Yīnwèi jīntiān yǐjīng wánchéng le xuéxí jìhuà, suǒyǐ xīnlǐ hěn qīngsōng.","meaning":"Vì hôm nay đã hoàn thành kế hoạch học tập nên trong lòng rất nhẹ nhõm."},{"hanzi":"别再想工作的事了，闭上眼睛听听雨声吧。","pinyin":"Bié zài xiǎng gōngzuò de shì le, bìshang yǎnjing tīngting yǔshēng ba.","meaning":"Đừng nghĩ chuyện công việc nữa, hãy nhắm mắt lại và lắng nghe tiếng mưa nhé."}]},{"id":"wd_h3_2","level":"hsk3","title":"Nhịp sống chậm lại lúc cuối ngày","lines":[{"hanzi":"白天在办公室里，我们总是忙着解决各种问题。","pinyin":"Báitiān zài bàngōngshì lǐ, wǒmen zǒngshì mángzhe jiějué gèzhǒng wèntí.","meaning":"Ban ngày ở văn phòng, chúng ta luôn bận rộn giải quyết đủ loại vấn đề."},{"hanzi":"到了晚上，把手机放在一边，房间立刻安静下来。","pinyin":"Dào le wǎnshang, bǎ shǒujī fàng zài yìbiān, fángjiān lìkè ānjìng xiàlái.","meaning":"Đến buổi tối, đặt điện thoại sang một bên, căn phòng lập tức yên tĩnh lại."},{"hanzi":"哪怕每天只进步一点点，时间久了也会看到明显的变化。","pinyin":"Nǎpà měitiān zhǐ jìnbù yìdiǎndiǎn, shíjiān jiǔ le yě huì kàndào míngxiǎn de biànhuà.","meaning":"Cho dù mỗi ngày chỉ tiến bộ một chút thôi, lâu dần cũng sẽ thấy sự thay đổi rõ rệt."},{"hanzi":"深呼吸三次，让身体完全放松，晚安。","pinyin":"Shēnhūxī sān cì, ràng shēntǐ wánquán fàngsōng, wǎn'ān.","meaning":"Hít thở sâu ba nhịp, để cơ thể hoàn toàn thả lỏng, chúc ngủ ngon."}]}]};
   let winddownPack = BUILTIN_WINDDOWN;
   let wdAudioMode = 'tts'; // 'tts' | 'local'
   let wdLocalAudioUrl = null;
@@ -1044,29 +1060,46 @@
       .replace(/'/g, '&#39;');
   }
 
+  function isPlainObj(v) {
+    return Boolean(v && typeof v === 'object' && !Array.isArray(v));
+  }
+
   function normalizeStateV2() {
+    if (state.theme !== 'light' && state.theme !== 'dark') state.theme = 'dark';
     if (!['today', 'study', 'flashcards', 'roadmap'].includes(state.activeTab)) state.activeTab = 'today';
     if (!['input', 'output', 'winddown'].includes(state.studyStage)) state.studyStage = 'input';
+    if (!['hsk1', 'hsk2', 'hsk3'].includes(state.activeLevel)) state.activeLevel = 'hsk1';
+    if (!['all', 'hsk1', 'hsk2', 'hsk3'].includes(state.flashcardLevel)) state.flashcardLevel = 'all';
     if (!['full60', 'tired15'].includes(state.timerMode)) state.timerMode = 'full60';
-    const blocksLen = (TIMER_MODES[state.timerMode] || []).length;
-    if (!Number.isInteger(state.currentBlockIndex) || state.currentBlockIndex < 0 || state.currentBlockIndex >= blocksLen) {
+    const blocks = TIMER_MODES[state.timerMode] || TIMER_MODES.full60;
+    if (!Number.isInteger(state.currentBlockIndex) || state.currentBlockIndex < 0 || state.currentBlockIndex >= blocks.length) {
       state.currentBlockIndex = 0;
     }
-    if (!state.activeLessonId) state.activeLessonId = 'h1_u1';
-    if (!state.lessonGrammarDone || typeof state.lessonGrammarDone !== 'object') state.lessonGrammarDone = {};
-    if (!state.lessonProgress || typeof state.lessonProgress !== 'object') state.lessonProgress = {};
-    if (!state.dailySentences || typeof state.dailySentences !== 'object') state.dailySentences = {};
-    if (!state.speakingLogs || typeof state.speakingLogs !== 'object') state.speakingLogs = {};
+    const defaultSec = (blocks[state.currentBlockIndex].mins || 10) * 60;
+    if (!Number.isFinite(state.secondsRemaining) || state.secondsRemaining <= 0 || state.secondsRemaining > defaultSec) {
+      state.secondsRemaining = defaultSec;
+    }
+    if (!state.activeLessonId || typeof state.activeLessonId !== 'string') state.activeLessonId = 'h1_u1';
+    if (!isPlainObj(state.lessonGrammarDone)) state.lessonGrammarDone = {};
+    if (!isPlainObj(state.lessonProgress)) state.lessonProgress = {};
+    if (!isPlainObj(state.dailySentences)) state.dailySentences = {};
+    if (!isPlainObj(state.speakingLogs)) state.speakingLogs = {};
     if (!Array.isArray(state.quizHistory)) state.quizHistory = [];
-    if (!state.srs || typeof state.srs !== 'object') state.srs = {};
-    if (!state.checkedDates || typeof state.checkedDates !== 'object') state.checkedDates = {};
-    if (!state.todayTasks || typeof state.todayTasks !== 'object') state.todayTasks = {};
-    if (!state.completedUnits || typeof state.completedUnits !== 'object') state.completedUnits = {};
-    if (!state.cardRatings || typeof state.cardRatings !== 'object') state.cardRatings = {};
-    state.winddownPrefs = Object.assign(
-      { source: 'today', rate: 0.85, repeat: 2, pauseMs: 2500 },
-      state.winddownPrefs && typeof state.winddownPrefs === 'object' ? state.winddownPrefs : {}
-    );
+    if (!Array.isArray(state.customCards)) state.customCards = [];
+    if (!Array.isArray(state.extraCards)) state.extraCards = [];
+    if (!isPlainObj(state.srs)) state.srs = {};
+    if (!isPlainObj(state.checkedDates)) state.checkedDates = {};
+    if (!isPlainObj(state.todayTasks)) state.todayTasks = {};
+    if (!isPlainObj(state.completedUnits)) state.completedUnits = {};
+    if (!isPlainObj(state.cardRatings)) state.cardRatings = {};
+    if (!isPlainObj(state.exampleOverrides)) state.exampleOverrides = {};
+    const rawWp = isPlainObj(state.winddownPrefs) ? state.winddownPrefs : {};
+    state.winddownPrefs = {
+      source: ['today', 'story', 'level', 'all'].includes(rawWp.source) ? rawWp.source : 'today',
+      rate: [0.75, 0.85, 1].includes(Number(rawWp.rate)) ? Number(rawWp.rate) : 0.85,
+      repeat: [1, 2, 3].includes(Number(rawWp.repeat)) ? Number(rawWp.repeat) : 2,
+      pauseMs: Number.isFinite(Number(rawWp.pauseMs)) && Number(rawWp.pauseMs) >= 500 ? Number(rawWp.pauseMs) : 2500
+    };
   }
 
   function formatDateKey(d) {
@@ -1343,12 +1376,23 @@
     state.srs[cardId] = { interval, ease, reps, dueDate: formatDateKey(due) };
   }
 
-  function countDueToday() {
+  function countDueToday(levelFilter) {
     const today = getTodayKey();
+    const lv = levelFilter || 'all';
     const all = getAllCards();
     return all.reduce((n, c) => {
+      if (lv !== 'all' && c.level !== lv) return n;
       const s = state.srs && state.srs[c.id];
-      return n + (!s || s.dueDate <= today ? 1 : 0);
+      return n + (s && s.dueDate <= today ? 1 : 0);
+    }, 0);
+  }
+
+  function countNewCards(levelFilter) {
+    const lv = levelFilter || 'all';
+    const all = getAllCards();
+    return all.reduce((n, c) => {
+      if (lv !== 'all' && c.level !== lv) return n;
+      return n + (state.srs && state.srs[c.id] ? 0 : 1);
     }, 0);
   }
 
@@ -1367,6 +1411,8 @@
   }
 
   /* Modal accessibility helpers (Esc, backdrop click, focus trap) */
+  const FOCUSABLE_SEL = 'button, [href], select, input:not([type="hidden"]), textarea, [tabindex]:not([tabindex="-1"])';
+
   function openModal(id) {
     const modal = document.getElementById(id);
     if (!modal) return;
@@ -1374,7 +1420,7 @@
     activeModalId = id;
     modal.classList.remove('hidden');
     refreshIcons();
-    const firstFocusable = modal.querySelector('button, [href], input:not([type="hidden"]), textarea, [tabindex]:not([tabindex="-1"])');
+    const firstFocusable = modal.querySelector(FOCUSABLE_SEL);
     if (firstFocusable) firstFocusable.focus();
   }
 
@@ -1520,10 +1566,21 @@
 
     const enterLbl = document.getElementById('btn-enter-stage-label');
     if (enterLbl) {
-      if (active.id.startsWith('srs')) enterLbl.textContent = `Mở Thẻ SRS (${countDueToday()} thẻ cần ôn)`;
+      if (active.id.startsWith('srs')) {
+        const dueN = countDueToday('all');
+        enterLbl.textContent = dueN > 0
+          ? `Mở Thẻ SRS (${dueN} thẻ đến hạn)`
+          : 'Mở Thẻ SRS · Học thẻ mới';
+      }
       else if (active.id.startsWith('input')) enterLbl.textContent = 'Vào Phòng học · Nạp bài mới';
       else if (active.id.startsWith('output')) enterLbl.textContent = 'Vào Phòng học · Thực hành';
       else enterLbl.textContent = 'Vào Phòng học · Nghe thả lỏng';
+    }
+
+    const clockEl = document.getElementById('ios-clock');
+    if (clockEl) {
+      const now = new Date();
+      clockEl.textContent = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
     }
 
     const miniTime = document.getElementById('study-mini-time');
@@ -1602,8 +1659,14 @@
     const pct = total > 0 ? Math.round((done / total) * 100) : 0;
     const gTotals = (lessonsPack && lessonsPack.grammarTotals) || { hsk1: 66, hsk2: 141, hsk3: 237 };
     const gPrefix = state.activeLevel === 'hsk1' ? 'g1_' : state.activeLevel === 'hsk2' ? 'g2_' : 'g3_';
+    const gLessonTotal = Object.values((lessonsPack && lessonsPack.lessons) || {}).reduce((acc, l) => {
+      if (!l || l.level !== state.activeLevel || !Array.isArray(l.grammar)) return acc;
+      return acc + l.grammar.length;
+    }, 0) || 1;
     const gDone = Object.keys(state.lessonGrammarDone || {}).filter(k => k.startsWith(gPrefix) && state.lessonGrammarDone[k]).length;
-    document.getElementById('level-progress-text').textContent = `${data.title} (${done}/${total} chặng · Ngữ pháp ${gDone}/${gTotals[state.activeLevel] || 66})`;
+    const lpEl = document.getElementById('level-progress-text');
+    lpEl.textContent = `${data.title} (${done}/${total} chặng · Ngữ pháp cốt lõi ${gDone}/${gLessonTotal})`;
+    lpEl.title = `Khung chuẩn HSK 3.0 toàn cấp: ${gTotals[state.activeLevel] || 66} điểm ngữ pháp`;
     document.getElementById('level-progress-pct').textContent = `${pct}%`;
     document.getElementById('level-progress-bar').style.width = `${pct}%`;
 
@@ -1640,19 +1703,31 @@
 
   function getAllCards() {
     const extra = Array.isArray(state.extraCards) ? state.extraCards : [];
-    return FLASHCARDS.concat(extra, Array.isArray(state.customCards) ? state.customCards : []);
+    const custom = Array.isArray(state.customCards) ? state.customCards : [];
+    const overrides = isPlainObj(state.exampleOverrides) ? state.exampleOverrides : {};
+    return FLASHCARDS.concat(extra, custom).map(c => (
+      overrides[c.id] ? Object.assign({}, c, { example: overrides[c.id] }) : c
+    ));
   }
 
   function getFilteredCards() {
     const all = getAllCards();
     const today = getTodayKey();
-    const due = [], notDue = [];
+    const activeLesson = getLessonById(state.activeLessonId);
+    const lessonIds = new Set(((activeLesson && activeLesson.vocab) || []).map(v => v.id));
+    const due = [], activeLessonNew = [], otherNew = [], notDue = [];
     all.forEach(c => {
       if (state.flashcardLevel !== 'all' && c.level !== state.flashcardLevel) return;
       const s = state.srs && state.srs[c.id];
-      (s && s.dueDate > today ? notDue : due).push(c);
+      if (s) {
+        (s.dueDate <= today ? due : notDue).push(c);
+      } else if (lessonIds.has(c.id)) {
+        activeLessonNew.push(c);
+      } else {
+        otherNew.push(c);
+      }
     });
-    return due.concat(notDue);
+    return due.concat(activeLessonNew, otherNew, notDue);
   }
 
   function renderFlashcards() {
@@ -1697,16 +1772,25 @@
     document.getElementById('fc-tap-hint').classList.toggle('hidden', state.flashcardFlipped);
     document.getElementById('fc-reviewed-count').textContent = sessionReviewed;
 
-    const dueN = countDueToday();
+    const dueFc = countDueToday(state.flashcardLevel);
+    const newFc = countNewCards(state.flashcardLevel);
     const dueFcBox = document.getElementById('due-today-fc');
-    if (dueFcBox) {
-      dueFcBox.classList.toggle('hidden', dueN === 0);
-      document.getElementById('due-today-fc-count').textContent = dueN;
+    const dueFcLbl = document.getElementById('due-today-fc-label');
+    if (dueFcBox && dueFcLbl) {
+      dueFcBox.classList.toggle('hidden', dueFc === 0 && newFc === 0);
+      dueFcLbl.innerHTML = `Cần ôn hôm nay: <span id="due-today-fc-count" class="font-mono">${dueFc}</span> thẻ · Mới: <span class="font-mono">${newFc}</span>`;
     }
+    const dueAll = countDueToday('all');
     const dueTodayBox = document.getElementById('due-today-today');
     if (dueTodayBox) {
-      dueTodayBox.classList.toggle('hidden', dueN === 0);
-      document.getElementById('due-today-today-count').textContent = dueN;
+      dueTodayBox.classList.toggle('hidden', dueAll === 0);
+      document.getElementById('due-today-today-count').textContent = dueAll;
+    }
+    const enterLbl = document.getElementById('btn-enter-stage-label');
+    const blocks = TIMER_MODES[state.timerMode] || TIMER_MODES.full60;
+    const activeBlk = blocks[state.currentBlockIndex];
+    if (enterLbl && activeBlk && activeBlk.id.startsWith('srs')) {
+      enterLbl.textContent = dueAll > 0 ? `Mở Thẻ SRS (${dueAll} thẻ đến hạn)` : 'Mở Thẻ SRS · Học thẻ mới';
     }
   }
 
@@ -1805,11 +1889,51 @@
   function pickOutputTargetCards(forceShuffle) {
     if (!forceShuffle && outputPromptCards.length === 3) return outputPromptCards;
     const all = getAllCards();
-    const lvCards = all.filter(c => c.level === state.activeLevel);
-    const pool = lvCards.length >= 3 ? lvCards : all;
-    // Prioritize cards rated hard/good recently if not forcing shuffle
+    const byId = new Map(all.map(c => [c.id, c]));
+    const info = getActiveUnitInfo();
+    const lesson = getLessonById(info.unit.id);
+    const lessonCards = ((lesson && lesson.vocab) || []).map(v => byId.get(v.id) || {
+      id: v.id || ('l_' + info.unit.id + '_' + v.hanzi),
+      level: info.level,
+      hanzi: v.hanzi,
+      pinyin: v.pinyin || '',
+      meaning: v.meaning || '',
+      hanviet: v.hanviet || '',
+      example: v.example || ''
+    });
+    const today = getTodayKey();
+    const usedToday = new Set(
+      (Array.isArray(state.dailySentences[today]) ? state.dailySentences[today] : [])
+        .map(s => s && s.word)
+        .filter(Boolean)
+    );
+    const lvCards = all.filter(c => c.level === info.level);
+    if (!forceShuffle && lessonCards.length >= 3) {
+      const sortedLesson = lessonCards.slice().sort((a, b) => {
+        const ua = usedToday.has(a.hanzi) ? 1 : 0;
+        const ub = usedToday.has(b.hanzi) ? 1 : 0;
+        if (ua !== ub) return ua - ub;
+        const ra = state.cardRatings[a.id];
+        const rb = state.cardRatings[b.id];
+        const sa = ra === 'hard' || ra === 'again' ? 0 : ra === 'good' ? 1 : 2;
+        const sb = rb === 'hard' || rb === 'again' ? 0 : rb === 'good' ? 1 : 2;
+        return sa - sb;
+      });
+      outputPromptCards = sortedLesson.slice(0, 3);
+      return outputPromptCards;
+    }
+    const curIds = new Set(outputPromptCards.map(c => c.id));
+    const basePool = lessonCards.length >= 4
+      ? lessonCards
+      : lessonCards.concat(lvCards.filter(c => !lessonCards.some(lc => lc.hanzi === c.hanzi)));
+    const pool = basePool.length >= 3 ? basePool : all;
     const prioritized = pool.slice().sort((a, b) => {
-      if (forceShuffle) return Math.random() - 0.5;
+      if (forceShuffle) {
+        const ca = curIds.has(a.id) ? 1 : 0;
+        const cb = curIds.has(b.id) ? 1 : 0;
+        if (ca !== cb) return ca - cb + (Math.random() * 0.4 - 0.2);
+        return Math.random() - 0.5;
+      }
       const ra = state.cardRatings[a.id];
       const rb = state.cardRatings[b.id];
       const sa = ra === 'hard' || ra === 'again' ? 0 : ra === 'good' ? 1 : 2;
@@ -2180,8 +2304,16 @@
     const picked = shuffled.slice(0, Math.min(10, shuffled.length));
 
     quizQuestions = picked.map((card, i) => {
-      const distractors = all.filter(x => x.id !== card.id && x.meaning !== card.meaning)
-        .sort(() => Math.random() - 0.5).slice(0, 3);
+      const seenHz = new Set([card.hanzi]);
+      const seenMn = new Set([card.meaning]);
+      const distractors = [];
+      all.slice().sort(() => Math.random() - 0.5).forEach(x => {
+        if (distractors.length >= 3) return;
+        if (x.id === card.id || seenHz.has(x.hanzi) || seenMn.has(x.meaning)) return;
+        seenHz.add(x.hanzi);
+        seenMn.add(x.meaning);
+        distractors.push(x);
+      });
       const qType = i % 3; // 0: listen->meaning, 1: hanzi->meaning, 2: meaning->hanzi
       const opts = [card].concat(distractors).sort(() => Math.random() - 0.5);
       return {
@@ -2282,26 +2414,6 @@
     if (!force && blockKey === lastRenderedBlockKey) return;
     lastRenderedBlockKey = blockKey;
     const active = { id: stage };
-
-    if (active.id.startsWith('srs')) {
-      const dueN = countDueToday();
-      box.innerHTML = `
-        <div class="flex items-center justify-between gap-2">
-          <div>
-            <div class="text-[11px] font-mono uppercase tracking-wider text-[#A67934] dark:text-[#D4A359] font-semibold">Không gian Chặng 1</div>
-            <div class="text-sm font-bold mt-0.5">Hàng đợi ôn tập SRS hôm nay</div>
-          </div>
-          <span class="px-2.5 py-1 rounded-full font-mono text-xs font-bold bg-[#D4A359]/15 text-[#A67934] dark:text-[#D4A359]">${dueN} thẻ</span>
-        </div>
-        <p class="text-xs text-muted leading-relaxed">Quét nhanh thẻ đến hạn và đọc to thanh điệu. Đánh giá 1–4 để thuật toán SM-2 tự lên lịch ôn lại.</p>
-        <button type="button" data-ws-action="go-flashcards" class="w-full h-11 rounded-2xl bg-[#2E8B6E] text-[#EAE6DF] text-xs font-bold flex items-center justify-center gap-2 active:scale-[0.98] transition">
-          <i data-lucide="layers" class="w-4 h-4"></i>
-          <span>Mở Tab Thẻ SRS ngay</span>
-        </button>
-      `;
-      refreshIcons();
-      return;
-    }
 
     if (active.id.startsWith('input')) {
       const info = getActiveUnitInfo();
@@ -2453,14 +2565,14 @@
               <button type="button" data-ws-action="speak-dialogue" class="px-2 py-1 rounded-lg border border-[#D8D2C5] dark:border-[#262F2B] text-[10px] font-semibold text-muted inline-flex items-center gap-1 active:scale-95 transition"><i data-lucide="volume-2" class="w-3 h-3"></i>Nghe cả đoạn</button>
             </div>
             <div class="space-y-1.5">
-              ${dialogueList.map(line => `
+              ${dialogueList.map((line, di) => `
                 <div class="p-2.5 rounded-xl lacquer-inset flex items-start justify-between gap-2">
                   <div class="min-w-0 flex-1">
                     <div class="font-zh text-xs font-semibold"><span class="font-mono text-[10px] text-[#A67934] dark:text-[#D4A359] mr-1.5">${escapeHtml(line.speaker)}:</span>${escapeHtml(line.zh)}</div>
                     ${hidePy ? '' : `<div class="font-mono text-[10px] text-muted mt-0.5">${escapeHtml(line.py)}</div>`}
                     <div class="text-[11px] text-muted">${escapeHtml(line.vi)}</div>
                   </div>
-                  <button type="button" data-ws-action="speak-text" data-text="${escapeHtml(line.zh)}" aria-label="Nghe phát âm" title="Nghe phát âm" class="w-11 h-11 flex items-center justify-center rounded-xl text-muted hover:text-[#2E8B6E] shrink-0"><i data-lucide="volume-2" class="w-4 h-4"></i></button>
+                  <button type="button" data-ws-action="speak-text" data-dlg-idx="${di}" data-text="${escapeHtml(line.zh)}" aria-label="Nghe câu hội thoại" title="Nghe phát âm" class="w-11 h-11 flex items-center justify-center rounded-xl text-muted hover:text-[#2E8B6E] shrink-0"><i data-lucide="volume-2" class="w-4 h-4"></i></button>
                 </div>
               `).join('')}
             </div>
@@ -2491,7 +2603,13 @@
       const todayList = Array.isArray(state.dailySentences[today]) ? state.dailySentences[today] : [];
       const countToday = todayList.length;
       const targets = pickOutputTargetCards(false);
-      const patterns = GRAMMAR_PATTERNS[state.activeLevel] || [];
+      const actInfo = getActiveUnitInfo();
+      const actLesson = getLessonById(actInfo.unit.id);
+      const lessonPatterns = ((actLesson && actLesson.grammar) || []).map(g => ({
+        label: g.formula,
+        desc: g.title
+      }));
+      const patterns = lessonPatterns.length ? lessonPatterns : (GRAMMAR_PATTERNS[state.activeLevel] || []);
       const topics = SPEAKING_TOPICS[state.activeLevel] || SPEAKING_TOPICS.hsk1;
       const topic = topics[speakTopicIdx % topics.length];
       const hidePy = state.hidePinyin || (new Date().getDay() === 5);
@@ -2510,7 +2628,7 @@
       const writeTabHtml = `
         <div class="space-y-3">
           <div class="flex items-center justify-between gap-2">
-            <span class="text-xs font-semibold">3 từ mục tiêu (${state.activeLevel.toUpperCase()})</span>
+            <span class="text-xs font-semibold">3 từ mục tiêu · ${escapeHtml(actInfo.unit.week)}</span>
             <div class="flex items-center gap-2">
               <span class="text-[11px] font-mono font-semibold ${countToday >= 3 ? 'text-[#2E8B6E]' : 'text-[#A67934] dark:text-[#D4A359]'}">${countToday}/3 câu</span>
               <button type="button" data-ws-action="shuffle-targets" class="px-2 py-1 rounded-lg border border-[#D8D2C5] dark:border-[#262F2B] text-[10px] font-semibold text-muted active:scale-95 transition">Đổi từ</button>
@@ -2557,9 +2675,9 @@
                       <div class="text-xs font-zh leading-snug break-words">${escapeHtml(r.item.text)}</div>
                     </div>
                     <div class="flex items-center gap-1 shrink-0">
-                      <button type="button" data-ws-action="play-saved-sentence" data-text="${escapeHtml(r.item.text)}" class="p-1.5 rounded-lg text-muted hover:text-[#2E8B6E]" title="Nghe lại"><i data-lucide="volume-2" class="w-3.5 h-3.5"></i></button>
-                      ${r.item.word ? `<button type="button" data-ws-action="pin-example" data-word="${escapeHtml(r.item.word)}" data-text="${escapeHtml(r.item.text)}" class="p-1.5 rounded-lg text-muted hover:text-[#D4A359]" title="Gắn làm câu ví dụ cho thẻ SRS"><i data-lucide="bookmark-plus" class="w-3.5 h-3.5"></i></button>` : ''}
-                      <button type="button" data-ws-action="delete-sentence" data-date="${escapeHtml(r.date)}" data-id="${escapeHtml(r.item.id)}" class="p-1.5 rounded-lg text-muted hover:text-[#A33B32] dark:text-[#E07A71]" title="Xóa câu"><i data-lucide="trash-2" class="w-3.5 h-3.5"></i></button>
+                      <button type="button" data-ws-action="play-saved-sentence" data-text="${escapeHtml(r.item.text)}" aria-label="Nghe lại câu" class="w-9 h-9 flex items-center justify-center rounded-xl text-muted hover:text-[#2E8B6E]" title="Nghe lại"><i data-lucide="volume-2" class="w-3.5 h-3.5"></i></button>
+                      ${r.item.word ? `<button type="button" data-ws-action="pin-example" data-word="${escapeHtml(r.item.word)}" data-text="${escapeHtml(r.item.text)}" aria-label="Gắn làm câu ví dụ cho thẻ SRS" class="w-9 h-9 flex items-center justify-center rounded-xl text-muted hover:text-[#D4A359]" title="Gắn làm câu ví dụ cho thẻ SRS"><i data-lucide="bookmark-plus" class="w-3.5 h-3.5"></i></button>` : ''}
+                      <button type="button" data-ws-action="delete-sentence" data-date="${escapeHtml(r.date)}" data-id="${escapeHtml(r.item.id)}" aria-label="Xóa câu" class="w-9 h-9 flex items-center justify-center rounded-xl text-muted hover:text-[#A33B32] dark:text-[#E07A71]" title="Xóa câu"><i data-lucide="trash-2" class="w-3.5 h-3.5"></i></button>
                     </div>
                   </div>
                 `).join('')}
@@ -2844,6 +2962,17 @@
     return !cur.id.startsWith('winddown');
   }
 
+  function syncStudyStageFromBlock(block) {
+    if (!block || !block.id) return;
+    if (block.id.startsWith('input')) state.studyStage = 'input';
+    else if (block.id.startsWith('output')) state.studyStage = 'output';
+    else if (block.id.startsWith('winddown')) state.studyStage = 'winddown';
+  }
+
+  function stopDialogueSequence() {
+    if (dlgSeqTimer) { clearTimeout(dlgSeqTimer); dlgSeqTimer = null; }
+  }
+
   function tickTimer() {
     if (!timerRunning || !timerEndTime) return;
     const rem = Math.max(0, Math.ceil((timerEndTime - Date.now()) / 1000));
@@ -2857,7 +2986,7 @@
         const isWinddown = cur && cur.id.startsWith('winddown');
         if (isWinddown) {
           stopWinddownPlayback(true);
-          closeModal('dim-oled-overlay');
+          if (activeModalId === 'dim-oled-overlay') closeModal('dim-oled-overlay');
         } else {
           playGentleChime();
         }
@@ -2865,6 +2994,7 @@
         if (state.currentBlockIndex < blocks.length - 1) {
           state.currentBlockIndex += 1;
           state.secondsRemaining = blocks[state.currentBlockIndex].mins * 60;
+          syncStudyStageFromBlock(blocks[state.currentBlockIndex]);
           showToast(`Xong ${cur.label}! Sang chặng tiếp theo.`);
           // Wake Lock is intentionally NOT re-acquired here: timer is paused until the user
           // explicitly taps "Bắt đầu" on the next block, which re-requests it via btn-timer-toggle.
@@ -2921,14 +3051,6 @@
 
     // Global keyboard handler for modal Esc + Focus Trap + Flashcard shortcuts
     document.addEventListener('keydown', e => {
-      // Dim OLED phải kiểm tra TRƯỚC vì nó có thể mở khi activeModalId === null (legacy path)
-      if (e.key === 'Escape') {
-        const dimOv = document.getElementById('dim-oled-overlay');
-        if (dimOv && !dimOv.classList.contains('hidden')) {
-          closeModal('dim-oled-overlay');
-          return;
-        }
-      }
       if (activeModalId) {
         if (e.key === 'Escape') {
           closeModal(activeModalId);
@@ -2937,7 +3059,7 @@
         if (e.key === 'Tab') {
           const modal = document.getElementById(activeModalId);
           if (!modal) return;
-          const focusables = Array.from(modal.querySelectorAll('button, [href], input:not([type="hidden"]), textarea, [tabindex]:not([tabindex="-1"])')).filter(el => !el.disabled && el.offsetParent !== null);
+          const focusables = Array.from(modal.querySelectorAll(FOCUSABLE_SEL)).filter(el => !el.disabled && el.offsetParent !== null);
           if (focusables.length === 0) return;
           const first = focusables[0];
           const last = focusables[focusables.length - 1];
@@ -3024,6 +3146,7 @@
       state.timerMode = 'full60';
       state.currentBlockIndex = 0;
       state.secondsRemaining = TIMER_MODES.full60[0].mins * 60;
+      syncStudyStageFromBlock(TIMER_MODES.full60[0]);
       saveState();
       stopWinddownPlayback();
       renderTimer();
@@ -3036,6 +3159,7 @@
       state.timerMode = 'tired15';
       state.currentBlockIndex = 0;
       state.secondsRemaining = TIMER_MODES.tired15[0].mins * 60;
+      syncStudyStageFromBlock(TIMER_MODES.tired15[0]);
       saveState();
       stopWinddownPlayback();
       renderTimer();
@@ -3050,6 +3174,7 @@
       const idx = Number(pill.dataset.blockIdx);
       state.currentBlockIndex = idx;
       state.secondsRemaining = TIMER_MODES[state.timerMode][idx].mins * 60;
+      syncStudyStageFromBlock(TIMER_MODES[state.timerMode][idx]);
       saveState();
       stopWinddownPlayback();
       renderTimer();
@@ -3087,6 +3212,7 @@
       state.todayTasks[blocks[state.currentBlockIndex].id] = true;
       state.currentBlockIndex = (state.currentBlockIndex + 1) % blocks.length;
       state.secondsRemaining = blocks[state.currentBlockIndex].mins * 60;
+      syncStudyStageFromBlock(blocks[state.currentBlockIndex]);
       saveState();
       stopWinddownPlayback();
       renderTimer();
@@ -3138,6 +3264,7 @@
       // Reset and seed completed units + card ratings in sync with new XP baseline
       state.completedUnits = { h1_u1: true, h1_u2: true };
       state.cardRatings = {};
+      state.exampleOverrides = {};
       state.xp += 60; // Only h1_u1 + h1_u2 (2 units * 30 XP) — matches seed above
       saveState();
       renderAll();
@@ -3148,6 +3275,7 @@
     document.getElementById('btn-cancel-reset').addEventListener('click', () => closeModal('reset-modal'));
     document.getElementById('btn-confirm-reset').addEventListener('click', () => {
       stopTimer();
+      stopDialogueSequence();
       state.checkedDates = {};
       state.todayTasks = {};
       state.todayTasksDate = getTodayKey();
@@ -3155,6 +3283,7 @@
       state.cardRatings = {};
       state.srs = {};
       state.customCards = [];
+      state.exampleOverrides = {};
       state.freezesRemaining = 2;
       state.xp = 0;
       state.activeLessonId = 'h1_u1';
@@ -3165,6 +3294,15 @@
       state.quizHistory = [];
       outputPromptCards = [];
       outputDraftText = '';
+      phoneticsAnswers = {};
+      listenedDlgLines = {};
+      hwCharIdx = 0;
+      hwStrokes = [];
+      hwCurrentStroke = [];
+      scrambleIdx = 0;
+      scramblePool = [];
+      scrambleChosen = [];
+      scrambleFeedback = null;
       stopWinddownPlayback();
       stopSpeakingTimer();
       sessionReviewed = 0;
@@ -3175,7 +3313,13 @@
     });
 
     document.querySelectorAll('.level-btn').forEach(btn => {
-      btn.addEventListener('click', () => { state.activeLevel = btn.dataset.level; saveState(); renderRoadmap(); });
+      btn.addEventListener('click', () => {
+        state.activeLevel = btn.dataset.level;
+        outputPromptCards = [];
+        scramblePool = [];
+        saveState();
+        renderRoadmap();
+      });
     });
 
     document.getElementById('roadmap-units').addEventListener('click', e => {
@@ -3544,20 +3688,6 @@
         if (!btn) return;
         const act = btn.dataset.wsAction;
 
-        if (act === 'go-flashcards') {
-          state.activeTab = 'flashcards';
-          saveState();
-          renderTabs();
-          refreshIcons();
-          return;
-        }
-        if (act === 'go-roadmap') {
-          state.activeTab = 'roadmap';
-          saveState();
-          renderTabs();
-          refreshIcons();
-          return;
-        }
         if (act === 'out-tab') {
           const nextTab = btn.dataset.subtab;
           if (nextTab === 'write' || nextTab === 'scramble' || nextTab === 'speak' || nextTab === 'handwrite') {
@@ -3568,8 +3698,25 @@
           return;
         }
         if (act === 'speak-text') {
+          stopDialogueSequence();
           const txt = btn.dataset.text || '';
           if (txt && !speakZh(txt, 0.85)) showToast('Trình duyệt không hỗ trợ đọc tiếng Trung.');
+          if (btn.dataset.dlgIdx != null) {
+            const info = getActiveUnitInfo();
+            const lesson = getLessonById(info.unit.id);
+            const dlgLen = (lesson && Array.isArray(lesson.dialogue)) ? lesson.dialogue.length : 0;
+            if (dlgLen > 0) {
+              if (!listenedDlgLines[info.unit.id]) listenedDlgLines[info.unit.id] = new Set();
+              listenedDlgLines[info.unit.id].add(Number(btn.dataset.dlgIdx));
+              if (listenedDlgLines[info.unit.id].size >= dlgLen && !(state.lessonProgress[info.unit.id] && state.lessonProgress[info.unit.id].dialogueListened)) {
+                state.lessonProgress[info.unit.id] = Object.assign({}, state.lessonProgress[info.unit.id], { dialogueListened: true });
+                saveState();
+                renderRoadmap();
+                checkAndAutoCompleteLesson(info.unit.id);
+                renderStageWorkspace(true);
+              }
+            }
+          }
           return;
         }
         if (act === 'phonetics-pick') {
@@ -3642,11 +3789,24 @@
           return;
         }
         if (act === 'speak-dialogue') {
+          stopDialogueSequence();
           const info = getActiveUnitInfo();
           const lesson = getLessonById(info.unit.id);
           if (lesson && Array.isArray(lesson.dialogue) && lesson.dialogue.length) {
-            const fullText = lesson.dialogue.map(d => d.zh).join('。 ');
-            if (!speakZh(fullText, 0.85)) showToast('Trình duyệt không hỗ trợ đọc tiếng Trung.');
+            const lines = lesson.dialogue.map(d => d.zh).filter(Boolean);
+            let lineIdx = 0;
+            const playNextLine = () => {
+              if (lineIdx >= lines.length) return;
+              const ok = speakZh(lines[lineIdx], 0.85, finished => {
+                if (!finished) return;
+                lineIdx += 1;
+                if (lineIdx < lines.length) {
+                  dlgSeqTimer = setTimeout(playNextLine, 450);
+                }
+              });
+              if (!ok && lineIdx === 0) showToast('Trình duyệt không hỗ trợ đọc tiếng Trung.');
+            };
+            playNextLine();
             state.lessonProgress = state.lessonProgress || {};
             state.lessonProgress[info.unit.id] = Object.assign({}, state.lessonProgress[info.unit.id], { dialogueListened: true });
             saveState();
@@ -3654,25 +3814,6 @@
             checkAndAutoCompleteLesson(info.unit.id);
             renderStageWorkspace(true);
           }
-          return;
-        }
-        if (act === 'toggle-unit-done') {
-          const info = getActiveUnitInfo();
-          const uid = info.unit.id;
-          const wasDone = !!state.completedUnits[uid];
-          if (wasDone) {
-            delete state.completedUnits[uid];
-            state.xp = Math.max(0, state.xp - 30);
-            showToast('Đã bỏ đánh dấu hoàn thành bài.');
-          } else {
-            state.completedUnits[uid] = true;
-            state.xp += 30;
-            showToast('Hoàn thành bài giảng (+30 XP)!');
-          }
-          saveState();
-          renderHeaderAndStats();
-          renderRoadmap();
-          renderStageWorkspace(true);
           return;
         }
         if (act === 'scramble-listen') {
@@ -3796,7 +3937,8 @@
           const all = getAllCards();
           const card = all.find(c => c.hanzi === word);
           if (card) {
-            card.example = txt;
+            state.exampleOverrides = isPlainObj(state.exampleOverrides) ? state.exampleOverrides : {};
+            state.exampleOverrides[card.id] = txt;
             saveState();
             renderFlashcards();
             showToast(`Đã gắn câu ví dụ cho thẻ "${word}".`);
@@ -4010,16 +4152,20 @@
       reader.readAsText(file);
     });
 
-    /* Export .ics daily 22:00 study reminder (12 months) */
+    /* Export .ics daily 22:00 study reminder (12 months, RFC 5545 compliant) */
     document.getElementById('btn-export-ics').addEventListener('click', () => {
       const pad = n => String(n).padStart(2, '0');
-      const fmt = d => `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}T${pad(d.getHours())}${pad(d.getMinutes())}00`;
-      const start = new Date();
+      const fmtLocal = d => `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}T${pad(d.getHours())}${pad(d.getMinutes())}00`;
+      const fmtUtc = d => `${d.getUTCFullYear()}${pad(d.getUTCMonth() + 1)}${pad(d.getUTCDate())}T${pad(d.getUTCHours())}${pad(d.getUTCMinutes())}${pad(d.getUTCSeconds())}Z`;
+      const now = new Date();
+      const start = new Date(now);
+      if (now.getHours() >= 22) start.setDate(start.getDate() + 1);
       start.setHours(22, 0, 0, 0);
       const until = new Date(start);
       until.setFullYear(until.getFullYear() + 1);
-      const dtStart = fmt(start);
-      const dtEnd = (() => { const e = new Date(start); e.setMinutes(e.getMinutes() + 30); return fmt(e); })();
+      const dtStamp = fmtUtc(now);
+      const dtStart = fmtLocal(start);
+      const dtEnd = (() => { const e = new Date(start); e.setMinutes(e.getMinutes() + 30); return fmtLocal(e); })();
       const lines = [
         'BEGIN:VCALENDAR',
         'VERSION:2.0',
@@ -4027,14 +4173,14 @@
         'CALSCALE:GREGORIAN',
         'BEGIN:VEVENT',
         'UID:hsk30-nightly-' + dtStart + '@hsk30',
-        'DTSTAMP:' + dtStart,
+        'DTSTAMP:' + dtStamp,
         'DTSTART:' + dtStart,
         'DTEND:' + dtEnd,
-        'RRULE:FREQ=DAILY;UNTIL=' + fmt(until),
+        'RRULE:FREQ=DAILY;UNTIL=' + fmtLocal(until),
         'SUMMARY:Học HSK 3.0 hàng tối',
         'DESCRIPTION:Mở app HSK 3.0 Nightly, quét SRS và nạp 6-8 từ mới trước khi ngủ.',
         'BEGIN:VALARM',
-        'TRIGGER:-PT0M',
+        'TRIGGER:PT0S',
         'ACTION:DISPLAY',
         'DESCRIPTION:Học HSK 3.0 hàng tối',
         'END:VALARM',

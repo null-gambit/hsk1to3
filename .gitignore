@@ -1,0 +1,9 @@
+# Archives & local design mocks (exclude from GitHub Pages deploy)
+*.zip
+design_*.html
+REVIEW_PROMPT.md
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+node_modules/

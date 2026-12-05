@@ -5,8 +5,9 @@
  *  - stale-while-revalidate for cross-origin CDN (Tailwind/lucide/confetti) and Google Fonts
  *  - fallback to cached shell for navigation
  */
-const VERSION = 'hsk30-v4';
+const VERSION = 'hsk30-v5';
 const APP_SHELL = [
+  'index.html',
   'hsk_3_nightly.html',
   'manifest.webmanifest',
   'icon.svg',
@@ -44,9 +45,10 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
 
   if (req.mode === 'navigate') {
+    const isRootOrIndex = url.pathname.endsWith('/') || url.pathname.endsWith('/index.html');
     e.respondWith(
       fetch(req).then(r => {
-        if (r && r.ok) {
+        if (r && r.ok && !isRootOrIndex) {
           const copy = r.clone();
           caches.open(VERSION).then(cache => cache.put('hsk_3_nightly.html', copy));
         }
