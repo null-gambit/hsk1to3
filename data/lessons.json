@@ -1274,7 +1274,13 @@
           "vi": "Vâng, gửi bạn tiền, cảm ơn!"
         }
       ],
-      "writeChars": []
+      "writeChars": [
+        "喝",
+        "买",
+        "爱",
+        "不",
+        "多"
+      ]
     },
     "h1_u5": {
       "id": "h1_u5",
@@ -1644,7 +1650,13 @@
           "vi": "Tất nhiên rồi, chào mừng bạn đến!"
         }
       ],
-      "writeChars": []
+      "writeChars": [
+        "来",
+        "那",
+        "谁",
+        "他",
+        "会"
+      ]
     },
     "h1_u6": {
       "id": "h1_u6",
@@ -2014,7 +2026,13 @@
           "vi": "Hơi bận chút, buổi tối mình học tiếng Trung."
         }
       ],
-      "writeChars": []
+      "writeChars": [
+        "吧",
+        "们",
+        "哪",
+        "男",
+        "呢"
+      ]
     },
     "h1_u7": {
       "id": "h1_u7",
@@ -2378,7 +2396,13 @@
           "vi": "Ừ, tối mình đi mua trái cây."
         }
       ],
-      "writeChars": []
+      "writeChars": [
+        "看",
+        "听",
+        "请",
+        "热",
+        "人"
+      ]
     },
     "h1_u8": {
       "id": "h1_u8",
@@ -2736,7 +2760,13 @@
           "vi": "Mình thích nghe tiếng Trung, trước khi ngủ không xem điện thoại."
         }
       ],
-      "writeChars": []
+      "writeChars": [
+        "做",
+        "外",
+        "玩",
+        "晚",
+        "喂"
+      ]
     },
     "h1_u9": {
       "id": "h1_u9",
@@ -3110,7 +3140,13 @@
           "vi": "Sẵn sàng rồi! Kiên trì mỗi ngày một tiếng rất hiệu quả."
         }
       ],
-      "writeChars": []
+      "writeChars": [
+        "字",
+        "坐",
+        "也",
+        "一",
+        "有"
+      ]
     },
     "h2_u1": {
       "id": "h2_u1",
