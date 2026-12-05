@@ -1278,19 +1278,16 @@
       "grammar": [
         {
           "id": "g2_04",
-          "title": "Cấu trúc điều kiện 如果…就…",
-          "formula": "用\"还是\"连接的选择问句: A 还是 B？",
-          "note": "Lưu ý: 就 luôn đứng SAU chủ ngữ của vế 2.",
+          "title": "Câu hỏi chọn lựa với 还是",
+          "formula": "用\"还是\"连接的选择问句：A 还是 B？",
+          "note": "Dùng \"还是\" để hỏi chọn giữa 2 phương án. (Đã chuyển 如果…就… sang HSK3 vì đúng cấp)",
           "examples": [
             {
               "zh": "你喝茶还是喝咖啡？",
               "py": "Nǐ hē chá háishì hē kāfēi?",
               "vi": "Bạn uống trà hay cà phê?"
             }
-          ],
-          "category": "句类",
-          "subCategory": "疑问句",
-          "explanation": "Dùng \"还是\" để hỏi chọn giữa 2 phương án."
+          ]
         }
       ],
       "dialogue": [
@@ -1634,19 +1631,16 @@
       "grammar": [
         {
           "id": "g3_03",
-          "title": "Liên từ bổ sung 不仅…而且…",
-          "formula": "不但……，而且……",
-          "note": "Dùng nhiều trong đoạn đọc hiểu 150 chữ để mở rộng lập luận.",
+          "title": "Câu đệ tiến 不但……，而且…… (HSK3)",
+          "formula": "不但 + A, 而且 + B",
+          "note": "Không những...mà còn... Cấu trúc HSK 3.0/2025 — entry 87 của HSK 3 grammar. Không dùng 不仅 (HSK4).",
           "examples": [
             {
               "zh": "他不但聪明，而且很努力。",
               "py": "Tā bùdàn cōngming, érqiě hěn nǔlì.",
               "vi": "Anh ấy không những thông minh mà còn rất chăm chỉ."
             }
-          ],
-          "category": "复句",
-          "subCategory": "递进复句",
-          "explanation": "Không những...mà còn..."
+          ]
         }
       ],
       "dialogue": [
@@ -1773,26 +1767,22 @@
       "grammar": [
         {
           "id": "g3_05",
-          "title": "Nhấn mạnh trọng tâm với 尤其",
+          "title": "Cấu trúc đệ tăng 越……越…… (HSK3)",
           "formula": "越……越……",
-          "note": "Cực hữu ích khi mô tả tranh hoặc mở rộng câu trong bài viết HSK 3.",
+          "note": "Càng...càng... Cấu trúc HSK3 entry 49. Không dùng 尤其 (HSK4).",
           "examples": [
             {
               "zh": "天气越来越冷了。",
               "py": "Tiānqì yuè lái yuè lěng le.",
               "vi": "Thời tiết ngày càng lạnh."
             }
-          ],
-          "category": "固定短语",
-          "subCategory": "其他",
-          "explanation": "Càng...càng..."
+          ]
         },
         {
           "id": "g3_09",
-          "category": "复句",
-          "subCategory": "假设复句",
+          "title": "Câu giả thiết 如果……，就…… (HSK3)",
           "formula": "如果……，就……",
-          "explanation": "Nếu...thì....",
+          "note": "Nếu...thì... Cấu trúc HSK3 entry 89. Đã chuyển lên đúng cấp (trước đây dạy ở HSK2 — sai).",
           "examples": [
             {
               "zh": "如果明天下雨，我就不去。",
@@ -1858,19 +1848,16 @@
       "grammar": [
         {
           "id": "g3_06",
-          "title": "Cấu trúc 对…印象很深 / 对…满意",
+          "title": "Cấu trúc đối tượng 对……来说 (HSK3)",
           "formula": "对……来说",
-          "note": "Giới từ 对 luôn đặt TRƯỚC tính từ hoặc động từ cảm xúc.",
+          "note": "Đối với... mà nói. Cấu trúc HSK3 entry 46. Không dùng 印象 (từ HSK4).",
           "examples": [
             {
               "zh": "对我来说，学习汉语很有意思。",
               "py": "Duì wǒ lái shuō, xuéxí Hànyǔ hěn yǒu yìsi.",
               "vi": "Đối với tôi mà nói, học tiếng Trung rất thú vị."
             }
-          ],
-          "category": "其他",
-          "subCategory": "介词结构",
-          "explanation": "Đối với... mà nói."
+          ]
         }
       ],
       "dialogue": [
@@ -1929,19 +1916,16 @@
       "grammar": [
         {
           "id": "g3_07",
-          "title": "Khung trả lời Nói 90 giây (3 bước)",
+          "title": "Câu thừa tiếp 先……再/然后…… (HSK3)",
           "formula": "先……，再/然后……",
-          "note": "Dùng khung 3 bước giúp nói mạch lạc đủ 90 giây không bị bí ý trong bài thi HSKK / Khẩu ngữ HSK 3.",
+          "note": "Trước tiên...rồi sau đó... Cấu trúc HSK3 entry 82. Không dùng 首先/其次 (HSK4).",
           "examples": [
             {
               "zh": "我先吃饭，然后再去图书馆。",
               "py": "Wǒ xiān chīfàn, ránhòu zài qù túshūguǎn.",
               "vi": "Tôi ăn cơm trước rồi sau đó mới đi thư viện."
             }
-          ],
-          "category": "复句",
-          "subCategory": "承接复句",
-          "explanation": "Trước tiên...rồi sau đó...."
+          ]
         }
       ],
       "dialogue": [
