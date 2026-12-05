@@ -300,6 +300,627 @@
       "example": "我叫大卫。"
     },
     {
+      "id": "x131",
+      "level": "hsk1",
+      "hanzi": "爱",
+      "pinyin": "ài",
+      "hanviet": "Ái",
+      "meaning": "yêu, thương",
+      "example": "我爱妈妈。"
+    },
+    {
+      "id": "x132",
+      "level": "hsk1",
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "hanviet": "Ba",
+      "meaning": "trọng từ ngữ khí đi",
+      "example": "走吧。"
+    },
+    {
+      "id": "x133",
+      "level": "hsk1",
+      "hanzi": "八",
+      "pinyin": "bā",
+      "hanviet": "Bát",
+      "meaning": "số tám",
+      "example": "我八岁。"
+    },
+    {
+      "id": "x134",
+      "level": "hsk1",
+      "hanzi": "爸爸",
+      "pinyin": "bàba",
+      "hanviet": "Bá bá",
+      "meaning": "bố, cha",
+      "example": "我爸爸是老师。"
+    },
+    {
+      "id": "x135",
+      "level": "hsk1",
+      "hanzi": "百",
+      "pinyin": "bǎi",
+      "hanviet": "Bách",
+      "meaning": "trăm",
+      "example": "一百块钱。"
+    },
+    {
+      "id": "x136",
+      "level": "hsk1",
+      "hanzi": "白天",
+      "pinyin": "báitiān",
+      "hanviet": "Bạch thiên",
+      "meaning": "ban ngày",
+      "example": "白天我不休息。"
+    },
+    {
+      "id": "x137",
+      "level": "hsk1",
+      "hanzi": "半",
+      "pinyin": "bàn",
+      "hanviet": "Bán",
+      "meaning": "một nửa, rưỡi",
+      "example": "一个半小时。"
+    },
+    {
+      "id": "x138",
+      "level": "hsk1",
+      "hanzi": "包子",
+      "pinyin": "bāozi",
+      "hanviet": "Bao tử",
+      "meaning": "bánh bao",
+      "example": "我喜欢吃包子。"
+    },
+    {
+      "id": "x139",
+      "level": "hsk1",
+      "hanzi": "杯子",
+      "pinyin": "bēizi",
+      "hanviet": "Bôi tử",
+      "meaning": "cái ly, chén",
+      "example": "这是一个杯子。"
+    },
+    {
+      "id": "x140",
+      "level": "hsk1",
+      "hanzi": "本",
+      "pinyin": "běn",
+      "hanviet": "Bản",
+      "meaning": "quyển, vốn",
+      "example": "一本书。"
+    },
+    {
+      "id": "x141",
+      "level": "hsk1",
+      "hanzi": "边",
+      "pinyin": "biān",
+      "hanviet": "Biên",
+      "meaning": "bên, cạnh",
+      "example": "书店在一边。"
+    },
+    {
+      "id": "x142",
+      "level": "hsk1",
+      "hanzi": "病",
+      "pinyin": "bìng",
+      "hanviet": "Bệnh",
+      "meaning": "bệnh, ốm",
+      "example": "他病了。"
+    },
+    {
+      "id": "x143",
+      "level": "hsk1",
+      "hanzi": "不客气",
+      "pinyin": "bú kèqi",
+      "hanviet": "Bất khách khí",
+      "meaning": "không có chi, đừng khách sáo",
+      "example": "不客气,再见。"
+    },
+    {
+      "id": "x144",
+      "level": "hsk1",
+      "hanzi": "不要",
+      "pinyin": "búyào",
+      "hanviet": "Bất yếu",
+      "meaning": "đừng, không muốn",
+      "example": "不要担心。"
+    },
+    {
+      "id": "x145",
+      "level": "hsk1",
+      "hanzi": "菜",
+      "pinyin": "cài",
+      "hanviet": "Thái",
+      "meaning": "thức ăn, món ăn",
+      "example": "菜很好吃。"
+    },
+    {
+      "id": "x146",
+      "level": "hsk1",
+      "hanzi": "茶",
+      "pinyin": "chá",
+      "hanviet": "Trà",
+      "meaning": "trà, chè",
+      "example": "我喝茶。"
+    },
+    {
+      "id": "x147",
+      "level": "hsk1",
+      "hanzi": "唱",
+      "pinyin": "chàng",
+      "hanviet": "Xướng",
+      "meaning": "hát",
+      "example": "他唱歌,我听。"
+    },
+    {
+      "id": "x148",
+      "level": "hsk1",
+      "hanzi": "超市",
+      "pinyin": "chāoshì",
+      "hanviet": "Siêu thị",
+      "meaning": "siêu thị",
+      "example": "我去超市买菜。"
+    },
+    {
+      "id": "x149",
+      "level": "hsk1",
+      "hanzi": "车",
+      "pinyin": "chē",
+      "hanviet": "Xa",
+      "meaning": "xe",
+      "example": "车站有车。"
+    },
+    {
+      "id": "x150",
+      "level": "hsk1",
+      "hanzi": "穿",
+      "pinyin": "chuān",
+      "hanviet": "Xuyên",
+      "meaning": "mặc, đội",
+      "example": "妈妈穿衣服。"
+    },
+    {
+      "id": "x151",
+      "level": "hsk1",
+      "hanzi": "出租车",
+      "pinyin": "chūzūchē",
+      "hanviet": "Xuất tô xa",
+      "meaning": "xe taxi, xe thuê",
+      "example": "出租车在路上。"
+    },
+    {
+      "id": "x152",
+      "level": "hsk1",
+      "hanzi": "大",
+      "pinyin": "dà",
+      "hanviet": "Đại",
+      "meaning": "to, lớn",
+      "example": "学校很大。"
+    },
+    {
+      "id": "x153",
+      "level": "hsk1",
+      "hanzi": "打电话",
+      "pinyin": "dǎ diànhuà",
+      "hanviet": "Đãi điện thoại",
+      "meaning": "gọi điện thoại",
+      "example": "他给妈妈打电话。"
+    },
+    {
+      "id": "x154",
+      "level": "hsk1",
+      "hanzi": "大家",
+      "pinyin": "dàjiā",
+      "hanviet": "Đại gia",
+      "meaning": "mọi người",
+      "example": "大家好。"
+    },
+    {
+      "id": "x155",
+      "level": "hsk1",
+      "hanzi": "到",
+      "pinyin": "dào",
+      "hanviet": "Đáo",
+      "meaning": "đến, tới",
+      "example": "爸爸到公司了。"
+    },
+    {
+      "id": "x156",
+      "level": "hsk1",
+      "hanzi": "大学",
+      "pinyin": "dàxué",
+      "hanviet": "Đại học",
+      "meaning": "trường đại học",
+      "example": "他在大学学习。"
+    },
+    {
+      "id": "x157",
+      "level": "hsk1",
+      "hanzi": "大学生",
+      "pinyin": "dàxuéshēng",
+      "hanviet": "Đại học sinh",
+      "meaning": "sinh viên đại học",
+      "example": "我是大学生。"
+    },
+    {
+      "id": "x158",
+      "level": "hsk1",
+      "hanzi": "的",
+      "pinyin": "de",
+      "hanviet": "Đích",
+      "meaning": "trọng từ sở hữu, đích",
+      "example": "这是我的老师。"
+    },
+    {
+      "id": "x159",
+      "level": "hsk1",
+      "hanzi": "第",
+      "pinyin": "dì",
+      "hanviet": "Đệ",
+      "meaning": "thứ (số thứ tự)",
+      "example": "第一个是老师。"
+    },
+    {
+      "id": "x160",
+      "level": "hsk1",
+      "hanzi": "店",
+      "pinyin": "diàn",
+      "hanviet": "Điếm",
+      "meaning": "cửa hàng, tiệm",
+      "example": "这是什么店?"
+    },
+    {
+      "id": "x161",
+      "level": "hsk1",
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "hanviet": "Điểm",
+      "meaning": "giờ, điểm, một chút",
+      "example": "现在八点。"
+    },
+    {
+      "id": "x162",
+      "level": "hsk1",
+      "hanzi": "电话",
+      "pinyin": "diànhuà",
+      "hanviet": "Điện thoại",
+      "meaning": "điện thoại",
+      "example": "他打电话。"
+    },
+    {
+      "id": "x163",
+      "level": "hsk1",
+      "hanzi": "电脑",
+      "pinyin": "diànnǎo",
+      "hanviet": "Điện não",
+      "meaning": "máy tính",
+      "example": "电脑很好用。"
+    },
+    {
+      "id": "x164",
+      "level": "hsk1",
+      "hanzi": "电视",
+      "pinyin": "diànshì",
+      "hanviet": "Điện thị",
+      "meaning": "tivi",
+      "example": "我看电视。"
+    },
+    {
+      "id": "x165",
+      "level": "hsk1",
+      "hanzi": "电影",
+      "pinyin": "diànyǐng",
+      "hanviet": "Điện ảnh",
+      "meaning": "phim, phim ảnh",
+      "example": "电影很好看。"
+    },
+    {
+      "id": "x166",
+      "level": "hsk1",
+      "hanzi": "电影院",
+      "pinyin": "diànyǐngyuàn",
+      "hanviet": "Điện ảnh viện",
+      "meaning": "rạp chiếu phim",
+      "example": "我们去电影院看电影。"
+    },
+    {
+      "id": "x167",
+      "level": "hsk1",
+      "hanzi": "弟弟",
+      "pinyin": "dìdi",
+      "hanviet": "Đệ đệ",
+      "meaning": "em trai",
+      "example": "弟弟是学生。"
+    },
+    {
+      "id": "x168",
+      "level": "hsk1",
+      "hanzi": "东西",
+      "pinyin": "dōngxi",
+      "hanviet": "Đông tây",
+      "meaning": "đồ vật, đồ đạc",
+      "example": "他买东西。"
+    },
+    {
+      "id": "x169",
+      "level": "hsk1",
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "hanviet": "Đô",
+      "meaning": "đều",
+      "example": "我们都去。"
+    },
+    {
+      "id": "x170",
+      "level": "hsk1",
+      "hanzi": "读",
+      "pinyin": "dú",
+      "hanviet": "Độc",
+      "meaning": "đọc",
+      "example": "我读汉字。"
+    },
+    {
+      "id": "x171",
+      "level": "hsk1",
+      "hanzi": "对",
+      "pinyin": "duì",
+      "hanviet": "Đối",
+      "meaning": "đúng, đúng vậy",
+      "example": "你说得对。"
+    },
+    {
+      "id": "x172",
+      "level": "hsk1",
+      "hanzi": "对不起",
+      "pinyin": "duìbuqǐ",
+      "hanviet": "Đối bất khởi",
+      "meaning": "xin lỗi",
+      "example": "对不起,我迟到了。"
+    },
+    {
+      "id": "x173",
+      "level": "hsk1",
+      "hanzi": "多",
+      "pinyin": "duō",
+      "hanviet": "Đa",
+      "meaning": "nhiều",
+      "example": "很多人。"
+    },
+    {
+      "id": "x174",
+      "level": "hsk1",
+      "hanzi": "多少",
+      "pinyin": "duōshao",
+      "hanviet": "Đa thiểu",
+      "meaning": "bao nhiêu",
+      "example": "这要多少钱?"
+    },
+    {
+      "id": "x175",
+      "level": "hsk1",
+      "hanzi": "读书",
+      "pinyin": "dú shū",
+      "hanviet": "Độc thư",
+      "meaning": "đọc sách",
+      "example": "弟弟在读书。"
+    },
+    {
+      "id": "x176",
+      "level": "hsk1",
+      "hanzi": "二",
+      "pinyin": "èr",
+      "hanviet": "Nhị",
+      "meaning": "số hai",
+      "example": "二个苹果。"
+    },
+    {
+      "id": "x177",
+      "level": "hsk1",
+      "hanzi": "儿子",
+      "pinyin": "érzi",
+      "hanviet": "Nhi tử",
+      "meaning": "con trai",
+      "example": "我儿子今年八岁。"
+    },
+    {
+      "id": "x178",
+      "level": "hsk1",
+      "hanzi": "饭",
+      "pinyin": "fàn",
+      "hanviet": "Phạn",
+      "meaning": "cơm, bữa ăn",
+      "example": "我吃饭。"
+    },
+    {
+      "id": "x179",
+      "level": "hsk1",
+      "hanzi": "饭店",
+      "pinyin": "fàndiàn",
+      "hanviet": "Phạn điếm",
+      "meaning": "khách sạn, nhà hàng",
+      "example": "饭店在这边。"
+    },
+    {
+      "id": "x180",
+      "level": "hsk1",
+      "hanzi": "房间",
+      "pinyin": "fángjiān",
+      "hanviet": "Phòng gian",
+      "meaning": "căn phòng",
+      "example": "我的房间很小。"
+    },
+    {
+      "id": "x181",
+      "level": "hsk1",
+      "hanzi": "非常",
+      "pinyin": "fēicháng",
+      "hanviet": "Phi thường",
+      "meaning": "rất, vô cùng",
+      "example": "我非常高兴。"
+    },
+    {
+      "id": "x182",
+      "level": "hsk1",
+      "hanzi": "飞机",
+      "pinyin": "fēijī",
+      "hanviet": "Phi cơ",
+      "meaning": "máy bay",
+      "example": "飞机很贵。"
+    },
+    {
+      "id": "x183",
+      "level": "hsk1",
+      "hanzi": "分",
+      "pinyin": "fēn",
+      "hanviet": "Phân",
+      "meaning": "phút, chia",
+      "example": "十分钟。"
+    },
+    {
+      "id": "x184",
+      "level": "hsk1",
+      "hanzi": "分钟",
+      "pinyin": "fēnzhōng",
+      "hanviet": "Phân chung",
+      "meaning": "phút",
+      "example": "我等了二十分钟。"
+    },
+    {
+      "id": "x185",
+      "level": "hsk1",
+      "hanzi": "高兴",
+      "pinyin": "gāoxìng",
+      "hanviet": "Cao hứng",
+      "meaning": "vui, vui vẻ",
+      "example": "我很高兴。"
+    },
+    {
+      "id": "x186",
+      "level": "hsk1",
+      "hanzi": "个",
+      "pinyin": "gè",
+      "hanviet": "Cá",
+      "meaning": "trợ từ lượng từ",
+      "example": "一个人。"
+    },
+    {
+      "id": "x187",
+      "level": "hsk1",
+      "hanzi": "歌",
+      "pinyin": "gē",
+      "hanviet": "Ca",
+      "meaning": "bài hát",
+      "example": "他唱歌,我喜欢歌。"
+    },
+    {
+      "id": "x188",
+      "level": "hsk1",
+      "hanzi": "哥哥",
+      "pinyin": "gēge",
+      "hanviet": "Ca ca",
+      "meaning": "anh trai",
+      "example": "哥哥是大学生。"
+    },
+    {
+      "id": "x189",
+      "level": "hsk1",
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "hanviet": "Cấp",
+      "meaning": "cho, đưa cho",
+      "example": "我给妈妈打电话。"
+    },
+    {
+      "id": "x190",
+      "level": "hsk1",
+      "hanzi": "公司",
+      "pinyin": "gōngsī",
+      "hanviet": "Công ty",
+      "meaning": "công ty",
+      "example": "爸爸在公司上班。"
+    },
+    {
+      "id": "x191",
+      "level": "hsk1",
+      "hanzi": "工作",
+      "pinyin": "gōngzuò",
+      "hanviet": "Công tác",
+      "meaning": "công việc, làm việc",
+      "example": "他工作很忙。"
+    },
+    {
+      "id": "x192",
+      "level": "hsk1",
+      "hanzi": "狗",
+      "pinyin": "gǒu",
+      "hanviet": "Cẩu",
+      "meaning": "chó",
+      "example": "我喜欢狗。"
+    },
+    {
+      "id": "x193",
+      "level": "hsk1",
+      "hanzi": "贵",
+      "pinyin": "guì",
+      "hanviet": "Quý",
+      "meaning": "đắt",
+      "example": "太贵了。"
+    },
+    {
+      "id": "x194",
+      "level": "hsk1",
+      "hanzi": "国",
+      "pinyin": "guó",
+      "hanviet": "Quốc",
+      "meaning": "nước",
+      "example": "中国是好国。"
+    },
+    {
+      "id": "x195",
+      "level": "hsk1",
+      "hanzi": "还",
+      "pinyin": "hái",
+      "hanviet": "Hoàn",
+      "meaning": "còn, trả lại",
+      "example": "他还是学生。"
+    },
+    {
+      "id": "x196",
+      "level": "hsk1",
+      "hanzi": "孩子",
+      "pinyin": "háizi",
+      "hanviet": "Hài tử",
+      "meaning": "trẻ em, con",
+      "example": "孩子们在玩儿。"
+    },
+    {
+      "id": "x197",
+      "level": "hsk1",
+      "hanzi": "汉语",
+      "pinyin": "hànyǔ",
+      "hanviet": "Hán ngữ",
+      "meaning": "tiếng Hán",
+      "example": "我学习汉语。"
+    },
+    {
+      "id": "x198",
+      "level": "hsk1",
+      "hanzi": "汉字",
+      "pinyin": "hànzì",
+      "hanviet": "Hán tự",
+      "meaning": "chữ Hán",
+      "example": "我写汉字。"
+    },
+    {
+      "id": "x199",
+      "level": "hsk1",
+      "hanzi": "号",
+      "pinyin": "hào",
+      "hanviet": "Hiệu",
+      "meaning": "số, ngày",
+      "example": "今天几号?"
+    },
+    {
       "id": "x223",
       "level": "hsk1",
       "hanzi": "问题",
@@ -307,6 +928,1797 @@
       "meaning": "Vấn đề, câu hỏi",
       "hanviet": "Vấn đề",
       "example": "他问我一个问题。"
+    },
+    {
+      "id": "x1100",
+      "level": "hsk1",
+      "hanzi": "好吃",
+      "pinyin": "hǎochī",
+      "hanviet": "Hảo ngật",
+      "meaning": "ngon",
+      "example": "菜很好吃。"
+    },
+    {
+      "id": "x1101",
+      "level": "hsk1",
+      "hanzi": "好看",
+      "pinyin": "hǎokàn",
+      "hanviet": "Hảo khán",
+      "meaning": "đẹp, hay",
+      "example": "衣服很好看。"
+    },
+    {
+      "id": "x1102",
+      "level": "hsk1",
+      "hanzi": "好听",
+      "pinyin": "hǎotīng",
+      "hanviet": "Hảo thính",
+      "meaning": "hay (đẹp tai)",
+      "example": "歌儿很好听。"
+    },
+    {
+      "id": "x1103",
+      "level": "hsk1",
+      "hanzi": "好玩儿",
+      "pinyin": "hǎowánr",
+      "hanviet": "Hảo ngoạn",
+      "meaning": "vui thú",
+      "example": "今天好玩儿。"
+    },
+    {
+      "id": "x1104",
+      "level": "hsk1",
+      "hanzi": "和",
+      "pinyin": "hé",
+      "hanviet": "Hòa",
+      "meaning": "và, với",
+      "example": "我和爸爸去。"
+    },
+    {
+      "id": "x1105",
+      "level": "hsk1",
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "hanviet": "Ngận",
+      "meaning": "lắm, rất",
+      "example": "很好。"
+    },
+    {
+      "id": "x1106",
+      "level": "hsk1",
+      "hanzi": "后",
+      "pinyin": "hòu",
+      "hanviet": "Hậu",
+      "meaning": "sau, sau đó",
+      "example": "下午,我去看书。"
+    },
+    {
+      "id": "x1107",
+      "level": "hsk1",
+      "hanzi": "回",
+      "pinyin": "huí",
+      "hanviet": "Hồi",
+      "meaning": "trở về, lần",
+      "example": "我回学校。"
+    },
+    {
+      "id": "x1108",
+      "level": "hsk1",
+      "hanzi": "会",
+      "pinyin": "huì",
+      "hanviet": "Hội",
+      "meaning": "sẽ, biết",
+      "example": "我会说汉语。"
+    },
+    {
+      "id": "x1109",
+      "level": "hsk1",
+      "hanzi": "火车",
+      "pinyin": "huǒchē",
+      "hanviet": "Hỏa xa",
+      "meaning": "tàu hỏa",
+      "example": "火车站在那边。"
+    },
+    {
+      "id": "x1110",
+      "level": "hsk1",
+      "hanzi": "几",
+      "pinyin": "jǐ",
+      "hanviet": "Cơ",
+      "meaning": "mấy",
+      "example": "几个人?"
+    },
+    {
+      "id": "x1111",
+      "level": "hsk1",
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "hanviet": "Gia",
+      "meaning": "nhà, gia đình",
+      "example": "我有家。"
+    },
+    {
+      "id": "x1112",
+      "level": "hsk1",
+      "hanzi": "见",
+      "pinyin": "jiàn",
+      "hanviet": "Kiến",
+      "meaning": "thấy, gặp",
+      "example": "明天见。"
+    },
+    {
+      "id": "x1113",
+      "level": "hsk1",
+      "hanzi": "件",
+      "pinyin": "jiàn",
+      "hanviet": "Kiện",
+      "meaning": "trợ từ (áo)",
+      "example": "一件衣服。"
+    },
+    {
+      "id": "x1114",
+      "level": "hsk1",
+      "hanzi": "饺子",
+      "pinyin": "jiǎozi",
+      "hanviet": "Giảo tử",
+      "meaning": "bánh chẻo",
+      "example": "我们吃饺子。"
+    },
+    {
+      "id": "x1115",
+      "level": "hsk1",
+      "hanzi": "家人",
+      "pinyin": "jiārén",
+      "hanviet": "Gia nhân",
+      "meaning": "người nhà",
+      "example": "我的家人很好。"
+    },
+    {
+      "id": "x1116",
+      "level": "hsk1",
+      "hanzi": "鸡蛋",
+      "pinyin": "jīdàn",
+      "hanviet": "Kê đản",
+      "meaning": "trứng gà",
+      "example": "我吃鸡蛋。"
+    },
+    {
+      "id": "x1117",
+      "level": "hsk1",
+      "hanzi": "姐姐",
+      "pinyin": "jiějie",
+      "hanviet": "Tỉ tỷ",
+      "meaning": "chị gái",
+      "example": "姐姐喜欢唱歌。"
+    },
+    {
+      "id": "x1118",
+      "level": "hsk1",
+      "hanzi": "今年",
+      "pinyin": "jīnnián",
+      "hanviet": "Kim niên",
+      "meaning": "năm nay",
+      "example": "今年我二十岁。"
+    },
+    {
+      "id": "x1119",
+      "level": "hsk1",
+      "hanzi": "九",
+      "pinyin": "jiǔ",
+      "hanviet": "Cửu",
+      "meaning": "số chín",
+      "example": "九个学生。"
+    },
+    {
+      "id": "x1120",
+      "level": "hsk1",
+      "hanzi": "开",
+      "pinyin": "kāi",
+      "hanviet": "Khai",
+      "meaning": "mở",
+      "example": "开门。"
+    },
+    {
+      "id": "x1121",
+      "level": "hsk1",
+      "hanzi": "开车",
+      "pinyin": "kāi chē",
+      "hanviet": "Khai xa",
+      "meaning": "lái xe",
+      "example": "爸爸开车。"
+    },
+    {
+      "id": "x1122",
+      "level": "hsk1",
+      "hanzi": "看病",
+      "pinyin": "kàn bìng",
+      "hanviet": "Khán bệnh",
+      "meaning": "khám bệnh",
+      "example": "医生看病。"
+    },
+    {
+      "id": "x1123",
+      "level": "hsk1",
+      "hanzi": "看见",
+      "pinyin": "kànjiàn",
+      "hanviet": "Khán kiến",
+      "meaning": "trông thấy",
+      "example": "我看见老师。"
+    },
+    {
+      "id": "x1124",
+      "level": "hsk1",
+      "hanzi": "课",
+      "pinyin": "kè",
+      "hanviet": "Khóa",
+      "meaning": "tiết học, bài học",
+      "example": "上课,一节课。"
+    },
+    {
+      "id": "x1125",
+      "level": "hsk1",
+      "hanzi": "口",
+      "pinyin": "kǒu",
+      "hanviet": "Khẩu",
+      "meaning": "miệng, khẩu",
+      "example": "一家三口。"
+    },
+    {
+      "id": "x1126",
+      "level": "hsk1",
+      "hanzi": "块",
+      "pinyin": "kuài",
+      "hanviet": "Khoái",
+      "meaning": "trợ từ (tiền), đồng",
+      "example": "十块钱。"
+    },
+    {
+      "id": "x1127",
+      "level": "hsk1",
+      "hanzi": "老师",
+      "pinyin": "lǎoshī",
+      "hanviet": "Lão sư",
+      "meaning": "giáo viên",
+      "example": "他是老师。"
+    },
+    {
+      "id": "x1128",
+      "level": "hsk1",
+      "hanzi": "了",
+      "pinyin": "le",
+      "hanviet": "Liễu",
+      "meaning": "trợ từ",
+      "example": "他来了。"
+    },
+    {
+      "id": "x1129",
+      "level": "hsk1",
+      "hanzi": "冷",
+      "pinyin": "lěng",
+      "hanviet": "Lãnh",
+      "meaning": "lạnh",
+      "example": "今天很冷。"
+    },
+    {
+      "id": "x1130",
+      "level": "hsk1",
+      "hanzi": "里",
+      "pinyin": "lǐ",
+      "hanviet": "Lý",
+      "meaning": "trong, bên trong",
+      "example": "书店里有书。"
+    },
+    {
+      "id": "x1131",
+      "level": "hsk1",
+      "hanzi": "两",
+      "pinyin": "liǎng",
+      "hanviet": "Lưỡng",
+      "meaning": "hai, cả hai",
+      "example": "两个苹果。"
+    },
+    {
+      "id": "x1132",
+      "level": "hsk1",
+      "hanzi": "零",
+      "pinyin": "líng",
+      "hanviet": "Linh",
+      "meaning": "số không",
+      "example": "零到十。"
+    },
+    {
+      "id": "x1133",
+      "level": "hsk1",
+      "hanzi": "六",
+      "pinyin": "liù",
+      "hanviet": "Lục",
+      "meaning": "số sáu",
+      "example": "六点钟。"
+    },
+    {
+      "id": "x1134",
+      "level": "hsk1",
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "hanviet": "Ma",
+      "meaning": "trọng từ nghi vấn",
+      "example": "你好吗?"
+    },
+    {
+      "id": "x1135",
+      "level": "hsk1",
+      "hanzi": "卖",
+      "pinyin": "mài",
+      "hanviet": "Mại",
+      "meaning": "bán",
+      "example": "商店卖东西。"
+    },
+    {
+      "id": "x1136",
+      "level": "hsk1",
+      "hanzi": "妈妈",
+      "pinyin": "māma",
+      "hanviet": "Ma ma",
+      "meaning": "mẹ, má",
+      "example": "妈妈喜欢喝茶。"
+    },
+    {
+      "id": "x1137",
+      "level": "hsk1",
+      "hanzi": "忙",
+      "pinyin": "máng",
+      "hanviet": "Vọng",
+      "meaning": "bận",
+      "example": "老师很忙。"
+    },
+    {
+      "id": "x1138",
+      "level": "hsk1",
+      "hanzi": "猫",
+      "pinyin": "māo",
+      "hanviet": "Miêu",
+      "meaning": "mèo",
+      "example": "我喜欢猫。"
+    },
+    {
+      "id": "x1139",
+      "level": "hsk1",
+      "hanzi": "没关系",
+      "pinyin": "méi guānxi",
+      "hanviet": "Vô quan hệ",
+      "meaning": "không sao",
+      "example": "没关系,谢谢。"
+    },
+    {
+      "id": "x1140",
+      "level": "hsk1",
+      "hanzi": "妹妹",
+      "pinyin": "mèimei",
+      "hanviet": "Muội muội",
+      "meaning": "em gái",
+      "example": "妹妹今年八岁。"
+    },
+    {
+      "id": "x1141",
+      "level": "hsk1",
+      "hanzi": "没事",
+      "pinyin": "méi shì",
+      "hanviet": "Vô sự",
+      "meaning": "không có chuyện gì",
+      "example": "没事,我没事。"
+    },
+    {
+      "id": "x1142",
+      "level": "hsk1",
+      "hanzi": "没有",
+      "pinyin": "méiyǒu",
+      "hanviet": "Mạt hữu",
+      "meaning": "không có",
+      "example": "我没有钱。"
+    },
+    {
+      "id": "x1143",
+      "level": "hsk1",
+      "hanzi": "们",
+      "pinyin": "men",
+      "hanviet": "Môn",
+      "meaning": "trợ từ số nhiều",
+      "example": "我们,他们,学生们。"
+    },
+    {
+      "id": "x1144",
+      "level": "hsk1",
+      "hanzi": "面包",
+      "pinyin": "miànbāo",
+      "hanviet": "Bánh mì",
+      "meaning": "bánh mì",
+      "example": "我吃面包。"
+    },
+    {
+      "id": "x1145",
+      "level": "hsk1",
+      "hanzi": "面条儿",
+      "pinyin": "miàntiáor",
+      "hanviet": "Miến điều",
+      "meaning": "mì sợi",
+      "example": "他吃面条儿。"
+    },
+    {
+      "id": "x1146",
+      "level": "hsk1",
+      "hanzi": "米饭",
+      "pinyin": "mǐfàn",
+      "hanviet": "Cơm",
+      "meaning": "cơm",
+      "example": "我吃米饭。"
+    },
+    {
+      "id": "x1147",
+      "level": "hsk1",
+      "hanzi": "明年",
+      "pinyin": "míngnián",
+      "hanviet": "Minh niên",
+      "meaning": "năm sau",
+      "example": "明年我去中国。"
+    },
+    {
+      "id": "x1148",
+      "level": "hsk1",
+      "hanzi": "名字",
+      "pinyin": "míngzi",
+      "hanviet": "Danh tự",
+      "meaning": "tên",
+      "example": "你叫什么名字?"
+    },
+    {
+      "id": "x1149",
+      "level": "hsk1",
+      "hanzi": "哪",
+      "pinyin": "nǎ",
+      "hanviet": "Na",
+      "meaning": "nào",
+      "example": "哪个是你的?"
+    },
+    {
+      "id": "x1150",
+      "level": "hsk1",
+      "hanzi": "那边",
+      "pinyin": "nà biān",
+      "hanviet": "Na biên",
+      "meaning": "kia, bên kia",
+      "example": "车在那边。"
+    },
+    {
+      "id": "x1151",
+      "level": "hsk1",
+      "hanzi": "那个",
+      "pinyin": "nà ge",
+      "hanviet": "Na cá",
+      "meaning": "cái kia, người kia",
+      "example": "那个老师很好。"
+    },
+    {
+      "id": "x1152",
+      "level": "hsk1",
+      "hanzi": "哪个",
+      "pinyin": "nǎ ge",
+      "hanviet": "Na cá",
+      "meaning": "cái nào, người nào",
+      "example": "哪个是你的?"
+    },
+    {
+      "id": "x1153",
+      "level": "hsk1",
+      "hanzi": "那里",
+      "pinyin": "nà lǐ",
+      "hanviet": "Na lý",
+      "meaning": "ở kia, nơi đó",
+      "example": "我住那里。"
+    },
+    {
+      "id": "x1154",
+      "level": "hsk1",
+      "hanzi": "哪里",
+      "pinyin": "nǎ lǐ",
+      "hanviet": "Na lý",
+      "meaning": "ở đâu",
+      "example": "你在哪里?"
+    },
+    {
+      "id": "x1155",
+      "level": "hsk1",
+      "hanzi": "男",
+      "pinyin": "nán",
+      "hanviet": "Nam",
+      "meaning": "nam, con trai",
+      "example": "男学生。"
+    },
+    {
+      "id": "x1156",
+      "level": "hsk1",
+      "hanzi": "男朋友",
+      "pinyin": "nán péngyou",
+      "hanviet": "Nam bằng hữu",
+      "meaning": "bạn trai",
+      "example": "他是我的男朋友。"
+    },
+    {
+      "id": "x1157",
+      "level": "hsk1",
+      "hanzi": "那儿",
+      "pinyin": "nàr",
+      "hanviet": "Na nhi",
+      "meaning": "ở kia, đó",
+      "example": "车在那儿。"
+    },
+    {
+      "id": "x1158",
+      "level": "hsk1",
+      "hanzi": "那些",
+      "pinyin": "nàxiē",
+      "hanviet": "Na sơ",
+      "meaning": "những cái kia",
+      "example": "那些是我的书。"
+    },
+    {
+      "id": "x1159",
+      "level": "hsk1",
+      "hanzi": "哪些",
+      "pinyin": "nǎxiē",
+      "hanviet": "Na sơ",
+      "meaning": "những nào",
+      "example": "哪些是你的?"
+    },
+    {
+      "id": "x1160",
+      "level": "hsk1",
+      "hanzi": "呢",
+      "pinyin": "ne",
+      "hanviet": "Ni",
+      "meaning": "trọng từ câu hỏi",
+      "example": "你呢?我呢?"
+    },
+    {
+      "id": "x1161",
+      "level": "hsk1",
+      "hanzi": "能",
+      "pinyin": "néng",
+      "hanviet": "Năng",
+      "meaning": "có thể",
+      "example": "我能说汉语。"
+    },
+    {
+      "id": "x1162",
+      "level": "hsk1",
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo",
+      "hanviet": "Nhĩ hảo",
+      "meaning": "xin chào",
+      "example": "老师你好!"
+    },
+    {
+      "id": "x1163",
+      "level": "hsk1",
+      "hanzi": "年",
+      "pinyin": "nián",
+      "hanviet": "Niên",
+      "meaning": "năm",
+      "example": "今年,明年,去年。"
+    },
+    {
+      "id": "x1164",
+      "level": "hsk1",
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "hanviet": "Nhĩ môn",
+      "meaning": "các bạn, các anh/chị",
+      "example": "你们好!"
+    },
+    {
+      "id": "x1165",
+      "level": "hsk1",
+      "hanzi": "您",
+      "pinyin": "nín",
+      "hanviet": "Ninh",
+      "meaning": "ngài, đằng ấy",
+      "example": "您好,请问。"
+    },
+    {
+      "id": "x1166",
+      "level": "hsk1",
+      "hanzi": "牛奶",
+      "pinyin": "niúnǎi",
+      "hanviet": "Ngưu nhũ",
+      "meaning": "sữa bò",
+      "example": "我喝牛奶。"
+    },
+    {
+      "id": "x1167",
+      "level": "hsk1",
+      "hanzi": "女",
+      "pinyin": "nǚ",
+      "hanviet": "Nữ",
+      "meaning": "nữ, con gái",
+      "example": "女学生,女老师。"
+    },
+    {
+      "id": "x1168",
+      "level": "hsk1",
+      "hanzi": "女儿",
+      "pinyin": "nǚ'ér",
+      "hanviet": "Nữ nhi",
+      "meaning": "con gái",
+      "example": "我女儿很漂亮。"
+    },
+    {
+      "id": "x1169",
+      "level": "hsk1",
+      "hanzi": "女朋友",
+      "pinyin": "nǚ péngyou",
+      "hanviet": "Nữ bằng hữu",
+      "meaning": "người yêu (nữ)",
+      "example": "她是我的女朋友。"
+    },
+    {
+      "id": "x1170",
+      "level": "hsk1",
+      "hanzi": "女士",
+      "pinyin": "nǚshì",
+      "hanviet": "Nữ sĩ",
+      "meaning": "quý bà, phu nhân",
+      "example": "女士,您好。"
+    },
+    {
+      "id": "x1171",
+      "level": "hsk1",
+      "hanzi": "朋友",
+      "pinyin": "péngyou",
+      "hanviet": "Bằng hữu",
+      "meaning": "bạn bè",
+      "example": "他是我的朋友。"
+    },
+    {
+      "id": "x1172",
+      "level": "hsk1",
+      "hanzi": "便宜",
+      "pinyin": "piányi",
+      "hanviet": "Tiện nghi",
+      "meaning": "rẻ",
+      "example": "这衣服很便宜。"
+    },
+    {
+      "id": "x1173",
+      "level": "hsk1",
+      "hanzi": "漂亮",
+      "pinyin": "piàoliang",
+      "hanviet": "Phiêu lượng",
+      "meaning": "đẹp",
+      "example": "姐姐很漂亮。"
+    },
+    {
+      "id": "x1174",
+      "level": "hsk1",
+      "hanzi": "苹果",
+      "pinyin": "píngguǒ",
+      "hanviet": "Bình quả",
+      "meaning": "quả táo",
+      "example": "我吃苹果。"
+    },
+    {
+      "id": "x1175",
+      "level": "hsk1",
+      "hanzi": "七",
+      "pinyin": "qī",
+      "hanviet": "Thất",
+      "meaning": "số bảy",
+      "example": "七点钟。"
+    },
+    {
+      "id": "x1176",
+      "level": "hsk1",
+      "hanzi": "前",
+      "pinyin": "qián",
+      "hanviet": "Tiền",
+      "meaning": "trước, trước đây",
+      "example": "前面有一本书。"
+    },
+    {
+      "id": "x1177",
+      "level": "hsk1",
+      "hanzi": "钱",
+      "pinyin": "qián",
+      "hanviet": "Tiền",
+      "meaning": "tiền",
+      "example": "我没有钱。"
+    },
+    {
+      "id": "x1178",
+      "level": "hsk1",
+      "hanzi": "千",
+      "pinyin": "qiān",
+      "hanviet": "Thiên",
+      "meaning": "nghìn",
+      "example": "一千块。"
+    },
+    {
+      "id": "x1179",
+      "level": "hsk1",
+      "hanzi": "起床",
+      "pinyin": "qǐ chuáng",
+      "hanviet": "Khởi sàng",
+      "meaning": "thức dậy",
+      "example": "我早上起床。"
+    },
+    {
+      "id": "x1180",
+      "level": "hsk1",
+      "hanzi": "请",
+      "pinyin": "qǐng",
+      "hanviet": "Thỉnh",
+      "meaning": "mời, xin",
+      "example": "请进,请坐。"
+    },
+    {
+      "id": "x1181",
+      "level": "hsk1",
+      "hanzi": "请问",
+      "pinyin": "qǐngwèn",
+      "hanviet": "Thỉnh vấn",
+      "meaning": "xin hỏi, cho hỏi",
+      "example": "请问,多少钱?"
+    },
+    {
+      "id": "x1182",
+      "level": "hsk1",
+      "hanzi": "去年",
+      "pinyin": "qùnián",
+      "hanviet": "Khứ niên",
+      "meaning": "năm ngoái",
+      "example": "去年我在北京。"
+    },
+    {
+      "id": "x1183",
+      "level": "hsk1",
+      "hanzi": "热",
+      "pinyin": "rè",
+      "hanviet": "Nhiệt",
+      "meaning": "nóng (trời)",
+      "example": "今天很热。"
+    },
+    {
+      "id": "x1184",
+      "level": "hsk1",
+      "hanzi": "人",
+      "pinyin": "rén",
+      "hanviet": "Nhân",
+      "meaning": "người",
+      "example": "三个人。"
+    },
+    {
+      "id": "x1185",
+      "level": "hsk1",
+      "hanzi": "日",
+      "pinyin": "rì",
+      "hanviet": "Nhật",
+      "meaning": "ngày, mặt trời",
+      "example": "一号,星期日。"
+    },
+    {
+      "id": "x1186",
+      "level": "hsk1",
+      "hanzi": "三",
+      "pinyin": "sān",
+      "hanviet": "Tam",
+      "meaning": "số ba",
+      "example": "三个人。"
+    },
+    {
+      "id": "x1187",
+      "level": "hsk1",
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "hanviet": "Thượng",
+      "meaning": "trên, đi, lên",
+      "example": "去上学,上楼。"
+    },
+    {
+      "id": "x1188",
+      "level": "hsk1",
+      "hanzi": "上班",
+      "pinyin": "shàng bān",
+      "hanviet": "Thượng ban",
+      "meaning": "đi làm",
+      "example": "我们上班,不上班。"
+    },
+    {
+      "id": "x1189",
+      "level": "hsk1",
+      "hanzi": "商店",
+      "pinyin": "shāngdiàn",
+      "hanviet": "Thương điếm",
+      "meaning": "cửa hàng",
+      "example": "商店卖东西。"
+    },
+    {
+      "id": "x1190",
+      "level": "hsk1",
+      "hanzi": "上课",
+      "pinyin": "shàng kè",
+      "hanviet": "Thượng khóa",
+      "meaning": "đi học, vào lớp",
+      "example": "我们上课。"
+    },
+    {
+      "id": "x1191",
+      "level": "hsk1",
+      "hanzi": "上午",
+      "pinyin": "shàngwǔ",
+      "hanviet": "Thượng ngọ",
+      "meaning": "buổi sáng",
+      "example": "上午我上课。"
+    },
+    {
+      "id": "x1192",
+      "level": "hsk1",
+      "hanzi": "上学",
+      "pinyin": "shàng xué",
+      "hanviet": "Thượng học",
+      "meaning": "đi học",
+      "example": "弟弟上学了。"
+    },
+    {
+      "id": "x1193",
+      "level": "hsk1",
+      "hanzi": "少",
+      "pinyin": "shǎo",
+      "hanviet": "Thiểu",
+      "meaning": "ít, ít đi",
+      "example": "人很少。"
+    },
+    {
+      "id": "x1194",
+      "level": "hsk1",
+      "hanzi": "生病",
+      "pinyin": "shēng bìng",
+      "hanviet": "Sinh bệnh",
+      "meaning": "mắc bệnh, ốm",
+      "example": "他生病了。"
+    },
+    {
+      "id": "x1195",
+      "level": "hsk1",
+      "hanzi": "十",
+      "pinyin": "shí",
+      "hanviet": "Thập",
+      "meaning": "số mười",
+      "example": "十岁,十块。"
+    },
+    {
+      "id": "x1196",
+      "level": "hsk1",
+      "hanzi": "事",
+      "pinyin": "shì",
+      "hanviet": "Sự",
+      "meaning": "chuyện, việc",
+      "example": "什么事?"
+    },
+    {
+      "id": "x1197",
+      "level": "hsk1",
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "hanviet": "Thời gian",
+      "meaning": "thời gian",
+      "example": "没有时间。"
+    },
+    {
+      "id": "x1198",
+      "level": "hsk1",
+      "hanzi": "手机",
+      "pinyin": "shǒujī",
+      "hanviet": "Thủ cơ",
+      "meaning": "điện thoại di động",
+      "example": "我有手机。"
+    },
+    {
+      "id": "x1199",
+      "level": "hsk1",
+      "hanzi": "书",
+      "pinyin": "shū",
+      "hanviet": "Thư",
+      "meaning": "sách",
+      "example": "我看书。"
+    },
+    {
+      "id": "x1200",
+      "level": "hsk1",
+      "hanzi": "书店",
+      "pinyin": "shūdiàn",
+      "hanviet": "Thư điếm",
+      "meaning": "tiệm sách",
+      "example": "书店在学校那边。"
+    },
+    {
+      "id": "x1201",
+      "level": "hsk1",
+      "hanzi": "睡",
+      "pinyin": "shuì",
+      "hanviet": "Thùy",
+      "meaning": "ngủ",
+      "example": "他睡了。"
+    },
+    {
+      "id": "x1202",
+      "level": "hsk1",
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "hanviet": "Thủy",
+      "meaning": "nước",
+      "example": "我喝水。"
+    },
+    {
+      "id": "x1203",
+      "level": "hsk1",
+      "hanzi": "水果",
+      "pinyin": "shuǐguǒ",
+      "hanviet": "Thủy quả",
+      "meaning": "trái cây",
+      "example": "我喜欢水果。"
+    },
+    {
+      "id": "x1204",
+      "level": "hsk1",
+      "hanzi": "睡觉",
+      "pinyin": "shuì jiào",
+      "hanviet": "Thùy giác",
+      "meaning": "ngủ, đi ngủ",
+      "example": "我晚上睡觉。"
+    },
+    {
+      "id": "x1205",
+      "level": "hsk1",
+      "hanzi": "说话",
+      "pinyin": "shuō huà",
+      "hanviet": "Thuyết thoại",
+      "meaning": "nói chuyện",
+      "example": "他说话。"
+    },
+    {
+      "id": "x1206",
+      "level": "hsk1",
+      "hanzi": "四",
+      "pinyin": "sì",
+      "hanviet": "Tứ",
+      "meaning": "số bốn",
+      "example": "四个苹果。"
+    },
+    {
+      "id": "x1207",
+      "level": "hsk1",
+      "hanzi": "岁",
+      "pinyin": "suì",
+      "hanviet": "Tuế",
+      "meaning": "tuổi",
+      "example": "我二十岁。"
+    },
+    {
+      "id": "x1208",
+      "level": "hsk1",
+      "hanzi": "它",
+      "pinyin": "tā",
+      "hanviet": "Tha",
+      "meaning": "nó (đồ vật)",
+      "example": "它是我的猫。"
+    },
+    {
+      "id": "x1209",
+      "level": "hsk1",
+      "hanzi": "她",
+      "pinyin": "tā",
+      "hanviet": "Tha",
+      "meaning": "cô ấy, bà ấy",
+      "example": "她是我的朋友。"
+    },
+    {
+      "id": "x1210",
+      "level": "hsk1",
+      "hanzi": "太",
+      "pinyin": "tài",
+      "hanviet": "Thái",
+      "meaning": "quá, lắm",
+      "example": "太贵了,太好了。"
+    },
+    {
+      "id": "x1211",
+      "level": "hsk1",
+      "hanzi": "他们",
+      "pinyin": "tāmen",
+      "hanviet": "Tha môn",
+      "meaning": "họ (nam và nữ)",
+      "example": "他们是学生。"
+    },
+    {
+      "id": "x1212",
+      "level": "hsk1",
+      "hanzi": "它们",
+      "pinyin": "tāmen",
+      "hanviet": "Tha môn",
+      "meaning": "chúng nó (vật)",
+      "example": "它们是我的书。"
+    },
+    {
+      "id": "x1213",
+      "level": "hsk1",
+      "hanzi": "她们",
+      "pinyin": "tāmen",
+      "hanviet": "Tha môn",
+      "meaning": "họ (nữ)",
+      "example": "她们是女老师。"
+    },
+    {
+      "id": "x1214",
+      "level": "hsk1",
+      "hanzi": "天",
+      "pinyin": "tiān",
+      "hanviet": "Thiên",
+      "meaning": "ngày, trời",
+      "example": "今天,明天。"
+    },
+    {
+      "id": "x1215",
+      "level": "hsk1",
+      "hanzi": "天气",
+      "pinyin": "tiānqì",
+      "hanviet": "Thiên khí",
+      "meaning": "thời tiết",
+      "example": "天气很好。"
+    },
+    {
+      "id": "x1216",
+      "level": "hsk1",
+      "hanzi": "听见",
+      "pinyin": "tīngjiàn",
+      "hanviet": "Thính kiến",
+      "meaning": "nghe thấy",
+      "example": "我听见了。"
+    },
+    {
+      "id": "x1217",
+      "level": "hsk1",
+      "hanzi": "同学",
+      "pinyin": "tóngxué",
+      "hanviet": "Đồng học",
+      "meaning": "bạn cùng lớp",
+      "example": "他是我的同学。"
+    },
+    {
+      "id": "x1218",
+      "level": "hsk1",
+      "hanzi": "外",
+      "pinyin": "wài",
+      "hanviet": "Ngoại",
+      "meaning": "ngoài, bên ngoài",
+      "example": "外面,外边。"
+    },
+    {
+      "id": "x1219",
+      "level": "hsk1",
+      "hanzi": "外边",
+      "pinyin": "wài biān",
+      "hanviet": "Ngoại biên",
+      "meaning": "bên ngoài",
+      "example": "车在外边。"
+    },
+    {
+      "id": "x1220",
+      "level": "hsk1",
+      "hanzi": "玩",
+      "pinyin": "wán",
+      "hanviet": "Ngoạn",
+      "meaning": "chơi",
+      "example": "我玩儿。"
+    },
+    {
+      "id": "x1221",
+      "level": "hsk1",
+      "hanzi": "晚",
+      "pinyin": "wǎn",
+      "hanviet": "Vãn",
+      "meaning": "tối, muộn",
+      "example": "太晚了。"
+    },
+    {
+      "id": "x1222",
+      "level": "hsk1",
+      "hanzi": "晚饭",
+      "pinyin": "wǎnfàn",
+      "hanviet": "Vãn phạn",
+      "meaning": "bữa tối",
+      "example": "我们吃晚饭。"
+    },
+    {
+      "id": "x1223",
+      "level": "hsk1",
+      "hanzi": "晚上",
+      "pinyin": "wǎnshang",
+      "hanviet": "Vãn thượng",
+      "meaning": "buổi tối",
+      "example": "晚上我看电视。"
+    },
+    {
+      "id": "x1224",
+      "level": "hsk1",
+      "hanzi": "喂",
+      "pinyin": "wèi",
+      "hanviet": "Úy",
+      "meaning": "ạ, alo",
+      "example": "喂,你好!"
+    },
+    {
+      "id": "x1225",
+      "level": "hsk1",
+      "hanzi": "问",
+      "pinyin": "wèn",
+      "hanviet": "Vấn",
+      "meaning": "hỏi",
+      "example": "我问老师。"
+    },
+    {
+      "id": "x1226",
+      "level": "hsk1",
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "hanviet": "Ngã môn",
+      "meaning": "chúng tôi, chúng ta",
+      "example": "我们是中国人。"
+    },
+    {
+      "id": "x1227",
+      "level": "hsk1",
+      "hanzi": "五",
+      "pinyin": "wǔ",
+      "hanviet": "Ngũ",
+      "meaning": "số năm",
+      "example": "五块钱。"
+    },
+    {
+      "id": "x1228",
+      "level": "hsk1",
+      "hanzi": "午饭",
+      "pinyin": "wǔfàn",
+      "hanviet": "Ngọ phạn",
+      "meaning": "bữa trưa",
+      "example": "我吃午饭。"
+    },
+    {
+      "id": "x1229",
+      "level": "hsk1",
+      "hanzi": "下",
+      "pinyin": "xià",
+      "hanviet": "Hạ",
+      "meaning": "dưới, xuống",
+      "example": "下面,下雨。"
+    },
+    {
+      "id": "x1230",
+      "level": "hsk1",
+      "hanzi": "下雨",
+      "pinyin": "xià yǔ",
+      "hanviet": "Hạ vũ",
+      "meaning": "mưa",
+      "example": "天下雨了。"
+    },
+    {
+      "id": "x1231",
+      "level": "hsk1",
+      "hanzi": "下班",
+      "pinyin": "xià bān",
+      "hanviet": "Hạ ban",
+      "meaning": "tan làm",
+      "example": "他下班了。"
+    },
+    {
+      "id": "x1232",
+      "level": "hsk1",
+      "hanzi": "下课",
+      "pinyin": "xià kè",
+      "hanviet": "Hạ khóa",
+      "meaning": "tan học",
+      "example": "老师下课了。"
+    },
+    {
+      "id": "x1233",
+      "level": "hsk1",
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "hanviet": "Tưởng",
+      "meaning": "muốn, nghĩ",
+      "example": "我想吃苹果。"
+    },
+    {
+      "id": "x1234",
+      "level": "hsk1",
+      "hanzi": "先生",
+      "pinyin": "xiānsheng",
+      "hanviet": "Tiên sinh",
+      "meaning": "ngài, ông",
+      "example": "李先生,你好。"
+    },
+    {
+      "id": "x1235",
+      "level": "hsk1",
+      "hanzi": "小",
+      "pinyin": "xiǎo",
+      "hanviet": "Tiểu",
+      "meaning": "nhỏ, bé",
+      "example": "妹妹很小。"
+    },
+    {
+      "id": "x1236",
+      "level": "hsk1",
+      "hanzi": "小朋友",
+      "pinyin": "xiǎo péngyou",
+      "hanviet": "Tiểu bằng hữu",
+      "meaning": "các bé",
+      "example": "我喜欢小朋友。"
+    },
+    {
+      "id": "x1237",
+      "level": "hsk1",
+      "hanzi": "小时",
+      "pinyin": "xiǎoshí",
+      "hanviet": "Tiểu thì",
+      "meaning": "giờ đồng hồ",
+      "example": "一个小时。"
+    },
+    {
+      "id": "x1238",
+      "level": "hsk1",
+      "hanzi": "小学",
+      "pinyin": "xiǎoxué",
+      "hanviet": "Tiểu học",
+      "meaning": "trường tiểu học",
+      "example": "弟弟上小学。"
+    },
+    {
+      "id": "x1239",
+      "level": "hsk1",
+      "hanzi": "小学生",
+      "pinyin": "xiǎoxuéshēng",
+      "hanviet": "Tiểu học sinh",
+      "meaning": "học sinh tiểu học",
+      "example": "他是小学生。"
+    },
+    {
+      "id": "x1240",
+      "level": "hsk1",
+      "hanzi": "下午",
+      "pinyin": "xiàwǔ",
+      "hanviet": "Hạ ngọ",
+      "meaning": "buổi chiều",
+      "example": "我们下午上课。"
+    },
+    {
+      "id": "x1241",
+      "level": "hsk1",
+      "hanzi": "写",
+      "pinyin": "xiě",
+      "hanviet": "Tả",
+      "meaning": "viết",
+      "example": "我写汉字。"
+    },
+    {
+      "id": "x1242",
+      "level": "hsk1",
+      "hanzi": "些",
+      "pinyin": "xiē",
+      "hanviet": "Sơ",
+      "meaning": "một số, vài",
+      "example": "我有一些书。"
+    },
+    {
+      "id": "x1243",
+      "level": "hsk1",
+      "hanzi": "谢谢",
+      "pinyin": "xièxie",
+      "hanviet": "Tạ tạ",
+      "meaning": "cảm ơn",
+      "example": "谢谢老师。"
+    },
+    {
+      "id": "x1244",
+      "level": "hsk1",
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "hanviet": "Hỉ hoan",
+      "meaning": "thích",
+      "example": "我喜欢猫。"
+    },
+    {
+      "id": "x1245",
+      "level": "hsk1",
+      "hanzi": "新",
+      "pinyin": "xīn",
+      "hanviet": "Tân",
+      "meaning": "mới",
+      "example": "新书。"
+    },
+    {
+      "id": "x1246",
+      "level": "hsk1",
+      "hanzi": "星期",
+      "pinyin": "xīngqī",
+      "hanviet": "Tinh kỳ",
+      "meaning": "tuần, ngày trong tuần",
+      "example": "这个星期。"
+    },
+    {
+      "id": "x1247",
+      "level": "hsk1",
+      "hanzi": "星期日",
+      "pinyin": "xīngqī rì",
+      "hanviet": "Tinh kỳ nhật",
+      "meaning": "chủ nhật",
+      "example": "星期日我休息。"
+    },
+    {
+      "id": "x1248",
+      "level": "hsk1",
+      "hanzi": "星期天",
+      "pinyin": "xīngqī tiān",
+      "hanviet": "Tinh kỳ thiên",
+      "meaning": "chủ nhật",
+      "example": "星期天不上课。"
+    },
+    {
+      "id": "x1249",
+      "level": "hsk1",
+      "hanzi": "休息",
+      "pinyin": "xiūxi",
+      "hanviet": "Hưu tức",
+      "meaning": "nghỉ ngơi",
+      "example": "我休息一下。"
+    },
+    {
+      "id": "x1250",
+      "level": "hsk1",
+      "hanzi": "学",
+      "pinyin": "xué",
+      "hanviet": "Học",
+      "meaning": "học",
+      "example": "我学汉语。"
+    },
+    {
+      "id": "x1251",
+      "level": "hsk1",
+      "hanzi": "雪",
+      "pinyin": "xuě",
+      "hanviet": "Tuyết",
+      "meaning": "tuyết",
+      "example": "外面下雪了。"
+    },
+    {
+      "id": "x1252",
+      "level": "hsk1",
+      "hanzi": "学生",
+      "pinyin": "xuésheng",
+      "hanviet": "Học sinh",
+      "meaning": "học sinh, sinh viên",
+      "example": "我是学生。"
+    },
+    {
+      "id": "x1253",
+      "level": "hsk1",
+      "hanzi": "学校",
+      "pinyin": "xuéxiào",
+      "hanviet": "Học hiệu",
+      "meaning": "trường học",
+      "example": "我去学校。"
+    },
+    {
+      "id": "x1254",
+      "level": "hsk1",
+      "hanzi": "也",
+      "pinyin": "yě",
+      "hanviet": "Dã",
+      "meaning": "cũng",
+      "example": "我也去。"
+    },
+    {
+      "id": "x1255",
+      "level": "hsk1",
+      "hanzi": "一",
+      "pinyin": "yī",
+      "hanviet": "Nhất",
+      "meaning": "số một",
+      "example": "一个人。"
+    },
+    {
+      "id": "x1256",
+      "level": "hsk1",
+      "hanzi": "一半",
+      "pinyin": "yíbàn",
+      "hanviet": "Nhất bán",
+      "meaning": "một nửa",
+      "example": "一半给学生。"
+    },
+    {
+      "id": "x1257",
+      "level": "hsk1",
+      "hanzi": "一点儿",
+      "pinyin": "yìdiǎnr",
+      "hanviet": "Nhất điểm",
+      "meaning": "một chút",
+      "example": "有点儿贵。"
+    },
+    {
+      "id": "x1258",
+      "level": "hsk1",
+      "hanzi": "衣服",
+      "pinyin": "yīfu",
+      "hanviet": "Y phục",
+      "meaning": "quần áo",
+      "example": "我买衣服。"
+    },
+    {
+      "id": "x1259",
+      "level": "hsk1",
+      "hanzi": "医生",
+      "pinyin": "yīshēng",
+      "hanviet": "Y sinh",
+      "meaning": "bác sĩ",
+      "example": "他是医生。"
+    },
+    {
+      "id": "x1260",
+      "level": "hsk1",
+      "hanzi": "一下",
+      "pinyin": "yíxià",
+      "hanviet": "Nhất hạ",
+      "meaning": "một chút, một lát",
+      "example": "我看一下。"
+    },
+    {
+      "id": "x1261",
+      "level": "hsk1",
+      "hanzi": "一些",
+      "pinyin": "yìxiē",
+      "hanviet": "Nhất sơ",
+      "meaning": "một số, vài",
+      "example": "我有一些书。"
+    },
+    {
+      "id": "x1262",
+      "level": "hsk1",
+      "hanzi": "医院",
+      "pinyin": "yīyuàn",
+      "hanviet": "Y viện",
+      "meaning": "bệnh viện",
+      "example": "我去医院看病。"
+    },
+    {
+      "id": "x1263",
+      "level": "hsk1",
+      "hanzi": "椅子",
+      "pinyin": "yǐzi",
+      "hanviet": "Ỷ tử",
+      "meaning": "cái ghế",
+      "example": "一把椅子。"
+    },
+    {
+      "id": "x1264",
+      "level": "hsk1",
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "hanviet": "Hữu",
+      "meaning": "có",
+      "example": "我有一本书。"
+    },
+    {
+      "id": "x1265",
+      "level": "hsk1",
+      "hanzi": "有的",
+      "pinyin": "yǒude",
+      "hanviet": "Hữu đích",
+      "meaning": "có những, có người",
+      "example": "有的同学不来。"
+    },
+    {
+      "id": "x1266",
+      "level": "hsk1",
+      "hanzi": "有些",
+      "pinyin": "yǒuxiē",
+      "hanviet": "Hữu sơ",
+      "meaning": "vài, một số",
+      "example": "我有些问题。"
+    },
+    {
+      "id": "x1267",
+      "level": "hsk1",
+      "hanzi": "有点儿",
+      "pinyin": "yǒudiǎnr",
+      "hanviet": "Hữu điểm",
+      "meaning": "có một chút",
+      "example": "有点儿贵。"
+    },
+    {
+      "id": "x1268",
+      "level": "hsk1",
+      "hanzi": "雨",
+      "pinyin": "yǔ",
+      "hanviet": "Vũ",
+      "meaning": "mưa",
+      "example": "外面有雨。"
+    },
+    {
+      "id": "x1269",
+      "level": "hsk1",
+      "hanzi": "元",
+      "pinyin": "yuán",
+      "hanviet": "Nguyên",
+      "meaning": "đồng (tiền)",
+      "example": "十元。"
+    },
+    {
+      "id": "x1270",
+      "level": "hsk1",
+      "hanzi": "月",
+      "pinyin": "yuè",
+      "hanviet": "Nguyệt",
+      "meaning": "tháng, mặt trăng",
+      "example": "八个月。"
+    },
+    {
+      "id": "x1271",
+      "level": "hsk1",
+      "hanzi": "再",
+      "pinyin": "zài",
+      "hanviet": "Tái",
+      "meaning": "lại, nữa",
+      "example": "再见。"
+    },
+    {
+      "id": "x1272",
+      "level": "hsk1",
+      "hanzi": "在",
+      "pinyin": "zài",
+      "hanviet": "Tại",
+      "meaning": "ở, đang",
+      "example": "我在学校。"
+    },
+    {
+      "id": "x1273",
+      "level": "hsk1",
+      "hanzi": "再见",
+      "pinyin": "zàijiàn",
+      "hanviet": "Tái kiến",
+      "meaning": "tạm biệt",
+      "example": "老师再见!"
+    },
+    {
+      "id": "x1274",
+      "level": "hsk1",
+      "hanzi": "早",
+      "pinyin": "zǎo",
+      "hanviet": "Tảo",
+      "meaning": "sớm",
+      "example": "您早。"
+    },
+    {
+      "id": "x1275",
+      "level": "hsk1",
+      "hanzi": "早饭",
+      "pinyin": "zǎofàn",
+      "hanviet": "Tảo phạn",
+      "meaning": "bữa sáng",
+      "example": "我吃早饭。"
+    },
+    {
+      "id": "x1276",
+      "level": "hsk1",
+      "hanzi": "早上",
+      "pinyin": "zǎoshang",
+      "hanviet": "Tảo thượng",
+      "meaning": "buổi sáng",
+      "example": "早上好。"
+    },
+    {
+      "id": "x1277",
+      "level": "hsk1",
+      "hanzi": "怎么样",
+      "pinyin": "zěnmeyàng",
+      "hanviet": "Chẩm ma dạng",
+      "meaning": "như thế nào",
+      "example": "怎么样?很好。"
+    },
+    {
+      "id": "x1278",
+      "level": "hsk1",
+      "hanzi": "找",
+      "pinyin": "zhǎo",
+      "hanviet": "Triệu",
+      "meaning": "tìm kiếm",
+      "example": "我找朋友。"
+    },
+    {
+      "id": "x1279",
+      "level": "hsk1",
+      "hanzi": "这边",
+      "pinyin": "zhè biān",
+      "hanviet": "Giá biên",
+      "meaning": "đây, bên này",
+      "example": "车在这边。"
+    },
+    {
+      "id": "x1280",
+      "level": "hsk1",
+      "hanzi": "这个",
+      "pinyin": "zhè ge",
+      "hanviet": "Giá cá",
+      "meaning": "cái này",
+      "example": "这个很好。"
+    },
+    {
+      "id": "x1281",
+      "level": "hsk1",
+      "hanzi": "这里",
+      "pinyin": "zhè lǐ",
+      "hanviet": "Giá lý",
+      "meaning": "ở đây",
+      "example": "我住这里。"
+    },
+    {
+      "id": "x1282",
+      "level": "hsk1",
+      "hanzi": "真",
+      "pinyin": "zhēn",
+      "hanviet": "Chân",
+      "meaning": "thật, thật sự",
+      "example": "真好,真漂亮。"
+    },
+    {
+      "id": "x1283",
+      "level": "hsk1",
+      "hanzi": "正在",
+      "pinyin": "zhèngzài",
+      "hanviet": "Chánh tại",
+      "meaning": "đang",
+      "example": "他正在吃饭。"
+    },
+    {
+      "id": "x1284",
+      "level": "hsk1",
+      "hanzi": "这儿",
+      "pinyin": "zhèr",
+      "hanviet": "Giá nhi",
+      "meaning": "ở đây",
+      "example": "朋友在这儿。"
+    },
+    {
+      "id": "x1285",
+      "level": "hsk1",
+      "hanzi": "这些",
+      "pinyin": "zhèxiē",
+      "hanviet": "Giá sơ",
+      "meaning": "những này",
+      "example": "这些都是书。"
+    },
+    {
+      "id": "x1286",
+      "level": "hsk1",
+      "hanzi": "只",
+      "pinyin": "zhǐ",
+      "hanviet": "Chỉ",
+      "meaning": "chỉ, chỉ có",
+      "example": "只有一个人。"
+    },
+    {
+      "id": "x1287",
+      "level": "hsk1",
+      "hanzi": "知道",
+      "pinyin": "zhīdào",
+      "hanviet": "Tri đạo",
+      "meaning": "biết",
+      "example": "我知道了。"
+    },
+    {
+      "id": "x1288",
+      "level": "hsk1",
+      "hanzi": "中国",
+      "pinyin": "Zhōngguó",
+      "hanviet": "Trung quốc",
+      "meaning": "Trung Quốc",
+      "example": "我去中国。"
+    },
+    {
+      "id": "x1289",
+      "level": "hsk1",
+      "hanzi": "中文",
+      "pinyin": "Zhōngwén",
+      "hanviet": "Trung văn",
+      "meaning": "tiếng Trung",
+      "example": "我学中文。"
+    },
+    {
+      "id": "x1290",
+      "level": "hsk1",
+      "hanzi": "中午",
+      "pinyin": "zhōngwǔ",
+      "hanviet": "Trung ngọ",
+      "meaning": "buổi trưa",
+      "example": "中午我吃午饭。"
+    },
+    {
+      "id": "x1291",
+      "level": "hsk1",
+      "hanzi": "中学",
+      "pinyin": "zhōngxué",
+      "hanviet": "Trung học",
+      "meaning": "trường trung học",
+      "example": "弟弟上中学。"
+    },
+    {
+      "id": "x1292",
+      "level": "hsk1",
+      "hanzi": "中学生",
+      "pinyin": "zhōngxuéshēng",
+      "hanviet": "Trung học sinh",
+      "meaning": "học sinh trung học",
+      "example": "他是中学生。"
+    },
+    {
+      "id": "x1293",
+      "level": "hsk1",
+      "hanzi": "住",
+      "pinyin": "zhù",
+      "hanviet": "Trụ",
+      "meaning": "ở, sống",
+      "example": "我住这儿。"
+    },
+    {
+      "id": "x1294",
+      "level": "hsk1",
+      "hanzi": "桌子",
+      "pinyin": "zhuōzi",
+      "hanviet": "Trác tử",
+      "meaning": "cái bàn",
+      "example": "桌子上有一本书。"
+    },
+    {
+      "id": "x1295",
+      "level": "hsk1",
+      "hanzi": "字",
+      "pinyin": "zì",
+      "hanviet": "Tự",
+      "meaning": "chữ",
+      "example": "我写字。"
+    },
+    {
+      "id": "x1296",
+      "level": "hsk1",
+      "hanzi": "坐",
+      "pinyin": "zuò",
+      "hanviet": "Tọa",
+      "meaning": "ngồi, đi (xe)",
+      "example": "请坐,坐出租车。"
+    },
+    {
+      "id": "x1297",
+      "level": "hsk1",
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "hanviet": "Tác",
+      "meaning": "làm",
+      "example": "妈妈做饭。"
+    },
+    {
+      "id": "x1298",
+      "level": "hsk1",
+      "hanzi": "做饭",
+      "pinyin": "zuò fàn",
+      "hanviet": "Tác phạn",
+      "meaning": "nấu cơm",
+      "example": "妈妈做饭。"
     },
     {
       "id": "x25",
