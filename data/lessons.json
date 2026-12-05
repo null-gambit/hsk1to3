@@ -90,7 +90,7 @@
           "hanzi": "你",
           "pinyin": "nǐ",
           "meaning": "Bạn (ngôi hai)",
-          "hanviet": "Nhĩ",
+          "hanviet": "Nễ",
           "example": "你好，我是学生。"
         },
         {
@@ -122,7 +122,7 @@
           "hanzi": "叫",
           "pinyin": "jiào",
           "meaning": "Tên là, gọi",
-          "hanviet": "Giáo",
+          "hanviet": "Khiếu",
           "example": "你叫什么名字？"
         },
         {
@@ -130,7 +130,7 @@
           "hanzi": "认识",
           "pinyin": "rènshi",
           "meaning": "Quen biết",
-          "hanviet": "Nhận thức",
+          "hanviet": "Nhận Thức",
           "example": "认识你很高兴。"
         }
       ],
@@ -275,7 +275,7 @@
           "hanzi": "什么",
           "pinyin": "shénme",
           "meaning": "Cái gì",
-          "hanviet": "Thập ma",
+          "hanviet": "Thậm Ma",
           "example": "你想吃什么？"
         },
         {
@@ -283,7 +283,7 @@
           "hanzi": "怎么",
           "pinyin": "zěnme",
           "meaning": "Như thế nào",
-          "hanviet": "Tử ma",
+          "hanviet": "Chẩm Ma",
           "example": "这个字怎么读？"
         },
         {
@@ -291,7 +291,7 @@
           "hanzi": "吃",
           "pinyin": "chī",
           "meaning": "Ăn",
-          "hanviet": "Ngật",
+          "hanviet": "Cật",
           "example": "我早上吃包子。"
         },
         {
@@ -457,7 +457,7 @@
           "hanzi": "今天",
           "pinyin": "jīntiān",
           "meaning": "Hôm nay",
-          "hanviet": "Kim thiên",
+          "hanviet": "Kim Thiên",
           "example": "今天我很忙。"
         },
         {
@@ -465,7 +465,7 @@
           "hanzi": "明天",
           "pinyin": "míngtiān",
           "meaning": "Ngày mai",
-          "hanviet": "Minh thiên",
+          "hanviet": "Minh Thiên",
           "example": "明天我们开会。"
         },
         {
@@ -473,7 +473,7 @@
           "hanzi": "昨天",
           "pinyin": "zuótiān",
           "meaning": "Hôm qua",
-          "hanviet": "Tạc thiên",
+          "hanviet": "Tạc Thiên",
           "example": "昨天下雨了。"
         },
         {
@@ -481,7 +481,7 @@
           "hanzi": "现在",
           "pinyin": "xiànzài",
           "meaning": "Bây giờ",
-          "hanviet": "Hiện tại",
+          "hanviet": "Hiện Tại",
           "example": "现在几点？"
         },
         {
@@ -489,7 +489,7 @@
           "hanzi": "几点",
           "pinyin": "jǐ diǎn",
           "meaning": "Mấy giờ",
-          "hanviet": "Kỷ điểm",
+          "hanviet": "Kỷ Điểm",
           "example": "你几点下班？"
         },
         {
@@ -497,7 +497,7 @@
           "hanzi": "时候",
           "pinyin": "shíhou",
           "meaning": "Lúc, thời điểm",
-          "hanviet": "Thì hầu",
+          "hanviet": "Thời Hậu",
           "example": "你什么时候回家？"
         }
       ],
@@ -576,7 +576,7 @@
           "hanzi": "喝",
           "pinyin": "hē",
           "meaning": "Uống",
-          "hanviet": "Hát",
+          "hanviet": "Húp",
           "example": "他喝咖啡。"
         },
         {
@@ -592,7 +592,7 @@
           "hanzi": "多少钱",
           "pinyin": "duōshao qián",
           "meaning": "Bao nhiêu tiền",
-          "hanviet": "Đa thiểu tiền",
+          "hanviet": "Đa Thiểu Tiền",
           "example": "这个多少钱？"
         },
         {
@@ -679,7 +679,7 @@
           "hanzi": "哪儿",
           "pinyin": "nǎr",
           "meaning": "Ở đâu",
-          "hanviet": "Na nhi",
+          "hanviet": "Nả Nhi",
           "example": "你在哪儿住？"
         },
         {
@@ -703,7 +703,7 @@
           "hanzi": "谁",
           "pinyin": "shuí",
           "meaning": "Ai",
-          "hanviet": "Thùy",
+          "hanviet": "Thuỳ",
           "example": "他是谁？"
         },
         {
@@ -793,7 +793,7 @@
           "hanzi": "为什么",
           "pinyin": "wèi shénme",
           "meaning": "Tại sao",
-          "hanviet": "Vị thập ma",
+          "hanviet": "Vị Thậm Ma",
           "example": "你为什么今天加班？"
         }
       ],
@@ -981,7 +981,7 @@
           "hanzi": "认识",
           "pinyin": "rènshi",
           "meaning": "Nhận biết",
-          "hanviet": "Nhận thức",
+          "hanviet": "Nhận Thức",
           "example": "我认识三百个汉语词了。"
         },
         {
@@ -1035,7 +1035,7 @@
           "hanzi": "学习",
           "pinyin": "xuéxí",
           "meaning": "Học tập",
-          "hanviet": "Học tập",
+          "hanviet": "Học Tập",
           "example": "每天晚上我学习汉语。"
         },
         {
@@ -1043,7 +1043,7 @@
           "hanzi": "觉得",
           "pinyin": "juéde",
           "meaning": "Cảm thấy",
-          "hanviet": "Giác đắc",
+          "hanviet": "Giác Đắc",
           "example": "我觉得写汉字很有意思。"
         },
         {
@@ -1051,7 +1051,7 @@
           "hanzi": "简单",
           "pinyin": "jiǎndān",
           "meaning": "Đơn giản",
-          "hanviet": "Giản đơn",
+          "hanviet": "Giản Đơn",
           "example": "这个字很简单。"
         },
         {
@@ -1059,7 +1059,7 @@
           "hanzi": "容易",
           "pinyin": "róngyì",
           "meaning": "Dễ dàng",
-          "hanviet": "Dung dị",
+          "hanviet": "Dung Dịch",
           "example": "多练就容易记住。"
         }
       ],
@@ -1111,7 +1111,7 @@
           "hanzi": "希望",
           "pinyin": "xīwàng",
           "meaning": "Hy vọng",
-          "hanviet": "Hy vọng",
+          "hanviet": "Hy Vọng",
           "example": "我希望明年去中国旅游。"
         },
         {
@@ -1119,7 +1119,7 @@
           "hanzi": "已经",
           "pinyin": "yǐjīng",
           "meaning": "Đã",
-          "hanviet": "Dĩ kinh",
+          "hanviet": "Dĩ Kinh",
           "example": "我已经买好机票了。"
         },
         {
@@ -1187,7 +1187,7 @@
           "hanzi": "可以",
           "pinyin": "kěyǐ",
           "meaning": "Có thể",
-          "hanviet": "Khả dĩ",
+          "hanviet": "Khả Dĩ",
           "example": "你可以帮帮我吗？"
         },
         {
@@ -1195,7 +1195,7 @@
           "hanzi": "问题",
           "pinyin": "wèntí",
           "meaning": "Vấn đề, câu hỏi",
-          "hanviet": "Vấn đề",
+          "hanviet": "Vấn Đề",
           "example": "我有一个问题想问你。"
         },
         {
@@ -1203,7 +1203,7 @@
           "hanzi": "回答",
           "pinyin": "huídá",
           "meaning": "Trả lời",
-          "hanviet": "Hồi đáp",
+          "hanviet": "Hồi Đáp",
           "example": "谢谢你的回答。"
         }
       ],
@@ -1271,7 +1271,7 @@
           "hanzi": "办法",
           "pinyin": "bànfǎ",
           "meaning": "Cách thức, biện pháp",
-          "hanviet": "Biện pháp",
+          "hanviet": "Biện Pháp",
           "example": "这个办法很方便。"
         }
       ],
@@ -1331,7 +1331,7 @@
           "hanzi": "重要",
           "pinyin": "zhòngyào",
           "meaning": "Quan trọng",
-          "hanviet": "Trọng yếu",
+          "hanviet": "Trọng Yếu",
           "example": "身体健康很重要。"
         },
         {
@@ -1391,7 +1391,7 @@
           "hanzi": "因为",
           "pinyin": "yīnwèi",
           "meaning": "Bởi vì",
-          "hanviet": "Nhân vị",
+          "hanviet": "Nhân Vị",
           "example": "因为忙，我没去。"
         },
         {
@@ -1399,7 +1399,7 @@
           "hanzi": "所以",
           "pinyin": "suǒyǐ",
           "meaning": "Cho nên",
-          "hanviet": "Sở dĩ",
+          "hanviet": "Sở Dĩ",
           "example": "他累了，所以早睡了。"
         },
         {
@@ -1407,7 +1407,7 @@
           "hanzi": "虽然",
           "pinyin": "suīrán",
           "meaning": "Tuy rằng",
-          "hanviet": "Tuy nhiên",
+          "hanviet": "Tuy Nhiên",
           "example": "虽然难，我也要学。"
         },
         {
@@ -1415,7 +1415,7 @@
           "hanzi": "但是",
           "pinyin": "dànshì",
           "meaning": "Nhưng",
-          "hanviet": "Đãn thị",
+          "hanviet": "Đãn Thị",
           "example": "我想去，但是没时间。"
         }
       ],
@@ -1467,7 +1467,7 @@
           "hanzi": "认真",
           "pinyin": "rènzhēn",
           "meaning": "Nghiêm túc",
-          "hanviet": "Nhận chân",
+          "hanviet": "Nhận Chân",
           "example": "他复习得很认真。"
         },
         {
@@ -1475,7 +1475,7 @@
           "hanzi": "开始",
           "pinyin": "kāishǐ",
           "meaning": "Bắt đầu",
-          "hanviet": "Khai thủy",
+          "hanviet": "Khai Thuỷ",
           "example": "考试马上开始了。"
         }
       ],
@@ -1527,7 +1527,7 @@
           "hanzi": "解决",
           "pinyin": "jiějué",
           "meaning": "Giải quyết",
-          "hanviet": "Giải quyết",
+          "hanviet": "Giải Quyết",
           "example": "我们把这个问题解决了。"
         },
         {
@@ -1535,7 +1535,7 @@
           "hanzi": "影响",
           "pinyin": "yǐngxiǎng",
           "meaning": "Ảnh hưởng",
-          "hanviet": "Ảnh hưởng",
+          "hanviet": "Ảnh Hưởng",
           "example": "环境对人有很大影响。"
         },
         {
@@ -1608,7 +1608,7 @@
           "hanzi": "变化",
           "pinyin": "biàn huà",
           "meaning": "Sự thay đổi, biến đổi",
-          "hanviet": "Biến hóa",
+          "hanviet": "Biến Hoá",
           "example": "天气变化很大。"
         },
         {
@@ -1616,7 +1616,7 @@
           "hanzi": "后来",
           "pinyin": "hòu lái",
           "meaning": "Sau đó, về sau",
-          "hanviet": "Hậu lai",
+          "hanviet": "Hậu Lai",
           "example": "我们先吃了饭，后来去看电影。"
         },
         {
@@ -1624,7 +1624,7 @@
           "hanzi": "了解",
           "pinyin": "liǎo jiě",
           "meaning": "Hiểu, biết rõ",
-          "hanviet": "Liễu giải",
+          "hanviet": "Liễu Giải",
           "example": "我不太了解他。"
         }
       ],
@@ -1676,7 +1676,7 @@
           "hanzi": "以前",
           "pinyin": "yǐ qián",
           "meaning": "Trước đây, trước kia",
-          "hanviet": "Dĩ tiền",
+          "hanviet": "Dĩ Tiền",
           "example": "我以前不认识他。"
         },
         {
@@ -1684,7 +1684,7 @@
           "hanzi": "认为",
           "pinyin": "rèn wéi",
           "meaning": "Cho rằng, nhận định",
-          "hanviet": "Nhận vi",
+          "hanviet": "Nhận Vi",
           "example": "我认为这个办法不错。"
         },
         {
@@ -1692,7 +1692,7 @@
           "hanzi": "决定",
           "pinyin": "juédìng",
           "meaning": "Quyết định",
-          "hanviet": "Quyết định",
+          "hanviet": "Quyết Định",
           "example": "我们决定用新方案。"
         }
       ],
@@ -1744,7 +1744,7 @@
           "hanzi": "别人",
           "pinyin": "bié rén",
           "meaning": "Người khác",
-          "hanviet": "Biệt nhân",
+          "hanviet": "Biệt Nhân",
           "example": "别人都走了。"
         },
         {
@@ -1752,7 +1752,7 @@
           "hanzi": "不同",
           "pinyin": "bù tóng",
           "meaning": "Khác nhau, không giống",
-          "hanviet": "Bất đồng",
+          "hanviet": "Bất Đồng",
           "example": "我们是不同的人。"
         },
         {
@@ -1760,7 +1760,7 @@
           "hanzi": "差不多",
           "pinyin": "chà bu duō",
           "meaning": "Gần như, hầu như",
-          "hanviet": "Sai bất đa",
+          "hanviet": "Sai Bất Đa",
           "example": "时间差不多了。"
         }
       ],
@@ -1812,7 +1812,7 @@
           "hanzi": "一般",
           "pinyin": "yì bān",
           "meaning": "Nói chung, đại khái",
-          "hanviet": "Nhất ban",
+          "hanviet": "Nhất Ban",
           "example": "我一般早上七点起床。"
         },
         {
@@ -1820,7 +1820,7 @@
           "hanzi": "关系",
           "pinyin": "guānxi",
           "meaning": "Mối quan hệ",
-          "hanviet": "Quan hệ",
+          "hanviet": "Quan Hệ",
           "example": "语言和文化关系很密切。"
         },
         {
@@ -1828,7 +1828,7 @@
           "hanzi": "满意",
           "pinyin": "mǎnyì",
           "meaning": "Hài lòng",
-          "hanviet": "Mãn ý",
+          "hanviet": "Mãn Ý",
           "example": "我对自己的进步很满意。"
         }
       ],
@@ -1896,7 +1896,7 @@
           "hanzi": "水平",
           "pinyin": "shuǐpíng",
           "meaning": "Trình độ",
-          "hanviet": "Thủy bình",
+          "hanviet": "Thuỷ Bình",
           "example": "他的口语水平提高了很多。"
         }
       ],
@@ -1948,7 +1948,7 @@
           "hanzi": "总是",
           "pinyin": "zǒng shì",
           "meaning": "Luôn luôn",
-          "hanviet": "Tổng thị",
+          "hanviet": "Tổng Thị",
           "example": "他总是很忙。"
         },
         {
@@ -1956,7 +1956,7 @@
           "hanzi": "比如",
           "pinyin": "bǐ rú",
           "meaning": "Ví dụ như",
-          "hanviet": "Tỷ như",
+          "hanviet": "Tỷ Như",
           "example": "比如，我喜欢吃米饭。"
         }
       ],

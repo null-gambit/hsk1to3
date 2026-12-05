@@ -8,7 +8,7 @@
       "hanzi": "你",
       "pinyin": "nǐ",
       "meaning": "Bạn (ngôi hai)",
-      "hanviet": "Nhĩ",
+      "hanviet": "Nễ",
       "example": "你好，我是学生。"
     },
     {
@@ -80,7 +80,7 @@
       "hanzi": "什么",
       "pinyin": "shénme",
       "meaning": "Gì, cái gì",
-      "hanviet": "Thập ma",
+      "hanviet": "Thậm Ma",
       "example": "你想吃什么？"
     },
     {
@@ -89,7 +89,7 @@
       "hanzi": "学习",
       "pinyin": "xuéxí",
       "meaning": "Học tập",
-      "hanviet": "Học tập",
+      "hanviet": "Học Tập",
       "example": "每天晚上我学习汉语。"
     },
     {
@@ -98,7 +98,7 @@
       "hanzi": "觉得",
       "pinyin": "juéde",
       "meaning": "Cảm thấy, nghĩ",
-      "hanviet": "Giác đắc",
+      "hanviet": "Giác Đắc",
       "example": "我觉得很有意思。"
     },
     {
@@ -116,7 +116,7 @@
       "hanzi": "可以",
       "pinyin": "kěyǐ",
       "meaning": "Có thể",
-      "hanviet": "Khả dĩ",
+      "hanviet": "Khả Dĩ",
       "example": "你可以帮帮我吗？"
     },
     {
@@ -125,7 +125,7 @@
       "hanzi": "怎么",
       "pinyin": "zěnme",
       "meaning": "Như thế nào",
-      "hanviet": "Chẩm ma",
+      "hanviet": "Chẩm Ma",
       "example": "你怎么了？"
     },
     {
@@ -134,7 +134,7 @@
       "hanzi": "哪儿",
       "pinyin": "nǎr",
       "meaning": "Ở đâu",
-      "hanviet": "Na nhi",
+      "hanviet": "Nả Nhi",
       "example": "你在哪儿住？"
     },
     {
@@ -143,7 +143,7 @@
       "hanzi": "时候",
       "pinyin": "shíhou",
       "meaning": "Lúc, thời điểm",
-      "hanviet": "Thì hầu",
+      "hanviet": "Thời Hậu",
       "example": "什么时候下班？"
     },
     {
@@ -152,7 +152,7 @@
       "hanzi": "今天",
       "pinyin": "jīntiān",
       "meaning": "Hôm nay",
-      "hanviet": "Kim thiên",
+      "hanviet": "Kim Thiên",
       "example": "今天我很忙。"
     },
     {
@@ -161,7 +161,7 @@
       "hanzi": "明天",
       "pinyin": "míngtiān",
       "meaning": "Ngày mai",
-      "hanviet": "Minh thiên",
+      "hanviet": "Minh Thiên",
       "example": "明天我们开会。"
     },
     {
@@ -170,7 +170,7 @@
       "hanzi": "昨天",
       "pinyin": "zuótiān",
       "meaning": "Hôm qua",
-      "hanviet": "Tạc thiên",
+      "hanviet": "Tạc Thiên",
       "example": "昨天下雨了。"
     },
     {
@@ -206,7 +206,7 @@
       "hanzi": "吃",
       "pinyin": "chī",
       "meaning": "Ăn",
-      "hanviet": "Ngật",
+      "hanviet": "Cật",
       "example": "我吃早饭。"
     },
     {
@@ -215,7 +215,7 @@
       "hanzi": "喝",
       "pinyin": "hē",
       "meaning": "Uống",
-      "hanviet": "Hát",
+      "hanviet": "Húp",
       "example": "他喝咖啡。"
     },
     {
@@ -251,7 +251,7 @@
       "hanzi": "现在",
       "pinyin": "xiànzài",
       "meaning": "Bây giờ",
-      "hanviet": "Hiện tại",
+      "hanviet": "Hiện Tại",
       "example": "现在几点？"
     },
     {
@@ -260,7 +260,7 @@
       "hanzi": "几点",
       "pinyin": "jǐ diǎn",
       "meaning": "Mấy giờ",
-      "hanviet": "Kỷ điểm",
+      "hanviet": "Kỷ Điểm",
       "example": "现在几点？"
     },
     {
@@ -269,7 +269,7 @@
       "hanzi": "谁",
       "pinyin": "shéi",
       "meaning": "Ai",
-      "hanviet": "Thùy",
+      "hanviet": "Thuỳ",
       "example": "你是谁？"
     },
     {
@@ -278,7 +278,7 @@
       "hanzi": "多少钱",
       "pinyin": "duōshao qián",
       "meaning": "Bao nhiêu tiền",
-      "hanviet": "Đa thiểu tiền",
+      "hanviet": "Đa Thiểu Tiền",
       "example": "这个多少钱？"
     },
     {
@@ -287,7 +287,7 @@
       "hanzi": "认识",
       "pinyin": "rènshi",
       "meaning": "Nhận biết, quen",
-      "hanviet": "Nhận thức",
+      "hanviet": "Nhận Thức",
       "example": "我认识他。"
     },
     {
@@ -296,7 +296,7 @@
       "hanzi": "叫",
       "pinyin": "jiào",
       "meaning": "Gọi, tên là",
-      "hanviet": "Khiêu",
+      "hanviet": "Khiếu",
       "example": "我叫大卫。"
     },
     {
@@ -331,7 +331,7 @@
       "level": "hsk1",
       "hanzi": "爸爸",
       "pinyin": "bàba",
-      "hanviet": "Bá bá",
+      "hanviet": "Ba Ba",
       "meaning": "bố, cha",
       "example": "我爸爸是老师。"
     },
@@ -349,7 +349,7 @@
       "level": "hsk1",
       "hanzi": "白天",
       "pinyin": "báitiān",
-      "hanviet": "Bạch thiên",
+      "hanviet": "Bạch Thiên",
       "meaning": "ban ngày",
       "example": "白天我不休息。"
     },
@@ -367,7 +367,7 @@
       "level": "hsk1",
       "hanzi": "包子",
       "pinyin": "bāozi",
-      "hanviet": "Bao tử",
+      "hanviet": "Bao Tử",
       "meaning": "bánh bao",
       "example": "我喜欢吃包子。"
     },
@@ -376,7 +376,7 @@
       "level": "hsk1",
       "hanzi": "杯子",
       "pinyin": "bēizi",
-      "hanviet": "Bôi tử",
+      "hanviet": "Bôi Tử",
       "meaning": "cái ly, chén",
       "example": "这是一个杯子。"
     },
@@ -412,7 +412,7 @@
       "level": "hsk1",
       "hanzi": "不客气",
       "pinyin": "bú kèqi",
-      "hanviet": "Bất khách khí",
+      "hanviet": "Bất Khách Khí",
       "meaning": "không có chi, đừng khách sáo",
       "example": "不客气,再见。"
     },
@@ -421,7 +421,7 @@
       "level": "hsk1",
       "hanzi": "不要",
       "pinyin": "búyào",
-      "hanviet": "Bất yếu",
+      "hanviet": "Bất Yếu",
       "meaning": "đừng, không muốn",
       "example": "不要担心。"
     },
@@ -457,7 +457,7 @@
       "level": "hsk1",
       "hanzi": "超市",
       "pinyin": "chāoshì",
-      "hanviet": "Siêu thị",
+      "hanviet": "Siêu Thị",
       "meaning": "siêu thị",
       "example": "我去超市买菜。"
     },
@@ -484,7 +484,7 @@
       "level": "hsk1",
       "hanzi": "出租车",
       "pinyin": "chūzūchē",
-      "hanviet": "Xuất tô xa",
+      "hanviet": "Xuất Tô Xa",
       "meaning": "xe taxi, xe thuê",
       "example": "出租车在路上。"
     },
@@ -502,7 +502,7 @@
       "level": "hsk1",
       "hanzi": "打电话",
       "pinyin": "dǎ diànhuà",
-      "hanviet": "Đãi điện thoại",
+      "hanviet": "Đả Điện Thoại",
       "meaning": "gọi điện thoại",
       "example": "他给妈妈打电话。"
     },
@@ -511,7 +511,7 @@
       "level": "hsk1",
       "hanzi": "大家",
       "pinyin": "dàjiā",
-      "hanviet": "Đại gia",
+      "hanviet": "Đại Gia",
       "meaning": "mọi người",
       "example": "大家好。"
     },
@@ -529,7 +529,7 @@
       "level": "hsk1",
       "hanzi": "大学",
       "pinyin": "dàxué",
-      "hanviet": "Đại học",
+      "hanviet": "Đại Học",
       "meaning": "trường đại học",
       "example": "他在大学学习。"
     },
@@ -538,7 +538,7 @@
       "level": "hsk1",
       "hanzi": "大学生",
       "pinyin": "dàxuéshēng",
-      "hanviet": "Đại học sinh",
+      "hanviet": "Đại Học Sinh",
       "meaning": "sinh viên đại học",
       "example": "我是大学生。"
     },
@@ -583,7 +583,7 @@
       "level": "hsk1",
       "hanzi": "电话",
       "pinyin": "diànhuà",
-      "hanviet": "Điện thoại",
+      "hanviet": "Điện Thoại",
       "meaning": "điện thoại",
       "example": "他打电话。"
     },
@@ -592,7 +592,7 @@
       "level": "hsk1",
       "hanzi": "电脑",
       "pinyin": "diànnǎo",
-      "hanviet": "Điện não",
+      "hanviet": "Điện Não",
       "meaning": "máy tính",
       "example": "电脑很好用。"
     },
@@ -601,7 +601,7 @@
       "level": "hsk1",
       "hanzi": "电视",
       "pinyin": "diànshì",
-      "hanviet": "Điện thị",
+      "hanviet": "Điện Thị",
       "meaning": "tivi",
       "example": "我看电视。"
     },
@@ -610,7 +610,7 @@
       "level": "hsk1",
       "hanzi": "电影",
       "pinyin": "diànyǐng",
-      "hanviet": "Điện ảnh",
+      "hanviet": "Điện Ảnh",
       "meaning": "phim, phim ảnh",
       "example": "电影很好看。"
     },
@@ -619,7 +619,7 @@
       "level": "hsk1",
       "hanzi": "电影院",
       "pinyin": "diànyǐngyuàn",
-      "hanviet": "Điện ảnh viện",
+      "hanviet": "Điện Ảnh Viện",
       "meaning": "rạp chiếu phim",
       "example": "我们去电影院看电影。"
     },
@@ -628,7 +628,7 @@
       "level": "hsk1",
       "hanzi": "弟弟",
       "pinyin": "dìdi",
-      "hanviet": "Đệ đệ",
+      "hanviet": "Đệ Đệ",
       "meaning": "em trai",
       "example": "弟弟是学生。"
     },
@@ -637,7 +637,7 @@
       "level": "hsk1",
       "hanzi": "东西",
       "pinyin": "dōngxi",
-      "hanviet": "Đông tây",
+      "hanviet": "Đông Tây",
       "meaning": "đồ vật, đồ đạc",
       "example": "他买东西。"
     },
@@ -655,7 +655,7 @@
       "level": "hsk1",
       "hanzi": "读",
       "pinyin": "dú",
-      "hanviet": "Độc",
+      "hanviet": "Đọc",
       "meaning": "đọc",
       "example": "我读汉字。"
     },
@@ -673,7 +673,7 @@
       "level": "hsk1",
       "hanzi": "对不起",
       "pinyin": "duìbuqǐ",
-      "hanviet": "Đối bất khởi",
+      "hanviet": "Đối Bất Khởi",
       "meaning": "xin lỗi",
       "example": "对不起,我迟到了。"
     },
@@ -691,7 +691,7 @@
       "level": "hsk1",
       "hanzi": "多少",
       "pinyin": "duōshao",
-      "hanviet": "Đa thiểu",
+      "hanviet": "Đa Thiểu",
       "meaning": "bao nhiêu",
       "example": "这要多少钱?"
     },
@@ -700,7 +700,7 @@
       "level": "hsk1",
       "hanzi": "读书",
       "pinyin": "dú shū",
-      "hanviet": "Độc thư",
+      "hanviet": "Đọc Thư",
       "meaning": "đọc sách",
       "example": "弟弟在读书。"
     },
@@ -718,7 +718,7 @@
       "level": "hsk1",
       "hanzi": "儿子",
       "pinyin": "érzi",
-      "hanviet": "Nhi tử",
+      "hanviet": "Nhi Tử",
       "meaning": "con trai",
       "example": "我儿子今年八岁。"
     },
@@ -736,7 +736,7 @@
       "level": "hsk1",
       "hanzi": "饭店",
       "pinyin": "fàndiàn",
-      "hanviet": "Phạn điếm",
+      "hanviet": "Phạn Điếm",
       "meaning": "khách sạn, nhà hàng",
       "example": "饭店在这边。"
     },
@@ -745,7 +745,7 @@
       "level": "hsk1",
       "hanzi": "房间",
       "pinyin": "fángjiān",
-      "hanviet": "Phòng gian",
+      "hanviet": "Phòng Gian",
       "meaning": "căn phòng",
       "example": "我的房间很小。"
     },
@@ -754,7 +754,7 @@
       "level": "hsk1",
       "hanzi": "非常",
       "pinyin": "fēicháng",
-      "hanviet": "Phi thường",
+      "hanviet": "Phi Thường",
       "meaning": "rất, vô cùng",
       "example": "我非常高兴。"
     },
@@ -763,7 +763,7 @@
       "level": "hsk1",
       "hanzi": "飞机",
       "pinyin": "fēijī",
-      "hanviet": "Phi cơ",
+      "hanviet": "Phi Cơ",
       "meaning": "máy bay",
       "example": "飞机很贵。"
     },
@@ -781,7 +781,7 @@
       "level": "hsk1",
       "hanzi": "分钟",
       "pinyin": "fēnzhōng",
-      "hanviet": "Phân chung",
+      "hanviet": "Phân Chung",
       "meaning": "phút",
       "example": "我等了二十分钟。"
     },
@@ -790,7 +790,7 @@
       "level": "hsk1",
       "hanzi": "高兴",
       "pinyin": "gāoxìng",
-      "hanviet": "Cao hứng",
+      "hanviet": "Cao Hứng",
       "meaning": "vui, vui vẻ",
       "example": "我很高兴。"
     },
@@ -817,7 +817,7 @@
       "level": "hsk1",
       "hanzi": "哥哥",
       "pinyin": "gēge",
-      "hanviet": "Ca ca",
+      "hanviet": "Ca Ca",
       "meaning": "anh trai",
       "example": "哥哥是大学生。"
     },
@@ -835,7 +835,7 @@
       "level": "hsk1",
       "hanzi": "公司",
       "pinyin": "gōngsī",
-      "hanviet": "Công ty",
+      "hanviet": "Công Ti",
       "meaning": "công ty",
       "example": "爸爸在公司上班。"
     },
@@ -844,7 +844,7 @@
       "level": "hsk1",
       "hanzi": "工作",
       "pinyin": "gōngzuò",
-      "hanviet": "Công tác",
+      "hanviet": "Công Tác",
       "meaning": "công việc, làm việc",
       "example": "他工作很忙。"
     },
@@ -889,7 +889,7 @@
       "level": "hsk1",
       "hanzi": "孩子",
       "pinyin": "háizi",
-      "hanviet": "Hài tử",
+      "hanviet": "Hài Tử",
       "meaning": "trẻ em, con",
       "example": "孩子们在玩儿。"
     },
@@ -898,7 +898,7 @@
       "level": "hsk1",
       "hanzi": "汉语",
       "pinyin": "hànyǔ",
-      "hanviet": "Hán ngữ",
+      "hanviet": "Hán Ngữ",
       "meaning": "tiếng Hán",
       "example": "我学习汉语。"
     },
@@ -907,7 +907,7 @@
       "level": "hsk1",
       "hanzi": "汉字",
       "pinyin": "hànzì",
-      "hanviet": "Hán tự",
+      "hanviet": "Hán Tự",
       "meaning": "chữ Hán",
       "example": "我写汉字。"
     },
@@ -926,7 +926,7 @@
       "hanzi": "问题",
       "pinyin": "wèntí",
       "meaning": "Vấn đề, câu hỏi",
-      "hanviet": "Vấn đề",
+      "hanviet": "Vấn Đề",
       "example": "他问我一个问题。"
     },
     {
@@ -934,7 +934,7 @@
       "level": "hsk1",
       "hanzi": "好吃",
       "pinyin": "hǎochī",
-      "hanviet": "Hảo ngật",
+      "hanviet": "Hảo Cật",
       "meaning": "ngon",
       "example": "菜很好吃。"
     },
@@ -943,7 +943,7 @@
       "level": "hsk1",
       "hanzi": "好看",
       "pinyin": "hǎokàn",
-      "hanviet": "Hảo khán",
+      "hanviet": "Hảo Khán",
       "meaning": "đẹp, hay",
       "example": "衣服很好看。"
     },
@@ -952,7 +952,7 @@
       "level": "hsk1",
       "hanzi": "好听",
       "pinyin": "hǎotīng",
-      "hanviet": "Hảo thính",
+      "hanviet": "Hảo Thính",
       "meaning": "hay (đẹp tai)",
       "example": "歌儿很好听。"
     },
@@ -961,7 +961,7 @@
       "level": "hsk1",
       "hanzi": "好玩儿",
       "pinyin": "hǎowánr",
-      "hanviet": "Hảo ngoạn",
+      "hanviet": "Hảo Ngoạn",
       "meaning": "vui thú",
       "example": "今天好玩儿。"
     },
@@ -970,7 +970,7 @@
       "level": "hsk1",
       "hanzi": "和",
       "pinyin": "hé",
-      "hanviet": "Hòa",
+      "hanviet": "Hoà",
       "meaning": "và, với",
       "example": "我和爸爸去。"
     },
@@ -1015,7 +1015,7 @@
       "level": "hsk1",
       "hanzi": "火车",
       "pinyin": "huǒchē",
-      "hanviet": "Hỏa xa",
+      "hanviet": "Hoả Xa",
       "meaning": "tàu hỏa",
       "example": "火车站在那边。"
     },
@@ -1024,7 +1024,7 @@
       "level": "hsk1",
       "hanzi": "几",
       "pinyin": "jǐ",
-      "hanviet": "Cơ",
+      "hanviet": "Kỷ",
       "meaning": "mấy",
       "example": "几个人?"
     },
@@ -1060,7 +1060,7 @@
       "level": "hsk1",
       "hanzi": "饺子",
       "pinyin": "jiǎozi",
-      "hanviet": "Giảo tử",
+      "hanviet": "Cảo Tử",
       "meaning": "bánh chẻo",
       "example": "我们吃饺子。"
     },
@@ -1069,7 +1069,7 @@
       "level": "hsk1",
       "hanzi": "家人",
       "pinyin": "jiārén",
-      "hanviet": "Gia nhân",
+      "hanviet": "Gia Nhân",
       "meaning": "người nhà",
       "example": "我的家人很好。"
     },
@@ -1078,7 +1078,7 @@
       "level": "hsk1",
       "hanzi": "鸡蛋",
       "pinyin": "jīdàn",
-      "hanviet": "Kê đản",
+      "hanviet": "Kê Đản",
       "meaning": "trứng gà",
       "example": "我吃鸡蛋。"
     },
@@ -1087,7 +1087,7 @@
       "level": "hsk1",
       "hanzi": "姐姐",
       "pinyin": "jiějie",
-      "hanviet": "Tỉ tỷ",
+      "hanviet": "Tỷ Tỷ",
       "meaning": "chị gái",
       "example": "姐姐喜欢唱歌。"
     },
@@ -1096,7 +1096,7 @@
       "level": "hsk1",
       "hanzi": "今年",
       "pinyin": "jīnnián",
-      "hanviet": "Kim niên",
+      "hanviet": "Kim Niên",
       "meaning": "năm nay",
       "example": "今年我二十岁。"
     },
@@ -1123,7 +1123,7 @@
       "level": "hsk1",
       "hanzi": "开车",
       "pinyin": "kāi chē",
-      "hanviet": "Khai xa",
+      "hanviet": "Khai Xa",
       "meaning": "lái xe",
       "example": "爸爸开车。"
     },
@@ -1132,7 +1132,7 @@
       "level": "hsk1",
       "hanzi": "看病",
       "pinyin": "kàn bìng",
-      "hanviet": "Khán bệnh",
+      "hanviet": "Khán Bệnh",
       "meaning": "khám bệnh",
       "example": "医生看病。"
     },
@@ -1141,7 +1141,7 @@
       "level": "hsk1",
       "hanzi": "看见",
       "pinyin": "kànjiàn",
-      "hanviet": "Khán kiến",
+      "hanviet": "Khán Kiến",
       "meaning": "trông thấy",
       "example": "我看见老师。"
     },
@@ -1150,7 +1150,7 @@
       "level": "hsk1",
       "hanzi": "课",
       "pinyin": "kè",
-      "hanviet": "Khóa",
+      "hanviet": "Khoá",
       "meaning": "tiết học, bài học",
       "example": "上课,一节课。"
     },
@@ -1168,7 +1168,7 @@
       "level": "hsk1",
       "hanzi": "块",
       "pinyin": "kuài",
-      "hanviet": "Khoái",
+      "hanviet": "Khối",
       "meaning": "trợ từ (tiền), đồng",
       "example": "十块钱。"
     },
@@ -1177,7 +1177,7 @@
       "level": "hsk1",
       "hanzi": "老师",
       "pinyin": "lǎoshī",
-      "hanviet": "Lão sư",
+      "hanviet": "Lão Sư",
       "meaning": "giáo viên",
       "example": "他是老师。"
     },
@@ -1258,7 +1258,7 @@
       "level": "hsk1",
       "hanzi": "妈妈",
       "pinyin": "māma",
-      "hanviet": "Ma ma",
+      "hanviet": "Mã Mã",
       "meaning": "mẹ, má",
       "example": "妈妈喜欢喝茶。"
     },
@@ -1267,7 +1267,7 @@
       "level": "hsk1",
       "hanzi": "忙",
       "pinyin": "máng",
-      "hanviet": "Vọng",
+      "hanviet": "Mang",
       "meaning": "bận",
       "example": "老师很忙。"
     },
@@ -1285,7 +1285,7 @@
       "level": "hsk1",
       "hanzi": "没关系",
       "pinyin": "méi guānxi",
-      "hanviet": "Vô quan hệ",
+      "hanviet": "Một Quan Hệ",
       "meaning": "không sao",
       "example": "没关系,谢谢。"
     },
@@ -1294,7 +1294,7 @@
       "level": "hsk1",
       "hanzi": "妹妹",
       "pinyin": "mèimei",
-      "hanviet": "Muội muội",
+      "hanviet": "Muội Muội",
       "meaning": "em gái",
       "example": "妹妹今年八岁。"
     },
@@ -1303,7 +1303,7 @@
       "level": "hsk1",
       "hanzi": "没事",
       "pinyin": "méi shì",
-      "hanviet": "Vô sự",
+      "hanviet": "Một Sự",
       "meaning": "không có chuyện gì",
       "example": "没事,我没事。"
     },
@@ -1312,7 +1312,7 @@
       "level": "hsk1",
       "hanzi": "没有",
       "pinyin": "méiyǒu",
-      "hanviet": "Mạt hữu",
+      "hanviet": "Một Hữu",
       "meaning": "không có",
       "example": "我没有钱。"
     },
@@ -1330,7 +1330,7 @@
       "level": "hsk1",
       "hanzi": "面包",
       "pinyin": "miànbāo",
-      "hanviet": "Bánh mì",
+      "hanviet": "Diện Bao",
       "meaning": "bánh mì",
       "example": "我吃面包。"
     },
@@ -1339,7 +1339,7 @@
       "level": "hsk1",
       "hanzi": "面条儿",
       "pinyin": "miàntiáor",
-      "hanviet": "Miến điều",
+      "hanviet": "Diện Điều",
       "meaning": "mì sợi",
       "example": "他吃面条儿。"
     },
@@ -1348,7 +1348,7 @@
       "level": "hsk1",
       "hanzi": "米饭",
       "pinyin": "mǐfàn",
-      "hanviet": "Cơm",
+      "hanviet": "Mễ Phạn",
       "meaning": "cơm",
       "example": "我吃米饭。"
     },
@@ -1357,7 +1357,7 @@
       "level": "hsk1",
       "hanzi": "明年",
       "pinyin": "míngnián",
-      "hanviet": "Minh niên",
+      "hanviet": "Minh Niên",
       "meaning": "năm sau",
       "example": "明年我去中国。"
     },
@@ -1366,7 +1366,7 @@
       "level": "hsk1",
       "hanzi": "名字",
       "pinyin": "míngzi",
-      "hanviet": "Danh tự",
+      "hanviet": "Danh Tự",
       "meaning": "tên",
       "example": "你叫什么名字?"
     },
@@ -1375,7 +1375,7 @@
       "level": "hsk1",
       "hanzi": "哪",
       "pinyin": "nǎ",
-      "hanviet": "Na",
+      "hanviet": "Nả",
       "meaning": "nào",
       "example": "哪个是你的?"
     },
@@ -1384,7 +1384,7 @@
       "level": "hsk1",
       "hanzi": "那边",
       "pinyin": "nà biān",
-      "hanviet": "Na biên",
+      "hanviet": "Na Biên",
       "meaning": "kia, bên kia",
       "example": "车在那边。"
     },
@@ -1393,7 +1393,7 @@
       "level": "hsk1",
       "hanzi": "那个",
       "pinyin": "nà ge",
-      "hanviet": "Na cá",
+      "hanviet": "Na Cá",
       "meaning": "cái kia, người kia",
       "example": "那个老师很好。"
     },
@@ -1402,7 +1402,7 @@
       "level": "hsk1",
       "hanzi": "哪个",
       "pinyin": "nǎ ge",
-      "hanviet": "Na cá",
+      "hanviet": "Nả Cá",
       "meaning": "cái nào, người nào",
       "example": "哪个是你的?"
     },
@@ -1411,7 +1411,7 @@
       "level": "hsk1",
       "hanzi": "那里",
       "pinyin": "nà lǐ",
-      "hanviet": "Na lý",
+      "hanviet": "Na Lý",
       "meaning": "ở kia, nơi đó",
       "example": "我住那里。"
     },
@@ -1420,7 +1420,7 @@
       "level": "hsk1",
       "hanzi": "哪里",
       "pinyin": "nǎ lǐ",
-      "hanviet": "Na lý",
+      "hanviet": "Nả Lý",
       "meaning": "ở đâu",
       "example": "你在哪里?"
     },
@@ -1438,7 +1438,7 @@
       "level": "hsk1",
       "hanzi": "男朋友",
       "pinyin": "nán péngyou",
-      "hanviet": "Nam bằng hữu",
+      "hanviet": "Nam Bằng Hữu",
       "meaning": "bạn trai",
       "example": "他是我的男朋友。"
     },
@@ -1447,7 +1447,7 @@
       "level": "hsk1",
       "hanzi": "那儿",
       "pinyin": "nàr",
-      "hanviet": "Na nhi",
+      "hanviet": "Na Nhi",
       "meaning": "ở kia, đó",
       "example": "车在那儿。"
     },
@@ -1456,7 +1456,7 @@
       "level": "hsk1",
       "hanzi": "那些",
       "pinyin": "nàxiē",
-      "hanviet": "Na sơ",
+      "hanviet": "Na Sơ",
       "meaning": "những cái kia",
       "example": "那些是我的书。"
     },
@@ -1465,7 +1465,7 @@
       "level": "hsk1",
       "hanzi": "哪些",
       "pinyin": "nǎxiē",
-      "hanviet": "Na sơ",
+      "hanviet": "Nả Sơ",
       "meaning": "những nào",
       "example": "哪些是你的?"
     },
@@ -1492,7 +1492,7 @@
       "level": "hsk1",
       "hanzi": "你好",
       "pinyin": "nǐ hǎo",
-      "hanviet": "Nhĩ hảo",
+      "hanviet": "Nễ Hảo",
       "meaning": "xin chào",
       "example": "老师你好!"
     },
@@ -1510,7 +1510,7 @@
       "level": "hsk1",
       "hanzi": "你们",
       "pinyin": "nǐmen",
-      "hanviet": "Nhĩ môn",
+      "hanviet": "Nễ Môn",
       "meaning": "các bạn, các anh/chị",
       "example": "你们好!"
     },
@@ -1519,7 +1519,7 @@
       "level": "hsk1",
       "hanzi": "您",
       "pinyin": "nín",
-      "hanviet": "Ninh",
+      "hanviet": "Nâm",
       "meaning": "ngài, đằng ấy",
       "example": "您好,请问。"
     },
@@ -1528,7 +1528,7 @@
       "level": "hsk1",
       "hanzi": "牛奶",
       "pinyin": "niúnǎi",
-      "hanviet": "Ngưu nhũ",
+      "hanviet": "Ngưu Nãi",
       "meaning": "sữa bò",
       "example": "我喝牛奶。"
     },
@@ -1546,7 +1546,7 @@
       "level": "hsk1",
       "hanzi": "女儿",
       "pinyin": "nǚ'ér",
-      "hanviet": "Nữ nhi",
+      "hanviet": "Nữ Nhi",
       "meaning": "con gái",
       "example": "我女儿很漂亮。"
     },
@@ -1555,7 +1555,7 @@
       "level": "hsk1",
       "hanzi": "女朋友",
       "pinyin": "nǚ péngyou",
-      "hanviet": "Nữ bằng hữu",
+      "hanviet": "Nữ Bằng Hữu",
       "meaning": "người yêu (nữ)",
       "example": "她是我的女朋友。"
     },
@@ -1564,7 +1564,7 @@
       "level": "hsk1",
       "hanzi": "女士",
       "pinyin": "nǚshì",
-      "hanviet": "Nữ sĩ",
+      "hanviet": "Nữ Sĩ",
       "meaning": "quý bà, phu nhân",
       "example": "女士,您好。"
     },
@@ -1573,7 +1573,7 @@
       "level": "hsk1",
       "hanzi": "朋友",
       "pinyin": "péngyou",
-      "hanviet": "Bằng hữu",
+      "hanviet": "Bằng Hữu",
       "meaning": "bạn bè",
       "example": "他是我的朋友。"
     },
@@ -1582,7 +1582,7 @@
       "level": "hsk1",
       "hanzi": "便宜",
       "pinyin": "piányi",
-      "hanviet": "Tiện nghi",
+      "hanviet": "Tiện Nghi",
       "meaning": "rẻ",
       "example": "这衣服很便宜。"
     },
@@ -1591,7 +1591,7 @@
       "level": "hsk1",
       "hanzi": "漂亮",
       "pinyin": "piàoliang",
-      "hanviet": "Phiêu lượng",
+      "hanviet": "Phiếu Lượng",
       "meaning": "đẹp",
       "example": "姐姐很漂亮。"
     },
@@ -1600,7 +1600,7 @@
       "level": "hsk1",
       "hanzi": "苹果",
       "pinyin": "píngguǒ",
-      "hanviet": "Bình quả",
+      "hanviet": "Bình Quả",
       "meaning": "quả táo",
       "example": "我吃苹果。"
     },
@@ -1645,7 +1645,7 @@
       "level": "hsk1",
       "hanzi": "起床",
       "pinyin": "qǐ chuáng",
-      "hanviet": "Khởi sàng",
+      "hanviet": "Khởi Sàng",
       "meaning": "thức dậy",
       "example": "我早上起床。"
     },
@@ -1663,7 +1663,7 @@
       "level": "hsk1",
       "hanzi": "请问",
       "pinyin": "qǐngwèn",
-      "hanviet": "Thỉnh vấn",
+      "hanviet": "Thỉnh Vấn",
       "meaning": "xin hỏi, cho hỏi",
       "example": "请问,多少钱?"
     },
@@ -1672,7 +1672,7 @@
       "level": "hsk1",
       "hanzi": "去年",
       "pinyin": "qùnián",
-      "hanviet": "Khứ niên",
+      "hanviet": "Khứ Niên",
       "meaning": "năm ngoái",
       "example": "去年我在北京。"
     },
@@ -1726,7 +1726,7 @@
       "level": "hsk1",
       "hanzi": "上班",
       "pinyin": "shàng bān",
-      "hanviet": "Thượng ban",
+      "hanviet": "Thượng Ban",
       "meaning": "đi làm",
       "example": "我们上班,不上班。"
     },
@@ -1735,7 +1735,7 @@
       "level": "hsk1",
       "hanzi": "商店",
       "pinyin": "shāngdiàn",
-      "hanviet": "Thương điếm",
+      "hanviet": "Thương Điếm",
       "meaning": "cửa hàng",
       "example": "商店卖东西。"
     },
@@ -1744,7 +1744,7 @@
       "level": "hsk1",
       "hanzi": "上课",
       "pinyin": "shàng kè",
-      "hanviet": "Thượng khóa",
+      "hanviet": "Thượng Khoá",
       "meaning": "đi học, vào lớp",
       "example": "我们上课。"
     },
@@ -1753,7 +1753,7 @@
       "level": "hsk1",
       "hanzi": "上午",
       "pinyin": "shàngwǔ",
-      "hanviet": "Thượng ngọ",
+      "hanviet": "Thượng Ngọ",
       "meaning": "buổi sáng",
       "example": "上午我上课。"
     },
@@ -1762,7 +1762,7 @@
       "level": "hsk1",
       "hanzi": "上学",
       "pinyin": "shàng xué",
-      "hanviet": "Thượng học",
+      "hanviet": "Thượng Học",
       "meaning": "đi học",
       "example": "弟弟上学了。"
     },
@@ -1780,7 +1780,7 @@
       "level": "hsk1",
       "hanzi": "生病",
       "pinyin": "shēng bìng",
-      "hanviet": "Sinh bệnh",
+      "hanviet": "Sinh Bệnh",
       "meaning": "mắc bệnh, ốm",
       "example": "他生病了。"
     },
@@ -1807,7 +1807,7 @@
       "level": "hsk1",
       "hanzi": "时间",
       "pinyin": "shíjiān",
-      "hanviet": "Thời gian",
+      "hanviet": "Thời Gian",
       "meaning": "thời gian",
       "example": "没有时间。"
     },
@@ -1816,7 +1816,7 @@
       "level": "hsk1",
       "hanzi": "手机",
       "pinyin": "shǒujī",
-      "hanviet": "Thủ cơ",
+      "hanviet": "Thủ Cơ",
       "meaning": "điện thoại di động",
       "example": "我有手机。"
     },
@@ -1834,7 +1834,7 @@
       "level": "hsk1",
       "hanzi": "书店",
       "pinyin": "shūdiàn",
-      "hanviet": "Thư điếm",
+      "hanviet": "Thư Điếm",
       "meaning": "tiệm sách",
       "example": "书店在学校那边。"
     },
@@ -1843,7 +1843,7 @@
       "level": "hsk1",
       "hanzi": "睡",
       "pinyin": "shuì",
-      "hanviet": "Thùy",
+      "hanviet": "Thuỵ",
       "meaning": "ngủ",
       "example": "他睡了。"
     },
@@ -1852,7 +1852,7 @@
       "level": "hsk1",
       "hanzi": "水",
       "pinyin": "shuǐ",
-      "hanviet": "Thủy",
+      "hanviet": "Thuỷ",
       "meaning": "nước",
       "example": "我喝水。"
     },
@@ -1861,7 +1861,7 @@
       "level": "hsk1",
       "hanzi": "水果",
       "pinyin": "shuǐguǒ",
-      "hanviet": "Thủy quả",
+      "hanviet": "Thuỷ Quả",
       "meaning": "trái cây",
       "example": "我喜欢水果。"
     },
@@ -1870,7 +1870,7 @@
       "level": "hsk1",
       "hanzi": "睡觉",
       "pinyin": "shuì jiào",
-      "hanviet": "Thùy giác",
+      "hanviet": "Thuỵ Giáo",
       "meaning": "ngủ, đi ngủ",
       "example": "我晚上睡觉。"
     },
@@ -1879,7 +1879,7 @@
       "level": "hsk1",
       "hanzi": "说话",
       "pinyin": "shuō huà",
-      "hanviet": "Thuyết thoại",
+      "hanviet": "Thuyết Thoại",
       "meaning": "nói chuyện",
       "example": "他说话。"
     },
@@ -1933,7 +1933,7 @@
       "level": "hsk1",
       "hanzi": "他们",
       "pinyin": "tāmen",
-      "hanviet": "Tha môn",
+      "hanviet": "Tha Môn",
       "meaning": "họ (nam và nữ)",
       "example": "他们是学生。"
     },
@@ -1942,7 +1942,7 @@
       "level": "hsk1",
       "hanzi": "它们",
       "pinyin": "tāmen",
-      "hanviet": "Tha môn",
+      "hanviet": "Tha Môn",
       "meaning": "chúng nó (vật)",
       "example": "它们是我的书。"
     },
@@ -1951,7 +1951,7 @@
       "level": "hsk1",
       "hanzi": "她们",
       "pinyin": "tāmen",
-      "hanviet": "Tha môn",
+      "hanviet": "Tha Môn",
       "meaning": "họ (nữ)",
       "example": "她们是女老师。"
     },
@@ -1969,7 +1969,7 @@
       "level": "hsk1",
       "hanzi": "天气",
       "pinyin": "tiānqì",
-      "hanviet": "Thiên khí",
+      "hanviet": "Thiên Khí",
       "meaning": "thời tiết",
       "example": "天气很好。"
     },
@@ -1978,7 +1978,7 @@
       "level": "hsk1",
       "hanzi": "听见",
       "pinyin": "tīngjiàn",
-      "hanviet": "Thính kiến",
+      "hanviet": "Thính Kiến",
       "meaning": "nghe thấy",
       "example": "我听见了。"
     },
@@ -1987,7 +1987,7 @@
       "level": "hsk1",
       "hanzi": "同学",
       "pinyin": "tóngxué",
-      "hanviet": "Đồng học",
+      "hanviet": "Đồng Học",
       "meaning": "bạn cùng lớp",
       "example": "他是我的同学。"
     },
@@ -2005,7 +2005,7 @@
       "level": "hsk1",
       "hanzi": "外边",
       "pinyin": "wài biān",
-      "hanviet": "Ngoại biên",
+      "hanviet": "Ngoại Biên",
       "meaning": "bên ngoài",
       "example": "车在外边。"
     },
@@ -2032,7 +2032,7 @@
       "level": "hsk1",
       "hanzi": "晚饭",
       "pinyin": "wǎnfàn",
-      "hanviet": "Vãn phạn",
+      "hanviet": "Vãn Phạn",
       "meaning": "bữa tối",
       "example": "我们吃晚饭。"
     },
@@ -2041,7 +2041,7 @@
       "level": "hsk1",
       "hanzi": "晚上",
       "pinyin": "wǎnshang",
-      "hanviet": "Vãn thượng",
+      "hanviet": "Vãn Thượng",
       "meaning": "buổi tối",
       "example": "晚上我看电视。"
     },
@@ -2050,7 +2050,7 @@
       "level": "hsk1",
       "hanzi": "喂",
       "pinyin": "wèi",
-      "hanviet": "Úy",
+      "hanviet": "Uý",
       "meaning": "ạ, alo",
       "example": "喂,你好!"
     },
@@ -2068,7 +2068,7 @@
       "level": "hsk1",
       "hanzi": "我们",
       "pinyin": "wǒmen",
-      "hanviet": "Ngã môn",
+      "hanviet": "Ngã Môn",
       "meaning": "chúng tôi, chúng ta",
       "example": "我们是中国人。"
     },
@@ -2086,7 +2086,7 @@
       "level": "hsk1",
       "hanzi": "午饭",
       "pinyin": "wǔfàn",
-      "hanviet": "Ngọ phạn",
+      "hanviet": "Ngọ Phạn",
       "meaning": "bữa trưa",
       "example": "我吃午饭。"
     },
@@ -2104,7 +2104,7 @@
       "level": "hsk1",
       "hanzi": "下雨",
       "pinyin": "xià yǔ",
-      "hanviet": "Hạ vũ",
+      "hanviet": "Hạ Vũ",
       "meaning": "mưa",
       "example": "天下雨了。"
     },
@@ -2113,7 +2113,7 @@
       "level": "hsk1",
       "hanzi": "下班",
       "pinyin": "xià bān",
-      "hanviet": "Hạ ban",
+      "hanviet": "Hạ Ban",
       "meaning": "tan làm",
       "example": "他下班了。"
     },
@@ -2122,7 +2122,7 @@
       "level": "hsk1",
       "hanzi": "下课",
       "pinyin": "xià kè",
-      "hanviet": "Hạ khóa",
+      "hanviet": "Hạ Khoá",
       "meaning": "tan học",
       "example": "老师下课了。"
     },
@@ -2140,7 +2140,7 @@
       "level": "hsk1",
       "hanzi": "先生",
       "pinyin": "xiānsheng",
-      "hanviet": "Tiên sinh",
+      "hanviet": "Tiên Sinh",
       "meaning": "ngài, ông",
       "example": "李先生,你好。"
     },
@@ -2158,7 +2158,7 @@
       "level": "hsk1",
       "hanzi": "小朋友",
       "pinyin": "xiǎo péngyou",
-      "hanviet": "Tiểu bằng hữu",
+      "hanviet": "Tiểu Bằng Hữu",
       "meaning": "các bé",
       "example": "我喜欢小朋友。"
     },
@@ -2167,7 +2167,7 @@
       "level": "hsk1",
       "hanzi": "小时",
       "pinyin": "xiǎoshí",
-      "hanviet": "Tiểu thì",
+      "hanviet": "Tiểu Thời",
       "meaning": "giờ đồng hồ",
       "example": "一个小时。"
     },
@@ -2176,7 +2176,7 @@
       "level": "hsk1",
       "hanzi": "小学",
       "pinyin": "xiǎoxué",
-      "hanviet": "Tiểu học",
+      "hanviet": "Tiểu Học",
       "meaning": "trường tiểu học",
       "example": "弟弟上小学。"
     },
@@ -2185,7 +2185,7 @@
       "level": "hsk1",
       "hanzi": "小学生",
       "pinyin": "xiǎoxuéshēng",
-      "hanviet": "Tiểu học sinh",
+      "hanviet": "Tiểu Học Sinh",
       "meaning": "học sinh tiểu học",
       "example": "他是小学生。"
     },
@@ -2194,7 +2194,7 @@
       "level": "hsk1",
       "hanzi": "下午",
       "pinyin": "xiàwǔ",
-      "hanviet": "Hạ ngọ",
+      "hanviet": "Hạ Ngọ",
       "meaning": "buổi chiều",
       "example": "我们下午上课。"
     },
@@ -2221,7 +2221,7 @@
       "level": "hsk1",
       "hanzi": "谢谢",
       "pinyin": "xièxie",
-      "hanviet": "Tạ tạ",
+      "hanviet": "Tạ Tạ",
       "meaning": "cảm ơn",
       "example": "谢谢老师。"
     },
@@ -2230,7 +2230,7 @@
       "level": "hsk1",
       "hanzi": "喜欢",
       "pinyin": "xǐhuan",
-      "hanviet": "Hỉ hoan",
+      "hanviet": "Hỷ Hoan",
       "meaning": "thích",
       "example": "我喜欢猫。"
     },
@@ -2248,7 +2248,7 @@
       "level": "hsk1",
       "hanzi": "星期",
       "pinyin": "xīngqī",
-      "hanviet": "Tinh kỳ",
+      "hanviet": "Tinh Kỳ",
       "meaning": "tuần, ngày trong tuần",
       "example": "这个星期。"
     },
@@ -2257,7 +2257,7 @@
       "level": "hsk1",
       "hanzi": "星期日",
       "pinyin": "xīngqī rì",
-      "hanviet": "Tinh kỳ nhật",
+      "hanviet": "Tinh Kỳ Nhật",
       "meaning": "chủ nhật",
       "example": "星期日我休息。"
     },
@@ -2266,7 +2266,7 @@
       "level": "hsk1",
       "hanzi": "星期天",
       "pinyin": "xīngqī tiān",
-      "hanviet": "Tinh kỳ thiên",
+      "hanviet": "Tinh Kỳ Thiên",
       "meaning": "chủ nhật",
       "example": "星期天不上课。"
     },
@@ -2275,7 +2275,7 @@
       "level": "hsk1",
       "hanzi": "休息",
       "pinyin": "xiūxi",
-      "hanviet": "Hưu tức",
+      "hanviet": "Hưu Tức",
       "meaning": "nghỉ ngơi",
       "example": "我休息一下。"
     },
@@ -2302,7 +2302,7 @@
       "level": "hsk1",
       "hanzi": "学生",
       "pinyin": "xuésheng",
-      "hanviet": "Học sinh",
+      "hanviet": "Học Sinh",
       "meaning": "học sinh, sinh viên",
       "example": "我是学生。"
     },
@@ -2311,7 +2311,7 @@
       "level": "hsk1",
       "hanzi": "学校",
       "pinyin": "xuéxiào",
-      "hanviet": "Học hiệu",
+      "hanviet": "Học Hiệu",
       "meaning": "trường học",
       "example": "我去学校。"
     },
@@ -2338,7 +2338,7 @@
       "level": "hsk1",
       "hanzi": "一半",
       "pinyin": "yíbàn",
-      "hanviet": "Nhất bán",
+      "hanviet": "Nhất Bán",
       "meaning": "một nửa",
       "example": "一半给学生。"
     },
@@ -2347,7 +2347,7 @@
       "level": "hsk1",
       "hanzi": "一点儿",
       "pinyin": "yìdiǎnr",
-      "hanviet": "Nhất điểm",
+      "hanviet": "Nhất Điểm",
       "meaning": "một chút",
       "example": "有点儿贵。"
     },
@@ -2356,7 +2356,7 @@
       "level": "hsk1",
       "hanzi": "衣服",
       "pinyin": "yīfu",
-      "hanviet": "Y phục",
+      "hanviet": "Y Phục",
       "meaning": "quần áo",
       "example": "我买衣服。"
     },
@@ -2365,7 +2365,7 @@
       "level": "hsk1",
       "hanzi": "医生",
       "pinyin": "yīshēng",
-      "hanviet": "Y sinh",
+      "hanviet": "Y Sinh",
       "meaning": "bác sĩ",
       "example": "他是医生。"
     },
@@ -2374,7 +2374,7 @@
       "level": "hsk1",
       "hanzi": "一下",
       "pinyin": "yíxià",
-      "hanviet": "Nhất hạ",
+      "hanviet": "Nhất Hạ",
       "meaning": "một chút, một lát",
       "example": "我看一下。"
     },
@@ -2383,7 +2383,7 @@
       "level": "hsk1",
       "hanzi": "一些",
       "pinyin": "yìxiē",
-      "hanviet": "Nhất sơ",
+      "hanviet": "Nhất Sơ",
       "meaning": "một số, vài",
       "example": "我有一些书。"
     },
@@ -2392,7 +2392,7 @@
       "level": "hsk1",
       "hanzi": "医院",
       "pinyin": "yīyuàn",
-      "hanviet": "Y viện",
+      "hanviet": "Y Viện",
       "meaning": "bệnh viện",
       "example": "我去医院看病。"
     },
@@ -2401,7 +2401,7 @@
       "level": "hsk1",
       "hanzi": "椅子",
       "pinyin": "yǐzi",
-      "hanviet": "Ỷ tử",
+      "hanviet": "Ỷ Tử",
       "meaning": "cái ghế",
       "example": "一把椅子。"
     },
@@ -2419,7 +2419,7 @@
       "level": "hsk1",
       "hanzi": "有的",
       "pinyin": "yǒude",
-      "hanviet": "Hữu đích",
+      "hanviet": "Hữu Đích",
       "meaning": "có những, có người",
       "example": "有的同学不来。"
     },
@@ -2428,7 +2428,7 @@
       "level": "hsk1",
       "hanzi": "有些",
       "pinyin": "yǒuxiē",
-      "hanviet": "Hữu sơ",
+      "hanviet": "Hữu Sơ",
       "meaning": "vài, một số",
       "example": "我有些问题。"
     },
@@ -2437,7 +2437,7 @@
       "level": "hsk1",
       "hanzi": "有点儿",
       "pinyin": "yǒudiǎnr",
-      "hanviet": "Hữu điểm",
+      "hanviet": "Hữu Điểm",
       "meaning": "có một chút",
       "example": "有点儿贵。"
     },
@@ -2491,7 +2491,7 @@
       "level": "hsk1",
       "hanzi": "再见",
       "pinyin": "zàijiàn",
-      "hanviet": "Tái kiến",
+      "hanviet": "Tái Kiến",
       "meaning": "tạm biệt",
       "example": "老师再见!"
     },
@@ -2509,7 +2509,7 @@
       "level": "hsk1",
       "hanzi": "早饭",
       "pinyin": "zǎofàn",
-      "hanviet": "Tảo phạn",
+      "hanviet": "Tảo Phạn",
       "meaning": "bữa sáng",
       "example": "我吃早饭。"
     },
@@ -2518,7 +2518,7 @@
       "level": "hsk1",
       "hanzi": "早上",
       "pinyin": "zǎoshang",
-      "hanviet": "Tảo thượng",
+      "hanviet": "Tảo Thượng",
       "meaning": "buổi sáng",
       "example": "早上好。"
     },
@@ -2527,7 +2527,7 @@
       "level": "hsk1",
       "hanzi": "怎么样",
       "pinyin": "zěnmeyàng",
-      "hanviet": "Chẩm ma dạng",
+      "hanviet": "Chẩm Ma Dạng",
       "meaning": "như thế nào",
       "example": "怎么样?很好。"
     },
@@ -2536,7 +2536,7 @@
       "level": "hsk1",
       "hanzi": "找",
       "pinyin": "zhǎo",
-      "hanviet": "Triệu",
+      "hanviet": "Trảo",
       "meaning": "tìm kiếm",
       "example": "我找朋友。"
     },
@@ -2545,7 +2545,7 @@
       "level": "hsk1",
       "hanzi": "这边",
       "pinyin": "zhè biān",
-      "hanviet": "Giá biên",
+      "hanviet": "Giá Biên",
       "meaning": "đây, bên này",
       "example": "车在这边。"
     },
@@ -2554,7 +2554,7 @@
       "level": "hsk1",
       "hanzi": "这个",
       "pinyin": "zhè ge",
-      "hanviet": "Giá cá",
+      "hanviet": "Giá Cá",
       "meaning": "cái này",
       "example": "这个很好。"
     },
@@ -2563,7 +2563,7 @@
       "level": "hsk1",
       "hanzi": "这里",
       "pinyin": "zhè lǐ",
-      "hanviet": "Giá lý",
+      "hanviet": "Giá Lý",
       "meaning": "ở đây",
       "example": "我住这里。"
     },
@@ -2581,7 +2581,7 @@
       "level": "hsk1",
       "hanzi": "正在",
       "pinyin": "zhèngzài",
-      "hanviet": "Chánh tại",
+      "hanviet": "Chính Tại",
       "meaning": "đang",
       "example": "他正在吃饭。"
     },
@@ -2590,7 +2590,7 @@
       "level": "hsk1",
       "hanzi": "这儿",
       "pinyin": "zhèr",
-      "hanviet": "Giá nhi",
+      "hanviet": "Giá Nhi",
       "meaning": "ở đây",
       "example": "朋友在这儿。"
     },
@@ -2599,7 +2599,7 @@
       "level": "hsk1",
       "hanzi": "这些",
       "pinyin": "zhèxiē",
-      "hanviet": "Giá sơ",
+      "hanviet": "Giá Sơ",
       "meaning": "những này",
       "example": "这些都是书。"
     },
@@ -2617,7 +2617,7 @@
       "level": "hsk1",
       "hanzi": "知道",
       "pinyin": "zhīdào",
-      "hanviet": "Tri đạo",
+      "hanviet": "Tri Đạo",
       "meaning": "biết",
       "example": "我知道了。"
     },
@@ -2626,7 +2626,7 @@
       "level": "hsk1",
       "hanzi": "中国",
       "pinyin": "Zhōngguó",
-      "hanviet": "Trung quốc",
+      "hanviet": "Trung Quốc",
       "meaning": "Trung Quốc",
       "example": "我去中国。"
     },
@@ -2635,7 +2635,7 @@
       "level": "hsk1",
       "hanzi": "中文",
       "pinyin": "Zhōngwén",
-      "hanviet": "Trung văn",
+      "hanviet": "Trung Văn",
       "meaning": "tiếng Trung",
       "example": "我学中文。"
     },
@@ -2644,7 +2644,7 @@
       "level": "hsk1",
       "hanzi": "中午",
       "pinyin": "zhōngwǔ",
-      "hanviet": "Trung ngọ",
+      "hanviet": "Trung Ngọ",
       "meaning": "buổi trưa",
       "example": "中午我吃午饭。"
     },
@@ -2653,7 +2653,7 @@
       "level": "hsk1",
       "hanzi": "中学",
       "pinyin": "zhōngxué",
-      "hanviet": "Trung học",
+      "hanviet": "Trung Học",
       "meaning": "trường trung học",
       "example": "弟弟上中学。"
     },
@@ -2662,7 +2662,7 @@
       "level": "hsk1",
       "hanzi": "中学生",
       "pinyin": "zhōngxuéshēng",
-      "hanviet": "Trung học sinh",
+      "hanviet": "Trung Học Sinh",
       "meaning": "học sinh trung học",
       "example": "他是中学生。"
     },
@@ -2671,7 +2671,7 @@
       "level": "hsk1",
       "hanzi": "住",
       "pinyin": "zhù",
-      "hanviet": "Trụ",
+      "hanviet": "Trú",
       "meaning": "ở, sống",
       "example": "我住这儿。"
     },
@@ -2680,7 +2680,7 @@
       "level": "hsk1",
       "hanzi": "桌子",
       "pinyin": "zhuōzi",
-      "hanviet": "Trác tử",
+      "hanviet": "Trác Tử",
       "meaning": "cái bàn",
       "example": "桌子上有一本书。"
     },
@@ -2698,7 +2698,7 @@
       "level": "hsk1",
       "hanzi": "坐",
       "pinyin": "zuò",
-      "hanviet": "Tọa",
+      "hanviet": "Toạ",
       "meaning": "ngồi, đi (xe)",
       "example": "请坐,坐出租车。"
     },
@@ -2707,7 +2707,7 @@
       "level": "hsk1",
       "hanzi": "做",
       "pinyin": "zuò",
-      "hanviet": "Tác",
+      "hanviet": "Tố",
       "meaning": "làm",
       "example": "妈妈做饭。"
     },
@@ -2716,7 +2716,7 @@
       "level": "hsk1",
       "hanzi": "做饭",
       "pinyin": "zuò fàn",
-      "hanviet": "Tác phạn",
+      "hanviet": "Tố Phạn",
       "meaning": "nấu cơm",
       "example": "妈妈做饭。"
     },
@@ -2726,7 +2726,7 @@
       "hanzi": "希望",
       "pinyin": "xīwàng",
       "meaning": "Hy vọng",
-      "hanviet": "Hy vọng",
+      "hanviet": "Hy Vọng",
       "example": "我希望去中国。"
     },
     {
@@ -2735,7 +2735,7 @@
       "hanzi": "已经",
       "pinyin": "yǐjīng",
       "meaning": "Đã (thì hoàn thành)",
-      "hanviet": "Dĩ kinh",
+      "hanviet": "Dĩ Kinh",
       "example": "他已经回家了。"
     },
     {
@@ -2744,7 +2744,7 @@
       "hanzi": "为什么",
       "pinyin": "wèi shénme",
       "meaning": "Vì sao, tại sao",
-      "hanviet": "Vị thập ma",
+      "hanviet": "Vị Thậm Ma",
       "example": "你为什么不吃饭？"
     },
     {
@@ -2753,7 +2753,7 @@
       "hanzi": "因为",
       "pinyin": "yīnwèi",
       "meaning": "Bởi vì",
-      "hanviet": "Nhân vị",
+      "hanviet": "Nhân Vị",
       "example": "因为忙，我没去。"
     },
     {
@@ -2762,7 +2762,7 @@
       "hanzi": "所以",
       "pinyin": "suǒyǐ",
       "meaning": "Vì vậy, cho nên",
-      "hanviet": "Sở dĩ",
+      "hanviet": "Sở Dĩ",
       "example": "他累了，所以早睡了。"
     },
     {
@@ -2771,7 +2771,7 @@
       "hanzi": "虽然",
       "pinyin": "suīrán",
       "meaning": "Tuy rằng, mặc dù",
-      "hanviet": "Tuy nhiên",
+      "hanviet": "Tuy Nhiên",
       "example": "虽然难，我也要学。"
     },
     {
@@ -2780,7 +2780,7 @@
       "hanzi": "但是",
       "pinyin": "dànshì",
       "meaning": "Nhưng",
-      "hanviet": "Đãn thị",
+      "hanviet": "Đãn Thị",
       "example": "我想去，但是没时间。"
     },
     {
@@ -2798,7 +2798,7 @@
       "hanzi": "一起",
       "pinyin": "yìqǐ",
       "meaning": "Cùng nhau",
-      "hanviet": "Nhất khởi",
+      "hanviet": "Nhất Khởi",
       "example": "我们一起吃饭吧。"
     },
     {
@@ -2807,7 +2807,7 @@
       "hanzi": "告诉",
       "pinyin": "gàosu",
       "meaning": "Báo cho, kể cho",
-      "hanviet": "Cáo tố",
+      "hanviet": "Cáo Tố",
       "example": "请告诉我你的名字。"
     },
     {
@@ -2816,7 +2816,7 @@
       "hanzi": "开始",
       "pinyin": "kāishǐ",
       "meaning": "Bắt đầu",
-      "hanviet": "Khai thủy",
+      "hanviet": "Khai Thuỷ",
       "example": "会议开始了。"
     },
     {
@@ -2824,7 +2824,7 @@
       "level": "hsk2",
       "hanzi": "一会儿",
       "pinyin": "yíhuìr",
-      "hanviet": "Nhất hội",
+      "hanviet": "Nhất Hội",
       "meaning": "một lúc, chốc lát",
       "example": "我等一会儿。"
     },
@@ -2842,7 +2842,7 @@
       "level": "hsk2",
       "hanzi": "丈夫",
       "pinyin": "zhàngfu",
-      "hanviet": "Trượng phu",
+      "hanviet": "Trượng Phu",
       "meaning": "chồng",
       "example": "她的丈夫是老师。"
     },
@@ -2851,7 +2851,7 @@
       "level": "hsk2",
       "hanzi": "上去",
       "pinyin": "shàngqù",
-      "hanviet": "Thượng khứ",
+      "hanviet": "Thượng Khứ",
       "meaning": "đi lên",
       "example": "他们走上去。"
     },
@@ -2860,7 +2860,7 @@
       "level": "hsk2",
       "hanzi": "上来",
       "pinyin": "shànglái",
-      "hanviet": "Thượng lai",
+      "hanviet": "Thượng Lai",
       "meaning": "lên (đây)",
       "example": "他们都上来了。"
     },
@@ -2869,7 +2869,7 @@
       "level": "hsk2",
       "hanzi": "上网",
       "pinyin": "shàngwǎng",
-      "hanviet": "Thượng võng",
+      "hanviet": "Thượng Võng",
       "meaning": "lên mạng",
       "example": "我上网看看。"
     },
@@ -2878,7 +2878,7 @@
       "level": "hsk2",
       "hanzi": "上面",
       "pinyin": "shàngmiàn",
-      "hanviet": "Thượng diện",
+      "hanviet": "Thượng Diện",
       "meaning": "phía trên, ở trên",
       "example": "书在桌子上面。"
     },
@@ -2887,7 +2887,7 @@
       "level": "hsk2",
       "hanzi": "下去",
       "pinyin": "xiàqù",
-      "hanviet": "Hạ khứ",
+      "hanviet": "Hạ Khứ",
       "meaning": "đi xuống",
       "example": "我们下去吧。"
     },
@@ -2896,7 +2896,7 @@
       "level": "hsk2",
       "hanzi": "下来",
       "pinyin": "xiàlái",
-      "hanviet": "Hạ lai",
+      "hanviet": "Hạ Lai",
       "meaning": "xuống (đây)",
       "example": "我们都下来了。"
     },
@@ -2905,7 +2905,7 @@
       "level": "hsk2",
       "hanzi": "下面",
       "pinyin": "xiàmiàn",
-      "hanviet": "Hạ diện",
+      "hanviet": "Hạ Diện",
       "meaning": "phía dưới, ở dưới",
       "example": "猫在床下面。"
     },
@@ -2914,7 +2914,7 @@
       "level": "hsk2",
       "hanzi": "不好意思",
       "pinyin": "bù hǎoyìsi",
-      "hanviet": "Bất hảo ý tư",
+      "hanviet": "Bất Hảo Ý Tư",
       "meaning": "ngại, xin lỗi",
       "example": "不好意思,我不知道。"
     },
@@ -2923,7 +2923,7 @@
       "level": "hsk2",
       "hanzi": "不错",
       "pinyin": "búcuò",
-      "hanviet": "Bất thác",
+      "hanviet": "Bất Thác",
       "meaning": "không tệ, khá tốt",
       "example": "这本书不错。"
     },
@@ -2932,7 +2932,7 @@
       "level": "hsk2",
       "hanzi": "个子",
       "pinyin": "gèzi",
-      "hanviet": "Cá tử",
+      "hanviet": "Cá Tử",
       "meaning": "vóc dáng, thân hình",
       "example": "他个子很高。"
     },
@@ -2941,7 +2941,7 @@
       "level": "hsk2",
       "hanzi": "书包",
       "pinyin": "shūbāo",
-      "hanviet": "Thư bao",
+      "hanviet": "Thư Bao",
       "meaning": "cặp sách",
       "example": "这是我的书包。"
     },
@@ -2950,7 +2950,7 @@
       "level": "hsk2",
       "hanzi": "事情",
       "pinyin": "shìqing",
-      "hanviet": "Sự tình",
+      "hanviet": "Sự Tình",
       "meaning": "chuyện, việc",
       "example": "我有很多事情。"
     },
@@ -2959,7 +2959,7 @@
       "level": "hsk2",
       "hanzi": "介绍",
       "pinyin": "jièshào",
-      "hanviet": "Giới thiệu",
+      "hanviet": "Giới Thiệu",
       "meaning": "giới thiệu",
       "example": "我介绍一下。"
     },
@@ -2977,7 +2977,7 @@
       "level": "hsk2",
       "hanzi": "从小",
       "pinyin": "cóngxiǎo",
-      "hanviet": "Tòng tiểu",
+      "hanviet": "Tòng Tiểu",
       "meaning": "từ nhỏ",
       "example": "我从小学习。"
     },
@@ -3004,7 +3004,7 @@
       "level": "hsk2",
       "hanzi": "公交车",
       "pinyin": "gōngjiāochē",
-      "hanviet": "Công giao xa",
+      "hanviet": "Công Giao Xa",
       "meaning": "xe buýt",
       "example": "我坐公交车。"
     },
@@ -3013,7 +3013,7 @@
       "level": "hsk2",
       "hanzi": "准备",
       "pinyin": "zhǔnbèi",
-      "hanviet": "Chuẩn bị",
+      "hanviet": "Chuẩn Bị",
       "meaning": "chuẩn bị",
       "example": "我准备考试。"
     },
@@ -3031,7 +3031,7 @@
       "level": "hsk2",
       "hanzi": "出去",
       "pinyin": "chūqù",
-      "hanviet": "Xuất khứ",
+      "hanviet": "Xuất Khứ",
       "meaning": "đi ra ngoài",
       "example": "我们一起出去。"
     },
@@ -3040,7 +3040,7 @@
       "level": "hsk2",
       "hanzi": "出国",
       "pinyin": "chūguó",
-      "hanviet": "Xuất quốc",
+      "hanviet": "Xuất Quốc",
       "meaning": "ra nước ngoài",
       "example": "他去年出国了。"
     },
@@ -3049,7 +3049,7 @@
       "level": "hsk2",
       "hanzi": "出来",
       "pinyin": "chūlái",
-      "hanviet": "Xuất lai",
+      "hanviet": "Xuất Lai",
       "meaning": "đi ra (đây)",
       "example": "他从家里出来。"
     },
@@ -3058,7 +3058,7 @@
       "level": "hsk2",
       "hanzi": "出门",
       "pinyin": "chūmén",
-      "hanviet": "Xuất môn",
+      "hanviet": "Xuất Môn",
       "meaning": "ra khỏi nhà",
       "example": "他早出门了。"
     },
@@ -3067,7 +3067,7 @@
       "level": "hsk2",
       "hanzi": "前面",
       "pinyin": "qiánmiàn",
-      "hanviet": "Tiền diện",
+      "hanviet": "Tiền Diện",
       "meaning": "phía trước",
       "example": "前面有很多人。"
     },
@@ -3094,7 +3094,7 @@
       "level": "hsk2",
       "hanzi": "可能",
       "pinyin": "kěnéng",
-      "hanviet": "Khả năng",
+      "hanviet": "Khả Năng",
       "meaning": "có thể, có lẽ",
       "example": "可能会下雨。"
     },
@@ -3112,7 +3112,7 @@
       "level": "hsk2",
       "hanzi": "右边",
       "pinyin": "yòubian",
-      "hanviet": "Hữu biên",
+      "hanviet": "Hữu Biên",
       "meaning": "bên phải",
       "example": "右边有椅子。"
     },
@@ -3130,7 +3130,7 @@
       "level": "hsk2",
       "hanzi": "后面",
       "pinyin": "hòumiàn",
-      "hanviet": "Hậu diện",
+      "hanviet": "Hậu Diện",
       "meaning": "phía sau",
       "example": "后面有很多人。"
     },
@@ -3148,7 +3148,7 @@
       "level": "hsk2",
       "hanzi": "咖啡",
       "pinyin": "kāfēi",
-      "hanviet": "Ca phi",
+      "hanviet": "Ca Phê",
       "meaning": "cà phê",
       "example": "我在喝咖啡。"
     },
@@ -3157,7 +3157,7 @@
       "level": "hsk2",
       "hanzi": "商场",
       "pinyin": "shāngchǎng",
-      "hanviet": "Thương trường",
+      "hanviet": "Thương Trường",
       "meaning": "trung tâm thương mại",
       "example": "我去商场买东西。"
     },
@@ -3175,7 +3175,7 @@
       "level": "hsk2",
       "hanzi": "回去",
       "pinyin": "huíqù",
-      "hanviet": "Hồi khứ",
+      "hanviet": "Hồi Khứ",
       "meaning": "trở về (kia)",
       "example": "我要回去了。"
     },
@@ -3184,7 +3184,7 @@
       "level": "hsk2",
       "hanzi": "回来",
       "pinyin": "huílái",
-      "hanviet": "Hồi lai",
+      "hanviet": "Hồi Lai",
       "meaning": "trở về (đây)",
       "example": "他就回来了。"
     },
@@ -3202,7 +3202,7 @@
       "level": "hsk2",
       "hanzi": "地铁",
       "pinyin": "dìtiě",
-      "hanviet": "Địa thiết",
+      "hanviet": "Địa Thiết",
       "meaning": "tàu điện ngầm",
       "example": "我坐地铁去。"
     },
@@ -3220,7 +3220,7 @@
       "level": "hsk2",
       "hanzi": "外国",
       "pinyin": "wàiguó",
-      "hanviet": "Ngoại quốc",
+      "hanviet": "Ngoại Quốc",
       "meaning": "nước ngoài",
       "example": "我有外国朋友。"
     },
@@ -3229,7 +3229,7 @@
       "level": "hsk2",
       "hanzi": "外面",
       "pinyin": "wàimiàn",
-      "hanviet": "Ngoại diện",
+      "hanviet": "Ngoại Diện",
       "meaning": "bên ngoài",
       "example": "外面下雨了。"
     },
@@ -3247,7 +3247,7 @@
       "level": "hsk2",
       "hanzi": "女孩儿",
       "pinyin": "nǚháir",
-      "hanviet": "Nữ hài",
+      "hanviet": "Nữ Hài",
       "meaning": "bé gái, cô gái",
       "example": "那个女孩儿。"
     },
@@ -3256,7 +3256,7 @@
       "level": "hsk2",
       "hanzi": "奶奶",
       "pinyin": "nǎinai",
-      "hanviet": "Nãi nãi",
+      "hanviet": "Nãi Nãi",
       "meaning": "bà nội",
       "example": "我奶奶在家。"
     },
@@ -3265,7 +3265,7 @@
       "level": "hsk2",
       "hanzi": "奶茶",
       "pinyin": "nǎichá",
-      "hanviet": "Nãi trà",
+      "hanviet": "Nãi Trà",
       "meaning": "trà sữa",
       "example": "我喜欢奶茶。"
     },
@@ -3274,7 +3274,7 @@
       "level": "hsk2",
       "hanzi": "妻子",
       "pinyin": "qīzi",
-      "hanviet": "Thê tử",
+      "hanviet": "Thê Tử",
       "meaning": "vợ",
       "example": "他的妻子很漂亮。"
     },
@@ -3292,7 +3292,7 @@
       "level": "hsk2",
       "hanzi": "姓名",
       "pinyin": "xìngmíng",
-      "hanviet": "Tính danh",
+      "hanviet": "Tính Danh",
       "meaning": "họ và tên",
       "example": "这是我的姓名。"
     },
@@ -3310,7 +3310,7 @@
       "level": "hsk2",
       "hanzi": "小孩儿",
       "pinyin": "xiǎoháir",
-      "hanviet": "Tiểu hài",
+      "hanviet": "Tiểu Hài",
       "meaning": "đứa trẻ",
       "example": "那个小孩儿很小。"
     },
@@ -3319,7 +3319,7 @@
       "level": "hsk2",
       "hanzi": "小时候",
       "pinyin": "xiǎoshíhou",
-      "hanviet": "Tiểu thời hầu",
+      "hanviet": "Tiểu Thời Hậu",
       "meaning": "lúc nhỏ, hồi nhỏ",
       "example": "我小时候喜欢读书。"
     },
@@ -3346,7 +3346,7 @@
       "level": "hsk2",
       "hanzi": "左边",
       "pinyin": "zuǒbian",
-      "hanviet": "Tả biên",
+      "hanviet": "Tả Biên",
       "meaning": "bên trái",
       "example": "左边有一本书。"
     },
@@ -3364,7 +3364,7 @@
       "level": "hsk2",
       "hanzi": "帮忙",
       "pinyin": "bāngmáng",
-      "hanviet": "Bang mang",
+      "hanviet": "Bang Mang",
       "meaning": "giúp đỡ, phụ việc",
       "example": "我今天来帮忙。"
     },
@@ -3382,7 +3382,7 @@
       "level": "hsk2",
       "hanzi": "开学",
       "pinyin": "kāixué",
-      "hanviet": "Khai học",
+      "hanviet": "Khai Học",
       "meaning": "khai giảng, nhập học",
       "example": "我们快开学了。"
     },
@@ -3427,7 +3427,7 @@
       "level": "hsk2",
       "hanzi": "快要",
       "pinyin": "kuàiyào",
-      "hanviet": "Khoái yếu",
+      "hanviet": "Khoái Yếu",
       "meaning": "sắp, gần đến",
       "example": "快要下雨了。"
     },
@@ -3436,7 +3436,7 @@
       "level": "hsk2",
       "hanzi": "意思",
       "pinyin": "yìsi",
-      "hanviet": "Ý tư",
+      "hanviet": "Ý Tư",
       "meaning": "ý nghĩa",
       "example": "这是什么意思?"
     },
@@ -3472,7 +3472,7 @@
       "level": "hsk2",
       "hanzi": "手表",
       "pinyin": "shǒubiǎo",
-      "hanviet": "Thủ biểu",
+      "hanviet": "Thủ Biểu",
       "meaning": "đồng hồ đeo tay",
       "example": "这是我的手表。"
     },
@@ -3491,7 +3491,7 @@
       "hanzi": "快乐",
       "pinyin": "kuàilè",
       "meaning": "Vui vẻ, hạnh phúc",
-      "hanviet": "Khoái lạc",
+      "hanviet": "Khoái Lạc",
       "example": "祝你生日快乐！"
     },
     {
@@ -3508,7 +3508,7 @@
       "level": "hsk2",
       "hanzi": "打开",
       "pinyin": "dǎkāi",
-      "hanviet": "Đả khai",
+      "hanviet": "Đả Khai",
       "meaning": "mở ra",
       "example": "请你打开门。"
     },
@@ -3517,7 +3517,7 @@
       "level": "hsk2",
       "hanzi": "打车",
       "pinyin": "dǎchē",
-      "hanviet": "Đả xa",
+      "hanviet": "Đả Xa",
       "meaning": "gọi xe (taxi)",
       "example": "我们打车去。"
     },
@@ -3544,7 +3544,7 @@
       "level": "hsk2",
       "hanzi": "教室",
       "pinyin": "jiàoshì",
-      "hanviet": "Giáo thất",
+      "hanviet": "Giáo Thất",
       "meaning": "phòng học, lớp học",
       "example": "他在教室里。"
     },
@@ -3553,7 +3553,7 @@
       "level": "hsk2",
       "hanzi": "旁边",
       "pinyin": "pángbiān",
-      "hanviet": "Pang biên",
+      "hanviet": "Bàng Biên",
       "meaning": "bên cạnh",
       "example": "旁边有一只猫。"
     },
@@ -3562,7 +3562,7 @@
       "level": "hsk2",
       "hanzi": "旅游",
       "pinyin": "lǚyóu",
-      "hanviet": "Lữ du",
+      "hanviet": "Lữ Du",
       "meaning": "du lịch, đi chơi",
       "example": "我们去旅游。"
     },
@@ -3589,7 +3589,7 @@
       "level": "hsk2",
       "hanzi": "有意思",
       "pinyin": "yǒu yìsi",
-      "hanviet": "Hữu ý tư",
+      "hanviet": "Hữu Ý Tư",
       "meaning": "thú vị, hay",
       "example": "这本书有意思。"
     },
@@ -3598,7 +3598,7 @@
       "level": "hsk2",
       "hanzi": "有时候",
       "pinyin": "yǒushíhou",
-      "hanviet": "Hữu thời hầu",
+      "hanviet": "Hữu Thời Hậu",
       "meaning": "thỉnh thoảng, đôi khi",
       "example": "我有时候读书。"
     },
@@ -3607,7 +3607,7 @@
       "level": "hsk2",
       "hanzi": "本子",
       "pinyin": "běnzi",
-      "hanviet": "Bản tử",
+      "hanviet": "Bản Tử",
       "meaning": "quyển vở",
       "example": "这是一个本子。"
     },
@@ -3616,7 +3616,7 @@
       "level": "hsk2",
       "hanzi": "机场",
       "pinyin": "jīchǎng",
-      "hanviet": "Cơ trường",
+      "hanviet": "Cơ Trường",
       "meaning": "sân bay",
       "example": "我们去机场。"
     },
@@ -3625,7 +3625,7 @@
       "level": "hsk2",
       "hanzi": "机票",
       "pinyin": "jīpiào",
-      "hanviet": "Cơ phiếu",
+      "hanviet": "Cơ Phiếu",
       "meaning": "vé máy bay",
       "example": "我买了机票。"
     },
@@ -3679,7 +3679,7 @@
       "level": "hsk2",
       "hanzi": "比",
       "pinyin": "bǐ",
-      "hanviet": "Tỉ",
+      "hanviet": "Tỷ",
       "meaning": "so với, hơn",
       "example": "我比你大一些。"
     },
@@ -3688,7 +3688,7 @@
       "level": "hsk2",
       "hanzi": "没意思",
       "pinyin": "méi yìsi",
-      "hanviet": "Vị tư",
+      "hanviet": "Một Ý Tư",
       "meaning": "nhàm chán, vô vị",
       "example": "今天没意思。"
     },
@@ -3706,7 +3706,7 @@
       "level": "hsk2",
       "hanzi": "洗手间",
       "pinyin": "xǐshǒujiān",
-      "hanviet": "Tẩy thủ gian",
+      "hanviet": "Tẩy Thủ Gian",
       "meaning": "nhà vệ sinh",
       "example": "洗手间在哪边?"
     },
@@ -3724,7 +3724,7 @@
       "level": "hsk2",
       "hanzi": "游泳",
       "pinyin": "yóuyǒng",
-      "hanviet": "Du vịnh",
+      "hanviet": "Du Vịnh",
       "meaning": "bơi, bơi lội",
       "example": "我也会游泳。"
     },
@@ -3733,7 +3733,7 @@
       "level": "hsk2",
       "hanzi": "爱好",
       "pinyin": "àihào",
-      "hanviet": "Ái hảo",
+      "hanviet": "Ái Hiếu",
       "meaning": "sở thích",
       "example": "我有很多爱好。"
     },
@@ -3742,7 +3742,7 @@
       "level": "hsk2",
       "hanzi": "爷爷",
       "pinyin": "yéye",
-      "hanviet": "Gia gia",
+      "hanviet": "Gia Gia",
       "meaning": "ông nội",
       "example": "我爷爷在家。"
     },
@@ -3769,7 +3769,7 @@
       "level": "hsk2",
       "hanzi": "生日",
       "pinyin": "shēngrì",
-      "hanviet": "Sinh nhật",
+      "hanviet": "Sinh Nhật",
       "meaning": "ngày sinh",
       "example": "今天是他生日。"
     },
@@ -3778,7 +3778,7 @@
       "level": "hsk2",
       "hanzi": "男孩儿",
       "pinyin": "nánháir",
-      "hanviet": "Nam hài",
+      "hanviet": "Nam Hài",
       "meaning": "bé trai, cậu bé",
       "example": "那个男孩儿。"
     },
@@ -3787,7 +3787,7 @@
       "level": "hsk2",
       "hanzi": "画",
       "pinyin": "huà",
-      "hanviet": "Họa",
+      "hanviet": "Hoạ",
       "meaning": "vẽ, tranh",
       "example": "他喜欢画画。"
     },
@@ -3796,7 +3796,7 @@
       "level": "hsk2",
       "hanzi": "疼",
       "pinyin": "téng",
-      "hanviet": "Thống",
+      "hanviet": "Đông",
       "meaning": "đau",
       "example": "我的头很疼。"
     },
@@ -3805,7 +3805,7 @@
       "level": "hsk2",
       "hanzi": "白色",
       "pinyin": "báisè",
-      "hanviet": "Bạch sắc",
+      "hanviet": "Bạch Sắc",
       "meaning": "màu trắng",
       "example": "白色的衣服。"
     },
@@ -3814,7 +3814,7 @@
       "level": "hsk2",
       "hanzi": "眼睛",
       "pinyin": "yǎnjing",
-      "hanviet": "Nhãn tình",
+      "hanviet": "Nhãn Tình",
       "meaning": "con mắt, mắt",
       "example": "她的眼睛很大。"
     },
@@ -3886,7 +3886,7 @@
       "level": "hsk2",
       "hanzi": "篮球",
       "pinyin": "lánqiú",
-      "hanviet": "Lam cầu",
+      "hanviet": "Lam Cầu",
       "meaning": "bóng rổ",
       "example": "他在打篮球。"
     },
@@ -3895,7 +3895,7 @@
       "level": "hsk2",
       "hanzi": "累",
       "pinyin": "lèi",
-      "hanviet": "Luy",
+      "hanviet": "Luỵ",
       "meaning": "mệt, mệt mỏi",
       "example": "今天我很累。"
     },
@@ -3904,7 +3904,7 @@
       "level": "hsk2",
       "hanzi": "红色",
       "pinyin": "hóngsè",
-      "hanviet": "Hồng sắc",
+      "hanviet": "Hồng Sắc",
       "meaning": "màu đỏ",
       "example": "我喜欢红色的花。"
     },
@@ -3913,7 +3913,7 @@
       "level": "hsk2",
       "hanzi": "红茶",
       "pinyin": "hóngchá",
-      "hanviet": "Hồng trà",
+      "hanviet": "Hồng Trà",
       "meaning": "trà đen, hồng trà",
       "example": "我喜欢喝红茶。"
     },
@@ -3922,7 +3922,7 @@
       "level": "hsk2",
       "hanzi": "经常",
       "pinyin": "jīngcháng",
-      "hanviet": "Kinh thường",
+      "hanviet": "Kinh Thường",
       "meaning": "thường xuyên",
       "example": "他经常来学校。"
     },
@@ -3931,7 +3931,7 @@
       "level": "hsk2",
       "hanzi": "绿色",
       "pinyin": "lǜsè",
-      "hanviet": "Lục sắc",
+      "hanviet": "Lục Sắc",
       "meaning": "màu xanh lá",
       "example": "我喜欢绿色。"
     },
@@ -3940,7 +3940,7 @@
       "level": "hsk2",
       "hanzi": "绿茶",
       "pinyin": "lǜchá",
-      "hanviet": "Lục trà",
+      "hanviet": "Lục Trà",
       "meaning": "trà xanh",
       "example": "我喜欢喝绿茶。"
     },
@@ -3949,7 +3949,7 @@
       "level": "hsk2",
       "hanzi": "网上",
       "pinyin": "wǎngshang",
-      "hanviet": "Võng thượng",
+      "hanviet": "Võng Thượng",
       "meaning": "trên mạng",
       "example": "我在网上看书。"
     },
@@ -3967,7 +3967,7 @@
       "level": "hsk2",
       "hanzi": "考试",
       "pinyin": "kǎoshì",
-      "hanviet": "Khảo thí",
+      "hanviet": "Khảo Thí",
       "meaning": "kỳ thi, bài thi",
       "example": "我明天考试。"
     },
@@ -3985,7 +3985,7 @@
       "level": "hsk2",
       "hanzi": "自己",
       "pinyin": "zìjǐ",
-      "hanviet": "Tự kỷ",
+      "hanviet": "Tự Kỷ",
       "meaning": "chính mình",
       "example": "我自己去吧。"
     },
@@ -3994,7 +3994,7 @@
       "level": "hsk2",
       "hanzi": "舒服",
       "pinyin": "shūfu",
-      "hanviet": "Thư phục",
+      "hanviet": "Thư Phục",
       "meaning": "thoải mái",
       "example": "房间里很舒服。"
     },
@@ -4021,7 +4021,7 @@
       "level": "hsk2",
       "hanzi": "药店",
       "pinyin": "yàodiàn",
-      "hanviet": "Dược điếm",
+      "hanviet": "Dược Điếm",
       "meaning": "hiệu thuốc",
       "example": "药店在那边。"
     },
@@ -4030,7 +4030,7 @@
       "level": "hsk2",
       "hanzi": "裤子",
       "pinyin": "kùzi",
-      "hanviet": "Khố tử",
+      "hanviet": "Khố Tử",
       "meaning": "quần",
       "example": "这是我的裤子。"
     },
@@ -4048,7 +4048,7 @@
       "level": "hsk2",
       "hanzi": "记得",
       "pinyin": "jìde",
-      "hanviet": "Ký đắc",
+      "hanviet": "Ký Đắc",
       "meaning": "nhớ, ghi nhớ",
       "example": "我还记得你。"
     },
@@ -4075,7 +4075,7 @@
       "level": "hsk2",
       "hanzi": "走路",
       "pinyin": "zǒulù",
-      "hanviet": "Tẩu lộ",
+      "hanviet": "Tẩu Lộ",
       "meaning": "đi bộ",
       "example": "我喜欢走路。"
     },
@@ -4084,7 +4084,7 @@
       "level": "hsk2",
       "hanzi": "起来",
       "pinyin": "qǐlái",
-      "hanviet": "Khởi lai",
+      "hanviet": "Khởi Lai",
       "meaning": "đứng dậy, lên",
       "example": "他现在起来了。"
     },
@@ -4093,7 +4093,7 @@
       "level": "hsk2",
       "hanzi": "足球",
       "pinyin": "zúqiú",
-      "hanviet": "Túc cầu",
+      "hanviet": "Túc Cầu",
       "meaning": "bóng đá",
       "example": "我喜欢踢足球。"
     },
@@ -4102,7 +4102,7 @@
       "level": "hsk2",
       "hanzi": "跑",
       "pinyin": "pǎo",
-      "hanviet": "Bão",
+      "hanviet": "Bào",
       "meaning": "chạy",
       "example": "他跑得很快。"
     },
@@ -4111,7 +4111,7 @@
       "level": "hsk2",
       "hanzi": "跑步",
       "pinyin": "pǎobù",
-      "hanviet": "Bão bộ",
+      "hanviet": "Bào Bộ",
       "meaning": "chạy bộ, đi chạy",
       "example": "我每天跑步。"
     },
@@ -4120,7 +4120,7 @@
       "level": "hsk2",
       "hanzi": "跟",
       "pinyin": "gēn",
-      "hanviet": "Căn",
+      "hanviet": "Cân",
       "meaning": "với, cùng với",
       "example": "我跟你一起去。"
     },
@@ -4138,7 +4138,7 @@
       "level": "hsk2",
       "hanzi": "路上",
       "pinyin": "lùshang",
-      "hanviet": "Lộ thượng",
+      "hanviet": "Lộ Thượng",
       "meaning": "trên đường",
       "example": "路上有很多人。"
     },
@@ -4147,7 +4147,7 @@
       "level": "hsk2",
       "hanzi": "跳舞",
       "pinyin": "tiàowǔ",
-      "hanviet": "Khiêu vũ",
+      "hanviet": "Khiêu Vũ",
       "meaning": "khiêu vũ, nhảy múa",
       "example": "我喜欢跳舞。"
     },
@@ -4165,7 +4165,7 @@
       "level": "hsk2",
       "hanzi": "身体",
       "pinyin": "shēntǐ",
-      "hanviet": "Thân thể",
+      "hanviet": "Thân Thể",
       "meaning": "cơ thể",
       "example": "他身体很好。"
     },
@@ -4174,7 +4174,7 @@
       "level": "hsk2",
       "hanzi": "车站",
       "pinyin": "chēzhàn",
-      "hanviet": "Xa trạm",
+      "hanviet": "Xa Trạm",
       "meaning": "bến xe, trạm xe",
       "example": "我在车站等你。"
     },
@@ -4192,7 +4192,7 @@
       "level": "hsk2",
       "hanzi": "过去",
       "pinyin": "guòqù",
-      "hanviet": "Quá khứ",
+      "hanviet": "Quá Khứ",
       "meaning": "qua đi, qua khứ",
       "example": "时间过去了。"
     },
@@ -4201,7 +4201,7 @@
       "level": "hsk2",
       "hanzi": "过年",
       "pinyin": "guònián",
-      "hanviet": "Quá niên",
+      "hanviet": "Quá Niên",
       "meaning": "đón Tết, qua năm mới",
       "example": "我们一起过年。"
     },
@@ -4210,7 +4210,7 @@
       "level": "hsk2",
       "hanzi": "过来",
       "pinyin": "guòlái",
-      "hanviet": "Quá lai",
+      "hanviet": "Quá Lai",
       "meaning": "sang (đây), qua đây",
       "example": "你过来一下。"
     },
@@ -4219,7 +4219,7 @@
       "level": "hsk2",
       "hanzi": "运动",
       "pinyin": "yùndòng",
-      "hanviet": "Vận động",
+      "hanviet": "Vận Động",
       "meaning": "vận động, thể thao",
       "example": "我喜欢运动。"
     },
@@ -4237,7 +4237,7 @@
       "level": "hsk2",
       "hanzi": "还是",
       "pinyin": "háishi",
-      "hanviet": "Hoàn thị",
+      "hanviet": "Hoàn Thị",
       "meaning": "vẫn là, hay là",
       "example": "你去还是不去?"
     },
@@ -4246,7 +4246,7 @@
       "level": "hsk2",
       "hanzi": "这么",
       "pinyin": "zhème",
-      "hanviet": "Giá ma",
+      "hanviet": "Giá Ma",
       "meaning": "như vậy, này",
       "example": "你怎么这么累?"
     },
@@ -4255,7 +4255,7 @@
       "level": "hsk2",
       "hanzi": "这样",
       "pinyin": "zhèyàng",
-      "hanviet": "Giá dạng",
+      "hanviet": "Giá Dạng",
       "meaning": "như vậy, dạng này",
       "example": "请你别这样。"
     },
@@ -4273,7 +4273,7 @@
       "level": "hsk2",
       "hanzi": "进去",
       "pinyin": "jìnqù",
-      "hanviet": "Tiến khứ",
+      "hanviet": "Tiến Khứ",
       "meaning": "vào trong, đi vào",
       "example": "我们进去吧。"
     },
@@ -4282,7 +4282,7 @@
       "level": "hsk2",
       "hanzi": "进来",
       "pinyin": "jìnlái",
-      "hanviet": "Tiến lai",
+      "hanviet": "Tiến Lai",
       "meaning": "vào (đây), đi vào",
       "example": "他们都进来了。"
     },
@@ -4309,7 +4309,7 @@
       "level": "hsk2",
       "hanzi": "那么",
       "pinyin": "nàme",
-      "hanviet": "Na ma",
+      "hanviet": "Na Ma",
       "meaning": "như vậy, tới mức",
       "example": "你别那么累。"
     },
@@ -4318,7 +4318,7 @@
       "level": "hsk2",
       "hanzi": "那样",
       "pinyin": "nàyàng",
-      "hanviet": "Na dạng",
+      "hanviet": "Na Dạng",
       "meaning": "như thế, dạng kia",
       "example": "请你别那样。"
     },
@@ -4327,7 +4327,7 @@
       "level": "hsk2",
       "hanzi": "酒店",
       "pinyin": "jiǔdiàn",
-      "hanviet": "Tửu điếm",
+      "hanviet": "Tửu Điếm",
       "meaning": "khách sạn",
       "example": "酒店在那边。"
     },
@@ -4336,7 +4336,7 @@
       "level": "hsk2",
       "hanzi": "里面",
       "pinyin": "lǐmiàn",
-      "hanviet": "Lý diện",
+      "hanviet": "Lý Diện",
       "meaning": "bên trong",
       "example": "房间里面有水。"
     },
@@ -4354,7 +4354,7 @@
       "level": "hsk2",
       "hanzi": "长",
       "pinyin": "cháng",
-      "hanviet": "Trường",
+      "hanviet": "Trưởng",
       "meaning": "dài",
       "example": "这条路很长。"
     },
@@ -4372,7 +4372,7 @@
       "level": "hsk2",
       "hanzi": "门口",
       "pinyin": "ménkǒu",
-      "hanviet": "Môn khẩu",
+      "hanviet": "Môn Khẩu",
       "meaning": "cửa vào, ở cửa",
       "example": "我在门口等你。"
     },
@@ -4381,7 +4381,7 @@
       "level": "hsk2",
       "hanzi": "门票",
       "pinyin": "ménpiào",
-      "hanviet": "Môn phiếu",
+      "hanviet": "Môn Phiếu",
       "meaning": "vé vào cổng",
       "example": "这是我的门票。"
     },
@@ -4426,7 +4426,7 @@
       "level": "hsk2",
       "hanzi": "颜色",
       "pinyin": "yánsè",
-      "hanviet": "Nhan sắc",
+      "hanviet": "Nhan Sắc",
       "meaning": "màu sắc",
       "example": "它是什么颜色?"
     },
@@ -4444,7 +4444,7 @@
       "level": "hsk2",
       "hanzi": "饭馆",
       "pinyin": "fànguǎn",
-      "hanviet": "Phạn quản",
+      "hanviet": "Phạn Quán",
       "meaning": "nhà hàng, quán ăn",
       "example": "我去饭馆吃饭。"
     },
@@ -4462,7 +4462,7 @@
       "level": "hsk2",
       "hanzi": "高中",
       "pinyin": "gāozhōng",
-      "hanviet": "Cao trung",
+      "hanviet": "Cao Trung",
       "meaning": "cấp 3, trung học phổ thông",
       "example": "他在上高中。"
     },
@@ -4489,7 +4489,7 @@
       "level": "hsk2",
       "hanzi": "黑色",
       "pinyin": "hēisè",
-      "hanviet": "Hắc sắc",
+      "hanviet": "Hắc Sắc",
       "meaning": "màu đen",
       "example": "黑色的衣服。"
     },
@@ -4499,7 +4499,7 @@
       "hanzi": "发现",
       "pinyin": "fāxiàn",
       "meaning": "Phát hiện, tìm ra",
-      "hanviet": "Phát hiện",
+      "hanviet": "Phát Hiện",
       "example": "我发现一个问题。"
     },
     {
@@ -4508,7 +4508,7 @@
       "hanzi": "如果",
       "pinyin": "rúguǒ",
       "meaning": "Nếu, nếu như",
-      "hanviet": "Như quả",
+      "hanviet": "Như Quả",
       "example": "如果下雨我就不去了。"
     },
     {
@@ -4517,7 +4517,7 @@
       "hanzi": "影响",
       "pinyin": "yǐngxiǎng",
       "meaning": "Ảnh hưởng",
-      "hanviet": "Ảnh hưởng",
+      "hanviet": "Ảnh Hưởng",
       "example": "环境对人有很大影响。"
     },
     {
@@ -4526,7 +4526,7 @@
       "hanzi": "关系",
       "pinyin": "guānxi",
       "meaning": "Mối quan hệ",
-      "hanviet": "Quan hệ",
+      "hanviet": "Quan Hệ",
       "example": "他们关系很好。"
     },
     {
@@ -4535,7 +4535,7 @@
       "hanzi": "解决",
       "pinyin": "jiějué",
       "meaning": "Giải quyết",
-      "hanviet": "Giải quyết",
+      "hanviet": "Giải Quyết",
       "example": "解决问题需要时间。"
     },
     {
@@ -4544,7 +4544,7 @@
       "hanzi": "决定",
       "pinyin": "juédìng",
       "meaning": "Quyết định",
-      "hanviet": "Quyết định",
+      "hanviet": "Quyết Định",
       "example": "我决定去中国留学。"
     },
     {
@@ -4553,7 +4553,7 @@
       "hanzi": "办法",
       "pinyin": "bànfǎ",
       "meaning": "Cách thức, biện pháp",
-      "hanviet": "Biện pháp",
+      "hanviet": "Biện Pháp",
       "example": "这个办法很好。"
     },
     {
@@ -4562,7 +4562,7 @@
       "hanzi": "简单",
       "pinyin": "jiǎndān",
       "meaning": "Đơn giản",
-      "hanviet": "Giản đơn",
+      "hanviet": "Giản Đơn",
       "example": "这道题很简单。"
     },
     {
@@ -4571,7 +4571,7 @@
       "hanzi": "容易",
       "pinyin": "róngyì",
       "meaning": "Dễ dàng",
-      "hanviet": "Dung dị",
+      "hanviet": "Dung Dịch",
       "example": "学汉语容易吗？"
     },
     {
@@ -4580,7 +4580,7 @@
       "hanzi": "认真",
       "pinyin": "rènzhēn",
       "meaning": "Nghiêm túc, chăm chỉ",
-      "hanviet": "Nhận chân",
+      "hanviet": "Nhận Chân",
       "example": "他工作很认真。"
     },
     {
@@ -4589,7 +4589,7 @@
       "hanzi": "重要",
       "pinyin": "zhòngyào",
       "meaning": "Quan trọng",
-      "hanviet": "Trọng yếu",
+      "hanviet": "Trọng Yếu",
       "example": "身体健康很重要。"
     },
     {
@@ -4607,7 +4607,7 @@
       "hanzi": "回答",
       "pinyin": "huídá",
       "meaning": "Trả lời",
-      "hanviet": "Hồi đáp",
+      "hanviet": "Hồi Đáp",
       "example": "请回答我的问题。"
     },
     {
@@ -4616,7 +4616,7 @@
       "hanzi": "满意",
       "pinyin": "mǎnyì",
       "meaning": "Hài lòng",
-      "hanviet": "Mãn ý",
+      "hanviet": "Mãn Ý",
       "example": "我对服务很满意。"
     },
     {
@@ -4625,7 +4625,7 @@
       "hanzi": "更",
       "pinyin": "gèng",
       "meaning": "Hơn, càng",
-      "hanviet": "Cánh",
+      "hanviet": "Càng",
       "example": "她比我更高。"
     },
     {
@@ -4634,7 +4634,7 @@
       "hanzi": "比较",
       "pinyin": "bǐjiào",
       "meaning": "So sánh, khá",
-      "hanviet": "Tỉ giảo",
+      "hanviet": "Tỷ Giảo",
       "example": "这两本书比较厚。"
     },
     {
@@ -4643,7 +4643,7 @@
       "hanzi": "其实",
       "pinyin": "qíshí",
       "meaning": "Thật ra, kỳ thực",
-      "hanviet": "Kỳ thực",
+      "hanviet": "Kỳ Thực",
       "example": "其实我也不知道。"
     },
     {
@@ -4652,7 +4652,7 @@
       "hanzi": "其他",
       "pinyin": "qítā",
       "meaning": "Khác (người hoặc vật)",
-      "hanviet": "Kỳ tha",
+      "hanviet": "Kỳ Tha",
       "example": "还有其他问题吗？"
     },
     {
@@ -4661,7 +4661,7 @@
       "hanzi": "水平",
       "pinyin": "shuǐpíng",
       "meaning": "Trình độ",
-      "hanviet": "Thủy bình",
+      "hanviet": "Thuỷ Bình",
       "example": "他的汉语水平提高了。"
     },
     {
@@ -4669,7 +4669,7 @@
       "level": "hsk3",
       "hanzi": "一般",
       "pinyin": "yì bān",
-      "hanviet": "Nhất ban",
+      "hanviet": "Nhất Ban",
       "meaning": "Nói chung, đại khái",
       "example": "我一般早上七点起床。"
     },
@@ -4678,7 +4678,7 @@
       "level": "hsk3",
       "hanzi": "别人",
       "pinyin": "bié rén",
-      "hanviet": "Biệt nhân",
+      "hanviet": "Biệt Nhân",
       "meaning": "Người khác",
       "example": "别人都走了。"
     },
@@ -4687,7 +4687,7 @@
       "level": "hsk3",
       "hanzi": "比如",
       "pinyin": "bǐ rú",
-      "hanviet": "Tỷ như",
+      "hanviet": "Tỷ Như",
       "meaning": "Ví dụ như",
       "example": "比如，我喜欢吃米饭。"
     },
@@ -4696,7 +4696,7 @@
       "level": "hsk3",
       "hanzi": "必须",
       "pinyin": "bì xū",
-      "hanviet": "Tất tu",
+      "hanviet": "Tất Tu",
       "meaning": "Phải, bắt buộc",
       "example": "我们必须现在走。"
     },
@@ -4705,7 +4705,7 @@
       "level": "hsk3",
       "hanzi": "后来",
       "pinyin": "hòu lái",
-      "hanviet": "Hậu lai",
+      "hanviet": "Hậu Lai",
       "meaning": "Sau đó, về sau",
       "example": "我们先吃了饭，后来去看电影。"
     },
@@ -4714,7 +4714,7 @@
       "level": "hsk3",
       "hanzi": "马上",
       "pinyin": "mǎ shàng",
-      "hanviet": "Mã thượng",
+      "hanviet": "Mã Thượng",
       "meaning": "Ngay, ngay lập tức",
       "example": "我马上来。"
     },
@@ -4723,7 +4723,7 @@
       "level": "hsk3",
       "hanzi": "突然",
       "pinyin": "tū rán",
-      "hanviet": "Đột nhiên",
+      "hanviet": "Đột Nhiên",
       "meaning": "Đột nhiên",
       "example": "突然下雨了。"
     },
@@ -4732,7 +4732,7 @@
       "level": "hsk3",
       "hanzi": "总是",
       "pinyin": "zǒng shì",
-      "hanviet": "Tổng thị",
+      "hanviet": "Tổng Thị",
       "meaning": "Luôn luôn",
       "example": "他总是很忙。"
     },
@@ -4741,7 +4741,7 @@
       "level": "hsk3",
       "hanzi": "以前",
       "pinyin": "yǐ qián",
-      "hanviet": "Dĩ tiền",
+      "hanviet": "Dĩ Tiền",
       "meaning": "Trước đây, trước kia",
       "example": "我以前不认识他。"
     },
@@ -4750,7 +4750,7 @@
       "level": "hsk3",
       "hanzi": "认为",
       "pinyin": "rèn wéi",
-      "hanviet": "Nhận vi",
+      "hanviet": "Nhận Vi",
       "meaning": "Cho rằng, nhận định",
       "example": "我认为这个办法不错。"
     },
@@ -4759,7 +4759,7 @@
       "level": "hsk3",
       "hanzi": "了解",
       "pinyin": "liǎo jiě",
-      "hanviet": "Liễu giải",
+      "hanviet": "Liễu Giải",
       "meaning": "Hiểu, biết rõ",
       "example": "我不太了解他。"
     },
@@ -4768,7 +4768,7 @@
       "level": "hsk3",
       "hanzi": "不同",
       "pinyin": "bù tóng",
-      "hanviet": "Bất đồng",
+      "hanviet": "Bất Đồng",
       "meaning": "Khác nhau, không giống",
       "example": "我们是不同的人。"
     },
@@ -4777,7 +4777,7 @@
       "level": "hsk3",
       "hanzi": "变化",
       "pinyin": "biàn huà",
-      "hanviet": "Biến hóa",
+      "hanviet": "Biến Hoá",
       "meaning": "Sự thay đổi, biến đổi",
       "example": "天气变化很大。"
     },
@@ -4786,7 +4786,7 @@
       "level": "hsk3",
       "hanzi": "差不多",
       "pinyin": "chà bu duō",
-      "hanviet": "Sai bất đa",
+      "hanviet": "Sai Bất Đa",
       "meaning": "Gần như, hầu như",
       "example": "时间差不多了。"
     },
@@ -4795,7 +4795,7 @@
       "level": "hsk3",
       "hanzi": "一共",
       "pinyin": "yī gòng",
-      "hanviet": "Nhất cộng",
+      "hanviet": "Nhất Cộng",
       "meaning": "tổng cộng, tất cả",
       "example": "我们一共三个人。"
     },
@@ -4804,7 +4804,7 @@
       "level": "hsk3",
       "hanzi": "一块儿",
       "pinyin": "yī kuàir",
-      "hanviet": "Nhất khối",
+      "hanviet": "Nhất Khối",
       "meaning": "cùng nhau",
       "example": "我们一块儿去公园。"
     },
@@ -4813,7 +4813,7 @@
       "level": "hsk3",
       "hanzi": "一定",
       "pinyin": "yí dìng",
-      "hanviet": "Nhất định",
+      "hanviet": "Nhất Định",
       "meaning": "chắc chắn, nhất định",
       "example": "我一定去。"
     },
@@ -4822,7 +4822,7 @@
       "level": "hsk3",
       "hanzi": "一样",
       "pinyin": "yī yàng",
-      "hanviet": "Nhất dạng",
+      "hanviet": "Nhất Dạng",
       "meaning": "như nhau, giống nhau",
       "example": "我们一样大。"
     },
@@ -4831,7 +4831,7 @@
       "level": "hsk3",
       "hanzi": "一直",
       "pinyin": "yì zhí",
-      "hanviet": "Nhất trực",
+      "hanviet": "Nhất Trực",
       "meaning": "luôn, liên tục",
       "example": "他一直在学校。"
     },
@@ -4840,7 +4840,7 @@
       "level": "hsk3",
       "hanzi": "一边",
       "pinyin": "yī biān",
-      "hanviet": "Nhất biên",
+      "hanviet": "Nhất Biên",
       "meaning": "một bên; vừa...vừa",
       "example": "他一边走一边说。"
     },
@@ -4849,7 +4849,7 @@
       "level": "hsk3",
       "hanzi": "上衣",
       "pinyin": "shàng yī",
-      "hanviet": "Thượng y",
+      "hanviet": "Thượng Y",
       "meaning": "áo (sơ mi/khoác)",
       "example": "我买了一件上衣。"
     },
@@ -4858,7 +4858,7 @@
       "level": "hsk3",
       "hanzi": "不久",
       "pinyin": "bù jiǔ",
-      "hanviet": "Bất cửu",
+      "hanviet": "Bất Cửu",
       "meaning": "chẳng bao lâu",
       "example": "不久他就来了。"
     },
@@ -4867,7 +4867,7 @@
       "level": "hsk3",
       "hanzi": "不但",
       "pinyin": "bù dàn",
-      "hanviet": "Bất đãn",
+      "hanviet": "Bất Đãn",
       "meaning": "không những",
       "example": "不但我去,他也去。"
     },
@@ -4876,7 +4876,7 @@
       "level": "hsk3",
       "hanzi": "不用",
       "pinyin": "bù yòng",
-      "hanviet": "Bất dụng",
+      "hanviet": "Bất Dụng",
       "meaning": "không cần",
       "example": "不用担心。"
     },
@@ -4885,7 +4885,7 @@
       "level": "hsk3",
       "hanzi": "不行",
       "pinyin": "bù xíng",
-      "hanviet": "Bất hành",
+      "hanviet": "Bất Hành",
       "meaning": "không được",
       "example": "这样不行。"
     },
@@ -4894,7 +4894,7 @@
       "level": "hsk3",
       "hanzi": "不见",
       "pinyin": "bú jiàn",
-      "hanviet": "Bất kiến",
+      "hanviet": "Bất Kiến",
       "meaning": "không thấy, mất",
       "example": "我找不见他。"
     },
@@ -4903,7 +4903,7 @@
       "level": "hsk3",
       "hanzi": "世界",
       "pinyin": "shì jiè",
-      "hanviet": "Thế giới",
+      "hanviet": "Thế Giới",
       "meaning": "thế giới",
       "example": "世界很大。"
     },
@@ -4921,7 +4921,7 @@
       "level": "hsk3",
       "hanzi": "东北",
       "pinyin": "dōng běi",
-      "hanviet": "Đông bắc",
+      "hanviet": "Đông Bắc",
       "meaning": "đông bắc",
       "example": "东北冬天很冷。"
     },
@@ -4930,7 +4930,7 @@
       "level": "hsk3",
       "hanzi": "东南",
       "pinyin": "dōng nán",
-      "hanviet": "Đông nam",
+      "hanviet": "Đông Nam",
       "meaning": "đông nam",
       "example": "风从东南来。"
     },
@@ -4939,7 +4939,7 @@
       "level": "hsk3",
       "hanzi": "东方",
       "pinyin": "dōng fāng",
-      "hanviet": "Đông phương",
+      "hanviet": "Đông Phương",
       "meaning": "phương đông",
       "example": "太阳在东方。"
     },
@@ -4948,7 +4948,7 @@
       "level": "hsk3",
       "hanzi": "丢",
       "pinyin": "diū",
-      "hanviet": "Đưu",
+      "hanviet": "Đâu",
       "meaning": "đánh rơi, mất",
       "example": "我丢了钱。"
     },
@@ -4966,7 +4966,7 @@
       "level": "hsk3",
       "hanzi": "中间",
       "pinyin": "zhōng jiān",
-      "hanviet": "Trung gian",
+      "hanviet": "Trung Gian",
       "meaning": "ở giữa",
       "example": "中间有一本书。"
     },
@@ -4984,7 +4984,7 @@
       "level": "hsk3",
       "hanzi": "为了",
       "pinyin": "wèi le",
-      "hanviet": "Vị liễu",
+      "hanviet": "Vị Liễu",
       "meaning": "vì, để",
       "example": "我为了学习汉语。"
     },
@@ -4993,7 +4993,7 @@
       "level": "hsk3",
       "hanzi": "主要",
       "pinyin": "zhǔ yào",
-      "hanviet": "Chủ yếu",
+      "hanviet": "Chủ Yếu",
       "meaning": "chủ yếu",
       "example": "这是主要原因。"
     },
@@ -5011,7 +5011,7 @@
       "level": "hsk3",
       "hanzi": "习惯",
       "pinyin": "xí guàn",
-      "hanviet": "Tập quán",
+      "hanviet": "Tập Quán",
       "meaning": "thói quen, quen",
       "example": "我习惯早睡。"
     },
@@ -5020,7 +5020,7 @@
       "level": "hsk3",
       "hanzi": "以上",
       "pinyin": "yǐ shàng",
-      "hanviet": "Dĩ thượng",
+      "hanviet": "Dĩ Thượng",
       "meaning": "trở lên",
       "example": "十岁以上。"
     },
@@ -5029,7 +5029,7 @@
       "level": "hsk3",
       "hanzi": "以下",
       "pinyin": "yǐ xià",
-      "hanviet": "Dĩ hạ",
+      "hanviet": "Dĩ Hạ",
       "meaning": "trở xuống",
       "example": "五岁以下。"
     },
@@ -5038,7 +5038,7 @@
       "level": "hsk3",
       "hanzi": "以为",
       "pinyin": "yǐ wéi",
-      "hanviet": "Dĩ vi",
+      "hanviet": "Dĩ Vi",
       "meaning": "tưởng rằng",
       "example": "我以为他不来。"
     },
@@ -5047,7 +5047,7 @@
       "level": "hsk3",
       "hanzi": "以后",
       "pinyin": "yǐ hòu",
-      "hanviet": "Dĩ hậu",
+      "hanviet": "Dĩ Hậu",
       "meaning": "sau này, về sau",
       "example": "以后再说。"
     },
@@ -5056,7 +5056,7 @@
       "level": "hsk3",
       "hanzi": "以外",
       "pinyin": "yǐ wài",
-      "hanviet": "Dĩ ngoại",
+      "hanviet": "Dĩ Ngoại",
       "meaning": "ngoài, ngoại trừ",
       "example": "除了他以外。"
     },
@@ -5065,7 +5065,7 @@
       "level": "hsk3",
       "hanzi": "休假",
       "pinyin": "xiū jià",
-      "hanviet": "Hưu giả",
+      "hanviet": "Hưu Giá",
       "meaning": "nghỉ phép",
       "example": "我休假三天。"
     },
@@ -5074,7 +5074,7 @@
       "level": "hsk3",
       "hanzi": "会议",
       "pinyin": "huì yì",
-      "hanviet": "Hội nghị",
+      "hanviet": "Hội Nghị",
       "meaning": "cuộc họp",
       "example": "会议在下午。"
     },
@@ -5092,7 +5092,7 @@
       "level": "hsk3",
       "hanzi": "住院",
       "pinyin": "zhù yuàn",
-      "hanviet": "Trụ viện",
+      "hanviet": "Trú Viện",
       "meaning": "nhập viện",
       "example": "他住院了。"
     },
@@ -5101,7 +5101,7 @@
       "level": "hsk3",
       "hanzi": "体育",
       "pinyin": "tǐ yù",
-      "hanviet": "Thể dục",
+      "hanviet": "Thể Dục",
       "meaning": "thể dục",
       "example": "我喜欢体育。"
     },
@@ -5110,7 +5110,7 @@
       "level": "hsk3",
       "hanzi": "体育馆",
       "pinyin": "tǐ yù guǎn",
-      "hanviet": "Thể dục quán",
+      "hanviet": "Thể Dục Quán",
       "meaning": "nhà thể dục",
       "example": "我们去体育馆。"
     },
@@ -5119,7 +5119,7 @@
       "level": "hsk3",
       "hanzi": "作业",
       "pinyin": "zuò yè",
-      "hanviet": "Tác nghiệp",
+      "hanviet": "Tác Nghiệp",
       "meaning": "bài tập",
       "example": "我写作业。"
     },
@@ -5137,7 +5137,7 @@
       "level": "hsk3",
       "hanzi": "信用卡",
       "pinyin": "xìn yòng kǎ",
-      "hanviet": "Tín dụng khá",
+      "hanviet": "Tín Dụng Ca",
       "meaning": "thẻ tín dụng",
       "example": "我用信用卡。"
     },
@@ -5155,7 +5155,7 @@
       "level": "hsk3",
       "hanzi": "假期",
       "pinyin": "jià qī",
-      "hanviet": "Giả kỳ",
+      "hanviet": "Giá Kỳ",
       "meaning": "kỳ nghỉ",
       "example": "假期我去中国。"
     },
@@ -5164,7 +5164,7 @@
       "level": "hsk3",
       "hanzi": "做客",
       "pinyin": "zuò kè",
-      "hanviet": "Tác khách",
+      "hanviet": "Tố Khách",
       "meaning": "làm khách, đến thăm",
       "example": "去朋友家做客。"
     },
@@ -5173,7 +5173,7 @@
       "level": "hsk3",
       "hanzi": "健康",
       "pinyin": "jiàn kāng",
-      "hanviet": "Kiện khang",
+      "hanviet": "Kiện Khang",
       "meaning": "sức khỏe, khỏe",
       "example": "他很健康。"
     },
@@ -5182,7 +5182,7 @@
       "level": "hsk3",
       "hanzi": "像",
       "pinyin": "xiàng",
-      "hanviet": "Tướng",
+      "hanviet": "Tượng",
       "meaning": "giống, giống như",
       "example": "你像你妈妈。"
     },
@@ -5200,7 +5200,7 @@
       "level": "hsk3",
       "hanzi": "公园",
       "pinyin": "gōng yuán",
-      "hanviet": "Công viên",
+      "hanviet": "Công Viên",
       "meaning": "công viên",
       "example": "我去公园。"
     },
@@ -5209,7 +5209,7 @@
       "level": "hsk3",
       "hanzi": "公斤",
       "pinyin": "gōng jīn",
-      "hanviet": "Công cân",
+      "hanviet": "Công Cân",
       "meaning": "ki-lô-gam",
       "example": "两公斤苹果。"
     },
@@ -5227,7 +5227,7 @@
       "level": "hsk3",
       "hanzi": "关于",
       "pinyin": "guān yú",
-      "hanviet": "Quan vu",
+      "hanviet": "Quan Vu",
       "meaning": "về, liên quan",
       "example": "关于他,我不知道。"
     },
@@ -5236,7 +5236,7 @@
       "level": "hsk3",
       "hanzi": "关心",
       "pinyin": "guān xīn",
-      "hanviet": "Quan tâm",
+      "hanviet": "Quan Tâm",
       "meaning": "quan tâm",
       "example": "老师关心学生。"
     },
@@ -5245,7 +5245,7 @@
       "level": "hsk3",
       "hanzi": "关机",
       "pinyin": "guān jī",
-      "hanviet": "Quan cơ",
+      "hanviet": "Quan Cơ",
       "meaning": "tắt máy",
       "example": "手机关机了。"
     },
@@ -5254,7 +5254,7 @@
       "level": "hsk3",
       "hanzi": "关注",
       "pinyin": "guān zhù",
-      "hanviet": "Quan chú",
+      "hanviet": "Quan Chú",
       "meaning": "chú ý, theo dõi",
       "example": "他关注这个新闻。"
     },
@@ -5263,7 +5263,7 @@
       "level": "hsk3",
       "hanzi": "兴趣",
       "pinyin": "xìng qù",
-      "hanviet": "Hưng thú",
+      "hanviet": "Hứng Thú",
       "meaning": "sở thích, hứng thú",
       "example": "我有兴趣。"
     },
@@ -5281,7 +5281,7 @@
       "level": "hsk3",
       "hanzi": "冬天",
       "pinyin": "dōng tiān",
-      "hanviet": "Đông thiên",
+      "hanviet": "Đông Thiên",
       "meaning": "mùa đông",
       "example": "冬天很冷。"
     },
@@ -5299,7 +5299,7 @@
       "level": "hsk3",
       "hanzi": "冰激凌",
       "pinyin": "bīng jī líng",
-      "hanviet": "Băng kích lăng",
+      "hanviet": "Băng Kích Lăng",
       "meaning": "kem",
       "example": "我吃冰激凌。"
     },
@@ -5308,7 +5308,7 @@
       "level": "hsk3",
       "hanzi": "冰箱",
       "pinyin": "bīng xiāng",
-      "hanviet": "Băng tương",
+      "hanviet": "Băng Rương",
       "meaning": "tủ lạnh",
       "example": "冰箱里有水。"
     },
@@ -5317,7 +5317,7 @@
       "level": "hsk3",
       "hanzi": "凉快",
       "pinyin": "liáng kuài",
-      "hanviet": "Lương khoát",
+      "hanviet": "Lương Khoái",
       "meaning": "mát mẻ",
       "example": "今天很凉快。"
     },
@@ -5326,7 +5326,7 @@
       "level": "hsk3",
       "hanzi": "几乎",
       "pinyin": "jī hū",
-      "hanviet": "Kỷ hồ",
+      "hanviet": "Cơ Hồ",
       "meaning": "gần như",
       "example": "几乎都来了。"
     },
@@ -5335,7 +5335,7 @@
       "level": "hsk3",
       "hanzi": "出发",
       "pinyin": "chū fā",
-      "hanviet": "Xuất phát",
+      "hanviet": "Xuất Phát",
       "meaning": "khởi hành",
       "example": "我们早上出发。"
     },
@@ -5344,7 +5344,7 @@
       "level": "hsk3",
       "hanzi": "出生",
       "pinyin": "chū shēng",
-      "hanviet": "Xuất sanh",
+      "hanviet": "Xuất Sinh",
       "meaning": "sinh ra",
       "example": "我在北京出生。"
     },
@@ -5353,7 +5353,7 @@
       "level": "hsk3",
       "hanzi": "出院",
       "pinyin": "chū yuàn",
-      "hanviet": "Xuất viện",
+      "hanviet": "Xuất Viện",
       "meaning": "ra viện",
       "example": "他出院了。"
     },
@@ -5362,7 +5362,7 @@
       "level": "hsk3",
       "hanzi": "分开",
       "pinyin": "fēn kāi",
-      "hanviet": "Phân khai",
+      "hanviet": "Phân Khai",
       "meaning": "chia ra, tách ra",
       "example": "我们分开走。"
     },
@@ -5380,7 +5380,7 @@
       "level": "hsk3",
       "hanzi": "刚刚",
       "pinyin": "gāng gāng",
-      "hanviet": "Cương cương",
+      "hanviet": "Cương Cương",
       "meaning": "vừa mới",
       "example": "我刚刚吃饭。"
     },
@@ -5389,7 +5389,7 @@
       "level": "hsk3",
       "hanzi": "刚才",
       "pinyin": "gāng cái",
-      "hanviet": "Cương tài",
+      "hanviet": "Cương Tài",
       "meaning": "vừa nãy",
       "example": "刚才老师来了。"
     },
@@ -5398,7 +5398,7 @@
       "level": "hsk3",
       "hanzi": "初中",
       "pinyin": "chū zhōng",
-      "hanviet": "Sơ trung",
+      "hanviet": "Sơ Trung",
       "meaning": "cấp hai",
       "example": "他上初中。"
     },
@@ -5407,7 +5407,7 @@
       "level": "hsk3",
       "hanzi": "别的",
       "pinyin": "bié de",
-      "hanviet": "Biệt đích",
+      "hanviet": "Biệt Đích",
       "meaning": "khác",
       "example": "别的同学来了。"
     },
@@ -5425,7 +5425,7 @@
       "level": "hsk3",
       "hanzi": "到处",
       "pinyin": "dào chù",
-      "hanviet": "Đáo xứ",
+      "hanviet": "Đáo Xứ",
       "meaning": "khắp nơi",
       "example": "到处都是人。"
     },
@@ -5434,7 +5434,7 @@
       "level": "hsk3",
       "hanzi": "刷",
       "pinyin": "shuā",
-      "hanviet": "Soa",
+      "hanviet": "Xoát",
       "meaning": "cọ, quẹt",
       "example": "他刷牙。"
     },
@@ -5452,7 +5452,7 @@
       "level": "hsk3",
       "hanzi": "前天",
       "pinyin": "qián tiān",
-      "hanviet": "Tiền thiên",
+      "hanviet": "Tiền Thiên",
       "meaning": "hôm kia",
       "example": "前天我去超市。"
     },
@@ -5461,7 +5461,7 @@
       "level": "hsk3",
       "hanzi": "前年",
       "pinyin": "qián nián",
-      "hanviet": "Tiền niên",
+      "hanviet": "Tiền Niên",
       "meaning": "năm kia",
       "example": "前年我去中国。"
     },
@@ -5479,7 +5479,7 @@
       "level": "hsk3",
       "hanzi": "办公室",
       "pinyin": "bàn gōng shì",
-      "hanviet": "Biện công thất",
+      "hanviet": "Biện Công Thất",
       "meaning": "văn phòng",
       "example": "他在办公室。"
     },
@@ -5497,7 +5497,7 @@
       "level": "hsk3",
       "hanzi": "动物",
       "pinyin": "dòng wù",
-      "hanviet": "Động vật",
+      "hanviet": "Động Vật",
       "meaning": "con vật",
       "example": "我喜欢动物。"
     },
@@ -5506,7 +5506,7 @@
       "level": "hsk3",
       "hanzi": "动物园",
       "pinyin": "dòng wù yuán",
-      "hanviet": "Động vật viên",
+      "hanviet": "Động Vật Viên",
       "meaning": "sở thú",
       "example": "我们去动物园。"
     },
@@ -5515,7 +5515,7 @@
       "level": "hsk3",
       "hanzi": "努力",
       "pinyin": "nǔ lì",
-      "hanviet": "Nỗ lực",
+      "hanviet": "Nỗ Lực",
       "meaning": "cố gắng",
       "example": "他很努力。"
     },
@@ -5524,7 +5524,7 @@
       "level": "hsk3",
       "hanzi": "勺子",
       "pinyin": "sháo zi",
-      "hanviet": "Thược tử",
+      "hanviet": "Thược Tử",
       "meaning": "cái muỗng",
       "example": "这是一个勺子。"
     },
@@ -5542,7 +5542,7 @@
       "level": "hsk3",
       "hanzi": "北方",
       "pinyin": "běi fāng",
-      "hanviet": "Bắc phương",
+      "hanviet": "Bắc Phương",
       "meaning": "phương bắc",
       "example": "北方很冷。"
     },
@@ -5551,7 +5551,7 @@
       "level": "hsk3",
       "hanzi": "半天",
       "pinyin": "bàn tiān",
-      "hanviet": "Bán thiên",
+      "hanviet": "Bán Thiên",
       "meaning": "nửa ngày",
       "example": "我等了半天。"
     },
@@ -5569,7 +5569,7 @@
       "level": "hsk3",
       "hanzi": "南方",
       "pinyin": "nán fāng",
-      "hanviet": "Nam phương",
+      "hanviet": "Nam Phương",
       "meaning": "phương nam",
       "example": "南方很热。"
     },
@@ -5578,7 +5578,7 @@
       "level": "hsk3",
       "hanzi": "卡",
       "pinyin": "kǎ",
-      "hanviet": "Khá",
+      "hanviet": "Ca",
       "meaning": "thẻ",
       "example": "我的卡丢了。"
     },
@@ -5587,7 +5587,7 @@
       "level": "hsk3",
       "hanzi": "卫生间",
       "pinyin": "wèi shēng jiān",
-      "hanviet": "Vệ sinh gian",
+      "hanviet": "Vệ Sinh Gian",
       "meaning": "nhà vệ sinh",
       "example": "卫生间在哪儿。"
     },
@@ -5596,7 +5596,7 @@
       "level": "hsk3",
       "hanzi": "历史",
       "pinyin": "lì shǐ",
-      "hanviet": "Lịch sử",
+      "hanviet": "Lịch Sử",
       "meaning": "lịch sử",
       "example": "历史很有意思。"
     },
@@ -5605,7 +5605,7 @@
       "level": "hsk3",
       "hanzi": "参加",
       "pinyin": "cān jiā",
-      "hanviet": "Tham gia",
+      "hanviet": "Tham Gia",
       "meaning": "tham gia",
       "example": "我参加会议。"
     },
@@ -5641,7 +5641,7 @@
       "level": "hsk3",
       "hanzi": "发展",
       "pinyin": "fā zhǎn",
-      "hanviet": "Phát triển",
+      "hanviet": "Phát Triển",
       "meaning": "phát triển",
       "example": "城市发展很快。"
     },
@@ -5650,7 +5650,7 @@
       "level": "hsk3",
       "hanzi": "发烧",
       "pinyin": "fā shāo",
-      "hanviet": "Phát thiêu",
+      "hanviet": "Phát Thiêu",
       "meaning": "bị sốt",
       "example": "他发烧了。"
     },
@@ -5659,7 +5659,7 @@
       "level": "hsk3",
       "hanzi": "发生",
       "pinyin": "fā shēng",
-      "hanviet": "Phát sinh",
+      "hanviet": "Phát Sinh",
       "meaning": "xảy ra",
       "example": "发生了很多事。"
     },
@@ -5668,7 +5668,7 @@
       "level": "hsk3",
       "hanzi": "叔叔",
       "pinyin": "shū shū",
-      "hanviet": "Thúc thúc",
+      "hanviet": "Thúc Thúc",
       "meaning": "chú",
       "example": "我叔叔是司机。"
     },
@@ -5677,7 +5677,7 @@
       "level": "hsk3",
       "hanzi": "受",
       "pinyin": "shòu",
-      "hanviet": "Thụ",
+      "hanviet": "Thọ",
       "meaning": "nhận, chịu",
       "example": "他受不了了。"
     },
@@ -5686,7 +5686,7 @@
       "level": "hsk3",
       "hanzi": "受到",
       "pinyin": "shòu dào",
-      "hanviet": "Thụ đáo",
+      "hanviet": "Thọ Đáo",
       "meaning": "nhận được",
       "example": "他受到帮助。"
     },
@@ -5704,7 +5704,7 @@
       "level": "hsk3",
       "hanzi": "变成",
       "pinyin": "biàn chéng",
-      "hanviet": "Biến thành",
+      "hanviet": "Biến Thành",
       "meaning": "trở thành",
       "example": "水变成冰。"
     },
@@ -5713,7 +5713,7 @@
       "level": "hsk3",
       "hanzi": "句",
       "pinyin": "jù",
-      "hanviet": "Cú",
+      "hanviet": "Câu",
       "meaning": "câu (lượng từ)",
       "example": "一句话。"
     },
@@ -5722,7 +5722,7 @@
       "level": "hsk3",
       "hanzi": "句子",
       "pinyin": "jù zi",
-      "hanviet": "Cú tự",
+      "hanviet": "Câu Tử",
       "meaning": "câu văn",
       "example": "这是一个句子。"
     },
@@ -5731,7 +5731,7 @@
       "level": "hsk3",
       "hanzi": "只是",
       "pinyin": "zhǐ shì",
-      "hanviet": "Chỉ thị",
+      "hanviet": "Chỉ Thị",
       "meaning": "chỉ là",
       "example": "他只是笑。"
     },
@@ -5740,7 +5740,7 @@
       "level": "hsk3",
       "hanzi": "只有",
       "pinyin": "zhǐ yǒu",
-      "hanviet": "Chỉ hữu",
+      "hanviet": "Chỉ Hữu",
       "meaning": "chỉ có",
       "example": "只有我有书。"
     },
@@ -5749,7 +5749,7 @@
       "level": "hsk3",
       "hanzi": "只能",
       "pinyin": "zhǐ néng",
-      "hanviet": "Chỉ năng",
+      "hanviet": "Chỉ Năng",
       "meaning": "chỉ có thể",
       "example": "只能喝茶。"
     },
@@ -5758,7 +5758,7 @@
       "level": "hsk3",
       "hanzi": "只要",
       "pinyin": "zhǐ yào",
-      "hanviet": "Chỉ yếu",
+      "hanviet": "Chỉ Yếu",
       "meaning": "chỉ cần",
       "example": "只要你努力。"
     },
@@ -5776,7 +5776,7 @@
       "level": "hsk3",
       "hanzi": "可是",
       "pinyin": "kě shì",
-      "hanviet": "Khả thị",
+      "hanviet": "Khả Thị",
       "meaning": "nhưng",
       "example": "可是他没来。"
     },
@@ -5785,7 +5785,7 @@
       "level": "hsk3",
       "hanzi": "可爱",
       "pinyin": "kě ài",
-      "hanviet": "Khả ái",
+      "hanviet": "Khả Ái",
       "meaning": "đáng yêu",
       "example": "猫很可爱。"
     },
@@ -5794,7 +5794,7 @@
       "level": "hsk3",
       "hanzi": "号码",
       "pinyin": "hào mǎ",
-      "hanviet": "Hạo mã",
+      "hanviet": "Hiệu Mã",
       "meaning": "số (điện thoại)",
       "example": "他的号码是多少。"
     },
@@ -5803,7 +5803,7 @@
       "level": "hsk3",
       "hanzi": "司机",
       "pinyin": "sī jī",
-      "hanviet": "Ti cơ",
+      "hanviet": "Ti Cơ",
       "meaning": "tài xế",
       "example": "司机很忙。"
     },
@@ -5812,7 +5812,7 @@
       "level": "hsk3",
       "hanzi": "合适",
       "pinyin": "hé shì",
-      "hanviet": "Hiệp thích",
+      "hanviet": "Hợp Thích",
       "meaning": "vừa vặn, phù hợp",
       "example": "这衣服合适吗?"
     },
@@ -5821,7 +5821,7 @@
       "level": "hsk3",
       "hanzi": "同事",
       "pinyin": "tóng shì",
-      "hanviet": "Đồng sự",
+      "hanviet": "Đồng Sự",
       "meaning": "đồng nghiệp",
       "example": "他是我的同事。"
     },
@@ -5830,7 +5830,7 @@
       "level": "hsk3",
       "hanzi": "同意",
       "pinyin": "tóng yì",
-      "hanviet": "Đồng ý",
+      "hanviet": "Đồng Ý",
       "meaning": "đồng ý",
       "example": "我同意你。"
     },
@@ -5839,7 +5839,7 @@
       "level": "hsk3",
       "hanzi": "名人",
       "pinyin": "míng rén",
-      "hanviet": "Danh nhân",
+      "hanviet": "Danh Nhân",
       "meaning": "người nổi tiếng",
       "example": "那是一位名人。"
     },
@@ -5848,7 +5848,7 @@
       "level": "hsk3",
       "hanzi": "名单",
       "pinyin": "míng dān",
-      "hanviet": "Danh đơn",
+      "hanviet": "Danh Đơn",
       "meaning": "danh sách",
       "example": "这是名单。"
     },
@@ -5857,7 +5857,7 @@
       "level": "hsk3",
       "hanzi": "后天",
       "pinyin": "hòu tiān",
-      "hanviet": "Hậu thiên",
+      "hanviet": "Hậu Thiên",
       "meaning": "ngày kia",
       "example": "后天见。"
     },
@@ -5866,7 +5866,7 @@
       "level": "hsk3",
       "hanzi": "后年",
       "pinyin": "hòu nián",
-      "hanviet": "Hậu niên",
+      "hanviet": "Hậu Niên",
       "meaning": "năm kia",
       "example": "后年我要去中国。"
     },
@@ -5884,7 +5884,7 @@
       "level": "hsk3",
       "hanzi": "听说",
       "pinyin": "tīng shuō",
-      "hanviet": "Thính thuyết",
+      "hanviet": "Thính Thuyết",
       "meaning": "nghe nói",
       "example": "听说他来了。"
     },
@@ -5902,7 +5902,7 @@
       "level": "hsk3",
       "hanzi": "周末",
       "pinyin": "zhōu mò",
-      "hanviet": "Châu mạt",
+      "hanviet": "Chu Mạt",
       "meaning": "cuối tuần",
       "example": "周末我休息。"
     },
@@ -5911,7 +5911,7 @@
       "level": "hsk3",
       "hanzi": "咱们",
       "pinyin": "zán men",
-      "hanviet": "Ta môn",
+      "hanviet": "Ta Môn",
       "meaning": "chúng ta",
       "example": "咱们走吧。"
     },
@@ -5929,7 +5929,7 @@
       "level": "hsk3",
       "hanzi": "啤酒",
       "pinyin": "pí jiǔ",
-      "hanviet": "Tất tửu",
+      "hanviet": "Bia Tửu",
       "meaning": "bia",
       "example": "我喝啤酒。"
     },
@@ -5938,7 +5938,7 @@
       "level": "hsk3",
       "hanzi": "喜爱",
       "pinyin": "xǐ ài",
-      "hanviet": "Hỉ ái",
+      "hanviet": "Hỷ Ái",
       "meaning": "yêu thích, say mê",
       "example": "他喜爱音乐。"
     },
@@ -5947,7 +5947,7 @@
       "level": "hsk3",
       "hanzi": "嘴",
       "pinyin": "zuǐ",
-      "hanviet": "Tủy",
+      "hanviet": "Chuỷ",
       "meaning": "miệng",
       "example": "我的嘴很大。"
     },
@@ -5956,7 +5956,7 @@
       "level": "hsk3",
       "hanzi": "四季",
       "pinyin": "sì jì",
-      "hanviet": "Tứ quý",
+      "hanviet": "Tứ Quý",
       "meaning": "bốn mùa",
       "example": "一年有四季。"
     },
@@ -5974,7 +5974,7 @@
       "level": "hsk3",
       "hanzi": "国家",
       "pinyin": "guó jiā",
-      "hanviet": "Quốc gia",
+      "hanviet": "Quốc Gia",
       "meaning": "quốc gia",
       "example": "国家很大。"
     },
@@ -5983,7 +5983,7 @@
       "level": "hsk3",
       "hanzi": "图书馆",
       "pinyin": "tú shū guǎn",
-      "hanviet": "Đồ thư quán",
+      "hanviet": "Đồ Thư Quán",
       "meaning": "thư viện",
       "example": "我去图书馆。"
     },
@@ -5992,7 +5992,7 @@
       "level": "hsk3",
       "hanzi": "地图",
       "pinyin": "dì tú",
-      "hanviet": "Địa đồ",
+      "hanviet": "Địa Đồ",
       "meaning": "bản đồ",
       "example": "这是一张地图。"
     },
@@ -6001,7 +6001,7 @@
       "level": "hsk3",
       "hanzi": "地方",
       "pinyin": "dì fāng",
-      "hanviet": "Địa phương",
+      "hanviet": "Địa Phương",
       "meaning": "nơi, chốn",
       "example": "这是个好地方。"
     },
@@ -6010,7 +6010,7 @@
       "level": "hsk3",
       "hanzi": "地点",
       "pinyin": "dì diǎn",
-      "hanviet": "Địa điểm",
+      "hanviet": "Địa Điểm",
       "meaning": "địa điểm",
       "example": "地点在学校。"
     },
@@ -6019,7 +6019,7 @@
       "level": "hsk3",
       "hanzi": "坚持",
       "pinyin": "jiān chí",
-      "hanviet": "Kiên trì",
+      "hanviet": "Kiên Trì",
       "meaning": "kiên trì",
       "example": "他坚持学习。"
     },
@@ -6028,7 +6028,7 @@
       "level": "hsk3",
       "hanzi": "城市",
       "pinyin": "chéng shì",
-      "hanviet": "Thành thị",
+      "hanviet": "Thành Thị",
       "meaning": "thành phố",
       "example": "这个城市很美。"
     },
@@ -6046,7 +6046,7 @@
       "level": "hsk3",
       "hanzi": "声音",
       "pinyin": "shēng yīn",
-      "hanviet": "Thanh âm",
+      "hanviet": "Thanh Âm",
       "meaning": "âm thanh",
       "example": "他的声音很好听。"
     },
@@ -6055,7 +6055,7 @@
       "level": "hsk3",
       "hanzi": "复习",
       "pinyin": "fù xí",
-      "hanviet": "Phục tập",
+      "hanviet": "Phục Tập",
       "meaning": "ôn tập",
       "example": "我晚上复习。"
     },
@@ -6064,7 +6064,7 @@
       "level": "hsk3",
       "hanzi": "夏天",
       "pinyin": "xià tiān",
-      "hanviet": "Hạ thiên",
+      "hanviet": "Hạ Thiên",
       "meaning": "mùa hè",
       "example": "夏天很热。"
     },
@@ -6073,7 +6073,7 @@
       "level": "hsk3",
       "hanzi": "外卖",
       "pinyin": "wài mài",
-      "hanviet": "Ngoại bán",
+      "hanviet": "Ngoại Mại",
       "meaning": "thức ăn giao tận nơi",
       "example": "他买外卖。"
     },
@@ -6082,7 +6082,7 @@
       "level": "hsk3",
       "hanzi": "外地",
       "pinyin": "wài dì",
-      "hanviet": "Ngoại địa",
+      "hanviet": "Ngoại Địa",
       "meaning": "ngoại tỉnh, nơi khác",
       "example": "他是外地人。"
     },
@@ -6091,7 +6091,7 @@
       "level": "hsk3",
       "hanzi": "外语",
       "pinyin": "wài yǔ",
-      "hanviet": "Ngoại ngữ",
+      "hanviet": "Ngoại Ngữ",
       "meaning": "ngoại ngữ",
       "example": "我学外语。"
     },
@@ -6100,7 +6100,7 @@
       "level": "hsk3",
       "hanzi": "大人",
       "pinyin": "dà rén",
-      "hanviet": "Đại nhân",
+      "hanviet": "Đại Nhân",
       "meaning": "người lớn",
       "example": "大人和孩子。"
     },
@@ -6109,7 +6109,7 @@
       "level": "hsk3",
       "hanzi": "大小",
       "pinyin": "dà xiǎo",
-      "hanviet": "Đại tiểu",
+      "hanviet": "Đại Tiểu",
       "meaning": "kích thước",
       "example": "大小不一样。"
     },
@@ -6118,7 +6118,7 @@
       "level": "hsk3",
       "hanzi": "大概",
       "pinyin": "dà gài",
-      "hanviet": "Đại khái",
+      "hanviet": "Đại Khái",
       "meaning": "đại khái, có lẽ",
       "example": "大概十个人。"
     },
@@ -6127,7 +6127,7 @@
       "level": "hsk3",
       "hanzi": "大熊猫",
       "pinyin": "dà xióng māo",
-      "hanviet": "Đại hùng miêu",
+      "hanviet": "Đại Hùng Miêu",
       "meaning": "gấu trúc",
       "example": "大熊猫很可爱。"
     },
@@ -6136,7 +6136,7 @@
       "level": "hsk3",
       "hanzi": "大衣",
       "pinyin": "dà yī",
-      "hanviet": "Đại y",
+      "hanviet": "Đại Y",
       "meaning": "áo khoác",
       "example": "这件大衣很好看。"
     },
@@ -6145,7 +6145,7 @@
       "level": "hsk3",
       "hanzi": "太阳",
       "pinyin": "tài yáng",
-      "hanviet": "Thái dương",
+      "hanviet": "Thái Dương",
       "meaning": "mặt trời",
       "example": "太阳出来了。"
     },
@@ -6154,7 +6154,7 @@
       "level": "hsk3",
       "hanzi": "夫妻",
       "pinyin": "fū qī",
-      "hanviet": "Phu thê",
+      "hanviet": "Phu Thê",
       "meaning": "vợ chồng",
       "example": "他们是夫妻。"
     },
@@ -6163,7 +6163,7 @@
       "level": "hsk3",
       "hanzi": "头发",
       "pinyin": "tóu fà",
-      "hanviet": "Đầu phát",
+      "hanviet": "Đầu Phát",
       "meaning": "tóc",
       "example": "他的头发很长。"
     },
@@ -6172,7 +6172,7 @@
       "level": "hsk3",
       "hanzi": "奇怪",
       "pinyin": "qí guài",
-      "hanviet": "Kỳ quái",
+      "hanviet": "Kỳ Quái",
       "meaning": "lạ, kỳ lạ",
       "example": "这件事很奇怪。"
     },
@@ -6181,7 +6181,7 @@
       "level": "hsk3",
       "hanzi": "女人",
       "pinyin": "nǚ rén",
-      "hanviet": "Nữ nhân",
+      "hanviet": "Nữ Nhân",
       "meaning": "người phụ nữ",
       "example": "她是个女人。"
     },
@@ -6190,7 +6190,7 @@
       "level": "hsk3",
       "hanzi": "女生",
       "pinyin": "nǚ shēng",
-      "hanviet": "Nữ sanh",
+      "hanviet": "Nữ Sinh",
       "meaning": "nữ sinh",
       "example": "那个女生很聪明。"
     },
@@ -6199,7 +6199,7 @@
       "level": "hsk3",
       "hanzi": "好久",
       "pinyin": "hǎo jiǔ",
-      "hanviet": "Hảo cửu",
+      "hanviet": "Hảo Cửu",
       "meaning": "lâu rồi",
       "example": "我好久不见了。"
     },
@@ -6208,7 +6208,7 @@
       "level": "hsk3",
       "hanzi": "好像",
       "pinyin": "hǎo xiàng",
-      "hanviet": "Hảo tướng",
+      "hanviet": "Hảo Tượng",
       "meaning": "dường như, có vẻ",
       "example": "好像下雨了。"
     },
@@ -6217,7 +6217,7 @@
       "level": "hsk3",
       "hanzi": "好多",
       "pinyin": "hǎo duō",
-      "hanviet": "Hảo đa",
+      "hanviet": "Hảo Đa",
       "meaning": "rất nhiều",
       "example": "有好多人。"
     },
@@ -6226,7 +6226,7 @@
       "level": "hsk3",
       "hanzi": "姐妹",
       "pinyin": "jiě mèi",
-      "hanviet": "Tỷ muội",
+      "hanviet": "Tỷ Muội",
       "meaning": "chị em (gái)",
       "example": "她们是姐妹。"
     },
@@ -6244,7 +6244,7 @@
       "level": "hsk3",
       "hanzi": "字典",
       "pinyin": "zì diǎn",
-      "hanviet": "Tự điển",
+      "hanviet": "Tự Điển",
       "meaning": "từ điển",
       "example": "我查字典。"
     },
@@ -6262,7 +6262,7 @@
       "level": "hsk3",
       "hanzi": "季节",
       "pinyin": "jì jié",
-      "hanviet": "Quý tiết",
+      "hanviet": "Quý Tiết",
       "meaning": "mùa",
       "example": "季节不同。"
     },
@@ -6271,7 +6271,7 @@
       "level": "hsk3",
       "hanzi": "学期",
       "pinyin": "xué qī",
-      "hanviet": "Học kỳ",
+      "hanviet": "Học Kỳ",
       "meaning": "học kỳ",
       "example": "这个学期很忙。"
     },
@@ -6280,7 +6280,7 @@
       "level": "hsk3",
       "hanzi": "安全",
       "pinyin": "ān quán",
-      "hanviet": "An toàn",
+      "hanviet": "An Toàn",
       "meaning": "an toàn",
       "example": "你要注意安全。"
     },
@@ -6289,7 +6289,7 @@
       "level": "hsk3",
       "hanzi": "安静",
       "pinyin": "ān jìng",
-      "hanviet": "An tĩnh",
+      "hanviet": "An Tĩnh",
       "meaning": "yên tĩnh",
       "example": "这里很安静。"
     },
@@ -6298,7 +6298,7 @@
       "level": "hsk3",
       "hanzi": "完成",
       "pinyin": "wán chéng",
-      "hanviet": "Hoàn thành",
+      "hanviet": "Hoàn Thành",
       "meaning": "hoàn thành, xong",
       "example": "我完成了作业。"
     },
@@ -6307,7 +6307,7 @@
       "level": "hsk3",
       "hanzi": "客人",
       "pinyin": "kè rén",
-      "hanviet": "Khách nhân",
+      "hanviet": "Khách Nhân",
       "meaning": "khách",
       "example": "家里来了客人。"
     },
@@ -6325,7 +6325,7 @@
       "level": "hsk3",
       "hanzi": "害怕",
       "pinyin": "hài pà",
-      "hanviet": "Hại phạ",
+      "hanviet": "Hại Phạ",
       "meaning": "sợ hãi, sợ",
       "example": "我不害怕。"
     },
@@ -6334,7 +6334,7 @@
       "level": "hsk3",
       "hanzi": "宾馆",
       "pinyin": "bīn guǎn",
-      "hanviet": "Tân quán",
+      "hanviet": "Tân Quán",
       "meaning": "khách sạn",
       "example": "我住宾馆。"
     },
@@ -6343,7 +6343,7 @@
       "level": "hsk3",
       "hanzi": "对话",
       "pinyin": "duì huà",
-      "hanviet": "Đối thoại",
+      "hanviet": "Đối Thoại",
       "meaning": "hội thoại",
       "example": "我和他对话。"
     },
@@ -6361,7 +6361,7 @@
       "level": "hsk3",
       "hanzi": "小区",
       "pinyin": "xiǎo qū",
-      "hanviet": "Tiểu khu",
+      "hanviet": "Tiểu Khu",
       "meaning": "khu dân cư",
       "example": "我住这个小区。"
     },
@@ -6370,7 +6370,7 @@
       "level": "hsk3",
       "hanzi": "小心",
       "pinyin": "xiǎo xīn",
-      "hanviet": "Tiểu tâm",
+      "hanviet": "Tiểu Tâm",
       "meaning": "cẩn thận",
       "example": "请你要小心。"
     },
@@ -6379,7 +6379,7 @@
       "level": "hsk3",
       "hanzi": "尝",
       "pinyin": "cháng",
-      "hanviet": "Trường",
+      "hanviet": "Thường",
       "meaning": "nếm, thưởng thức",
       "example": "我尝一下。"
     },
@@ -6388,7 +6388,7 @@
       "level": "hsk3",
       "hanzi": "层",
       "pinyin": "céng",
-      "hanviet": "Tầng",
+      "hanviet": "Tằng",
       "meaning": "tầng, lầu",
       "example": "我家在五层。"
     },
@@ -6397,7 +6397,7 @@
       "level": "hsk3",
       "hanzi": "屋子",
       "pinyin": "wū zi",
-      "hanviet": "Ô tử",
+      "hanviet": "Ốc Tử",
       "meaning": "căn phòng",
       "example": "屋子里没有人。"
     },
@@ -6415,7 +6415,7 @@
       "level": "hsk3",
       "hanzi": "工作日",
       "pinyin": "gōng zuò rì",
-      "hanviet": "Công tác nhật",
+      "hanviet": "Công Tác Nhật",
       "meaning": "ngày làm việc",
       "example": "工作日我很忙。"
     },
@@ -6424,7 +6424,7 @@
       "level": "hsk3",
       "hanzi": "差",
       "pinyin": "chà",
-      "hanviet": "Soa",
+      "hanviet": "Sai",
       "meaning": "kém, chênh lệch",
       "example": "我的成绩很差。"
     },
@@ -6451,7 +6451,7 @@
       "level": "hsk3",
       "hanzi": "帮助",
       "pinyin": "bāng zhù",
-      "hanviet": "Bang trợ",
+      "hanviet": "Bang Trợ",
       "meaning": "giúp đỡ, giúp",
       "example": "他帮助我。"
     },
@@ -6469,7 +6469,7 @@
       "level": "hsk3",
       "hanzi": "常常",
       "pinyin": "cháng cháng",
-      "hanviet": "Thường thường",
+      "hanviet": "Thường Thường",
       "meaning": "thường xuyên, hay",
       "example": "我常常看书。"
     },
@@ -6478,7 +6478,7 @@
       "level": "hsk3",
       "hanzi": "常用",
       "pinyin": "cháng yòng",
-      "hanviet": "Thường dụng",
+      "hanviet": "Thường Dụng",
       "meaning": "hay được dùng",
       "example": "手机很常用。"
     },
@@ -6487,7 +6487,7 @@
       "level": "hsk3",
       "hanzi": "常见",
       "pinyin": "cháng jiàn",
-      "hanviet": "Thường kiến",
+      "hanviet": "Thường Kiến",
       "meaning": "phổ biến, hay gặp",
       "example": "手机很常见。"
     },
@@ -6496,7 +6496,7 @@
       "level": "hsk3",
       "hanzi": "干",
       "pinyin": "gàn",
-      "hanviet": "Can",
+      "hanviet": "Cán",
       "meaning": "làm, khô",
       "example": "你在干什么?"
     },
@@ -6505,7 +6505,7 @@
       "level": "hsk3",
       "hanzi": "干净",
       "pinyin": "gān jìng",
-      "hanviet": "Can tịnh",
+      "hanviet": "Can Tịnh",
       "meaning": "sạch sẽ",
       "example": "这里很干净。"
     },
@@ -6514,7 +6514,7 @@
       "level": "hsk3",
       "hanzi": "平时",
       "pinyin": "píng shí",
-      "hanviet": "Bình thời",
+      "hanviet": "Bình Thời",
       "meaning": "thường ngày, bình thường",
       "example": "平时我很忙。"
     },
@@ -6523,7 +6523,7 @@
       "level": "hsk3",
       "hanzi": "年级",
       "pinyin": "nián jí",
-      "hanviet": "Niên cấp",
+      "hanviet": "Niên Cấp",
       "meaning": "khóa, lớp",
       "example": "他上三年级。"
     },
@@ -6532,7 +6532,7 @@
       "level": "hsk3",
       "hanzi": "年轻",
       "pinyin": "nián qīng",
-      "hanviet": "Niên khinh",
+      "hanviet": "Niên Khinh",
       "meaning": "trẻ tuổi",
       "example": "他很年轻。"
     },
@@ -6541,7 +6541,7 @@
       "level": "hsk3",
       "hanzi": "应该",
       "pinyin": "yīng gāi",
-      "hanviet": "Ứng cai",
+      "hanviet": "Ưng Cai",
       "meaning": "nên, phải",
       "example": "你应该学习。"
     },
@@ -6550,7 +6550,7 @@
       "level": "hsk3",
       "hanzi": "开会",
       "pinyin": "kāi huì",
-      "hanviet": "Khai hội",
+      "hanviet": "Khai Hội",
       "meaning": "họp",
       "example": "我们明天开会。"
     },
@@ -6559,7 +6559,7 @@
       "level": "hsk3",
       "hanzi": "开心",
       "pinyin": "kāi xīn",
-      "hanviet": "Khai tâm",
+      "hanviet": "Khai Tâm",
       "meaning": "vui, vui vẻ",
       "example": "我很开心。"
     },
@@ -6568,7 +6568,7 @@
       "level": "hsk3",
       "hanzi": "开机",
       "pinyin": "kāi jī",
-      "hanviet": "Khai cơ",
+      "hanviet": "Khai Cơ",
       "meaning": "bật máy",
       "example": "手机开机了。"
     },
@@ -6577,7 +6577,7 @@
       "level": "hsk3",
       "hanzi": "开花",
       "pinyin": "kāi huā",
-      "hanviet": "Khai hoa",
+      "hanviet": "Khai Hoa",
       "meaning": "nở hoa",
       "example": "春天开花。"
     },
@@ -6595,7 +6595,7 @@
       "level": "hsk3",
       "hanzi": "当然",
       "pinyin": "dāng rán",
-      "hanviet": "Đương nhiên",
+      "hanviet": "Đương Nhiên",
       "meaning": "đương nhiên, tất nhiên",
       "example": "当然可以。"
     },
@@ -6604,7 +6604,7 @@
       "level": "hsk3",
       "hanzi": "得分",
       "pinyin": "dé fēn",
-      "hanviet": "Đắc phân",
+      "hanviet": "Đắc Phân",
       "meaning": "ghi điểm",
       "example": "他得分很高。"
     },
@@ -6613,7 +6613,7 @@
       "level": "hsk3",
       "hanzi": "得到",
       "pinyin": "dé dào",
-      "hanviet": "Đắc đáo",
+      "hanviet": "Đắc Đáo",
       "meaning": "đạt được, nhận được",
       "example": "他得到帮助。"
     },
@@ -6622,7 +6622,7 @@
       "level": "hsk3",
       "hanzi": "心里",
       "pinyin": "xīn lǐ",
-      "hanviet": "Tâm lý",
+      "hanviet": "Tâm Lý",
       "meaning": "trong lòng",
       "example": "我心里很高兴。"
     },
@@ -6631,7 +6631,7 @@
       "level": "hsk3",
       "hanzi": "忘记",
       "pinyin": "wàng jì",
-      "hanviet": "Vong ký",
+      "hanviet": "Vong Ký",
       "meaning": "quên",
       "example": "我忘记带伞。"
     },
@@ -6640,7 +6640,7 @@
       "level": "hsk3",
       "hanzi": "怎么办",
       "pinyin": "zěn me bàn",
-      "hanviet": "Chẩm ma biện",
+      "hanviet": "Chẩm Ma Biện",
       "meaning": "phải làm sao",
       "example": "怎么办呢?"
     },
@@ -6649,7 +6649,7 @@
       "level": "hsk3",
       "hanzi": "怎样",
       "pinyin": "zěn yàng",
-      "hanviet": "Chẩm dạng",
+      "hanviet": "Chẩm Dạng",
       "meaning": "như thế nào",
       "example": "怎样才好?"
     },
@@ -6685,7 +6685,7 @@
       "level": "hsk3",
       "hanzi": "感兴趣",
       "pinyin": "gǎn xìng qù",
-      "hanviet": "Cảm hứng thú",
+      "hanviet": "Cảm Hứng Thú",
       "meaning": "hứng thú, thích",
       "example": "我对音乐感兴趣。"
     },
@@ -6694,7 +6694,7 @@
       "level": "hsk3",
       "hanzi": "感冒",
       "pinyin": "gǎn mào",
-      "hanviet": "Cảm mạo",
+      "hanviet": "Cảm Mạo",
       "meaning": "cảm lạnh, bị cảm",
       "example": "他感冒了。"
     },
@@ -6703,7 +6703,7 @@
       "level": "hsk3",
       "hanzi": "感到",
       "pinyin": "gǎn dào",
-      "hanviet": "Cảm đáo",
+      "hanviet": "Cảm Đáo",
       "meaning": "cảm thấy, thấy",
       "example": "我感到高兴。"
     },
@@ -6712,7 +6712,7 @@
       "level": "hsk3",
       "hanzi": "愿意",
       "pinyin": "yuàn yì",
-      "hanviet": "Nguyện ý",
+      "hanviet": "Nguyện Ý",
       "meaning": "sẵn lòng, bằng lòng",
       "example": "我愿意去。"
     },
@@ -6721,7 +6721,7 @@
       "level": "hsk3",
       "hanzi": "懂得",
       "pinyin": "dǒng de",
-      "hanviet": "Đổng đắc",
+      "hanviet": "Đổng Đắc",
       "meaning": "hiểu, biết",
       "example": "他懂得很多。"
     },
@@ -6730,7 +6730,7 @@
       "level": "hsk3",
       "hanzi": "成绩",
       "pinyin": "chéng jì",
-      "hanviet": "Thành tích",
+      "hanviet": "Thành Tích",
       "meaning": "thành tích, điểm số",
       "example": "他的成绩很好。"
     },
@@ -6748,7 +6748,7 @@
       "level": "hsk3",
       "hanzi": "或者",
       "pinyin": "huò zhě",
-      "hanviet": "Hoặc giả",
+      "hanviet": "Hoặc Giả",
       "meaning": "hoặc, hay",
       "example": "或者明天去。"
     },
@@ -6757,7 +6757,7 @@
       "level": "hsk3",
       "hanzi": "房子",
       "pinyin": "fáng zi",
-      "hanviet": "Phòng tử",
+      "hanviet": "Phòng Tử",
       "meaning": "ngôi nhà",
       "example": "这个房子很大。"
     },
@@ -6775,7 +6775,7 @@
       "level": "hsk3",
       "hanzi": "打扫",
       "pinyin": "dǎ sǎo",
-      "hanviet": "Đả tảo",
+      "hanviet": "Đả Tảo",
       "meaning": "dọn dẹp, quét",
       "example": "我打扫房间。"
     },
@@ -6784,7 +6784,7 @@
       "level": "hsk3",
       "hanzi": "打算",
       "pinyin": "dǎ suàn",
-      "hanviet": "Đả toán",
+      "hanviet": "Đả Toán",
       "meaning": "dự định, toan tính",
       "example": "你打算怎么办?"
     },
@@ -6811,7 +6811,7 @@
       "level": "hsk3",
       "hanzi": "护照",
       "pinyin": "hù zhào",
-      "hanviet": "Hộ chiếu",
+      "hanviet": "Hộ Chiếu",
       "meaning": "hộ chiếu",
       "example": "这是我的护照。"
     },
@@ -6820,7 +6820,7 @@
       "level": "hsk3",
       "hanzi": "报纸",
       "pinyin": "bào zhǐ",
-      "hanviet": "Báo chỉ",
+      "hanviet": "Báo Chỉ",
       "meaning": "báo (chữ in)",
       "example": "他看报纸。"
     },
@@ -6829,7 +6829,7 @@
       "level": "hsk3",
       "hanzi": "担心",
       "pinyin": "dān xīn",
-      "hanviet": "Đan tâm",
+      "hanviet": "Đảm Tâm",
       "meaning": "lo lắng",
       "example": "妈妈担心我。"
     },
@@ -6838,7 +6838,7 @@
       "level": "hsk3",
       "hanzi": "拍照",
       "pinyin": "pāi zhào",
-      "hanviet": "Phái chiếu",
+      "hanviet": "Phách Chiếu",
       "meaning": "chụp ảnh",
       "example": "我给他拍照。"
     },
@@ -6865,7 +6865,7 @@
       "level": "hsk3",
       "hanzi": "提高",
       "pinyin": "tí gāo",
-      "hanviet": "Đề cao",
+      "hanviet": "Đề Cao",
       "meaning": "nâng cao",
       "example": "提高成绩。"
     },
@@ -6883,7 +6883,7 @@
       "level": "hsk3",
       "hanzi": "搬家",
       "pinyin": "bān jiā",
-      "hanviet": "Ban gia",
+      "hanviet": "Ban Gia",
       "meaning": "chuyển nhà",
       "example": "我们搬家了。"
     },
@@ -6901,7 +6901,7 @@
       "level": "hsk3",
       "hanzi": "收到",
       "pinyin": "shōu dào",
-      "hanviet": "Thu đáo",
+      "hanviet": "Thu Đáo",
       "meaning": "nhận được",
       "example": "我收到一封信。"
     },
@@ -6919,7 +6919,7 @@
       "level": "hsk3",
       "hanzi": "放假",
       "pinyin": "fàng jià",
-      "hanviet": "Phóng giả",
+      "hanviet": "Phóng Giá",
       "meaning": "nghỉ hè, nghỉ lễ",
       "example": "明天放假了。"
     },
@@ -6928,7 +6928,7 @@
       "level": "hsk3",
       "hanzi": "放学",
       "pinyin": "fàng xué",
-      "hanviet": "Phóng học",
+      "hanviet": "Phóng Học",
       "meaning": "tan học",
       "example": "放学回家。"
     },
@@ -6937,7 +6937,7 @@
       "level": "hsk3",
       "hanzi": "放心",
       "pinyin": "fàng xīn",
-      "hanviet": "Phóng tâm",
+      "hanviet": "Phóng Tâm",
       "meaning": "yên tâm",
       "example": "请放心。"
     },
@@ -6946,7 +6946,7 @@
       "level": "hsk3",
       "hanzi": "故事",
       "pinyin": "gù shì",
-      "hanviet": "Cố sự",
+      "hanviet": "Cố Sự",
       "meaning": "câu chuyện",
       "example": "我喜欢这个故事。"
     },
@@ -6955,7 +6955,7 @@
       "level": "hsk3",
       "hanzi": "数学",
       "pinyin": "shù xué",
-      "hanviet": "Số học",
+      "hanviet": "Số Học",
       "meaning": "môn toán",
       "example": "我喜欢数学。"
     },
@@ -6964,7 +6964,7 @@
       "level": "hsk3",
       "hanzi": "文化",
       "pinyin": "wén huà",
-      "hanviet": "Văn hóa",
+      "hanviet": "Văn Hoá",
       "meaning": "văn hóa",
       "example": "中国文化很有意思。"
     },
@@ -6982,7 +6982,7 @@
       "level": "hsk3",
       "hanzi": "新年",
       "pinyin": "xīn nián",
-      "hanviet": "Tân niên",
+      "hanviet": "Tân Niên",
       "meaning": "năm mới",
       "example": "新年快乐!"
     },
@@ -6991,7 +6991,7 @@
       "level": "hsk3",
       "hanzi": "新闻",
       "pinyin": "xīn wén",
-      "hanviet": "Tân văn",
+      "hanviet": "Tân Văn",
       "meaning": "tin tức",
       "example": "我看新闻。"
     },
@@ -7000,7 +7000,7 @@
       "level": "hsk3",
       "hanzi": "新鲜",
       "pinyin": "xīn xiān",
-      "hanviet": "Tân tiên",
+      "hanviet": "Tân Tiên",
       "meaning": "tươi, mới mẻ",
       "example": "这水果很新鲜。"
     },
@@ -7009,7 +7009,7 @@
       "level": "hsk3",
       "hanzi": "方便",
       "pinyin": "fāng biàn",
-      "hanviet": "Phương tiện",
+      "hanviet": "Phương Tiện",
       "meaning": "tiện lợi",
       "example": "很方便。"
     },
@@ -7018,7 +7018,7 @@
       "level": "hsk3",
       "hanzi": "方便面",
       "pinyin": "fāng biàn miàn",
-      "hanviet": "Phương tiện miến",
+      "hanviet": "Phương Tiện Diện",
       "meaning": "mì tôm",
       "example": "我吃方便面。"
     },
@@ -7027,7 +7027,7 @@
       "level": "hsk3",
       "hanzi": "方向",
       "pinyin": "fāng xiàng",
-      "hanviet": "Phương hướng",
+      "hanviet": "Phương Hướng",
       "meaning": "hướng",
       "example": "这个方向对。"
     },
@@ -7036,7 +7036,7 @@
       "level": "hsk3",
       "hanzi": "方法",
       "pinyin": "fāng fǎ",
-      "hanviet": "Phương pháp",
+      "hanviet": "Phương Pháp",
       "meaning": "phương pháp, cách",
       "example": "这是个好方法。"
     },
@@ -7054,7 +7054,7 @@
       "level": "hsk3",
       "hanzi": "明白",
       "pinyin": "míng bái",
-      "hanviet": "Minh bạch",
+      "hanviet": "Minh Bạch",
       "meaning": "hiểu rõ",
       "example": "我明白了。"
     },
@@ -7063,7 +7063,7 @@
       "level": "hsk3",
       "hanzi": "春天",
       "pinyin": "chūn tiān",
-      "hanviet": "Xuân thiên",
+      "hanviet": "Xuân Thiên",
       "meaning": "mùa xuân",
       "example": "春天开花。"
     },
@@ -7072,7 +7072,7 @@
       "level": "hsk3",
       "hanzi": "晚会",
       "pinyin": "wǎn huì",
-      "hanviet": "Vãn hội",
+      "hanviet": "Vãn Hội",
       "meaning": "tiệc tối, dạ hội",
       "example": "我们去晚会。"
     },
@@ -7081,7 +7081,7 @@
       "level": "hsk3",
       "hanzi": "晚点",
       "pinyin": "wǎn diǎn",
-      "hanviet": "Vãn điểm",
+      "hanviet": "Vãn Điểm",
       "meaning": "trễ giờ",
       "example": "火车晚点了。"
     },
@@ -7090,7 +7090,7 @@
       "level": "hsk3",
       "hanzi": "最后",
       "pinyin": "zuì hòu",
-      "hanviet": "Tối hậu",
+      "hanviet": "Tối Hậu",
       "meaning": "cuối cùng",
       "example": "他最后来了。"
     },
@@ -7099,7 +7099,7 @@
       "level": "hsk3",
       "hanzi": "最好",
       "pinyin": "zuì hǎo",
-      "hanviet": "Tối hảo",
+      "hanviet": "Tối Hảo",
       "meaning": "tốt nhất",
       "example": "最好早点去。"
     },
@@ -7108,7 +7108,7 @@
       "level": "hsk3",
       "hanzi": "最近",
       "pinyin": "zuì jìn",
-      "hanviet": "Tối cận",
+      "hanviet": "Tối Cận",
       "meaning": "dạo này, gần đây",
       "example": "最近我很忙。"
     },
@@ -7117,7 +7117,7 @@
       "level": "hsk3",
       "hanzi": "月亮",
       "pinyin": "yuè liàng",
-      "hanviet": "Nguyệt lượng",
+      "hanviet": "Nguyệt Lượng",
       "meaning": "mặt trăng",
       "example": "月亮很圆。"
     },
@@ -7126,7 +7126,7 @@
       "level": "hsk3",
       "hanzi": "有关",
       "pinyin": "yǒu guān",
-      "hanviet": "Hữu quan",
+      "hanviet": "Hữu Quan",
       "meaning": "liên quan",
       "example": "和这事有关。"
     },
@@ -7135,7 +7135,7 @@
       "level": "hsk3",
       "hanzi": "有名",
       "pinyin": "yǒu míng",
-      "hanviet": "Hữu danh",
+      "hanviet": "Hữu Danh",
       "meaning": "nổi tiếng",
       "example": "这个城市很有名。"
     },
@@ -7144,7 +7144,7 @@
       "level": "hsk3",
       "hanzi": "有用",
       "pinyin": "yǒu yòng",
-      "hanviet": "Hữu dụng",
+      "hanviet": "Hữu Dụng",
       "meaning": "có ích",
       "example": "这很有用。"
     },
@@ -7153,7 +7153,7 @@
       "level": "hsk3",
       "hanzi": "服务",
       "pinyin": "fú wù",
-      "hanviet": "Phục vụ",
+      "hanviet": "Phục Vụ",
       "meaning": "phục vụ",
       "example": "服务很好。"
     },
@@ -7162,7 +7162,7 @@
       "level": "hsk3",
       "hanzi": "机会",
       "pinyin": "jī huì",
-      "hanviet": "Cơ hội",
+      "hanviet": "Cơ Hội",
       "meaning": "cơ hội",
       "example": "我有机会去。"
     },
@@ -7171,7 +7171,7 @@
       "level": "hsk3",
       "hanzi": "来自",
       "pinyin": "lái zì",
-      "hanviet": "Lai tự",
+      "hanviet": "Lai Tự",
       "meaning": "đến từ",
       "example": "他来自北京。"
     },
@@ -7207,7 +7207,7 @@
       "level": "hsk3",
       "hanzi": "校园",
       "pinyin": "xiào yuán",
-      "hanviet": "Hiệu viên",
+      "hanviet": "Hiệu Viên",
       "meaning": "khuôn viên trường",
       "example": "校园很美。"
     },
@@ -7216,7 +7216,7 @@
       "level": "hsk3",
       "hanzi": "校长",
       "pinyin": "xiào zhǎng",
-      "hanviet": "Hiệu trưởng",
+      "hanviet": "Hiệu Trưởng",
       "meaning": "hiệu trưởng",
       "example": "校长在开会。"
     },
@@ -7225,7 +7225,7 @@
       "level": "hsk3",
       "hanzi": "根据",
       "pinyin": "gēn jù",
-      "hanviet": "Căn cứ",
+      "hanviet": "Căn Cứ",
       "meaning": "theo, dựa vào",
       "example": "根据情况决定。"
     },
@@ -7234,7 +7234,7 @@
       "level": "hsk3",
       "hanzi": "检查",
       "pinyin": "jiǎn chá",
-      "hanviet": "Kiểm tra",
+      "hanviet": "Kiểm Tra",
       "meaning": "kiểm tra",
       "example": "医生检查他。"
     },
@@ -7243,7 +7243,7 @@
       "level": "hsk3",
       "hanzi": "检票",
       "pinyin": "jiǎn piào",
-      "hanviet": "Kiểm phiếu",
+      "hanviet": "Kiểm Phiếu",
       "meaning": "soi vé",
       "example": "我们在检票。"
     },
@@ -7252,7 +7252,7 @@
       "level": "hsk3",
       "hanzi": "楼梯",
       "pinyin": "lóu tī",
-      "hanviet": "Lâu thê",
+      "hanviet": "Lâu Thê",
       "meaning": "cầu thang",
       "example": "他上楼梯。"
     },
@@ -7261,7 +7261,7 @@
       "level": "hsk3",
       "hanzi": "欢迎",
       "pinyin": "huān yíng",
-      "hanviet": "Hoan nghênh",
+      "hanviet": "Hoan Nghênh",
       "meaning": "hoan nghênh, chào đón",
       "example": "欢迎你来。"
     },
@@ -7279,7 +7279,7 @@
       "level": "hsk3",
       "hanzi": "比赛",
       "pinyin": "bǐ sài",
-      "hanviet": "Bỉ tái",
+      "hanviet": "Tỷ Tái",
       "meaning": "trận đấu, thi đấu",
       "example": "我看比赛。"
     },
@@ -7297,7 +7297,7 @@
       "level": "hsk3",
       "hanzi": "汽车",
       "pinyin": "qì chē",
-      "hanviet": "Khí xa",
+      "hanviet": "Khí Xa",
       "meaning": "ô tô",
       "example": "我买汽车。"
     },
@@ -7306,7 +7306,7 @@
       "level": "hsk3",
       "hanzi": "沙发",
       "pinyin": "shā fā",
-      "hanviet": "Sa phát",
+      "hanviet": "Sa Phát",
       "meaning": "ghế sô-pha",
       "example": "沙发上有人。"
     },
@@ -7324,7 +7324,7 @@
       "level": "hsk3",
       "hanzi": "注意",
       "pinyin": "zhù yì",
-      "hanviet": "Chú ý",
+      "hanviet": "Chú Ý",
       "meaning": "chú ý",
       "example": "注意安全!"
     },
@@ -7333,7 +7333,7 @@
       "level": "hsk3",
       "hanzi": "洗澡",
       "pinyin": "xǐ zǎo",
-      "hanviet": "Tẩy tảo",
+      "hanviet": "Tẩy Táo",
       "meaning": "tắm rửa",
       "example": "我洗澡。"
     },
@@ -7342,7 +7342,7 @@
       "level": "hsk3",
       "hanzi": "洗衣机",
       "pinyin": "xǐ yī jī",
-      "hanviet": "Tẩy y cơ",
+      "hanviet": "Tẩy Y Cơ",
       "meaning": "máy giặt",
       "example": "洗衣机坏了。"
     },
@@ -7360,7 +7360,7 @@
       "level": "hsk3",
       "hanzi": "清楚",
       "pinyin": "qīng chǔ",
-      "hanviet": "Thanh sở",
+      "hanviet": "Thanh Sở",
       "meaning": "rõ ràng",
       "example": "我听清楚了。"
     },
@@ -7378,7 +7378,7 @@
       "level": "hsk3",
       "hanzi": "游客",
       "pinyin": "yóu kè",
-      "hanviet": "Du khách",
+      "hanviet": "Du Khách",
       "meaning": "khách du lịch",
       "example": "游客很多。"
     },
@@ -7387,7 +7387,7 @@
       "level": "hsk3",
       "hanzi": "游戏",
       "pinyin": "yóu xì",
-      "hanviet": "Hí kịch",
+      "hanviet": "Du Hí",
       "meaning": "trò chơi",
       "example": "我喜欢游戏。"
     },
@@ -7405,7 +7405,7 @@
       "level": "hsk3",
       "hanzi": "热情",
       "pinyin": "rè qíng",
-      "hanviet": "Nhiệt tình",
+      "hanviet": "Nhiệt Tình",
       "meaning": "nhiệt tình",
       "example": "他很热情。"
     },
@@ -7414,7 +7414,7 @@
       "level": "hsk3",
       "hanzi": "然后",
       "pinyin": "rán hòu",
-      "hanviet": "Nhiên hậu",
+      "hanviet": "Nhiên Hậu",
       "meaning": "sau đó, rồi",
       "example": "然后我们走。"
     },
@@ -7432,7 +7432,7 @@
       "level": "hsk3",
       "hanzi": "照片",
       "pinyin": "zhào piān",
-      "hanviet": "Chiếu phiến",
+      "hanviet": "Chiếu Phiến",
       "meaning": "tấm ảnh",
       "example": "这是我的照片。"
     },
@@ -7441,7 +7441,7 @@
       "level": "hsk3",
       "hanzi": "照相",
       "pinyin": "zhào xiàng",
-      "hanviet": "Chiếu tướng",
+      "hanviet": "Chiếu Tướng",
       "meaning": "chụp ảnh",
       "example": "我们去照相。"
     },
@@ -7450,7 +7450,7 @@
       "level": "hsk3",
       "hanzi": "照顾",
       "pinyin": "zhào gù",
-      "hanviet": "Chiếu cố",
+      "hanviet": "Chiếu Cố",
       "meaning": "chăm sóc",
       "example": "他照顾孩子。"
     },
@@ -7459,7 +7459,7 @@
       "level": "hsk3",
       "hanzi": "爬",
       "pinyin": "pá",
-      "hanviet": "Bà",
+      "hanviet": "Bò",
       "meaning": "bò, leo",
       "example": "他爬山。"
     },
@@ -7468,7 +7468,7 @@
       "level": "hsk3",
       "hanzi": "爱人",
       "pinyin": "ài rén",
-      "hanviet": "Ái nhân",
+      "hanviet": "Ái Nhân",
       "meaning": "người yêu, vợ/chồng",
       "example": "她是我爱人。"
     },
@@ -7486,7 +7486,7 @@
       "level": "hsk3",
       "hanzi": "牙刷",
       "pinyin": "yá shuā",
-      "hanviet": "Nha soa",
+      "hanviet": "Nha Xoát",
       "meaning": "bàn chải đánh răng",
       "example": "这是牙刷。"
     },
@@ -7504,7 +7504,7 @@
       "level": "hsk3",
       "hanzi": "特别",
       "pinyin": "tè bié",
-      "hanviet": "Đặc biệt",
+      "hanviet": "Đặc Biệt",
       "meaning": "đặc biệt, riêng",
       "example": "他特别忙。"
     },
@@ -7513,7 +7513,7 @@
       "level": "hsk3",
       "hanzi": "环境",
       "pinyin": "huán jìng",
-      "hanviet": "Hoàn cảnh",
+      "hanviet": "Hoàn Cảnh",
       "meaning": "môi trường",
       "example": "环境很好。"
     },
@@ -7522,7 +7522,7 @@
       "level": "hsk3",
       "hanzi": "班级",
       "pinyin": "bān jí",
-      "hanviet": "Ban cấp",
+      "hanviet": "Ban Cấp",
       "meaning": "lớp, lớp học",
       "example": "我的班级很大。"
     },
@@ -7531,7 +7531,7 @@
       "level": "hsk3",
       "hanzi": "球场",
       "pinyin": "qiú chǎng",
-      "hanviet": "Cầu trường",
+      "hanviet": "Cầu Trường",
       "meaning": "sân bóng",
       "example": "球场很大。"
     },
@@ -7540,7 +7540,7 @@
       "level": "hsk3",
       "hanzi": "瓶子",
       "pinyin": "píng zi",
-      "hanviet": "Bình tử",
+      "hanviet": "Bình Tử",
       "meaning": "cái bình",
       "example": "这是一个瓶子。"
     },
@@ -7558,7 +7558,7 @@
       "level": "hsk3",
       "hanzi": "生气",
       "pinyin": "shēng qì",
-      "hanviet": "Sinh khí",
+      "hanviet": "Sinh Khí",
       "meaning": "tức giận",
       "example": "他生气了。"
     },
@@ -7567,7 +7567,7 @@
       "level": "hsk3",
       "hanzi": "生活",
       "pinyin": "shēng huó",
-      "hanviet": "Sanh hoạt",
+      "hanviet": "Sinh Hoạt",
       "meaning": "cuộc sống, sinh hoạt",
       "example": "生活很好。"
     },
@@ -7594,7 +7594,7 @@
       "level": "hsk3",
       "hanzi": "电子书",
       "pinyin": "diàn zi shū",
-      "hanviet": "Điện tử thư",
+      "hanviet": "Điện Tử Thư",
       "meaning": "sách điện tử",
       "example": "我看电子书。"
     },
@@ -7603,7 +7603,7 @@
       "level": "hsk3",
       "hanzi": "电梯",
       "pinyin": "diàn tī",
-      "hanviet": "Điện thê",
+      "hanviet": "Điện Thê",
       "meaning": "thang máy",
       "example": "请用电梯。"
     },
@@ -7612,7 +7612,7 @@
       "level": "hsk3",
       "hanzi": "男人",
       "pinyin": "nán rén",
-      "hanviet": "Nam nhân",
+      "hanviet": "Nam Nhân",
       "meaning": "đàn ông",
       "example": "他是个男人。"
     },
@@ -7621,7 +7621,7 @@
       "level": "hsk3",
       "hanzi": "男生",
       "pinyin": "nán shēng",
-      "hanviet": "Nam sanh",
+      "hanviet": "Nam Sinh",
       "meaning": "nam sinh",
       "example": "那个男生很高。"
     },
@@ -7630,7 +7630,7 @@
       "level": "hsk3",
       "hanzi": "画家",
       "pinyin": "huà jiā",
-      "hanviet": "Họa gia",
+      "hanviet": "Hoạ Gia",
       "meaning": "họa sĩ",
       "example": "他是一位画家。"
     },
@@ -7639,7 +7639,7 @@
       "level": "hsk3",
       "hanzi": "留学",
       "pinyin": "liú xué",
-      "hanviet": "Lưu học",
+      "hanviet": "Lưu Học",
       "meaning": "du học",
       "example": "他去留学。"
     },
@@ -7648,7 +7648,7 @@
       "level": "hsk3",
       "hanzi": "留学生",
       "pinyin": "liú xué shēng",
-      "hanviet": "Lưu học sinh",
+      "hanviet": "Lưu Học Sinh",
       "meaning": "du học sinh",
       "example": "他是留学生。"
     },
@@ -7657,7 +7657,7 @@
       "level": "hsk3",
       "hanzi": "病人",
       "pinyin": "bìng rén",
-      "hanviet": "Bệnh nhân",
+      "hanviet": "Bệnh Nhân",
       "meaning": "người bệnh",
       "example": "他是病人。"
     },
@@ -7675,7 +7675,7 @@
       "level": "hsk3",
       "hanzi": "的话",
       "pinyin": "de huà",
-      "hanviet": "Đích thoại",
+      "hanviet": "Đích Thoại",
       "meaning": "nếu mà (đích thoại)",
       "example": "他的话。"
     },
@@ -7684,7 +7684,7 @@
       "level": "hsk3",
       "hanzi": "盘子",
       "pinyin": "pán zi",
-      "hanviet": "Bàn tử",
+      "hanviet": "Bàn Tử",
       "meaning": "cái đĩa",
       "example": "请拿那个盘子。"
     },
@@ -7693,7 +7693,7 @@
       "level": "hsk3",
       "hanzi": "直到",
       "pinyin": "zhí dào",
-      "hanviet": "Trực đáo",
+      "hanviet": "Trực Đáo",
       "meaning": "cho đến khi",
       "example": "等到你来。"
     },
@@ -7702,7 +7702,7 @@
       "level": "hsk3",
       "hanzi": "相信",
       "pinyin": "xiāng xìn",
-      "hanviet": "Tương tín",
+      "hanviet": "Tương Tín",
       "meaning": "tin, tin tưởng",
       "example": "我相信你。"
     },
@@ -7711,7 +7711,7 @@
       "level": "hsk3",
       "hanzi": "相机",
       "pinyin": "xiàng jī",
-      "hanviet": "Tương cơ",
+      "hanviet": "Tướng Cơ",
       "meaning": "máy ảnh",
       "example": "这是我的相机。"
     },
@@ -7720,7 +7720,7 @@
       "level": "hsk3",
       "hanzi": "看来",
       "pinyin": "kàn lái",
-      "hanviet": "Khán lai",
+      "hanviet": "Khán Lai",
       "meaning": "xem ra, có vẻ",
       "example": "看来要下雨。"
     },
@@ -7729,7 +7729,7 @@
       "level": "hsk3",
       "hanzi": "着急",
       "pinyin": "zháo jí",
-      "hanviet": "Trước cấp",
+      "hanviet": "Trước Cấp",
       "meaning": "vội, lo lắng",
       "example": "别着急。"
     },
@@ -7747,7 +7747,7 @@
       "level": "hsk3",
       "hanzi": "短裤",
       "pinyin": "duǎn kù",
-      "hanviet": "Đoản khố",
+      "hanviet": "Đoản Khố",
       "meaning": "quần đùi",
       "example": "他穿短裤。"
     },
@@ -7765,7 +7765,7 @@
       "level": "hsk3",
       "hanzi": "矿泉水",
       "pinyin": "kuàng quán shuǐ",
-      "hanviet": "Khoáng tuyền thủy",
+      "hanviet": "Khoáng Tuyền Thuỷ",
       "meaning": "nước khoáng",
       "example": "我喝矿泉水。"
     },
@@ -7783,7 +7783,7 @@
       "level": "hsk3",
       "hanzi": "礼物",
       "pinyin": "lǐ wù",
-      "hanviet": "Lễ vật",
+      "hanviet": "Lễ Vật",
       "meaning": "quà tặng",
       "example": "这是礼物。"
     },
@@ -7792,7 +7792,7 @@
       "level": "hsk3",
       "hanzi": "离开",
       "pinyin": "lí kāi",
-      "hanviet": "Ly khai",
+      "hanviet": "Ly Khai",
       "meaning": "rời khỏi",
       "example": "他离开了。"
     },
@@ -7801,7 +7801,7 @@
       "level": "hsk3",
       "hanzi": "秋天",
       "pinyin": "qiū tiān",
-      "hanviet": "Thu thiên",
+      "hanviet": "Thu Thiên",
       "meaning": "mùa thu",
       "example": "秋天很凉快。"
     },
@@ -7819,7 +7819,7 @@
       "level": "hsk3",
       "hanzi": "空调",
       "pinyin": "kōng tiáo",
-      "hanviet": "Không điều",
+      "hanviet": "Không Điều",
       "meaning": "máy lạnh",
       "example": "空调坏了。"
     },
@@ -7828,7 +7828,7 @@
       "level": "hsk3",
       "hanzi": "笔记",
       "pinyin": "bǐ jì",
-      "hanviet": "Bút ký",
+      "hanviet": "Bút Ký",
       "meaning": "ghi chép",
       "example": "我做笔记。"
     },
@@ -7837,7 +7837,7 @@
       "level": "hsk3",
       "hanzi": "笔记本",
       "pinyin": "bǐ jì běn",
-      "hanviet": "Bút ký bổn",
+      "hanviet": "Bút Ký Bản",
       "meaning": "sổ tay",
       "example": "我买笔记本。"
     },
@@ -7846,7 +7846,7 @@
       "level": "hsk3",
       "hanzi": "筷子",
       "pinyin": "kuài zi",
-      "hanviet": "Khỏa tử",
+      "hanviet": "Khoái Tử",
       "meaning": "đôi đũa",
       "example": "我用筷子。"
     },
@@ -7855,7 +7855,7 @@
       "level": "hsk3",
       "hanzi": "箱子",
       "pinyin": "xiāng zi",
-      "hanviet": "Tương tử",
+      "hanviet": "Rương Tử",
       "meaning": "cái thùng, rương",
       "example": "这是一个箱子。"
     },
@@ -7882,7 +7882,7 @@
       "level": "hsk3",
       "hanzi": "红绿灯",
       "pinyin": "hóng lǜ dēng",
-      "hanviet": "Hồng lục đăng",
+      "hanviet": "Hồng Lục Đăng",
       "meaning": "đèn giao thông",
       "example": "看红绿灯。"
     },
@@ -7909,7 +7909,7 @@
       "level": "hsk3",
       "hanzi": "练习",
       "pinyin": "liàn xí",
-      "hanviet": "Luyện tập",
+      "hanviet": "Luyện Tập",
       "meaning": "luyện tập",
       "example": "我每天练习。"
     },
@@ -7918,7 +7918,7 @@
       "level": "hsk3",
       "hanzi": "终于",
       "pinyin": "zhōng yú",
-      "hanviet": "Chung vu",
+      "hanviet": "Chung Vu",
       "meaning": "cuối cùng, rốt cuộc",
       "example": "他终于来了。"
     },
@@ -7927,7 +7927,7 @@
       "level": "hsk3",
       "hanzi": "经理",
       "pinyin": "jīng lǐ",
-      "hanviet": "Kinh lý",
+      "hanviet": "Kinh Lý",
       "meaning": "giám đốc",
       "example": "他是经理。"
     },
@@ -7936,7 +7936,7 @@
       "level": "hsk3",
       "hanzi": "经过",
       "pinyin": "jīng guò",
-      "hanviet": "Kinh quá",
+      "hanviet": "Kinh Quá",
       "meaning": "đi qua, trải qua",
       "example": "经过学校。"
     },
@@ -7945,7 +7945,7 @@
       "level": "hsk3",
       "hanzi": "结婚",
       "pinyin": "jié hūn",
-      "hanviet": "Kết hôn",
+      "hanviet": "Kết Hôn",
       "meaning": "kết hôn, cưới",
       "example": "他们结婚了。"
     },
@@ -7954,7 +7954,7 @@
       "level": "hsk3",
       "hanzi": "结束",
       "pinyin": "jié shù",
-      "hanviet": "Kết thúc",
+      "hanviet": "Kết Thúc",
       "meaning": "kết thúc",
       "example": "会议结束了。"
     },
@@ -7963,7 +7963,7 @@
       "level": "hsk3",
       "hanzi": "网球",
       "pinyin": "wǎng qiú",
-      "hanviet": "Võng cầu",
+      "hanviet": "Võng Cầu",
       "meaning": "quần vợt",
       "example": "我们打网球。"
     },
@@ -7972,7 +7972,7 @@
       "level": "hsk3",
       "hanzi": "网站",
       "pinyin": "wǎng zhàn",
-      "hanviet": "Võng trạm",
+      "hanviet": "Võng Trạm",
       "meaning": "trang web",
       "example": "这个网站很好。"
     },
@@ -7990,7 +7990,7 @@
       "level": "hsk3",
       "hanzi": "羽毛球",
       "pinyin": "yǔ máo qiú",
-      "hanviet": "Vũ mao cầu",
+      "hanviet": "Vũ Mao Cầu",
       "meaning": "cầu lông",
       "example": "我们打羽毛球。"
     },
@@ -8008,7 +8008,7 @@
       "level": "hsk3",
       "hanzi": "老人",
       "pinyin": "lǎo rén",
-      "hanviet": "Lão nhân",
+      "hanviet": "Lão Nhân",
       "meaning": "người già",
       "example": "帮助老人。"
     },
@@ -8017,7 +8017,7 @@
       "level": "hsk3",
       "hanzi": "而且",
       "pinyin": "ér qiě",
-      "hanviet": "Nhi thả",
+      "hanviet": "Nhi Thả",
       "meaning": "hơn nữa, và",
       "example": "他聪明而且努力。"
     },
@@ -8026,7 +8026,7 @@
       "level": "hsk3",
       "hanzi": "耳朵",
       "pinyin": "ěr duǒ",
-      "hanviet": "Nhĩ đóa",
+      "hanviet": "Nhĩ Đoá",
       "meaning": "tai (cơ thể)",
       "example": "我的耳朵很大。"
     },
@@ -8035,7 +8035,7 @@
       "level": "hsk3",
       "hanzi": "耳机",
       "pinyin": "ěr jī",
-      "hanviet": "Nhĩ cơ",
+      "hanviet": "Nhĩ Cơ",
       "meaning": "tai nghe",
       "example": "这是我的耳机。"
     },
@@ -8053,7 +8053,7 @@
       "level": "hsk3",
       "hanzi": "聊天儿",
       "pinyin": "liáo tiānr",
-      "hanviet": "Liêu thiên",
+      "hanviet": "Liêu Thiên",
       "meaning": "trò chuyện",
       "example": "我们聊天儿。"
     },
@@ -8062,7 +8062,7 @@
       "level": "hsk3",
       "hanzi": "聪明",
       "pinyin": "cōng míng",
-      "hanviet": "Thông minh",
+      "hanviet": "Thông Minh",
       "meaning": "thông minh",
       "example": "他很聪明。"
     },
@@ -8071,7 +8071,7 @@
       "level": "hsk3",
       "hanzi": "胖",
       "pinyin": "pàng",
-      "hanviet": "Bạng",
+      "hanviet": "Bàn",
       "meaning": "béo",
       "example": "他很胖。"
     },
@@ -8080,7 +8080,7 @@
       "level": "hsk3",
       "hanzi": "脏",
       "pinyin": "zàng",
-      "hanviet": "Tạng",
+      "hanviet": "Tang",
       "meaning": "bẩn, dơ",
       "example": "衣服很脏。"
     },
@@ -8098,7 +8098,7 @@
       "level": "hsk3",
       "hanzi": "脸",
       "pinyin": "liǎn",
-      "hanviet": "Liễm",
+      "hanviet": "Kiểm",
       "meaning": "khuôn mặt",
       "example": "他的脸很黑。"
     },
@@ -8116,7 +8116,7 @@
       "level": "hsk3",
       "hanzi": "自行车",
       "pinyin": "zì xíng chē",
-      "hanviet": "Tự hành xa",
+      "hanviet": "Tự Hành Xa",
       "meaning": "xe đạp",
       "example": "我骑自行车。"
     },
@@ -8143,7 +8143,7 @@
       "level": "hsk3",
       "hanzi": "节日",
       "pinyin": "jié rì",
-      "hanviet": "Tiết nhật",
+      "hanviet": "Tiết Nhật",
       "meaning": "lễ hội",
       "example": "节日快乐!"
     },
@@ -8152,7 +8152,7 @@
       "level": "hsk3",
       "hanzi": "节目",
       "pinyin": "jié mù",
-      "hanviet": "Tiết mục",
+      "hanviet": "Tiết Mục",
       "meaning": "chương trình",
       "example": "我喜欢这个节目。"
     },
@@ -8161,7 +8161,7 @@
       "level": "hsk3",
       "hanzi": "花园",
       "pinyin": "huā yuán",
-      "hanviet": "Hoa viên",
+      "hanviet": "Hoa Viên",
       "meaning": "vườn hoa",
       "example": "花园很美。"
     },
@@ -8179,7 +8179,7 @@
       "level": "hsk3",
       "hanzi": "草地",
       "pinyin": "cǎo dì",
-      "hanviet": "Thảo địa",
+      "hanviet": "Thảo Địa",
       "meaning": "bãi cỏ",
       "example": "草地上有人。"
     },
@@ -8188,7 +8188,7 @@
       "level": "hsk3",
       "hanzi": "菜单",
       "pinyin": "cài dān",
-      "hanviet": "Thái đơn",
+      "hanviet": "Thái Đơn",
       "meaning": "thực đơn",
       "example": "请看菜单。"
     },
@@ -8206,7 +8206,7 @@
       "level": "hsk3",
       "hanzi": "蛋糕",
       "pinyin": "dàn gāo",
-      "hanviet": "Đãn cao",
+      "hanviet": "Đản Cao",
       "meaning": "bánh ngọt",
       "example": "我吃蛋糕。"
     },
@@ -8224,7 +8224,7 @@
       "level": "hsk3",
       "hanzi": "行李",
       "pinyin": "xíng lǐ",
-      "hanviet": "Hành lý",
+      "hanviet": "Hành Lý",
       "meaning": "hành lý",
       "example": "我拿行李。"
     },
@@ -8233,7 +8233,7 @@
       "level": "hsk3",
       "hanzi": "街",
       "pinyin": "jiē",
-      "hanviet": "Giai",
+      "hanviet": "Nhai",
       "meaning": "phố, đường",
       "example": "我在街上。"
     },
@@ -8242,7 +8242,7 @@
       "level": "hsk3",
       "hanzi": "表演",
       "pinyin": "biǎo yǎn",
-      "hanviet": "Biểu diễn",
+      "hanviet": "Biểu Diễn",
       "meaning": "biểu diễn",
       "example": "我看表演。"
     },
@@ -8251,7 +8251,7 @@
       "level": "hsk3",
       "hanzi": "衬衫",
       "pinyin": "chèn shān",
-      "hanviet": "Sâm sam",
+      "hanviet": "Sấn Sam",
       "meaning": "áo sơ mi",
       "example": "这件衬衫很好看。"
     },
@@ -8269,7 +8269,7 @@
       "level": "hsk3",
       "hanzi": "裙子",
       "pinyin": "qún zi",
-      "hanviet": "Quần tử",
+      "hanviet": "Quần Tử",
       "meaning": "váy",
       "example": "她的裙子很漂亮。"
     },
@@ -8287,7 +8287,7 @@
       "level": "hsk3",
       "hanzi": "西北",
       "pinyin": "xī běi",
-      "hanviet": "Tây bắc",
+      "hanviet": "Tây Bắc",
       "meaning": "tây bắc",
       "example": "西北很冷。"
     },
@@ -8296,7 +8296,7 @@
       "level": "hsk3",
       "hanzi": "西南",
       "pinyin": "xī nán",
-      "hanviet": "Tây nam",
+      "hanviet": "Tây Nam",
       "meaning": "tây nam",
       "example": "西南下雨多。"
     },
@@ -8305,7 +8305,7 @@
       "level": "hsk3",
       "hanzi": "西方",
       "pinyin": "xī fāng",
-      "hanviet": "Tây phương",
+      "hanviet": "Tây Phương",
       "meaning": "phương tây",
       "example": "太阳在西方。"
     },
@@ -8314,7 +8314,7 @@
       "level": "hsk3",
       "hanzi": "西瓜",
       "pinyin": "xī guā",
-      "hanviet": "Tây qua",
+      "hanviet": "Tây Qua",
       "meaning": "dưa hấu",
       "example": "西瓜很甜。"
     },
@@ -8323,7 +8323,7 @@
       "level": "hsk3",
       "hanzi": "要求",
       "pinyin": "yāo qiú",
-      "hanviet": "Yêu cầu",
+      "hanviet": "Yêu Cầu",
       "meaning": "yêu cầu, đòi hỏi",
       "example": "他要求我。"
     },
@@ -8332,7 +8332,7 @@
       "level": "hsk3",
       "hanzi": "见面",
       "pinyin": "jiàn miàn",
-      "hanviet": "Kiến diện",
+      "hanviet": "Kiến Diện",
       "meaning": "gặp mặt, gặp gỡ",
       "example": "我们见面了。"
     },
@@ -8350,7 +8350,7 @@
       "level": "hsk3",
       "hanzi": "认得",
       "pinyin": "rèn de",
-      "hanviet": "Nhận đắc",
+      "hanviet": "Nhận Đắc",
       "meaning": "nhận ra",
       "example": "我认得他。"
     },
@@ -8377,7 +8377,7 @@
       "level": "hsk3",
       "hanzi": "词典",
       "pinyin": "cí diǎn",
-      "hanviet": "Từ điển",
+      "hanviet": "Từ Điển",
       "meaning": "từ điển",
       "example": "我查词典。"
     },
@@ -8404,7 +8404,7 @@
       "level": "hsk3",
       "hanzi": "语言",
       "pinyin": "yǔ yán",
-      "hanviet": "Ngữ ngôn",
+      "hanviet": "Ngữ Ngôn",
       "meaning": "ngôn ngữ",
       "example": "我喜欢语言。"
     },
@@ -8413,7 +8413,7 @@
       "level": "hsk3",
       "hanzi": "请假",
       "pinyin": "qǐng jià",
-      "hanviet": "Thỉnh giả",
+      "hanviet": "Thỉnh Giá",
       "meaning": "xin nghỉ",
       "example": "他请假了。"
     },
@@ -8422,7 +8422,7 @@
       "level": "hsk3",
       "hanzi": "请客",
       "pinyin": "qǐng kè",
-      "hanviet": "Thỉnh khách",
+      "hanviet": "Thỉnh Khách",
       "meaning": "mời khách",
       "example": "我请客。"
     },
@@ -8431,7 +8431,7 @@
       "level": "hsk3",
       "hanzi": "课文",
       "pinyin": "kè wén",
-      "hanviet": "Khóa văn",
+      "hanviet": "Khoá Văn",
       "meaning": "bài khóa",
       "example": "我读课文。"
     },
@@ -8440,7 +8440,7 @@
       "level": "hsk3",
       "hanzi": "课本",
       "pinyin": "kè běn",
-      "hanviet": "Khóa bổn",
+      "hanviet": "Khoá Bản",
       "meaning": "sách giáo khoa",
       "example": "这是课本。"
     },
@@ -8458,7 +8458,7 @@
       "level": "hsk3",
       "hanzi": "起飞",
       "pinyin": "qǐ fēi",
-      "hanviet": "Khởi phi",
+      "hanviet": "Khởi Phi",
       "meaning": "cất cánh",
       "example": "飞机起飞了。"
     },
@@ -8476,7 +8476,7 @@
       "level": "hsk3",
       "hanzi": "路口",
       "pinyin": "lù kǒu",
-      "hanviet": "Lộ khẩu",
+      "hanviet": "Lộ Khẩu",
       "meaning": "ngã tư",
       "example": "在路口等。"
     },
@@ -8485,7 +8485,7 @@
       "level": "hsk3",
       "hanzi": "路边",
       "pinyin": "lù biān",
-      "hanviet": "Lộ biên",
+      "hanviet": "Lộ Biên",
       "meaning": "lề đường",
       "example": "路边有树。"
     },
@@ -8503,7 +8503,7 @@
       "level": "hsk3",
       "hanzi": "身边",
       "pinyin": "shēn biān",
-      "hanviet": "Thân biên",
+      "hanviet": "Thân Biên",
       "meaning": "bên cạnh, cạnh mình",
       "example": "他身边有人。"
     },
@@ -8512,7 +8512,7 @@
       "level": "hsk3",
       "hanzi": "身高",
       "pinyin": "shēn gāo",
-      "hanviet": "Thân cao",
+      "hanviet": "Thân Cao",
       "meaning": "chiều cao",
       "example": "他的身高一米八。"
     },
@@ -8530,7 +8530,7 @@
       "level": "hsk3",
       "hanzi": "过节",
       "pinyin": "guò jié",
-      "hanviet": "Quá tiết",
+      "hanviet": "Quá Tiết",
       "meaning": "đón lễ",
       "example": "我们过节。"
     },
@@ -8539,7 +8539,7 @@
       "level": "hsk3",
       "hanzi": "运动会",
       "pinyin": "yùn dòng huì",
-      "hanviet": "Vận động hội",
+      "hanviet": "Vận Động Hội",
       "meaning": "hội thể thao",
       "example": "我参加运动会。"
     },
@@ -8548,7 +8548,7 @@
       "level": "hsk3",
       "hanzi": "运动员",
       "pinyin": "yùn dòng yuán",
-      "hanviet": "Vận động viên",
+      "hanviet": "Vận Động Viên",
       "meaning": "vận động viên",
       "example": "他是运动员。"
     },
@@ -8557,7 +8557,7 @@
       "level": "hsk3",
       "hanzi": "迟到",
       "pinyin": "chí dào",
-      "hanviet": "Trì đáo",
+      "hanviet": "Trì Đáo",
       "meaning": "đến muộn",
       "example": "他迟到了。"
     },
@@ -8575,7 +8575,7 @@
       "level": "hsk3",
       "hanzi": "选择",
       "pinyin": "xuǎn zé",
-      "hanviet": "Tuyển trạch",
+      "hanviet": "Tuyển Trạch",
       "meaning": "lựa chọn",
       "example": "这是个好选择。"
     },
@@ -8584,7 +8584,7 @@
       "level": "hsk3",
       "hanzi": "遇到",
       "pinyin": "yù dào",
-      "hanviet": "Ngộ đáo",
+      "hanviet": "Ngộ Đáo",
       "meaning": "gặp gỡ",
       "example": "我遇到了他。"
     },
@@ -8593,7 +8593,7 @@
       "level": "hsk3",
       "hanzi": "遇见",
       "pinyin": "yù jiàn",
-      "hanviet": "Ngộ kiến",
+      "hanviet": "Ngộ Kiến",
       "meaning": "gặp gỡ",
       "example": "我遇见他。"
     },
@@ -8611,7 +8611,7 @@
       "level": "hsk3",
       "hanzi": "邮件",
       "pinyin": "yóu jiàn",
-      "hanviet": "Bưu kiện",
+      "hanviet": "Bưu Kiện",
       "meaning": "thư (email)",
       "example": "我发邮件。"
     },
@@ -8620,7 +8620,7 @@
       "level": "hsk3",
       "hanzi": "邮箱",
       "pinyin": "yóu xiāng",
-      "hanviet": "Bưu şir",
+      "hanviet": "Bưu Rương",
       "meaning": "hòm thư",
       "example": "这是我的邮箱。"
     },
@@ -8629,7 +8629,7 @@
       "level": "hsk3",
       "hanzi": "邻居",
       "pinyin": "lín jū",
-      "hanviet": "Lân cư",
+      "hanviet": "Lân Cư",
       "meaning": "hàng xóm",
       "example": "他是我的邻居。"
     },
@@ -8647,7 +8647,7 @@
       "level": "hsk3",
       "hanzi": "铅笔",
       "pinyin": "qiān bǐ",
-      "hanviet": "Tiên bút",
+      "hanviet": "Duyên Bút",
       "meaning": "bút chì",
       "example": "我用铅笔。"
     },
@@ -8656,7 +8656,7 @@
       "level": "hsk3",
       "hanzi": "银行",
       "pinyin": "yín háng",
-      "hanviet": "Ngân hàng",
+      "hanviet": "Ngân Hàng",
       "meaning": "ngân hàng",
       "example": "我去银行。"
     },
@@ -8665,7 +8665,7 @@
       "level": "hsk3",
       "hanzi": "银行卡",
       "pinyin": "yín háng kǎ",
-      "hanviet": "Ngân hàng khá",
+      "hanviet": "Ngân Hàng Ca",
       "meaning": "thẻ ngân hàng",
       "example": "这是银行卡。"
     },
@@ -8674,7 +8674,7 @@
       "level": "hsk3",
       "hanzi": "锻炼",
       "pinyin": "duàn liàn",
-      "hanviet": "Đoạn luyện",
+      "hanviet": "Đoán Luyện",
       "meaning": "tập luyện, rèn luyện",
       "example": "我每天锻炼。"
     },
@@ -8683,7 +8683,7 @@
       "level": "hsk3",
       "hanzi": "阿姨",
       "pinyin": "ā yí",
-      "hanviet": "A di",
+      "hanviet": "A Di",
       "meaning": "dì, cô (gọi)",
       "example": "阿姨很好。"
     },
@@ -8692,7 +8692,7 @@
       "level": "hsk3",
       "hanzi": "附近",
       "pinyin": "fù jìn",
-      "hanviet": "Phụ cận",
+      "hanviet": "Phụ Cận",
       "meaning": "gần, quanh đây",
       "example": "学校在附近。"
     },
@@ -8701,7 +8701,7 @@
       "level": "hsk3",
       "hanzi": "除了",
       "pinyin": "chú le",
-      "hanviet": "Trừ liễu",
+      "hanviet": "Trừ Liễu",
       "meaning": "ngoại trừ, trừ",
       "example": "除了他以外。"
     },
@@ -8719,7 +8719,7 @@
       "level": "hsk3",
       "hanzi": "难听",
       "pinyin": "nán tīng",
-      "hanviet": "Nan thính",
+      "hanviet": "Nan Thính",
       "meaning": "chói tai, dở tệ",
       "example": "歌很难听。"
     },
@@ -8728,7 +8728,7 @@
       "level": "hsk3",
       "hanzi": "难看",
       "pinyin": "nán kàn",
-      "hanviet": "Nan khán",
+      "hanviet": "Nan Khán",
       "meaning": "xấu xí, dở tệ",
       "example": "很难看。"
     },
@@ -8737,7 +8737,7 @@
       "level": "hsk3",
       "hanzi": "难过",
       "pinyin": "nán guò",
-      "hanviet": "Nan quá",
+      "hanviet": "Nan Quá",
       "meaning": "buồn, khổ",
       "example": "他很难过。"
     },
@@ -8746,7 +8746,7 @@
       "level": "hsk3",
       "hanzi": "难题",
       "pinyin": "nán tí",
-      "hanviet": "Nan đề",
+      "hanviet": "Nan Đề",
       "meaning": "câu hỏi khó",
       "example": "一道难题。"
     },
@@ -8755,7 +8755,7 @@
       "level": "hsk3",
       "hanzi": "雨衣",
       "pinyin": "yǔ yī",
-      "hanviet": "Vũ y",
+      "hanviet": "Vũ Y",
       "meaning": "áo mưa",
       "example": "我带雨衣。"
     },
@@ -8764,7 +8764,7 @@
       "level": "hsk3",
       "hanzi": "需要",
       "pinyin": "xū yào",
-      "hanviet": "Hữu yếu",
+      "hanviet": "Nhu Yếu",
       "meaning": "cần",
       "example": "我需要帮助。"
     },
@@ -8773,7 +8773,7 @@
       "level": "hsk3",
       "hanzi": "面前",
       "pinyin": "miàn qián",
-      "hanviet": "Diện tiền",
+      "hanviet": "Diện Tiền",
       "meaning": "trước mặt",
       "example": "他面前有书。"
     },
@@ -8791,7 +8791,7 @@
       "level": "hsk3",
       "hanzi": "音乐",
       "pinyin": "yīn yuè",
-      "hanviet": "Âm nhạc",
+      "hanviet": "Âm Nhạc",
       "meaning": "âm nhạc",
       "example": "我喜欢音乐。"
     },
@@ -8800,7 +8800,7 @@
       "level": "hsk3",
       "hanzi": "页",
       "pinyin": "yè",
-      "hanviet": "Diệp",
+      "hanviet": "Hiệt",
       "meaning": "trang (sách)",
       "example": "一页书。"
     },
@@ -8818,7 +8818,7 @@
       "level": "hsk3",
       "hanzi": "饮料",
       "pinyin": "yǐn liào",
-      "hanviet": "Ẩm liêu",
+      "hanviet": "Ẩm Liệu",
       "meaning": "đồ uống",
       "example": "我喜欢喝饮料。"
     },
@@ -8836,7 +8836,7 @@
       "level": "hsk3",
       "hanzi": "饿",
       "pinyin": "è",
-      "hanviet": "Ngã",
+      "hanviet": "Ngạ",
       "meaning": "đói",
       "example": "我很饿。"
     },
@@ -8845,7 +8845,7 @@
       "level": "hsk3",
       "hanzi": "香蕉",
       "pinyin": "xiāng jiāo",
-      "hanviet": "Tương tiêu",
+      "hanviet": "Hương Tiêu",
       "meaning": "chuối",
       "example": "我吃香蕉。"
     },
@@ -8863,7 +8863,7 @@
       "level": "hsk3",
       "hanzi": "马路",
       "pinyin": "mǎ lù",
-      "hanviet": "Mã lộ",
+      "hanviet": "Mã Lộ",
       "meaning": "đường lớn",
       "example": "过马路。"
     },
@@ -8881,7 +8881,7 @@
       "level": "hsk3",
       "hanzi": "高铁",
       "pinyin": "gāo tiě",
-      "hanviet": "Cao thiết",
+      "hanviet": "Cao Thiết",
       "meaning": "tàu cao tốc",
       "example": "我坐高铁。"
     },
@@ -8899,7 +8899,7 @@
       "level": "hsk3",
       "hanzi": "黄色",
       "pinyin": "huáng sè",
-      "hanviet": "Hoàng sắc",
+      "hanviet": "Hoàng Sắc",
       "meaning": "màu vàng",
       "example": "叶子是黄色。"
     },
@@ -8908,7 +8908,7 @@
       "level": "hsk3",
       "hanzi": "黑板",
       "pinyin": "hēi bǎn",
-      "hanviet": "Hắc bản",
+      "hanviet": "Hắc Bản",
       "meaning": "bảng đen",
       "example": "老师在黑板上写字。"
     }
