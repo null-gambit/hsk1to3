@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "name": "HSK 3.0 Nightly — Gói nghe thả lỏng trước khi ngủ",
+  "passages": [
+    {
+      "id": "wd_h1_1",
+      "level": "hsk1",
+      "title": "Một buổi tối yên tĩnh",
+      "lines": [
+        {
+          "hanzi": "现在晚上十点了，外面的声音很小。",
+          "pinyin": "Xiànzài wǎnshang shí diǎn le, wàimiàn de shēngyīn hěn xiǎo.",
+          "meaning": "Bây giờ đã 10 giờ tối, bên ngoài rất yên ắng."
+        },
+        {
+          "hanzi": "今天我在公司工作了一天，有点儿累。",
+          "pinyin": "Jīntiān wǒ zài gōngsī gōngzuò le yì tiān, yǒudiǎnr lèi.",
+          "meaning": "Hôm nay tôi làm việc ở công ty cả ngày, hơi mệt một chút."
+        },
+        {
+          "hanzi": "我喝了一杯热茶，放下手机。",
+          "pinyin": "Wǒ hē le yì bēi rè chá, fàngxià shǒujī.",
+          "meaning": "Tôi uống một cốc trà nóng, đặt điện thoại xuống."
+        },
+        {
+          "hanzi": "每天睡觉前听十分钟汉语，心里很舒服。",
+          "pinyin": "Měitiān shuìjiào qián tīng shí fēnzhōng Hànyǔ, xīnlǐ hěn shūfu.",
+          "meaning": "Mỗi ngày trước khi ngủ nghe 10 phút tiếng Trung, trong lòng thấy rất dễ chịu."
+        },
+        {
+          "hanzi": "晚安，明天又是很好的一天。",
+          "pinyin": "Wǎn'ān, míngtiān yòu shì hěn hǎo de yì tiān.",
+          "meaning": "Chúc ngủ ngon, ngày mai lại là một ngày thật đẹp."
+        }
+      ]
+    },
+    {
+      "id": "wd_h2_1",
+      "level": "hsk2",
+      "title": "Thói quen nhỏ mỗi tối",
+      "lines": [
+        {
+          "hanzi": "虽然白天的工作很忙，但是我每天晚上都会留出一点时间给自己。",
+          "pinyin": "Suīrán báitiān de gōngzuò hěn máng, dànshì wǒ měitiān wǎnshang dōu huì liúchū yìdiǎn shíjiān gěi zìjǐ.",
+          "meaning": "Tuy công việc ban ngày rất bận nhưng tối nào tôi cũng dành chút thời gian cho bản thân."
+        },
+        {
+          "hanzi": "开始学习汉语的时候，我觉得汉字很难记。",
+          "pinyin": "Kāishǐ xuéxí Hànyǔ de shíhou, wǒ juéde Hànzì hěn nán jì.",
+          "meaning": "Lúc mới bắt đầu học tiếng Trung, tôi thấy chữ Hán rất khó nhớ."
+        },
+        {
+          "hanzi": "后来我发现，只要每天坚持学几个新词，其实并没有那么难。",
+          "pinyin": "Hòulái wǒ fāxiàn, zhǐyào měitiān jiānchí xué jǐ gè xīn cí, qíshí bìng méiyǒu nàme nán.",
+          "meaning": "Sau này tôi nhận ra, chỉ cần mỗi ngày kiên trì học vài từ mới thì thật ra không khó đến vậy."
+        },
+        {
+          "hanzi": "身体和心情都很重要，别给自己太大压力。",
+          "pinyin": "Shēntǐ hé xīnqíng dōu hěn zhòngyào, bié gěi zìjǐ tài dà yālì.",
+          "meaning": "Sức khỏe và tâm trạng đều rất quan trọng, đừng tự tạo áp lực quá lớn."
+        },
+        {
+          "hanzi": "慢慢来，早点休息，明天继续加油。",
+          "pinyin": "Mànman lái, zǎodiǎn xiūxi, míngtiān jìxù jiāyóu.",
+          "meaning": "Cứ từ từ thôi, nghỉ ngơi sớm nhé, ngày mai tiếp tục cố gắng."
+        }
+      ]
+    },
+    {
+      "id": "wd_h3_1",
+      "level": "hsk3",
+      "title": "Quá trình và kết quả",
+      "lines": [
+        {
+          "hanzi": "很多人总是在意最后的结果，却忘了享受学习的过程。",
+          "pinyin": "Hěnduō rén zǒngshì zàiyì zuìhòu de jiéguǒ, què wàng le xiǎngshòu xuéxí de guòchéng.",
+          "meaning": "Nhiều người luôn chỉ để tâm đến kết quả cuối cùng mà quên tận hưởng quá trình học."
+        },
+        {
+          "hanzi": "其实，每天睡前安静地听一段汉语，本身就是一种很好的放松方式。",
+          "pinyin": "Qíshí, měitiān shuìqián ānjìng de tīng yí duàn Hànyǔ, běnshēn jiùshì yì zhǒng hěn hǎo de fàngsōng fāngshì.",
+          "meaning": "Thật ra, mỗi tối yên tĩnh nghe một đoạn tiếng Trung trước khi ngủ vốn đã là một cách thư giãn tuyệt vời."
+        },
+        {
+          "hanzi": "当你把学习变成一种自然的生活习惯，水平就会在不知不觉中提高。",
+          "pinyin": "Dāng nǐ bǎ xuéxí biànchéng yì zhǒng zìrán de shēnghuó xíguàn, shuǐpíng jiù huì zài bùzhībùjué zhōng tígāo.",
+          "meaning": "Khi bạn biến việc học thành một thói quen tự nhiên, trình độ sẽ tự nâng lên lúc nào không hay."
+        },
+        {
+          "hanzi": "感谢今天认真努力的自己，现在可以安心睡觉了。",
+          "pinyin": "Gǎnxiè jīntiān rènzhēn nǔlì de zìjǐ, xiànzài kěyǐ ānxīn shuìjiào le.",
+          "meaning": "Cảm ơn bản thân hôm nay đã nỗ lực nghiêm túc, giờ có thể yên tâm đi ngủ rồi."
+        }
+      ]
+    }
+  ]
+}

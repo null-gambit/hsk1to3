@@ -5,14 +5,16 @@
  *  - stale-while-revalidate for cross-origin CDN (Tailwind/lucide/confetti) and Google Fonts
  *  - fallback to cached shell for navigation
  */
-const VERSION = 'hsk30-v2';
+const VERSION = 'hsk30-v4';
 const APP_SHELL = [
   'hsk_3_nightly.html',
   'manifest.webmanifest',
   'icon.svg',
   'maskable-icon.svg',
   'apple-touch-icon.png',
-  'data/hsk1-3.json'
+  'data/hsk1-3.json',
+  'data/lessons.json',
+  'data/winddown.json'
 ];
 
 self.addEventListener('install', e => {

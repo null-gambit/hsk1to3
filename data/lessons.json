@@ -1,0 +1,2001 @@
+{
+  "schema": 1,
+  "name": "HSK 3.0 Nightly — Bộ bài giảng Chặng 2 (23 chặng HSK 1–3)",
+  "grammarTotals": {
+    "hsk1": 66,
+    "hsk2": 141,
+    "hsk3": 237
+  },
+  "lessons": {
+    "h1_u1": {
+      "id": "h1_u1",
+      "level": "hsk1",
+      "type": "phonetics",
+      "title": "4 thanh điệu, vận mẫu đơn & chào hỏi",
+      "pairs": [
+        {
+          "label": "Thanh 1 (ngang cao)",
+          "hanzi": "妈",
+          "pinyin": "mā",
+          "meaning": "mẹ"
+        },
+        {
+          "label": "Thanh 2 (lên dứt khoát)",
+          "hanzi": "麻",
+          "pinyin": "má",
+          "meaning": "tê / cây gai"
+        },
+        {
+          "label": "Thanh 3 (xuống rồi lên)",
+          "hanzi": "马",
+          "pinyin": "mǎ",
+          "meaning": "con ngựa"
+        },
+        {
+          "label": "Thanh 4 (rơi mạnh ngắn)",
+          "hanzi": "骂",
+          "pinyin": "mà",
+          "meaning": "mắng"
+        }
+      ],
+      "miniCheck": [
+        {
+          "prompt": "Nghe và chọn đúng thanh điệu của 'mǎ' (con ngựa)",
+          "speak": "马",
+          "options": [
+            "mā",
+            "má",
+            "mǎ",
+            "mà"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Nghe và chọn đúng thanh điệu của 'mā' (mẹ)",
+          "speak": "妈",
+          "options": [
+            "mā",
+            "má",
+            "mǎ",
+            "mà"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Nghe và chọn đúng thanh điệu của 'mà' (mắng)",
+          "speak": "骂",
+          "options": [
+            "mā",
+            "má",
+            "mǎ",
+            "mà"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "Nghe và chọn đúng từ 'nǐ hǎo' (xin chào)",
+          "speak": "你好",
+          "options": [
+            "nǐ hǎo",
+            "ní háo",
+            "nì hào",
+            "nī hāo"
+          ],
+          "answer": 0
+        }
+      ],
+      "vocab": [
+        {
+          "id": "x11",
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "meaning": "Bạn (ngôi hai)",
+          "hanviet": "Nhĩ",
+          "example": "你好，我是学生。"
+        },
+        {
+          "id": "x12",
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "meaning": "Tốt, khỏe",
+          "hanviet": "Hảo",
+          "example": "今天天气很好。"
+        },
+        {
+          "id": "x13",
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "meaning": "Tôi",
+          "hanviet": "Ngã",
+          "example": "我叫小明。"
+        },
+        {
+          "id": "x14",
+          "hanzi": "是",
+          "pinyin": "shì",
+          "meaning": "Là",
+          "hanviet": "Thị",
+          "example": "我是越南人。"
+        },
+        {
+          "id": "x130",
+          "hanzi": "叫",
+          "pinyin": "jiào",
+          "meaning": "Tên là, gọi",
+          "hanviet": "Giáo",
+          "example": "你叫什么名字？"
+        },
+        {
+          "id": "x129",
+          "hanzi": "认识",
+          "pinyin": "rènshi",
+          "meaning": "Quen biết",
+          "hanviet": "Nhận thức",
+          "example": "认识你很高兴。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g1_01",
+          "title": "Biến điệu hai thanh 3 đi liền nhau",
+          "formula": "3 + 3 → 2 + 3 (nǐ hǎo → ní hǎo)",
+          "note": "Chữ viết Pinyin giữ nguyên thanh 3, nhưng khi đọc thanh đầu chuyển thành thanh 2.",
+          "examples": [
+            {
+              "zh": "你好！",
+              "py": "Nǐ hǎo!",
+              "vi": "Xin chào!"
+            }
+          ]
+        },
+        {
+          "id": "g1_02",
+          "title": "Câu phán đoán với 是 (shì)",
+          "formula": "Chủ ngữ + 是 + Danh từ",
+          "note": "Phủ định dùng 不是 (bú shì — biến điệu của 不 trước thanh 4).",
+          "examples": [
+            {
+              "zh": "我是老师。",
+              "py": "Wǒ shì lǎoshī.",
+              "vi": "Tôi là giáo viên."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "你好！你叫什么名字？",
+          "py": "Nǐ hǎo! Nǐ jiào shénme míngzi?",
+          "vi": "Xin chào! Bạn tên là gì?"
+        },
+        {
+          "speaker": "B",
+          "zh": "你好！我叫小明。你是老师吗？",
+          "py": "Nǐ hǎo! Wǒ jiào Xiǎomíng. Nǐ shì lǎoshī ma?",
+          "vi": "Chào bạn! Mình tên Tiểu Minh. Bạn là giáo viên à?"
+        },
+        {
+          "speaker": "A",
+          "zh": "不是，我是公司职员。认识你很高兴。",
+          "py": "Bú shì, wǒ shì gōngsī zhíyuán. Rènshi nǐ hěn gāoxìng.",
+          "vi": "Không phải, mình là nhân viên công ty. Rất vui được quen bạn."
+        },
+        {
+          "speaker": "B",
+          "zh": "认识你我也很高兴！",
+          "py": "Rènshi nǐ wǒ yě hěn gāoxìng!",
+          "vi": "Mình cũng rất vui được quen bạn!"
+        }
+      ],
+      "writeChars": []
+    },
+    "h1_u2": {
+      "id": "h1_u2",
+      "level": "hsk1",
+      "type": "phonetics",
+      "title": "Thanh mẫu khó (j/q/x, z/c/s, zh/ch/sh)",
+      "pairs": [
+        {
+          "label": "z vs zh (đầu lưỡi thẳng vs cong)",
+          "hanzi": "早 / 找",
+          "pinyin": "zǎo / zhǎo",
+          "meaning": "sớm / tìm"
+        },
+        {
+          "label": "s vs sh (xát thẳng vs cong lưỡi)",
+          "hanzi": "四 / 十",
+          "pinyin": "sì / shí",
+          "meaning": "số 4 / số 10"
+        },
+        {
+          "label": "j vs q (không bật hơi vs bật hơi)",
+          "hanzi": "七 / 鸡",
+          "pinyin": "qī / jī",
+          "meaning": "số 7 / con gà"
+        },
+        {
+          "label": "c vs ch (bật hơi thẳng vs cong)",
+          "hanzi": "菜 / 吃",
+          "pinyin": "cài / chī",
+          "meaning": "món ăn / ăn"
+        }
+      ],
+      "miniCheck": [
+        {
+          "prompt": "Nghe và phân biệt 'sì' (4) hay 'shí' (10)",
+          "speak": "十",
+          "options": [
+            "sì (四)",
+            "shí (十)"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Nghe và phân biệt 'zǎo' (sớm) hay 'zhǎo' (tìm)",
+          "speak": "早",
+          "options": [
+            "zǎo (早)",
+            "zhǎo (找)"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Nghe và chọn đúng âm bật hơi 'qī' (số 7)",
+          "speak": "七",
+          "options": [
+            "jī (鸡)",
+            "qī (七)",
+            "xī (西)"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Nghe và chọn đúng từ 'chī' (ăn)",
+          "speak": "吃",
+          "options": [
+            "cài (菜)",
+            "chī (吃)",
+            "shì (是)"
+          ],
+          "answer": 1
+        }
+      ],
+      "vocab": [
+        {
+          "id": "x17",
+          "hanzi": "这",
+          "pinyin": "zhè",
+          "meaning": "Đây, này",
+          "hanviet": "Giá",
+          "example": "这是我的书。"
+        },
+        {
+          "id": "x19",
+          "hanzi": "什么",
+          "pinyin": "shénme",
+          "meaning": "Cái gì",
+          "hanviet": "Thập ma",
+          "example": "你想吃什么？"
+        },
+        {
+          "id": "x110",
+          "hanzi": "怎么",
+          "pinyin": "zěnme",
+          "meaning": "Như thế nào",
+          "hanviet": "Tử ma",
+          "example": "这个字怎么读？"
+        },
+        {
+          "id": "x119",
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "meaning": "Ăn",
+          "hanviet": "Ngật",
+          "example": "我早上吃包子。"
+        },
+        {
+          "id": "x122",
+          "hanzi": "去",
+          "pinyin": "qù",
+          "meaning": "Đi",
+          "hanviet": "Khứ",
+          "example": "我去公司。"
+        },
+        {
+          "id": "x118",
+          "hanzi": "说",
+          "pinyin": "shuō",
+          "meaning": "Nói",
+          "hanviet": "Thuyết",
+          "example": "请再说一遍。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g1_03",
+          "title": "Câu hỏi với đại từ nghi vấn 什么 / 怎么",
+          "formula": "Chủ ngữ + Động từ + 什么？",
+          "note": "Trật tự câu hỏi trong tiếng Trung giữ nguyên như câu trần thuật, chỉ thay từ cần hỏi vào đúng vị trí.",
+          "examples": [
+            {
+              "zh": "这是什么？",
+              "py": "Zhè shì shénme?",
+              "vi": "Đây là cái gì?"
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "早上好！这是什么？",
+          "py": "Zǎoshang hǎo! Zhè shì shénme?",
+          "vi": "Chào buổi sáng! Đây là cái gì thế?"
+        },
+        {
+          "speaker": "B",
+          "zh": "这是包子，很好吃。",
+          "py": "Zhè shì bāozi, hěn hǎochī.",
+          "vi": "Đây là bánh bao, rất ngon."
+        },
+        {
+          "speaker": "A",
+          "zh": "这个字怎么读？",
+          "py": "Zhège zì zěnme dú?",
+          "vi": "Chữ này đọc như thế nào?"
+        },
+        {
+          "speaker": "B",
+          "zh": "读 bāozi，你跟我说一遍。",
+          "py": "Dú bāozi, nǐ gēn wǒ shuō yí biàn.",
+          "vi": "Đọc là bāozi, bạn nói theo mình một lần nhé."
+        }
+      ],
+      "writeChars": []
+    },
+    "h1_u3": {
+      "id": "h1_u3",
+      "level": "hsk1",
+      "type": "radicals",
+      "title": "Thời gian, ngày tháng & 15 bộ thủ cơ bản",
+      "radicals": [
+        {
+          "char": "亻",
+          "hv": "Nhân đứng",
+          "meaning": "Người",
+          "ex": "你, 他"
+        },
+        {
+          "char": "口",
+          "hv": "Khẩu",
+          "meaning": "Miệng",
+          "ex": "吃, 喝"
+        },
+        {
+          "char": "女",
+          "hv": "Nữ",
+          "meaning": "Phụ nữ",
+          "ex": "好, 妈"
+        },
+        {
+          "char": "日",
+          "hv": "Nhật",
+          "meaning": "Mặt trời / Ngày",
+          "ex": "明, 时"
+        },
+        {
+          "char": "月",
+          "hv": "Nguyệt",
+          "meaning": "Mặt trăng / Tháng",
+          "ex": "明, 朋"
+        },
+        {
+          "char": "木",
+          "hv": "Mộc",
+          "meaning": "Cây cối",
+          "ex": "本, 桌"
+        },
+        {
+          "char": "氵",
+          "hv": "Chấm thủy",
+          "meaning": "Nước",
+          "ex": "汉, 没"
+        },
+        {
+          "char": "火",
+          "hv": "Hỏa",
+          "meaning": "Lửa",
+          "ex": "热, 点"
+        },
+        {
+          "char": "土",
+          "hv": "Thổ",
+          "meaning": "Đất",
+          "ex": "在, 坐"
+        },
+        {
+          "char": "忄",
+          "hv": "Tâm đứng",
+          "meaning": "Tâm trạng",
+          "ex": "忙, 慢"
+        },
+        {
+          "char": "扌",
+          "hv": "Tài gẩy",
+          "meaning": "Tay / Hành động",
+          "ex": "打, 找"
+        },
+        {
+          "char": "讠",
+          "hv": "Ngôn",
+          "meaning": "Lời nói",
+          "ex": "说, 话"
+        },
+        {
+          "char": "足",
+          "hv": "Túc",
+          "meaning": "Chân",
+          "ex": "跑, 路"
+        },
+        {
+          "char": "目",
+          "hv": "Mục",
+          "meaning": "Mắt",
+          "ex": "看, 睡"
+        },
+        {
+          "char": "门",
+          "hv": "Môn",
+          "meaning": "Cửa",
+          "ex": "问, 间"
+        }
+      ],
+      "vocab": [
+        {
+          "id": "x113",
+          "hanzi": "今天",
+          "pinyin": "jīntiān",
+          "meaning": "Hôm nay",
+          "hanviet": "Kim thiên",
+          "example": "今天我很忙。"
+        },
+        {
+          "id": "x114",
+          "hanzi": "明天",
+          "pinyin": "míngtiān",
+          "meaning": "Ngày mai",
+          "hanviet": "Minh thiên",
+          "example": "明天我们开会。"
+        },
+        {
+          "id": "x115",
+          "hanzi": "昨天",
+          "pinyin": "zuótiān",
+          "meaning": "Hôm qua",
+          "hanviet": "Tạc thiên",
+          "example": "昨天下雨了。"
+        },
+        {
+          "id": "x124",
+          "hanzi": "现在",
+          "pinyin": "xiànzài",
+          "meaning": "Bây giờ",
+          "hanviet": "Hiện tại",
+          "example": "现在几点？"
+        },
+        {
+          "id": "x125",
+          "hanzi": "几点",
+          "pinyin": "jǐ diǎn",
+          "meaning": "Mấy giờ",
+          "hanviet": "Kỷ điểm",
+          "example": "你几点下班？"
+        },
+        {
+          "id": "x112",
+          "hanzi": "时候",
+          "pinyin": "shíhou",
+          "meaning": "Lúc, thời điểm",
+          "hanviet": "Thì hầu",
+          "example": "你什么时候回家？"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g1_04",
+          "title": "Trật tự thời gian: Từ LỚN đến NHỎ",
+          "formula": "Năm + 月 (tháng) + 号/日 (ngày) + 星期 (thứ) + Giờ",
+          "note": "Ngược với tiếng Việt: luôn đặt đơn vị thời gian lớn đứng trước.",
+          "examples": [
+            {
+              "zh": "今天十月五号，星期六。",
+              "py": "Jīntiān shí yuè wǔ hào, xīngqīliù.",
+              "vi": "Hôm nay là thứ Bảy, ngày 5 tháng 10."
+            }
+          ]
+        },
+        {
+          "id": "g1_05",
+          "title": "Vị trí trạng ngữ chỉ thời gian",
+          "formula": "Chủ ngữ + Thời gian + Động từ (hoặc Thời gian + Chủ ngữ + Động từ)",
+          "note": "Không bao giờ đặt thời gian ở cuối câu như tiếng Anh.",
+          "examples": [
+            {
+              "zh": "我明天八点上班。",
+              "py": "Wǒ míngtiān bā diǎn shàngbān.",
+              "vi": "Ngày mai tôi đi làm lúc 8 giờ."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "请问，现在几点了？",
+          "py": "Qǐngwèn, xiànzài jǐ diǎn le?",
+          "vi": "Xin hỏi bây giờ mấy giờ rồi?"
+        },
+        {
+          "speaker": "B",
+          "zh": "现在晚上九点半。",
+          "py": "Xiànzài wǎnshang jiǔ diǎn bàn.",
+          "vi": "Bây giờ là 9 giờ rưỡi tối."
+        },
+        {
+          "speaker": "A",
+          "zh": "你明天几点上班？",
+          "py": "Nǐ míngtiān jǐ diǎn shàngbān?",
+          "vi": "Ngày mai mấy giờ bạn đi làm?"
+        },
+        {
+          "speaker": "B",
+          "zh": "明天星期六，我不上班！",
+          "py": "Míngtiān xīngqīliù, wǒ bù shàngbān!",
+          "vi": "Ngày mai thứ Bảy, mình không đi làm!"
+        }
+      ],
+      "writeChars": []
+    },
+    "h1_u4": {
+      "id": "h1_u4",
+      "level": "hsk1",
+      "type": "standard",
+      "title": "Ăn uống, hỏi giá + Kiểm tra chặng 1",
+      "vocab": [
+        {
+          "id": "c2",
+          "hanzi": "包子",
+          "pinyin": "bāozi",
+          "meaning": "Bánh bao",
+          "hanviet": "Bánh có vỏ bọc",
+          "example": "早上我吃了两个包子。"
+        },
+        {
+          "id": "x120",
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "meaning": "Uống",
+          "hanviet": "Hát",
+          "example": "他喝咖啡。"
+        },
+        {
+          "id": "x123",
+          "hanzi": "买",
+          "pinyin": "mǎi",
+          "meaning": "Mua",
+          "hanviet": "Mãi",
+          "example": "我想买一杯茶。"
+        },
+        {
+          "id": "x128",
+          "hanzi": "多少钱",
+          "pinyin": "duōshao qián",
+          "meaning": "Bao nhiêu tiền",
+          "hanviet": "Đa thiểu tiền",
+          "example": "这个多少钱？"
+        },
+        {
+          "id": "c6",
+          "hanzi": "爱",
+          "pinyin": "ài",
+          "meaning": "Yêu, thích",
+          "hanviet": "Ái",
+          "example": "我爱喝热茶。"
+        },
+        {
+          "id": "x15",
+          "hanzi": "不",
+          "pinyin": "bù",
+          "meaning": "Không",
+          "hanviet": "Bất",
+          "example": "我不喝咖啡。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g1_06",
+          "title": "Hỏi giá tiền với 多少钱",
+          "formula": "Danh từ + 多少钱？",
+          "note": "Thường đi kèm đơn vị tiền tệ 块 (kuài — tệ/đồng, văn nói).",
+          "examples": [
+            {
+              "zh": "一杯茶十块钱。",
+              "py": "Yì bēi chá shí kuài qián.",
+              "vi": "Một cốc trà 10 tệ."
+            }
+          ]
+        },
+        {
+          "id": "g1_07",
+          "title": "Động từ năng nguyện 想 (muốn)",
+          "formula": "Chủ ngữ + 想 + Động từ + Tân ngữ",
+          "note": "Dùng khi diễn đạt mong muốn lịch sự (muốn ăn, muốn mua).",
+          "examples": [
+            {
+              "zh": "我想吃包子。",
+              "py": "Wǒ xiǎng chī bāozi.",
+              "vi": "Tôi muốn ăn bánh bao."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "你好，你想吃什么？",
+          "py": "Nǐ hǎo, nǐ xiǎng chī shénme?",
+          "vi": "Xin chào, bạn muốn ăn gì?"
+        },
+        {
+          "speaker": "B",
+          "zh": "我想买两个包子和一杯热茶。",
+          "py": "Wǒ xiǎng mǎi liǎng gè bāozi hé yì bēi rè chá.",
+          "vi": "Tôi muốn mua 2 cái bánh bao và 1 cốc trà nóng."
+        },
+        {
+          "speaker": "A",
+          "zh": "一共十五块钱。",
+          "py": "Yígòng shíwǔ kuài qián.",
+          "vi": "Tổng cộng 15 tệ."
+        },
+        {
+          "speaker": "B",
+          "zh": "好的，给你钱，谢谢！",
+          "py": "Hǎo de, gěi nǐ qián, xièxie!",
+          "vi": "Vâng, gửi bạn tiền, cảm ơn!"
+        }
+      ],
+      "writeChars": []
+    },
+    "h1_u5": {
+      "id": "h1_u5",
+      "level": "hsk1",
+      "type": "standard",
+      "title": "Gia đình, nhà ở & phương hướng",
+      "vocab": [
+        {
+          "id": "x111",
+          "hanzi": "哪儿",
+          "pinyin": "nǎr",
+          "meaning": "Ở đâu",
+          "hanviet": "Na nhi",
+          "example": "你在哪儿住？"
+        },
+        {
+          "id": "x121",
+          "hanzi": "来",
+          "pinyin": "lái",
+          "meaning": "Đến, tới",
+          "hanviet": "Lai",
+          "example": "请来我家坐。"
+        },
+        {
+          "id": "x18",
+          "hanzi": "那",
+          "pinyin": "nà",
+          "meaning": "Đó, kia",
+          "hanviet": "Na",
+          "example": "那个人是我的朋友。"
+        },
+        {
+          "id": "x127",
+          "hanzi": "谁",
+          "pinyin": "shuí",
+          "meaning": "Ai",
+          "hanviet": "Thùy",
+          "example": "他是谁？"
+        },
+        {
+          "id": "x16",
+          "hanzi": "他",
+          "pinyin": "tā",
+          "meaning": "Anh ấy",
+          "hanviet": "Tha",
+          "example": "他住在我家前面。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g1_08",
+          "title": "Động từ 在 chỉ vị trí",
+          "formula": "Chủ ngữ + 在 + Địa điểm",
+          "note": "Khi dùng làm giới từ: Chủ ngữ + 在 + Địa điểm + Động từ.",
+          "examples": [
+            {
+              "zh": "我在家看书。",
+              "py": "Wǒ zài jiā kànshū.",
+              "vi": "Tôi đọc sách ở nhà."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "你家在哪儿？",
+          "py": "Nǐ jiā zài nǎr?",
+          "vi": "Nhà bạn ở đâu?"
+        },
+        {
+          "speaker": "B",
+          "zh": "我家在公司后面，很近。",
+          "py": "Wǒ jiā zài gōngsī hòumiàn, hěn jìn.",
+          "vi": "Nhà mình ở phía sau công ty, rất gần."
+        },
+        {
+          "speaker": "A",
+          "zh": "周末我可以来你家玩吗？",
+          "py": "Zhōumò wǒ kěyǐ lái nǐ jiā wán ma?",
+          "vi": "Cuối tuần mình qua nhà bạn chơi được không?"
+        },
+        {
+          "speaker": "B",
+          "zh": "当然可以，欢迎你来！",
+          "py": "Dāngrán kěyǐ, huānyíng nǐ lái!",
+          "vi": "Tất nhiên rồi, chào mừng bạn đến!"
+        }
+      ],
+      "writeChars": []
+    },
+    "h1_u6": {
+      "id": "h1_u6",
+      "level": "hsk1",
+      "type": "standard",
+      "title": "Công ty, lịch đi làm & phương tiện",
+      "vocab": [
+        {
+          "id": "c1",
+          "hanzi": "白天",
+          "pinyin": "báitiān",
+          "meaning": "Ban ngày",
+          "hanviet": "Bạch thiên",
+          "example": "我白天在公司工作。"
+        },
+        {
+          "id": "c3",
+          "hanzi": "公司",
+          "pinyin": "gōngsī",
+          "meaning": "Công ty",
+          "hanviet": "Công ty",
+          "example": "我的公司离家很近。"
+        },
+        {
+          "id": "c4",
+          "hanzi": "工作",
+          "pinyin": "gōngzuò",
+          "meaning": "Công việc / Làm việc",
+          "hanviet": "Công tác",
+          "example": "你每天工作几个小时？"
+        },
+        {
+          "id": "x126",
+          "hanzi": "为什么",
+          "pinyin": "wèi shénme",
+          "meaning": "Tại sao",
+          "hanviet": "Vị thập ma",
+          "example": "你为什么今天加班？"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g1_09",
+          "title": "Hỏi cách thức / phương tiện với 怎么",
+          "formula": "Chủ ngữ + 怎么 + 去 + Địa điểm？",
+          "note": "Trả lời bằng 坐 (ngồi xe/tàu) hoặc 骑 (đi xe máy/đạp).",
+          "examples": [
+            {
+              "zh": "我每天坐地铁去公司。",
+              "py": "Wǒ měitiān zuò dìtiě qù gōngsī.",
+              "vi": "Mỗi ngày tôi đi tàu điện ngầm đến công ty."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "你每天怎么去公司？",
+          "py": "Nǐ měitiān zěnme qù gōngsī?",
+          "vi": "Mỗi ngày bạn đi làm bằng gì?"
+        },
+        {
+          "speaker": "B",
+          "zh": "我的公司离家很近，我骑车去。",
+          "py": "Wǒ de gōngsī lí jiā hěn jìn, wǒ qíchē qù.",
+          "vi": "Công ty mình gần nhà lắm, mình đi xe đến."
+        },
+        {
+          "speaker": "A",
+          "zh": "你白天忙不忙？",
+          "py": "Nǐ báitiān máng bu máng?",
+          "vi": "Ban ngày bạn có bận không?"
+        },
+        {
+          "speaker": "B",
+          "zh": "有点儿忙，晚上我学习汉语。",
+          "py": "Yǒudiǎnr máng, wǎnshang wǒ xuéxí Hànyǔ.",
+          "vi": "Hơi bận chút, buổi tối mình học tiếng Trung."
+        }
+      ],
+      "writeChars": []
+    },
+    "h1_u7": {
+      "id": "h1_u7",
+      "level": "hsk1",
+      "type": "standard",
+      "title": "Mua sắm, thời tiết & sức khỏe",
+      "vocab": [
+        {
+          "id": "x116",
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "meaning": "Xem, nhìn",
+          "hanviet": "Khán",
+          "example": "我在看天气预报。"
+        },
+        {
+          "id": "x117",
+          "hanzi": "听",
+          "pinyin": "tīng",
+          "meaning": "Nghe",
+          "hanviet": "Thính",
+          "example": "请听我说。"
+        },
+        {
+          "id": "x12",
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "meaning": "Khỏe, tốt",
+          "hanviet": "Hảo",
+          "example": "今天天气太好了！"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g1_10",
+          "title": "Cấu trúc cảm thán 太…了",
+          "formula": "太 + Tính từ + 了！",
+          "note": "Diễn đạt mức độ cao (quá… rồi).",
+          "examples": [
+            {
+              "zh": "今天太热了！",
+              "py": "Jīntiān tài rè le!",
+              "vi": "Hôm nay nóng quá!"
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "今天天气怎么样？",
+          "py": "Jīntiān tiānqì zěnmeyàng?",
+          "vi": "Thời tiết hôm nay thế nào?"
+        },
+        {
+          "speaker": "B",
+          "zh": "今天太热了，多喝水吧。",
+          "py": "Jīntiān tài rè le, duō hē shuǐ ba.",
+          "vi": "Hôm nay nóng quá, uống nhiều nước vào nhé."
+        },
+        {
+          "speaker": "A",
+          "zh": "好，我晚上去买水果。",
+          "py": "Hǎo, wǒ wǎnshang qù mǎi shuǐguǒ.",
+          "vi": "Ừ, tối mình đi mua trái cây."
+        }
+      ],
+      "writeChars": []
+    },
+    "h1_u8": {
+      "id": "h1_u8",
+      "level": "hsk1",
+      "type": "standard",
+      "title": "Sở thích, điện thoại & đủ 300 từ",
+      "vocab": [
+        {
+          "id": "c5",
+          "hanzi": "手机",
+          "pinyin": "shǒujī",
+          "meaning": "Điện thoại di động",
+          "hanviet": "Thủ cơ",
+          "example": "睡觉前不要一直看手机。"
+        },
+        {
+          "id": "c6",
+          "hanzi": "爱",
+          "pinyin": "ài",
+          "meaning": "Thích, yêu",
+          "hanviet": "Ái",
+          "example": "我爱听音乐。"
+        },
+        {
+          "id": "x116",
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "meaning": "Đọc, xem",
+          "hanviet": "Khán",
+          "example": "睡前我喜欢看书。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g1_11",
+          "title": "Trợ từ ngữ khí 了 biểu thị thay đổi",
+          "formula": "Câu + 了",
+          "note": "Dùng ở cuối câu báo hiệu tình huống mới xuất hiện.",
+          "examples": [
+            {
+              "zh": "十一点了，该睡觉了。",
+              "py": "Shíyī diǎn le, gāi shuìjiào le.",
+              "vi": "11 giờ rồi, đến lúc đi ngủ rồi."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "你晚上有什么爱好？",
+          "py": "Nǐ wǎnshang yǒu shénme àihào?",
+          "vi": "Buổi tối bạn có sở thích gì?"
+        },
+        {
+          "speaker": "B",
+          "zh": "我喜欢听汉语，睡觉前不看手机。",
+          "py": "Wǒ xǐhuan tīng Hànyǔ, shuìjiào qián bú kàn shǒujī.",
+          "vi": "Mình thích nghe tiếng Trung, trước khi ngủ không xem điện thoại."
+        }
+      ],
+      "writeChars": []
+    },
+    "h1_u9": {
+      "id": "h1_u9",
+      "level": "hsk1",
+      "type": "standard",
+      "title": "Ôn 66 ngữ pháp & Thi thử HSK 1",
+      "vocab": [
+        {
+          "id": "x129",
+          "hanzi": "认识",
+          "pinyin": "rènshi",
+          "meaning": "Nhận biết",
+          "hanviet": "Nhận thức",
+          "example": "我认识三百个汉语词了。"
+        },
+        {
+          "id": "x118",
+          "hanzi": "说",
+          "pinyin": "shuō",
+          "meaning": "Nói",
+          "hanviet": "Thuyết",
+          "example": "我现在会说一点儿汉语。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g1_12",
+          "title": "Tổng ôn 4 mẫu câu cốt lõi HSK 1",
+          "formula": "是 / 有 / 在 / Động từ + 了",
+          "note": "Rà soát câu hỏi chính phản (忙不忙) và trật tự thời gian – địa điểm – hành động.",
+          "examples": [
+            {
+              "zh": "我每天晚上在家学习一小时汉语。",
+              "py": "Wǒ měitiān wǎnshang zài jiā xuéxí yì xiǎoshí Hànyǔ.",
+              "vi": "Mỗi tối tôi học tiếng Trung 1 tiếng ở nhà."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "你准备好考 HSK 一级了吗？",
+          "py": "Nǐ zhǔnbèi hǎo kǎo HSK yī jí le ma?",
+          "vi": "Bạn sẵn sàng thi HSK 1 chưa?"
+        },
+        {
+          "speaker": "B",
+          "zh": "准备好了！每天坚持一小时很有用。",
+          "py": "Zhǔnbèi hǎo le! Měitiān jiānchí yì xiǎoshí hěn yǒuyòng.",
+          "vi": "Sẵn sàng rồi! Kiên trì mỗi ngày một tiếng rất hiệu quả."
+        }
+      ],
+      "writeChars": []
+    },
+    "h2_u1": {
+      "id": "h2_u1",
+      "level": "hsk2",
+      "type": "standard",
+      "title": "Viết tay 20 chữ đầu & câu trạng thái",
+      "vocab": [
+        {
+          "id": "x21",
+          "hanzi": "学习",
+          "pinyin": "xuéxí",
+          "meaning": "Học tập",
+          "hanviet": "Học tập",
+          "example": "每天晚上我学习汉语。"
+        },
+        {
+          "id": "x24",
+          "hanzi": "觉得",
+          "pinyin": "juéde",
+          "meaning": "Cảm thấy",
+          "hanviet": "Giác đắc",
+          "example": "我觉得写汉字很有意思。"
+        },
+        {
+          "id": "x217",
+          "hanzi": "简单",
+          "pinyin": "jiǎndān",
+          "meaning": "Đơn giản",
+          "hanviet": "Giản đơn",
+          "example": "这个字很简单。"
+        },
+        {
+          "id": "x218",
+          "hanzi": "容易",
+          "pinyin": "róngyì",
+          "meaning": "Dễ dàng",
+          "hanviet": "Dung dị",
+          "example": "多练就容易记住。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g2_01",
+          "title": "Bổ ngữ trạng thái với 得 (de)",
+          "formula": "Động từ + 得 + 很 + Tính từ",
+          "note": "Dùng để đánh giá mức độ thực hiện hành động (nói giỏi, viết đẹp).",
+          "examples": [
+            {
+              "zh": "他汉字写得很好看。",
+              "py": "Tā Hànzì xiě de hěn hǎokàn.",
+              "vi": "Anh ấy viết chữ Hán rất đẹp."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "你觉得写汉字难吗？",
+          "py": "Nǐ juéde xiě Hànzì nán ma?",
+          "vi": "Bạn thấy viết chữ Hán có khó không?"
+        },
+        {
+          "speaker": "B",
+          "zh": "开始有点儿难，每天写五个字就容易多了。",
+          "py": "Kāishǐ yǒudiǎnr nán, měitiān xiě wǔ gè zì jiù róngyì duō le.",
+          "vi": "Lúc đầu hơi khó, mỗi ngày viết 5 chữ thì dễ hơn nhiều."
+        }
+      ],
+      "writeChars": [
+        "学",
+        "习",
+        "人",
+        "大",
+        "中"
+      ]
+    },
+    "h2_u2": {
+      "id": "h2_u2",
+      "level": "hsk2",
+      "type": "standard",
+      "title": "Đặt vé, du lịch & hỏi đường",
+      "vocab": [
+        {
+          "id": "x25",
+          "hanzi": "希望",
+          "pinyin": "xīwàng",
+          "meaning": "Hy vọng",
+          "hanviet": "Hy vọng",
+          "example": "我希望明年去中国旅游。"
+        },
+        {
+          "id": "x26",
+          "hanzi": "已经",
+          "pinyin": "yǐjīng",
+          "meaning": "Đã",
+          "hanviet": "Dĩ kinh",
+          "example": "我已经买好机票了。"
+        },
+        {
+          "id": "x27",
+          "hanzi": "要",
+          "pinyin": "yào",
+          "meaning": "Sắp, muốn",
+          "hanviet": "Yếu",
+          "example": "我要去火车站。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g2_02",
+          "title": "Cấu trúc 已经…了",
+          "formula": "Chủ ngữ + 已经 + Động từ + 了",
+          "note": "Nhấn mạnh hành động đã hoàn thành tính đến hiện tại.",
+          "examples": [
+            {
+              "zh": "我已经订好酒店了。",
+              "py": "Wǒ yǐjīng dìng hǎo jiǔdiàn le.",
+              "vi": "Tôi đã đặt xong khách sạn rồi."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "请问，去地铁站怎么走？",
+          "py": "Qǐngwèn, qù dìtiězhàn zěnme zǒu?",
+          "vi": "Xin hỏi đi ra ga tàu điện ngầm đi đường nào?"
+        },
+        {
+          "speaker": "B",
+          "zh": "一直往前走，到路口往左拐就到了。",
+          "py": "Yìzhí wǎng qián zǒu, dào lùkǒu wǎng zuǒ guǎi jiù dào le.",
+          "vi": "Cứ đi thẳng phía trước, đến ngã tư rẽ trái là tới."
+        }
+      ],
+      "writeChars": [
+        "去",
+        "来",
+        "东",
+        "西",
+        "北"
+      ]
+    },
+    "h2_u3": {
+      "id": "h2_u3",
+      "level": "hsk2",
+      "type": "standard",
+      "title": "Văn phòng, nhờ giúp đỡ & sắp xếp câu",
+      "vocab": [
+        {
+          "id": "c8",
+          "hanzi": "帮",
+          "pinyin": "bāng",
+          "meaning": "Giúp đỡ",
+          "hanviet": "Bang",
+          "example": "请帮我看看这个句子。"
+        },
+        {
+          "id": "x28",
+          "hanzi": "可以",
+          "pinyin": "kěyǐ",
+          "meaning": "Có thể",
+          "hanviet": "Khả dĩ",
+          "example": "你可以帮帮我吗？"
+        },
+        {
+          "id": "x223",
+          "hanzi": "问题",
+          "pinyin": "wèntí",
+          "meaning": "Vấn đề, câu hỏi",
+          "hanviet": "Vấn đề",
+          "example": "我有一个问题想问你。"
+        },
+        {
+          "id": "x224",
+          "hanzi": "回答",
+          "pinyin": "huídá",
+          "meaning": "Trả lời",
+          "hanviet": "Hồi đáp",
+          "example": "谢谢你的回答。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g2_03",
+          "title": "Nhờ vả lịch sự với 帮 + Người + Động từ",
+          "formula": "请(你)帮我 + Động từ",
+          "note": "Rất hay xuất hiện trong bài sắp xếp câu HSK 2.",
+          "examples": [
+            {
+              "zh": "请你帮我发一下邮件。",
+              "py": "Qǐng nǐ bāng wǒ fā yíxià yóujiàn.",
+              "vi": "Nhờ bạn gửi giúp mình cái email nhé."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "你可以帮我看看这份报告吗？",
+          "py": "Nǐ kěyǐ bāng wǒ kànkan zhè fèn bàogào ma?",
+          "vi": "Bạn xem giúp mình bản báo cáo này được không?"
+        },
+        {
+          "speaker": "B",
+          "zh": "没问题，我五分钟后告诉你。",
+          "py": "Méi wèntí, wǒ wǔ fēnzhōng hòu gàosu nǐ.",
+          "vi": "Không vấn đề gì, 5 phút nữa mình báo bạn."
+        }
+      ],
+      "writeChars": [
+        "帮",
+        "问",
+        "题",
+        "工",
+        "作"
+      ]
+    },
+    "h2_u4": {
+      "id": "h2_u4",
+      "level": "hsk2",
+      "type": "standard",
+      "title": "Mua sắm online & cai Pinyin Thứ 6",
+      "vocab": [
+        {
+          "id": "x221",
+          "hanzi": "换",
+          "pinyin": "huàn",
+          "meaning": "Đổi",
+          "hanviet": "Hoán",
+          "example": "我想换一件大一点儿的。"
+        },
+        {
+          "id": "c10",
+          "hanzi": "白色",
+          "pinyin": "báisè",
+          "meaning": "Màu trắng",
+          "hanviet": "Bạch sắc",
+          "example": "这件白色衬衫很好看。"
+        },
+        {
+          "id": "x216",
+          "hanzi": "办法",
+          "pinyin": "bànfǎ",
+          "meaning": "Cách thức, biện pháp",
+          "hanviet": "Biện pháp",
+          "example": "这个办法很方便。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g2_04",
+          "title": "Cấu trúc điều kiện 如果…就…",
+          "formula": "如果 + Điều kiện, (Chủ ngữ) + 就 + Kết quả",
+          "note": "Lưu ý: 就 luôn đứng SAU chủ ngữ của vế 2.",
+          "examples": [
+            {
+              "zh": "如果不合适，我就换一件。",
+              "py": "Rúguǒ bù héshì, wǒ jiù huàn yí jiàn.",
+              "vi": "Nếu không vừa thì tôi đổi một cái khác."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "这件白色衣服太小了，可以换吗？",
+          "py": "Zhè jiàn báisè yīfu tài xiǎo le, kěyǐ huàn ma?",
+          "vi": "Chiếc áo trắng này nhỏ quá, có đổi được không?"
+        },
+        {
+          "speaker": "B",
+          "zh": "如果还没穿过，七天内可以免费换。",
+          "py": "Rúguǒ hái méi chuānguò, qī tiān nèi kěyǐ miǎnfèi huàn.",
+          "vi": "Nếu chưa mặc qua, trong 7 ngày có thể đổi miễn phí."
+        }
+      ],
+      "writeChars": [
+        "买",
+        "卖",
+        "白",
+        "色",
+        "换"
+      ]
+    },
+    "h2_u5": {
+      "id": "h2_u5",
+      "level": "hsk2",
+      "type": "standard",
+      "title": "Sức khỏe, thể thao & +50 chữ viết",
+      "vocab": [
+        {
+          "id": "c9",
+          "hanzi": "足球",
+          "pinyin": "zúqiú",
+          "meaning": "Bóng đá",
+          "hanviet": "Túc cầu",
+          "example": "周末我和同事去踢足球。"
+        },
+        {
+          "id": "x220",
+          "hanzi": "重要",
+          "pinyin": "zhòngyào",
+          "meaning": "Quan trọng",
+          "hanviet": "Trọng yếu",
+          "example": "身体健康很重要。"
+        },
+        {
+          "id": "x214",
+          "hanzi": "别",
+          "pinyin": "bié",
+          "meaning": "Đừng, chớ",
+          "hanviet": "Biệt",
+          "example": "别熬夜太晚。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g2_05",
+          "title": "Câu cầu khiến phủ định với 别",
+          "formula": "别 + Động từ (+ 了)",
+          "note": "Khuyên ngăn nhẹ nhàng, rất phổ biến trong hội thoại hằng ngày.",
+          "examples": [
+            {
+              "zh": "别太累了，早点休息。",
+              "py": "Bié tài lèi le, zǎodiǎn xiūxi.",
+              "vi": "Đừng mệt quá, nghỉ ngơi sớm đi."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "你最近怎么经常加班？别太累了。",
+          "py": "Nǐ zuìjìn zěnme jīngcháng jiābān? Bié tài lèi le.",
+          "vi": "Dạo này sao bạn tăng ca suốt thế? Đừng để mệt quá."
+        },
+        {
+          "speaker": "B",
+          "zh": "知道啦，周末我准备去踢足球放松一下。",
+          "py": "Zhīdào la, zhōumò wǒ zhǔnbèi qù tī zúqiú fàngsōng yíxià.",
+          "vi": "Biết rồi mà, cuối tuần mình định đi đá bóng thư giãn chút."
+        }
+      ],
+      "writeChars": [
+        "身",
+        "体",
+        "运",
+        "动",
+        "别"
+      ]
+    },
+    "h2_u6": {
+      "id": "h2_u6",
+      "level": "hsk2",
+      "type": "standard",
+      "title": "Kế hoạch & đủ 500 từ, 100 chữ viết",
+      "vocab": [
+        {
+          "id": "x210",
+          "hanzi": "因为",
+          "pinyin": "yīnwèi",
+          "meaning": "Bởi vì",
+          "hanviet": "Nhân vị",
+          "example": "因为忙，我没去。"
+        },
+        {
+          "id": "x211",
+          "hanzi": "所以",
+          "pinyin": "suǒyǐ",
+          "meaning": "Cho nên",
+          "hanviet": "Sở dĩ",
+          "example": "他累了，所以早睡了。"
+        },
+        {
+          "id": "x212",
+          "hanzi": "虽然",
+          "pinyin": "suīrán",
+          "meaning": "Tuy rằng",
+          "hanviet": "Tuy nhiên",
+          "example": "虽然难，我也要学。"
+        },
+        {
+          "id": "x213",
+          "hanzi": "但是",
+          "pinyin": "dànshì",
+          "meaning": "Nhưng",
+          "hanviet": "Đãn thị",
+          "example": "我想去，但是没时间。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g2_06",
+          "title": "Cặp liên từ nhân quả & chuyển ngoặt",
+          "formula": "因为…所以… / 虽然…但是…",
+          "note": "Khác tiếng Anh (không dùng both because & so), tiếng Trung thường dùng ĐỦ CẢ CẶP.",
+          "examples": [
+            {
+              "zh": "虽然每天工作很忙，但是我还是坚持学汉语。",
+              "py": "Suīrán měitiān gōngzuò hěn máng, dànshì wǒ háishi jiānchí xué Hànyǔ.",
+              "vi": "Tuy mỗi ngày đi làm rất bận, nhưng mình vẫn kiên trì học tiếng Trung."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "因为下个月要出差，所以我现在每天加紧复习。",
+          "py": "Yīnwèi xià gè yuè yào chūchāi, suǒyǐ wǒ xiànzài měitiān jiājǐn fùxí.",
+          "vi": "Vì tháng sau phải đi công tác nên giờ ngày nào mình cũng tranh thủ ôn kỹ."
+        },
+        {
+          "speaker": "B",
+          "zh": "虽然时间紧，但是你的计划很清楚。",
+          "py": "Suīrán shíjiān jǐn, dànshì nǐ de jìhuà hěn qīngchu.",
+          "vi": "Tuy thời gian gấp nhưng kế hoạch của bạn rất rõ ràng."
+        }
+      ],
+      "writeChars": [
+        "因",
+        "为",
+        "所",
+        "以",
+        "但"
+      ]
+    },
+    "h2_u7": {
+      "id": "h2_u7",
+      "level": "hsk2",
+      "type": "standard",
+      "title": "Ôn 141 ngữ pháp & 3 đề thi thử HSK 2",
+      "vocab": [
+        {
+          "id": "x219",
+          "hanzi": "认真",
+          "pinyin": "rènzhēn",
+          "meaning": "Nghiêm túc",
+          "hanviet": "Nhận chân",
+          "example": "他复习得很认真。"
+        },
+        {
+          "id": "x225",
+          "hanzi": "开始",
+          "pinyin": "kāishǐ",
+          "meaning": "Bắt đầu",
+          "hanviet": "Khai thủy",
+          "example": "考试马上开始了。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g2_07",
+          "title": "Tổng ôn ngữ pháp trọng điểm HSK 2",
+          "formula": "得 / 过 / 正在 / 比 / 因为…所以…",
+          "note": "Chú ý phần thi viết HSK 2 bản 3.0 yêu cầu viết tay chính xác 100 chữ cơ bản.",
+          "examples": [
+            {
+              "zh": "我的汉语比去年好多了。",
+              "py": "Wǒ de Hànyǔ bǐ qùnián hǎo duō le.",
+              "vi": "Tiếng Trung của mình tốt hơn năm ngoái nhiều rồi."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "你做了几套 HSK 二级模拟题了？",
+          "py": "Nǐ zuò le jǐ tào HSK èr jí mónǐtí le?",
+          "vi": "Bạn đã làm mấy bộ đề thi thử HSK 2 rồi?"
+        },
+        {
+          "speaker": "B",
+          "zh": "已经做了三套，正确率越来越高了。",
+          "py": "Yǐjīng zuò le sān tào, zhèngquèlǜ yuèláiyuè gāo le.",
+          "vi": "Đã làm 3 bộ rồi, tỷ lệ đúng ngày càng cao."
+        }
+      ],
+      "writeChars": [
+        "开",
+        "始",
+        "认",
+        "真",
+        "比"
+      ]
+    },
+    "h3_u1": {
+      "id": "h3_u1",
+      "level": "hsk3",
+      "type": "standard",
+      "title": "Từ vựng mới & câu chữ 把 / 被",
+      "vocab": [
+        {
+          "id": "x37",
+          "hanzi": "解决",
+          "pinyin": "jiějué",
+          "meaning": "Giải quyết",
+          "hanviet": "Giải quyết",
+          "example": "我们把这个问题解决了。"
+        },
+        {
+          "id": "x32",
+          "hanzi": "影响",
+          "pinyin": "yǐngxiǎng",
+          "meaning": "Ảnh hưởng",
+          "hanviet": "Ảnh hưởng",
+          "example": "环境对人有很大影响。"
+        },
+        {
+          "id": "c13",
+          "hanzi": "安静",
+          "pinyin": "ānjìng",
+          "meaning": "Yên tĩnh",
+          "hanviet": "An tĩnh",
+          "example": "请把手机调成静音，保持安静。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g3_01",
+          "title": "Câu chữ 把 (Xử lý đối tượng cụ thể)",
+          "formula": "Chủ ngữ + 把 + Tân ngữ + Động từ + Thành phần khác (了 / 完 / 好 / 在…)",
+          "note": "Động từ trong câu chữ 把 KHÔNG đứng trơ một mình; phải có kết quả hoặc vị trí đi kèm.",
+          "examples": [
+            {
+              "zh": "请把今天的单词复习完。",
+              "py": "Qǐng bǎ jīntiān de dāncí fùxí wán.",
+              "vi": "Hãy ôn xong từ mới hôm nay đi."
+            }
+          ]
+        },
+        {
+          "id": "g3_02",
+          "title": "Câu bị động chữ 被",
+          "formula": "Chủ thể chịu tác động + 被 + (Người thực hiện) + Động từ + Thành phần khác",
+          "note": "Có thể lược bỏ tác nhân gây ra hành động nếu không cần nêu rõ.",
+          "examples": [
+            {
+              "zh": "我的手机被同事拿错了。",
+              "py": "Wǒ de shǒujī bèi tóngshì ná cuò le.",
+              "vi": "Điện thoại của tôi bị đồng nghiệp cầm nhầm rồi."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "你把今天的复习任务完成了吗？",
+          "py": "Nǐ bǎ jīntiān de fùxí rènwu wánchéng le ma?",
+          "vi": "Bạn đã hoàn thành nhiệm vụ ôn tập hôm nay chưa?"
+        },
+        {
+          "speaker": "B",
+          "zh": "完成了，错题也被我重新整理好了。",
+          "py": "Wánchéng le, cuòtí yě bèi wǒ chóngxīn zhěnglǐ hǎo le.",
+          "vi": "Xong rồi, các câu sai cũng đã được mình sắp xếp lại gọn gàng."
+        }
+      ],
+      "writeChars": [
+        "把",
+        "被",
+        "解",
+        "决",
+        "安"
+      ]
+    },
+    "h3_u2": {
+      "id": "h3_u2",
+      "level": "hsk3",
+      "type": "standard",
+      "title": "Đọc đoạn 150 chữ & +50 chữ viết",
+      "vocab": [
+        {
+          "id": "x33",
+          "hanzi": "过程",
+          "pinyin": "guòchéng",
+          "meaning": "Quá trình",
+          "hanviet": "Quá trình",
+          "example": "学习是一个长期的过程。"
+        },
+        {
+          "id": "x34",
+          "hanzi": "结果",
+          "pinyin": "jiéguǒ",
+          "meaning": "Kết quả",
+          "hanviet": "Kết quả",
+          "example": "坚持下去，结果一定不错。"
+        },
+        {
+          "id": "x310",
+          "hanzi": "理解",
+          "pinyin": "lǐjiě",
+          "meaning": "Hiểu, lý giải",
+          "hanviet": "Lý giải",
+          "example": "我完全理解这篇文章的意思。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g3_03",
+          "title": "Liên từ bổ sung 不仅…而且…",
+          "formula": "不仅 + A, 而且 + B",
+          "note": "Dùng nhiều trong đoạn đọc hiểu 150 chữ để mở rộng lập luận.",
+          "examples": [
+            {
+              "zh": "读短文不仅能记词，而且能提高语感。",
+              "py": "Dú duǎnwén bùjǐn néng jì cí, érqiě néng tígāo yǔgǎn.",
+              "vi": "Đọc đoạn văn ngắn không chỉ nhớ từ mà còn tăng cảm ngữ."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "这篇一百五十字的短文你读懂了吗？",
+          "py": "Zhè piān yìbǎi wǔshí zì de duǎnwén nǐ dúdǒng le ma?",
+          "vi": "Đoạn văn ngắn 150 chữ này bạn đọc hiểu hết không?"
+        },
+        {
+          "speaker": "B",
+          "zh": "大部分都理解了，过程比我想象的顺利。",
+          "py": "Dàbùfen dōu lǐjiě le, guòchéng bǐ wǒ xiǎngxiàng de shùnlì.",
+          "vi": "Hiểu gần hết rồi, quá trình trôi chảy hơn mình tưởng."
+        }
+      ],
+      "writeChars": [
+        "过",
+        "程",
+        "结",
+        "果",
+        "理"
+      ]
+    },
+    "h3_u3": {
+      "id": "h3_u3",
+      "level": "hsk3",
+      "type": "standard",
+      "title": "Công việc, công nghệ & kiểm tra 3A",
+      "vocab": [
+        {
+          "id": "x31",
+          "hanzi": "经验",
+          "pinyin": "jīngyàn",
+          "meaning": "Kinh nghiệm",
+          "hanviet": "Kinh nghiệm",
+          "example": "他有很多项目管理经验。"
+        },
+        {
+          "id": "x38",
+          "hanzi": "考虑",
+          "pinyin": "kǎolǜ",
+          "meaning": "Cân nhắc",
+          "hanviet": "Khảo lự",
+          "example": "我考虑一下再决定。"
+        },
+        {
+          "id": "x39",
+          "hanzi": "决定",
+          "pinyin": "juédìng",
+          "meaning": "Quyết định",
+          "hanviet": "Quyết định",
+          "example": "我们决定用新方案。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g3_04",
+          "title": "Phó từ 其实 (thật ra)",
+          "formula": "其实 + Mệnh đề đính chính",
+          "note": "Dùng để chuyển ý nhẹ nhàng trong giao tiếp công sở.",
+          "examples": [
+            {
+              "zh": "其实这个工具用起来很简单。",
+              "py": "Qíshí zhège gōngjù yòng qǐlái hěn jiǎndān.",
+              "vi": "Thật ra công cụ này dùng rất đơn giản."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "新系统的方案你考虑得怎么样了？",
+          "py": "Xīn xìtǒng de fāng'àn nǐ kǎolǜ de zěnmeyàng le?",
+          "vi": "Phương án hệ thống mới bạn cân nhắc thế nào rồi?"
+        },
+        {
+          "speaker": "B",
+          "zh": "其实我觉得很可行，明天开会就能做决定。",
+          "py": "Qíshí wǒ juéde hěn kěxíng, míngtiān kāihuì jiù néng zuò juédìng.",
+          "vi": "Thật ra mình thấy rất khả thi, mai họp là chốt được."
+        }
+      ],
+      "writeChars": [
+        "经",
+        "验",
+        "决",
+        "定",
+        "实"
+      ]
+    },
+    "h3_u4": {
+      "id": "h3_u4",
+      "level": "hsk3",
+      "type": "standard",
+      "title": "Câu phức & viết câu theo tranh",
+      "vocab": [
+        {
+          "id": "x311",
+          "hanzi": "表达",
+          "pinyin": "biǎodá",
+          "meaning": "Biểu đạt",
+          "hanviet": "Biểu đạt",
+          "example": "请用完整的句子表达。"
+        },
+        {
+          "id": "x312",
+          "hanzi": "说明",
+          "pinyin": "shuōmíng",
+          "meaning": "Giải thích, chứng tỏ",
+          "hanviet": "Thuyết minh",
+          "example": "这张图说明了一个道理。"
+        },
+        {
+          "id": "x319",
+          "hanzi": "尤其",
+          "pinyin": "yóuqí",
+          "meaning": "Đặc biệt là",
+          "hanviet": "Vưu kỳ",
+          "example": "我喜欢运动，尤其是跑步。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g3_05",
+          "title": "Nhấn mạnh trọng tâm với 尤其",
+          "formula": "A…, 尤其是 B",
+          "note": "Cực hữu ích khi mô tả tranh hoặc mở rộng câu trong bài viết HSK 3.",
+          "examples": [
+            {
+              "zh": "大家都很开心，尤其是小朋友。",
+              "py": "Dàjiā dōu hěn kāixīn, yóuqí shì xiǎopéngyou.",
+              "vi": "Mọi người đều rất vui, đặc biệt là các em nhỏ."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "看图写句的时候应该注意什么？",
+          "py": "Kàntú xiějù de shíhou yīnggāi zhùyì shénme?",
+          "vi": "Khi viết câu theo tranh cần chú ý gì?"
+        },
+        {
+          "speaker": "B",
+          "zh": "先说人物和动作，再补充时间或地点，尤其是用上刚学的连词。",
+          "py": "Xiān shuō rénwù hé dòngzuò, zài bǔchōng shíjiān huò dìdiǎn, yóuqí shì yòngshang gāng xué de liáncí.",
+          "vi": "Trước hết nêu nhân vật và hành động, rồi thêm thời gian hoặc địa điểm, nhất là dùng thêm liên từ vừa học."
+        }
+      ],
+      "writeChars": [
+        "表",
+        "达",
+        "说",
+        "明",
+        "尤"
+      ]
+    },
+    "h3_u5": {
+      "id": "h3_u5",
+      "level": "hsk3",
+      "type": "standard",
+      "title": "Văn hóa & đủ 1.000 từ, 250 chữ viết",
+      "vocab": [
+        {
+          "id": "x318",
+          "hanzi": "印象",
+          "pinyin": "yìnxiàng",
+          "meaning": "Ấn tượng",
+          "hanviet": "Ấn tượng",
+          "example": "我对中国的茶文化印象很深。"
+        },
+        {
+          "id": "x35",
+          "hanzi": "关系",
+          "pinyin": "guānxi",
+          "meaning": "Mối quan hệ",
+          "hanviet": "Quan hệ",
+          "example": "语言和文化关系很密切。"
+        },
+        {
+          "id": "x315",
+          "hanzi": "满意",
+          "pinyin": "mǎnyì",
+          "meaning": "Hài lòng",
+          "hanviet": "Mãn ý",
+          "example": "我对自己的进步很满意。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g3_06",
+          "title": "Cấu trúc 对…印象很深 / 对…满意",
+          "formula": "Chủ ngữ + 对 + Đối tượng + 很满意 / 印象很深",
+          "note": "Giới từ 对 luôn đặt TRƯỚC tính từ hoặc động từ cảm xúc.",
+          "examples": [
+            {
+              "zh": "我对这个学习节奏很满意。",
+              "py": "Wǒ duì zhège xuéxí jiézòu hěn mǎnyì.",
+              "vi": "Tôi rất hài lòng với nhịp học này."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "学完一千个词，你印象最深的是什么？",
+          "py": "Xuéwán yìqiān gè cí, nǐ yìnxiàng zuì shēn de shì shénme?",
+          "vi": "Học xong 1.000 từ rồi, điều bạn ấn tượng nhất là gì?"
+        },
+        {
+          "speaker": "B",
+          "zh": "很多汉字的偏旁和意思都有关系，越学越有意思。",
+          "py": "Hěnduō Hànzì de piānpáng hé yìsi dōu yǒu guānxi, yuè xué yuè yǒuyìsi.",
+          "vi": "Rất nhiều bộ thủ chữ Hán liên quan trực tiếp đến nghĩa, càng học càng thấy thú vị."
+        }
+      ],
+      "writeChars": [
+        "印",
+        "象",
+        "关",
+        "系",
+        "满"
+      ]
+    },
+    "h3_u6": {
+      "id": "h3_u6",
+      "level": "hsk3",
+      "type": "standard",
+      "title": "Chuyên sâu Khẩu ngữ 15p (nói 90s)",
+      "vocab": [
+        {
+          "id": "c17",
+          "hanzi": "习惯",
+          "pinyin": "xíguàn",
+          "meaning": "Thói quen",
+          "hanviet": "Tập quán",
+          "example": "我已经习惯睡前学汉语了。"
+        },
+        {
+          "id": "c18",
+          "hanzi": "锻炼",
+          "pinyin": "duànliàn",
+          "meaning": "Rèn luyện",
+          "hanviet": "Đoán luyện",
+          "example": "工作再忙也要锻炼身体。"
+        },
+        {
+          "id": "x325",
+          "hanzi": "水平",
+          "pinyin": "shuǐpíng",
+          "meaning": "Trình độ",
+          "hanviet": "Thủy bình",
+          "example": "他的口语水平提高了很多。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g3_07",
+          "title": "Khung trả lời Nói 90 giây (3 bước)",
+          "formula": "首先 (Đầu tiên) → 其次 (Thứ hai) → 最后 / 总之 (Cuối cùng)",
+          "note": "Dùng khung 3 bước giúp nói mạch lạc đủ 90 giây không bị bí ý trong bài thi HSKK / Khẩu ngữ HSK 3.",
+          "examples": [
+            {
+              "zh": "首先，每天坚持一小时；其次，多开口说；最后，睡前听一遍。",
+              "py": "Shǒuxiān, měitiān jiānchí yì xiǎoshí; qícì, duō kāikǒu shuō; zuìhòu, shuìqián tīng yí biàn.",
+              "vi": "Đầu tiên, kiên trì 1 tiếng mỗi ngày; thứ hai, mở miệng nói nhiều; cuối cùng, nghe lại một lượt trước khi ngủ."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "口语考试要说九十秒，怎么不紧张？",
+          "py": "Kǒuyǔ kǎoshì yào shuō jiǔshí miǎo, zěnme bù jǐnzhāng?",
+          "vi": "Thi nói phải nói 90 giây, làm sao để đỡ run?"
+        },
+        {
+          "speaker": "B",
+          "zh": "用‘首先、其次、最后’三个词搭好架子，每周五练一次就习惯了。",
+          "py": "Yòng 'shǒuxiān, qícì, zuìhòu' sān gè cí dā hǎo jiàzi, měi zhōuwǔ liàn yí cì jiù xíguàn le.",
+          "vi": "Dùng 3 từ 'đầu tiên, thứ hai, cuối cùng' dựng khung trước, mỗi thứ Sáu tập một lần là quen ngay."
+        }
+      ],
+      "writeChars": [
+        "习",
+        "惯",
+        "水",
+        "平",
+        "高"
+      ]
+    },
+    "h3_u7": {
+      "id": "h3_u7",
+      "level": "hsk3",
+      "type": "standard",
+      "title": "Thi thử trọn bộ Viết + Nói (HSK Mock)",
+      "vocab": [
+        {
+          "id": "x317",
+          "hanzi": "自豪",
+          "pinyin": "zìháo",
+          "meaning": "Tự hào",
+          "hanviet": "Tự hào",
+          "example": "坚持十四个月，我为自己感到自豪。"
+        },
+        {
+          "id": "x313",
+          "hanzi": "感谢",
+          "pinyin": "gǎnxiè",
+          "meaning": "Cảm ơn",
+          "hanviet": "Cảm tạ",
+          "example": "感谢每天坚持学习的自己。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g3_08",
+          "title": "Chiến lược phân bổ giờ thi HSK 3 (3.0)",
+          "formula": "Viết 83 phút (Nghe + Đọc + Viết) + Nói 15 phút",
+          "note": "Thi thử đúng đồng hồ đếm ngược, không bật Pinyin và rà lại 250 chữ viết tay trọng tâm.",
+          "examples": [
+            {
+              "zh": "只要按计划坚持，一定能顺利通过三级。",
+              "py": "Zhǐyào àn jìhuà jiānchí, yídìng néng shùnlì tōngguò sānjí.",
+              "vi": "Chỉ cần kiên trì theo kế hoạch, chắc chắn sẽ vượt qua HSK 3 suôn sẻ."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "恭喜你走到最后一站，准备好正式考试了吗？",
+          "py": "Gōngxǐ nǐ zǒudào zuìhòu yí zhàn, zhǔnbèi hǎo zhèngshì kǎoshì le ma?",
+          "vi": "Chúc mừng bạn đã đi đến chặng cuối, sẵn sàng thi thật chưa?"
+        },
+        {
+          "speaker": "B",
+          "zh": "准备好了，我要去参加 HSK 三级考试！",
+          "py": "Zhǔnbèi hǎo le, wǒ yào qù cānjiā HSK sānjí kǎoshì!",
+          "vi": "Sẵn sàng rồi, mình sẽ đi thi HSK 3!"
+        }
+      ],
+      "writeChars": [
+        "自",
+        "豪",
+        "感",
+        "谢",
+        "成"
+      ]
+    }
+  }
+}
