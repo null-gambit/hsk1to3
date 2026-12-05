@@ -564,12 +564,12 @@
       "title": "Ăn uống, hỏi giá + Kiểm tra chặng 1",
       "vocab": [
         {
-          "id": "c2",
+          "id": "x138",
           "hanzi": "包子",
           "pinyin": "bāozi",
-          "meaning": "Bánh bao",
-          "hanviet": "Bao tử",
-          "example": "早上我吃了两个包子。"
+          "meaning": "bánh bao",
+          "hanviet": "Bao Tử",
+          "example": "我喜欢吃包子。"
         },
         {
           "id": "x120",
@@ -596,12 +596,12 @@
           "example": "这个多少钱？"
         },
         {
-          "id": "c6",
+          "id": "x131",
           "hanzi": "爱",
           "pinyin": "ài",
-          "meaning": "Yêu, thích",
+          "meaning": "yêu, thương",
           "hanviet": "Ái",
-          "example": "我爱喝热茶。"
+          "example": "爸爸妈妈都爱我。"
         },
         {
           "id": "x15",
@@ -765,36 +765,36 @@
       "title": "Công ty, lịch đi làm & phương tiện",
       "vocab": [
         {
-          "id": "c1",
+          "id": "x136",
           "hanzi": "白天",
           "pinyin": "báitiān",
-          "meaning": "Ban ngày",
-          "hanviet": "Bạch thiên",
-          "example": "我白天在公司工作。"
+          "meaning": "ban ngày",
+          "hanviet": "Bạch Thiên",
+          "example": "白天我不休息。"
         },
         {
-          "id": "c3",
+          "id": "x190",
           "hanzi": "公司",
           "pinyin": "gōngsī",
-          "meaning": "Công ty",
-          "hanviet": "Công ty",
-          "example": "我的公司离家很近。"
+          "meaning": "công ty",
+          "hanviet": "Công Ti",
+          "example": "爸爸在公司上班。"
         },
         {
-          "id": "c4",
+          "id": "x191",
           "hanzi": "工作",
           "pinyin": "gōngzuò",
-          "meaning": "Công việc / Làm việc",
-          "hanviet": "Công tác",
-          "example": "你每天工作几个小时？"
+          "meaning": "công việc, làm việc",
+          "hanviet": "Công Tác",
+          "example": "他工作很忙。"
         },
         {
-          "id": "x126",
-          "hanzi": "为什么",
-          "pinyin": "wèi shénme",
-          "meaning": "Tại sao",
-          "hanviet": "Vị Thậm Ma",
-          "example": "你为什么今天加班？"
+          "id": "x132",
+          "hanzi": "吧",
+          "pinyin": "ba",
+          "meaning": "trọng từ ngữ khí đi",
+          "hanviet": "Ba",
+          "example": "我们吃一点儿吧。"
         }
       ],
       "grammar": [
@@ -915,20 +915,20 @@
       "title": "Sở thích, điện thoại & đủ 300 từ",
       "vocab": [
         {
-          "id": "c5",
+          "id": "x1198",
           "hanzi": "手机",
           "pinyin": "shǒujī",
-          "meaning": "Điện thoại di động",
-          "hanviet": "Thủ cơ",
-          "example": "睡觉前不要一直看手机。"
+          "meaning": "điện thoại di động",
+          "hanviet": "Thủ Cơ",
+          "example": "这个手机多少钱？"
         },
         {
-          "id": "c6",
+          "id": "x131",
           "hanzi": "爱",
           "pinyin": "ài",
-          "meaning": "Thích, yêu",
+          "meaning": "yêu, thương",
           "hanviet": "Ái",
-          "example": "我爱听音乐。"
+          "example": "爸爸妈妈都爱我。"
         },
         {
           "id": "x116",
@@ -974,7 +974,7 @@
       "id": "h1_u9",
       "level": "hsk1",
       "type": "standard",
-      "title": "Ôn 66 ngữ pháp & Thi thử HSK 1",
+      "title": "Ôn 70 ngữ pháp & Thi thử HSK 1",
       "vocab": [
         {
           "id": "x129",
@@ -1031,36 +1031,36 @@
       "title": "Viết tay 20 chữ đầu & câu trạng thái",
       "vocab": [
         {
-          "id": "x21",
-          "hanzi": "学习",
-          "pinyin": "xuéxí",
-          "meaning": "Học tập",
-          "hanviet": "Học Tập",
-          "example": "每天晚上我学习汉语。"
+          "id": "x215",
+          "hanzi": "一起",
+          "pinyin": "yìqǐ",
+          "meaning": "Cùng nhau",
+          "hanviet": "Nhất Khởi",
+          "example": "我们一起吃饭吧。"
         },
         {
-          "id": "x24",
-          "hanzi": "觉得",
-          "pinyin": "juéde",
-          "meaning": "Cảm thấy",
-          "hanviet": "Giác Đắc",
-          "example": "我觉得写汉字很有意思。"
+          "id": "x226",
+          "hanzi": "一会儿",
+          "pinyin": "yíhuìr",
+          "meaning": "một lúc, chốc lát",
+          "hanviet": "Nhất Hội",
+          "example": "我等一会儿。"
         },
         {
-          "id": "x217",
-          "hanzi": "简单",
-          "pinyin": "jiǎndān",
-          "meaning": "Đơn giản",
-          "hanviet": "Giản Đơn",
-          "example": "这个字很简单。"
+          "id": "x228",
+          "hanzi": "丈夫",
+          "pinyin": "zhàngfu",
+          "meaning": "chồng",
+          "hanviet": "Trượng Phu",
+          "example": "她的丈夫是老师。"
         },
         {
-          "id": "x218",
-          "hanzi": "容易",
-          "pinyin": "róngyì",
-          "meaning": "Dễ dàng",
-          "hanviet": "Dung Dịch",
-          "example": "多练就容易记住。"
+          "id": "x230",
+          "hanzi": "上来",
+          "pinyin": "shànglái",
+          "meaning": "lên (đây)",
+          "hanviet": "Thượng Lai",
+          "example": "他们都上来了。"
         }
       ],
       "grammar": [
@@ -1123,12 +1123,12 @@
           "example": "我已经买好机票了。"
         },
         {
-          "id": "x27",
-          "hanzi": "要",
-          "pinyin": "yào",
-          "meaning": "Sắp, muốn",
-          "hanviet": "Yếu",
-          "example": "我要去火车站。"
+          "id": "x232",
+          "hanzi": "上面",
+          "pinyin": "shàngmiàn",
+          "meaning": "phía trên, ở trên",
+          "hanviet": "Thượng Diện",
+          "example": "书在桌子上面。"
         }
       ],
       "grammar": [
@@ -1175,36 +1175,36 @@
       "title": "Văn phòng, nhờ giúp đỡ & sắp xếp câu",
       "vocab": [
         {
-          "id": "c8",
+          "id": "x285",
           "hanzi": "帮",
           "pinyin": "bāng",
-          "meaning": "Giúp đỡ",
+          "meaning": "giúp đỡ",
           "hanviet": "Bang",
-          "example": "请帮我看看这个句子。"
+          "example": "我可以帮你。"
         },
         {
-          "id": "x28",
-          "hanzi": "可以",
-          "pinyin": "kěyǐ",
-          "meaning": "Có thể",
-          "hanviet": "Khả Dĩ",
-          "example": "你可以帮帮我吗？"
+          "id": "x234",
+          "hanzi": "下来",
+          "pinyin": "xiàlái",
+          "meaning": "xuống (đây)",
+          "hanviet": "Hạ Lai",
+          "example": "我们都下来了。"
         },
         {
-          "id": "x223",
-          "hanzi": "问题",
-          "pinyin": "wèntí",
-          "meaning": "Vấn đề, câu hỏi",
-          "hanviet": "Vấn Đề",
-          "example": "我有一个问题想问你。"
+          "id": "x236",
+          "hanzi": "不好意思",
+          "pinyin": "bùhǎoyìsi",
+          "meaning": "ngại, xin lỗi",
+          "hanviet": "Bất Hảo Ý Tư",
+          "example": "不好意思,我不知道。"
         },
         {
-          "id": "x224",
-          "hanzi": "回答",
-          "pinyin": "huídá",
-          "meaning": "Trả lời",
-          "hanviet": "Hồi Đáp",
-          "example": "谢谢你的回答。"
+          "id": "x238",
+          "hanzi": "个子",
+          "pinyin": "gèzi",
+          "meaning": "vóc dáng, thân hình",
+          "hanviet": "Cá Tử",
+          "example": "他个子很高。"
         }
       ],
       "grammar": [
@@ -1251,43 +1251,46 @@
       "title": "Mua sắm online & cai Pinyin Thứ 6",
       "vocab": [
         {
-          "id": "x221",
-          "hanzi": "换",
-          "pinyin": "huàn",
-          "meaning": "Đổi",
-          "hanviet": "Hoán",
-          "example": "我想换一件大一点儿的。"
+          "id": "x240",
+          "hanzi": "事情",
+          "pinyin": "shìqing",
+          "meaning": "chuyện, việc",
+          "hanviet": "Sự Tình",
+          "example": "我有很多事情。"
         },
         {
-          "id": "c10",
+          "id": "x2133",
           "hanzi": "白色",
           "pinyin": "báisè",
-          "meaning": "Màu trắng",
-          "hanviet": "Bạch sắc",
-          "example": "这件白色衬衫很好看。"
+          "meaning": "màu trắng",
+          "hanviet": "Bạch Sắc",
+          "example": "白色的衣服。"
         },
         {
-          "id": "x216",
-          "hanzi": "办法",
-          "pinyin": "bànfǎ",
-          "meaning": "Cách thức, biện pháp",
-          "hanviet": "Biện Pháp",
-          "example": "这个办法很方便。"
+          "id": "x242",
+          "hanzi": "从",
+          "pinyin": "cóng",
+          "meaning": "từ, theo",
+          "hanviet": "Tòng",
+          "example": "我从中国来。"
         }
       ],
       "grammar": [
         {
           "id": "g2_04",
           "title": "Cấu trúc điều kiện 如果…就…",
-          "formula": "如果 + Điều kiện, (Chủ ngữ) + 就 + Kết quả",
+          "formula": "用\"还是\"连接的选择问句: A 还是 B？",
           "note": "Lưu ý: 就 luôn đứng SAU chủ ngữ của vế 2.",
           "examples": [
             {
-              "zh": "如果不合适，我就换一件。",
-              "py": "Rúguǒ bù héshì, wǒ jiù huàn yí jiàn.",
-              "vi": "Nếu không vừa thì tôi đổi một cái khác."
+              "zh": "你喝茶还是喝咖啡？",
+              "py": "Nǐ hē chá háishì hē kāfēi?",
+              "vi": "Bạn uống trà hay cà phê?"
             }
-          ]
+          ],
+          "category": "句类",
+          "subCategory": "疑问句",
+          "explanation": "Dùng \"还是\" để hỏi chọn giữa 2 phương án."
         }
       ],
       "dialogue": [
@@ -1319,20 +1322,20 @@
       "title": "Sức khỏe, thể thao & +50 chữ viết",
       "vocab": [
         {
-          "id": "c9",
+          "id": "x2165",
           "hanzi": "足球",
           "pinyin": "zúqiú",
-          "meaning": "Bóng đá",
-          "hanviet": "Túc cầu",
-          "example": "周末我和同事去踢足球。"
+          "meaning": "bóng đá",
+          "hanviet": "Túc Cầu",
+          "example": "我喜欢踢足球。"
         },
         {
-          "id": "x220",
-          "hanzi": "重要",
-          "pinyin": "zhòngyào",
-          "meaning": "Quan trọng",
-          "hanviet": "Trọng Yếu",
-          "example": "身体健康很重要。"
+          "id": "x244",
+          "hanzi": "但",
+          "pinyin": "dàn",
+          "meaning": "nhưng, song",
+          "hanviet": "Đãn",
+          "example": "但我很高兴。"
         },
         {
           "id": "x214",
@@ -1460,15 +1463,15 @@
       "id": "h2_u7",
       "level": "hsk2",
       "type": "standard",
-      "title": "Ôn 141 ngữ pháp & 3 đề thi thử HSK 2",
+      "title": "Ôn 148 ngữ pháp & 3 đề thi thử HSK 2",
       "vocab": [
         {
-          "id": "x219",
-          "hanzi": "认真",
-          "pinyin": "rènzhēn",
-          "meaning": "Nghiêm túc",
-          "hanviet": "Nhận Chân",
-          "example": "他复习得很认真。"
+          "id": "x246",
+          "hanzi": "公交车",
+          "pinyin": "gōngjiāochē",
+          "meaning": "xe buýt",
+          "hanviet": "Công Giao Xa",
+          "example": "我坐公交车。"
         },
         {
           "id": "x225",
@@ -1539,12 +1542,12 @@
           "example": "环境对人有很大影响。"
         },
         {
-          "id": "c13",
+          "id": "x3211",
           "hanzi": "安静",
           "pinyin": "ānjìng",
-          "meaning": "Yên tĩnh",
-          "hanviet": "An tĩnh",
-          "example": "请把手机调成静音，保持安静。"
+          "meaning": "yên tĩnh",
+          "hanviet": "An Tĩnh",
+          "example": "这里很安静。"
         }
       ],
       "grammar": [
@@ -1632,15 +1635,18 @@
         {
           "id": "g3_03",
           "title": "Liên từ bổ sung 不仅…而且…",
-          "formula": "不仅 + A, 而且 + B",
+          "formula": "不但……，而且……",
           "note": "Dùng nhiều trong đoạn đọc hiểu 150 chữ để mở rộng lập luận.",
           "examples": [
             {
-              "zh": "读短文不仅能记词，而且能提高语感。",
-              "py": "Dú duǎnwén bùjǐn néng jì cí, érqiě néng tígāo yǔgǎn.",
-              "vi": "Đọc đoạn văn ngắn không chỉ nhớ từ mà còn tăng cảm ngữ."
+              "zh": "他不但聪明，而且很努力。",
+              "py": "Tā bùdàn cōngming, érqiě hěn nǔlì.",
+              "vi": "Anh ấy không những thông minh mà còn rất chăm chỉ."
             }
-          ]
+          ],
+          "category": "复句",
+          "subCategory": "递进复句",
+          "explanation": "Không những...mà còn..."
         }
       ],
       "dialogue": [
@@ -1768,13 +1774,30 @@
         {
           "id": "g3_05",
           "title": "Nhấn mạnh trọng tâm với 尤其",
-          "formula": "A…, 尤其是 B",
+          "formula": "越……越……",
           "note": "Cực hữu ích khi mô tả tranh hoặc mở rộng câu trong bài viết HSK 3.",
           "examples": [
             {
-              "zh": "大家都很开心，尤其是小朋友。",
-              "py": "Dàjiā dōu hěn kāixīn, yóuqí shì xiǎopéngyou.",
-              "vi": "Mọi người đều rất vui, đặc biệt là các em nhỏ."
+              "zh": "天气越来越冷了。",
+              "py": "Tiānqì yuè lái yuè lěng le.",
+              "vi": "Thời tiết ngày càng lạnh."
+            }
+          ],
+          "category": "固定短语",
+          "subCategory": "其他",
+          "explanation": "Càng...càng..."
+        },
+        {
+          "id": "g3_09",
+          "category": "复句",
+          "subCategory": "假设复句",
+          "formula": "如果……，就……",
+          "explanation": "Nếu...thì....",
+          "examples": [
+            {
+              "zh": "如果明天下雨，我就不去。",
+              "py": "Rúguǒ míngtiān xià yǔ, wǒ jiù bú qù.",
+              "vi": "Nếu ngày mai mưa thì tôi không đi."
             }
           ]
         }
@@ -1836,15 +1859,18 @@
         {
           "id": "g3_06",
           "title": "Cấu trúc 对…印象很深 / 对…满意",
-          "formula": "Chủ ngữ + 对 + Đối tượng + 很满意 / 印象很深",
+          "formula": "对……来说",
           "note": "Giới từ 对 luôn đặt TRƯỚC tính từ hoặc động từ cảm xúc.",
           "examples": [
             {
-              "zh": "我对这个学习节奏很满意。",
-              "py": "Wǒ duì zhège xuéxí jiézòu hěn mǎnyì.",
-              "vi": "Tôi rất hài lòng với nhịp học này."
+              "zh": "对我来说，学习汉语很有意思。",
+              "py": "Duì wǒ lái shuō, xuéxí Hànyǔ hěn yǒu yìsi.",
+              "vi": "Đối với tôi mà nói, học tiếng Trung rất thú vị."
             }
-          ]
+          ],
+          "category": "其他",
+          "subCategory": "介词结构",
+          "explanation": "Đối với... mà nói."
         }
       ],
       "dialogue": [
@@ -1876,20 +1902,20 @@
       "title": "Chuyên sâu Khẩu ngữ 15p (nói 90s)",
       "vocab": [
         {
-          "id": "c17",
+          "id": "x369",
           "hanzi": "习惯",
           "pinyin": "xíguàn",
-          "meaning": "Thói quen",
-          "hanviet": "Tập quán",
-          "example": "我已经习惯睡前学汉语了。"
+          "meaning": "thói quen, quen",
+          "hanviet": "Tập Quán",
+          "example": "我习惯早睡。"
         },
         {
-          "id": "c18",
+          "id": "x3476",
           "hanzi": "锻炼",
           "pinyin": "duànliàn",
-          "meaning": "Rèn luyện",
-          "hanviet": "Đoán luyện",
-          "example": "工作再忙也要锻炼身体。"
+          "meaning": "tập luyện, rèn luyện",
+          "hanviet": "Đoán Luyện",
+          "example": "我每天锻炼。"
         },
         {
           "id": "x325",
@@ -1904,15 +1930,18 @@
         {
           "id": "g3_07",
           "title": "Khung trả lời Nói 90 giây (3 bước)",
-          "formula": "首先 (Đầu tiên) → 其次 (Thứ hai) → 最后 / 总之 (Cuối cùng)",
+          "formula": "先……，再/然后……",
           "note": "Dùng khung 3 bước giúp nói mạch lạc đủ 90 giây không bị bí ý trong bài thi HSKK / Khẩu ngữ HSK 3.",
           "examples": [
             {
-              "zh": "首先，每天坚持一小时；其次，多开口说；最后，睡前听一遍。",
-              "py": "Shǒuxiān, měitiān jiānchí yì xiǎoshí; qícì, duō kāikǒu shuō; zuìhòu, shuìqián tīng yí biàn.",
-              "vi": "Đầu tiên, kiên trì 1 tiếng mỗi ngày; thứ hai, mở miệng nói nhiều; cuối cùng, nghe lại một lượt trước khi ngủ."
+              "zh": "我先吃饭，然后再去图书馆。",
+              "py": "Wǒ xiān chīfàn, ránhòu zài qù túshūguǎn.",
+              "vi": "Tôi ăn cơm trước rồi sau đó mới đi thư viện."
             }
-          ]
+          ],
+          "category": "复句",
+          "subCategory": "承接复句",
+          "explanation": "Trước tiên...rồi sau đó...."
         }
       ],
       "dialogue": [
