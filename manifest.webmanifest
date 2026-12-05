@@ -1,7 +1,7 @@
 {
   "name": "HSK 3.0 Nightly Studio",
   "short_name": "HSK Nightly",
-  "description": "App học HSK 1–3 hàng tối: timer 4 chặng, SRS flashcard, heatmap 12 tuần, lo referenced theo chuẩn HSK 3.0.",
+  "description": "App học HSK 1–3 hàng tối: timer 4 chặng, SRS flashcard, heatmap 12 tuần, lộ trình theo chuẩn HSK 3.0.",
   "start_url": "hsk_3_0_nightly_iphone_17_pro_max_edition.html",
   "scope": "./",
   "display": "standalone",
@@ -15,7 +15,19 @@
       "src": "icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "maskable-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }

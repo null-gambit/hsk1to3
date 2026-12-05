@@ -6,7 +6,6 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#0E1110">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23161B19'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%23D4A359' stroke-width='3'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='32' font-weight='700' fill='%23D4A359' font-family='sans-serif'%3E%E6%B1%89%3C/text%3E%3C/svg%3E">
 <title>HSK 3.0 Nightly — iPhone 17 Pro Max Edition</title>
 <script>
   (function() {
@@ -27,7 +26,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="manifest" href="manifest.webmanifest">
-<script src="https://cdn.tailwindcss.com/3.4.17" integrity="sha384-igm5BeiBt36UU4gqwWS7imYmelpTsZlQ45FZf+XBn9MuJbn4nQr7yx1yFydocC/K" crossorigin="anonymous"></script>
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23161B19'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%23D4A359' stroke-width='3'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='32' font-weight='700' fill='%23D4A359' font-family='sans-serif'%3E%E6%B1%89%3C/text%3E%3C/svg%3E">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
 <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" integrity="sha384-ieG+IKD0d/ZPXyCBTMVAbqsQdns8QGJR/e26WMw7M4fkaI/rHcS/YIoi+ah9WGge" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js" integrity="sha384-sPwMflxqfAN+Q5mvlkLmHiX3PORGbZSXHiSGPTXT9VHCD/AB+b+r+vJWsqprv+7k" crossorigin="anonymous"></script>
 <script>
@@ -206,6 +207,10 @@
 
         <!-- 1. Focus Timer Card -->
         <div class="rounded-3xl lacquer-card p-5">
+          <div id="due-today-today" class="hidden mb-3 px-2.5 py-1.5 rounded-xl bg-[#D4A359]/12 border border-[#D4A359]/30 text-[11px] font-semibold text-[#A67934] dark:text-[#D4A359] flex items-center gap-1.5">
+            <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+            <span>Cần ôn hôm nay: <span id="due-today-today-count" class="font-mono">0</span> thẻ</span>
+          </div>
           <div class="flex items-center justify-between gap-2 mb-3">
             <span id="timer-block-badge" class="text-xs font-mono font-semibold text-[#A67934] dark:text-[#D4A359]">Chặng 1 / 4</span>
             <div class="inline-flex rounded-xl lacquer-inset p-0.5 text-[11px] font-semibold">
@@ -426,6 +431,11 @@
           <div class="text-center text-[11px] text-muted mt-3">
             Đã ôn phiên này: <span id="fc-reviewed-count" class="font-mono font-semibold text-[#181F1C] dark:text-[#EAE6DF]">0</span> thẻ
           </div>
+          <div id="due-today-fc" class="hidden text-center text-[11px] mt-3 pt-2.5 border-t border-[#D8D2C5]/70 dark:border-[#262F2B] flex items-center justify-center gap-1.5 text-[#A67934] dark:text-[#D4A359] font-semibold">
+            <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+            <span>Cần ôn hôm nay: <span id="due-today-fc-count" class="font-mono">0</span> thẻ</span>
+          </div>
+          <div class="text-center text-[10px] text-muted mt-2">Phím tắt: 1 Quên · 2 Khó · 3 Tốt · 4 Dễ · P nghe · ← → chuyển thẻ</div>
         </div>
       </section>
 
@@ -439,6 +449,31 @@
           </div>
 
           <div id="resources-grid" class="space-y-2.5"></div>
+        </div>
+
+        <div class="rounded-3xl lacquer-card p-5 space-y-3">
+          <h3 class="text-sm font-bold flex items-center gap-2">
+            <i data-lucide="database" class="w-4 h-4 text-[#D4A359]"></i>
+            Sao lưu & Khôi phục tiến độ
+          </h3>
+          <p class="text-[11px] text-muted leading-relaxed">
+            Toàn bộ tiến độ nằm trong bộ nhớ trình duyệt (localStorage). Xóa lịch sử Safari sẽ mất dữ liệu — hãy xuất file <span class="font-mono">.json</span> định kỳ để sao lưu.
+          </p>
+          <div class="grid grid-cols-2 gap-2">
+            <button type="button" id="btn-export-json" class="h-11 inline-flex items-center justify-center gap-1.5 rounded-2xl bg-[#D4A359]/15 border border-[#D4A359]/35 text-[#A67934] dark:text-[#D4A359] text-xs font-semibold active:scale-[0.98] transition">
+              <i data-lucide="download" class="w-4 h-4"></i>
+              Xuất bản sao (.json)
+            </button>
+            <label class="h-11 inline-flex items-center justify-center gap-1.5 rounded-2xl border border-[#D8D2C5] dark:border-[#262F2B] text-xs font-semibold text-muted cursor-pointer active:scale-[0.98] transition">
+              <i data-lucide="upload" class="w-4 h-4"></i>
+              Khôi phục file (.json)
+              <input type="file" id="json-restore-input" accept="application/json,.json" class="hidden">
+            </label>
+          </div>
+          <button type="button" id="btn-export-ics" class="w-full h-11 inline-flex items-center justify-center gap-2 rounded-2xl border border-[#D8D2C5] dark:border-[#262F2B] text-xs font-semibold text-muted active:scale-[0.98] transition">
+            <i data-lucide="calendar-clock" class="w-4 h-4 text-[#D4A359]"></i>
+            Tải lịch nhắc học 22:00 hàng tối (.ics)
+          </button>
         </div>
       </section>
 
@@ -601,6 +636,46 @@
 
   const BUILTIN_CARD_IDS = new Set(FLASHCARDS.map(c => c.id));
 
+  /* Optional expanded card pack (data/hsk1-3.json, precached by sw.js). Loaded once on first run
+     and stored in state.extraCards; refreshed if file changes (schema bump). */
+  function mergeExtraCards(items) {
+    if (!Array.isArray(items)) return 0;
+    if (!Array.isArray(state.extraCards)) state.extraCards = [];
+    const have = new Set(FLASHCARDS.map(c => c.id).concat(state.extraCards.map(c => c.id)));
+    let added = 0;
+    items.forEach(it => {
+      if (it && it.id && !have.has(it.id) && it.hanzi) {
+        state.extraCards.push({
+          id: it.id,
+          level: ['hsk1', 'hsk2', 'hsk3'].includes(it.level) ? it.level : 'hsk1',
+          hanzi: it.hanzi,
+          pinyin: it.pinyin || '',
+          meaning: it.meaning || '',
+          hanviet: it.hanviet || '',
+          example: it.example || ''
+        });
+        added += 1;
+      }
+    });
+    return added;
+  }
+
+  async function ensureExtraCards() {
+    const EXTRA_PACK_KEY = 'hsk30_extra_pack_v1';
+    // Re-load only if flag missing (avoids re-fetch every load). Re-triggered by bumping key.
+    if (localStorage.getItem(EXTRA_PACK_KEY) && Array.isArray(state.extraCards) && state.extraCards.length > 0) return;
+    try {
+      const res = await fetch('data/hsk1-3.json', { cache: 'force-cache' });
+      if (!res.ok) return;
+      const data = await res.json();
+      const added = mergeExtraCards(data && data.cards ? data.cards : []);
+      if (added > 0) {
+        localStorage.setItem(EXTRA_PACK_KEY, '1');
+        saveState();
+      }
+    } catch (e) {}
+  }
+
   const RESOURCES = [
     { cat: 'official', tag: 'Chuẩn 3.0', name: 'Giáo trình New HSK (FLTRP)', url: 'https://hoc-ba.edu.vn/cam-nang-hsk-hskk/giao-trinh-new-hsk-3-0', desc: 'Bộ sách chính thống bản 2025, đã có bản tiếng Việt.' },
     { cat: 'official', tag: 'App CTI', name: 'HSK GO & HSK Mock', url: 'https://hskmock.com/en/blog/618.html', desc: 'Học HSK 1–3 trên điện thoại và thi thử chuẩn 3.0.' },
@@ -639,7 +714,9 @@
     flashcardFlipped: false,
     hidePinyin: false,
     cardRatings: {},
+    srs: {},
     customCards: [],
+    extraCards: [],
     freezesRemaining: 2,
     xp: 0
   };
@@ -653,6 +730,7 @@
   let sharedAudioCtx = null;
   let activeModalId = null;
   let lastFocusedEl = null;
+  let wakeLock = null;
 
   function formatDateKey(d) {
     return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -770,15 +848,19 @@
   }
 
   function parseCsvLines(text) {
-    const lines = text.split(/\r?\n/).filter(l => l.trim().length > 0);
+    // Strip UTF-8 BOM left by Excel/Notepad so header detection & metadata filter (#) work
+    const clean = text.replace(/^\uFEFF/, '');
+    const lines = clean.split(/\r?\n/).filter(l => l.trim().length > 0);
     const added = [];
     lines.forEach((line, idx) => {
       const sep = line.includes('\t') ? '\t' : ',';
       const parts = parseCsvRow(line, sep);
       if (parts.length < 2) return;
       const hanzi = parts[0];
+      // Skip Anki metadata lines (#separator:tab, #tags:hsk1,...)
+      if (!hanzi || hanzi.startsWith('#')) return;
       const lower = hanzi.toLowerCase();
-      if (!hanzi || lower === 'hanzi' || lower === 'word' || lower === 'simplified') return;
+      if (lower === 'hanzi' || lower === 'word' || lower === 'simplified') return;
       const pinyin = parts[1] || '';
       const meaning = parts[2] || 'Từ mới đã nhập';
       const rawLv = (parts[3] || '').toLowerCase();
@@ -886,6 +968,52 @@
     };
   }
 
+  /* SM-2 style spaced repetition: per-card { interval, ease, reps, dueDate } */
+  function defaultSrs() {
+    return { interval: 0, ease: 2.5, reps: 0, dueDate: getTodayKey() };
+  }
+
+  function getSrs(cardId) {
+    return (state.srs && state.srs[cardId]) ? state.srs[cardId] : defaultSrs();
+  }
+
+  function applySrs(cardId, rating) {
+    const s = getSrs(cardId);
+    let { interval, ease, reps } = s;
+    if (rating === 'again') {
+      reps = 0;
+      interval = 0; // Review again later this session/today
+    } else if (rating === 'hard') {
+      interval = Math.max(1, Math.round(interval * 1.2));
+      ease = Math.max(1.3, ease - 0.15);
+      reps += 1;
+    } else if (rating === 'good') {
+      if (reps === 0) interval = 1;
+      else if (reps === 1) interval = 3;
+      else interval = Math.round(interval * ease);
+      reps += 1;
+    } else if (rating === 'easy') {
+      if (reps === 0) interval = 4;
+      else interval = Math.round(interval * ease * 1.3);
+      ease += 0.15;
+      reps += 1;
+    }
+    const due = new Date();
+    due.setHours(0, 0, 0, 0);
+    due.setDate(due.getDate() + interval);
+    if (!state.srs) state.srs = {};
+    state.srs[cardId] = { interval, ease, reps, dueDate: formatDateKey(due) };
+  }
+
+  function countDueToday() {
+    const today = getTodayKey();
+    const all = getAllCards();
+    return all.reduce((n, c) => {
+      const s = state.srs && state.srs[c.id];
+      return n + (!s || s.dueDate <= today ? 1 : 0);
+    }, 0);
+  }
+
   function getRankTitle(xp) {
     if (xp >= 1500) return 'Chiến binh HSK 3';
     if (xp >= 700) return 'Học viên HSK 2';
@@ -925,6 +1053,14 @@
 
   function renderHeaderAndStats() {
     const m = computeMetrics();
+    // Sync sound toggle icon with persisted state (fixes stale icon after F5)
+    const sndBtn = document.getElementById('btn-sound-toggle');
+    if (sndBtn) {
+      sndBtn.innerHTML = state.soundEnabled
+        ? '<i data-lucide="volume-2" class="w-4 h-4"></i>'
+        : '<i data-lucide="volume-x" class="w-4 h-4"></i>';
+      sndBtn.setAttribute('aria-pressed', state.soundEnabled ? 'true' : 'false');
+    }
     document.getElementById('hdr-streak').textContent = m.currentStreak;
     document.getElementById('stat-streak').textContent = m.currentStreak;
     document.getElementById('stat-best').textContent = m.bestStreak;
@@ -1116,12 +1252,20 @@
   }
 
   function getAllCards() {
-    return FLASHCARDS.concat(Array.isArray(state.customCards) ? state.customCards : []);
+    const extra = Array.isArray(state.extraCards) ? state.extraCards : [];
+    return FLASHCARDS.concat(extra, Array.isArray(state.customCards) ? state.customCards : []);
   }
 
   function getFilteredCards() {
     const all = getAllCards();
-    return state.flashcardLevel === 'all' ? all : all.filter(c => c.level === state.flashcardLevel);
+    const today = getTodayKey();
+    const due = [], notDue = [];
+    all.forEach(c => {
+      if (state.flashcardLevel !== 'all' && c.level !== state.flashcardLevel) return;
+      const s = state.srs && state.srs[c.id];
+      (s && s.dueDate > today ? notDue : due).push(c);
+    });
+    return due.concat(notDue);
   }
 
   function renderFlashcards() {
@@ -1165,6 +1309,18 @@
     document.getElementById('fc-back').classList.toggle('hidden', !state.flashcardFlipped);
     document.getElementById('fc-tap-hint').classList.toggle('hidden', state.flashcardFlipped);
     document.getElementById('fc-reviewed-count').textContent = sessionReviewed;
+
+    const dueN = countDueToday();
+    const dueFcBox = document.getElementById('due-today-fc');
+    if (dueFcBox) {
+      dueFcBox.classList.toggle('hidden', dueN === 0);
+      document.getElementById('due-today-fc-count').textContent = dueN;
+    }
+    const dueTodayBox = document.getElementById('due-today-today');
+    if (dueTodayBox) {
+      dueTodayBox.classList.toggle('hidden', dueN === 0);
+      document.getElementById('due-today-today-count').textContent = dueN;
+    }
   }
 
   /* Pure render function: ZERO event listener binding inside */
@@ -1208,6 +1364,30 @@
     if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
     timerRunning = false;
     timerEndTime = null;
+    releaseWakeLock();
+  }
+
+  /* Screen Wake Lock: keep screen on during study blocks (srs/input/output), release at winddown */
+  async function requestWakeLock() {
+    if (wakeLock) return;
+    try {
+      if ('wakeLock' in navigator) wakeLock = await navigator.wakeLock.request('screen');
+    } catch (e) {}
+  }
+
+  function releaseWakeLock() {
+    if (wakeLock && typeof wakeLock.release === 'function') {
+      try { wakeLock.release(); } catch (e) {}
+      wakeLock = null;
+    }
+  }
+
+  function currentBlockWantsWakeLock() {
+    const blocks = TIMER_MODES[state.timerMode];
+    const cur = blocks[state.currentBlockIndex];
+    if (!cur) return false;
+    // Winddown blocks (sleep/listen) trigger release: their id starts with 'winddown'
+    return !cur.id.startsWith('winddown');
   }
 
   function tickTimer() {
@@ -1226,6 +1406,8 @@
           state.currentBlockIndex += 1;
           state.secondsRemaining = blocks[state.currentBlockIndex].mins * 60;
           showToast(`Xong ${cur.label}! Sang chặng tiếp theo.`);
+          // Wake Lock is intentionally NOT re-acquired here: timer is paused until the user
+          // explicitly taps "Bắt đầu" on the next block, which re-requests it via btn-timer-toggle.
         } else {
           doCheckIn(state.timerMode);
         }
@@ -1269,30 +1451,64 @@
 
     // Immediate catch-up when returning from background tab / locked iPhone screen
     document.addEventListener('visibilitychange', () => {
-      if (!document.hidden && timerRunning) tickTimer();
+      if (!document.hidden && timerRunning) {
+        tickTimer();
+        // Re-acquire wake lock (browser auto-releases when tab hidden)
+        if (currentBlockWantsWakeLock()) requestWakeLock();
+      }
     });
 
-    // Global keyboard handler for modal Esc + Focus Trap
+    // Global keyboard handler for modal Esc + Focus Trap + Flashcard shortcuts
     document.addEventListener('keydown', e => {
-      if (!activeModalId) return;
-      if (e.key === 'Escape') {
-        closeModal(activeModalId);
+      if (activeModalId) {
+        if (e.key === 'Escape') {
+          closeModal(activeModalId);
+          return;
+        }
+        if (e.key === 'Tab') {
+          const modal = document.getElementById(activeModalId);
+          if (!modal) return;
+          const focusables = Array.from(modal.querySelectorAll('button, [href], input:not([type="hidden"]), textarea, [tabindex]:not([tabindex="-1"])')).filter(el => !el.disabled && el.offsetParent !== null);
+          if (focusables.length === 0) return;
+          const first = focusables[0];
+          const last = focusables[focusables.length - 1];
+          if (e.shiftKey && document.activeElement === first) {
+            e.preventDefault();
+            last.focus();
+          } else if (!e.shiftKey && document.activeElement === last) {
+            e.preventDefault();
+            first.focus();
+          }
+        }
         return;
       }
-      if (e.key === 'Tab') {
-        const modal = document.getElementById(activeModalId);
-        if (!modal) return;
-        const focusables = Array.from(modal.querySelectorAll('button, [href], input:not([type="hidden"]), textarea, [tabindex]:not([tabindex="-1"])')).filter(el => !el.disabled && el.offsetParent !== null);
-        if (focusables.length === 0) return;
-        const first = focusables[0];
-        const last = focusables[focusables.length - 1];
-        if (e.shiftKey && document.activeElement === first) {
-          e.preventDefault();
-          last.focus();
-        } else if (!e.shiftKey && document.activeElement === last) {
-          e.preventDefault();
-          first.focus();
-        }
+
+      // Flashcard shortcuts only when on flashcards tab & not typing in a field
+      const tag = (document.activeElement && document.activeElement.tagName) || '';
+      if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+      if (state.activeTab !== 'flashcards') return;
+      const deck = getFilteredCards();
+      if (deck.length === 0) return;
+
+      if (e.key === '1' || e.key === '2' || e.key === '3' || e.key === '4') {
+        const map = { '1': 'again', '2': 'hard', '3': 'good', '4': 'easy' };
+        const btn = document.querySelector(`.rate-btn[data-rate="${map[e.key]}"]`);
+        if (btn) { e.preventDefault(); btn.click(); }
+      } else if (e.key === 'p' || e.key === 'P') {
+        e.preventDefault();
+        document.getElementById('btn-speak-card').click();
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        state.flashcardIndex = (state.flashcardIndex + 1) % deck.length;
+        state.flashcardFlipped = false;
+        saveState();
+        renderFlashcards();
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        state.flashcardIndex = (state.flashcardIndex - 1 + deck.length) % deck.length;
+        state.flashcardFlipped = false;
+        saveState();
+        renderFlashcards();
       }
     });
 
@@ -1369,11 +1585,13 @@
     document.getElementById('btn-timer-toggle').addEventListener('click', () => {
       if (timerRunning) {
         stopTimer();
+        saveState(); // Preserve remaining seconds when paused
       } else {
         unlockAudio(); // Unlock iOS Safari AudioContext inside user gesture
         timerRunning = true;
         timerEndTime = Date.now() + state.secondsRemaining * 1000;
         timerInterval = setInterval(tickTimer, 250);
+        if (currentBlockWantsWakeLock()) requestWakeLock();
       }
       renderTimer();
       refreshIcons();
@@ -1382,6 +1600,7 @@
     document.getElementById('btn-timer-reset').addEventListener('click', () => {
       stopTimer();
       state.secondsRemaining = TIMER_MODES[state.timerMode][state.currentBlockIndex].mins * 60;
+      saveState(); // Preserve reset progress
       renderTimer();
       refreshIcons();
     });
@@ -1430,6 +1649,7 @@
       state.checkedDates = {};
       state.xp = 0;
       state.freezesRemaining = 2;
+      state.srs = {}; // Reset SRS scheduling to keep XP accounting consistent
       for (let i = 1; i <= 14; i++) {
         const d = new Date(today);
         d.setDate(today.getDate() - i);
@@ -1438,9 +1658,10 @@
         else if (i === 10) setDateMode(key, 'freeze');
         else setDateMode(key, 'full60');
       }
-      state.completedUnits['h1_u1'] = true;
-      state.completedUnits['h1_u2'] = true;
-      state.xp += 60;
+      // Reset and seed completed units + card ratings in sync with new XP baseline
+      state.completedUnits = { h1_u1: true, h1_u2: true };
+      state.cardRatings = {};
+      state.xp += 60; // Only h1_u1 + h1_u2 (2 units * 30 XP) — matches seed above
       saveState();
       renderAll();
       showToast('Đã nạp chuỗi mẫu 14 ngày!');
@@ -1455,6 +1676,7 @@
       state.todayTasksDate = getTodayKey();
       state.completedUnits = {};
       state.cardRatings = {};
+      state.srs = {};
       state.customCards = [];
       state.freezesRemaining = 2;
       state.xp = 0;
@@ -1486,6 +1708,7 @@
         state.flashcardIndex = 0;
         state.flashcardFlipped = false;
         sessionReviewed = 0;
+        saveState(); // Persist level filter change
         renderFlashcards();
       });
     });
@@ -1524,12 +1747,27 @@
       btn.addEventListener('click', () => {
         const deck = getFilteredCards();
         if (deck.length === 0) return;
-        const card = deck[state.flashcardIndex];
+        const oldIdx = state.flashcardIndex;
+        const card = deck[oldIdx];
         const rating = btn.dataset.rate;
-        if (!state.cardRatings[card.id] && (rating === 'good' || rating === 'easy')) state.xp += 5;
+        const wasNew = !state.cardRatings[card.id];
+        if (wasNew && (rating === 'good' || rating === 'easy')) state.xp += 5;
         state.cardRatings[card.id] = rating;
+        applySrs(card.id, rating);
         sessionReviewed += 1;
-        state.flashcardIndex = (state.flashcardIndex + 1) % deck.length;
+        // Deck re-sorts due-first; advance index handling whether rated card moved bucket
+        const newDeck = getFilteredCards();
+        const today = getTodayKey();
+        if (rating === 'again') {
+          const newIdx = Math.max(0, newDeck.findIndex(c => c.id === card.id));
+          state.flashcardIndex = (newIdx + 1) % Math.max(1, newDeck.length);
+        } else if (oldIdx < newDeck.length) {
+          const cand = newDeck[oldIdx];
+          const stillDue = !state.srs[cand.id] || state.srs[cand.id].dueDate <= today;
+          state.flashcardIndex = stillDue ? oldIdx : 0;
+        } else {
+          state.flashcardIndex = 0;
+        }
         state.flashcardFlipped = false;
         saveState();
         renderFlashcards();
@@ -1566,16 +1804,23 @@
       document.getElementById('csv-paste-input').value = '';
       closeModal('import-modal');
       state.flashcardLevel = 'all';
-      state.flashcardIndex = getAllCards().length - parsed.length;
+      // New cards are always due (no SRS entry yet) → land at the top of the sorted deck.
+      // Find the real position of the first imported card instead of assuming end-of-deck.
+      const firstNewId = parsed[0].id;
+      const newDeck = getFilteredCards();
+      const foundIdx = newDeck.findIndex(c => c.id === firstNewId);
+      state.flashcardIndex = foundIdx >= 0 ? foundIdx : 0;
       state.flashcardFlipped = false;
       renderFlashcards();
       showToast(`Đã nhập thành công ${parsed.length} thẻ mới!`);
     });
     document.getElementById('btn-clear-custom').addEventListener('click', () => {
+      // Capture IDs of custom cards about to be removed, then prune ratings + SRS only for them
+      const removedIds = new Set((Array.isArray(state.customCards) ? state.customCards : []).map(c => c.id));
       state.customCards = [];
-      // Prune cardRatings belonging to deleted custom cards
-      Object.keys(state.cardRatings).forEach(id => {
-        if (!BUILTIN_CARD_IDS.has(id)) delete state.cardRatings[id];
+      removedIds.forEach(id => {
+        delete state.cardRatings[id];
+        if (state.srs) delete state.srs[id];
       });
       sessionReviewed = 0;
       saveState();
@@ -1594,6 +1839,96 @@
         refreshIcons();
       });
     });
+
+    /* Export full state to .json backup (with schema version) */
+    document.getElementById('btn-export-json').addEventListener('click', () => {
+      try {
+        const payload = Object.assign({}, state, { __version: 1, __exportedAt: new Date().toISOString() });
+        const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = `hsk30-backup-${getTodayKey()}.json`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+        showToast('Đã xuất file sao lưu .json');
+      } catch (e) {
+        showToast('Không thể xuất file.');
+      }
+    });
+
+    /* Restore state from .json backup */
+    document.getElementById('json-restore-input').addEventListener('change', e => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        try {
+          const data = JSON.parse(String(ev.target.result || ''));
+          if (!data || typeof data !== 'object' || !data.__version) {
+            showToast('File không hợp lệ (thiếu __version).');
+            return;
+          }
+          // Merge into default state to keep new fields added later
+          state = Object.assign({}, state, data);
+          delete state.__version;
+          delete state.__exportedAt;
+          state.srs = state.srs || {};
+          if (!Array.isArray(state.customCards)) state.customCards = [];
+          saveState();
+          stopTimer();
+          renderAll();
+          showToast('Đã khôi phục tiến độ từ file .json');
+        } catch (err) {
+          showToast('File .json bị hỏng hoặc sai định dạng.');
+        }
+        e.target.value = '';
+      };
+      reader.readAsText(file);
+    });
+
+    /* Export .ics daily 22:00 study reminder (12 months) */
+    document.getElementById('btn-export-ics').addEventListener('click', () => {
+      const pad = n => String(n).padStart(2, '0');
+      const fmt = d => `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}T${pad(d.getHours())}${pad(d.getMinutes())}00`;
+      const start = new Date();
+      start.setHours(22, 0, 0, 0);
+      const until = new Date(start);
+      until.setFullYear(until.getFullYear() + 1);
+      const dtStart = fmt(start);
+      const dtEnd = (() => { const e = new Date(start); e.setMinutes(e.getMinutes() + 30); return fmt(e); })();
+      const lines = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//HSK 3.0 Nightly//VN',
+        'CALSCALE:GREGORIAN',
+        'BEGIN:VEVENT',
+        'UID:hsk30-nightly-' + dtStart + '@hsk30',
+        'DTSTAMP:' + dtStart,
+        'DTSTART:' + dtStart,
+        'DTEND:' + dtEnd,
+        'RRULE:FREQ=DAILY;UNTIL=' + fmt(until),
+        'SUMMARY:Học HSK 3.0 hàng tối',
+        'DESCRIPTION:Mở app HSK 3.0 Nightly, quét SRS và nạp 6-8 từ mới trước khi ngủ.',
+        'BEGIN:VALARM',
+        'TRIGGER:-PT0M',
+        'ACTION:DISPLAY',
+        'DESCRIPTION:Học HSK 3.0 hàng tối',
+        'END:VALARM',
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ];
+      const blob = new Blob([lines.join('\r\n')], { type: 'text/calendar' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'hsk30-nhac-hoc-22h.ics';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+      showToast('Đã tải file .ics nhắc học 22:00');
+    });
   }
 
   /* Register Service Worker for offline use + installable PWA on any phone */
@@ -1606,6 +1941,11 @@
   loadState();
   bindEvents();
   renderAll();
+  ensureExtraCards().then(() => {
+    // Re-render flashcards if expanded deck was merged on first run
+    renderFlashcards();
+    refreshIcons();
+  }).catch(() => {});
 })();
 </script>
 </body>

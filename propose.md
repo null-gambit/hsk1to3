@@ -1,204 +1,147 @@
-# Đề xuất cải tiến dự án HSK1to3
+# Đánh giá & Đề xuất cải tiến dự án HSK1to3 (Sau bản code lại)
 
-> Tài liệu được tạo từ việc phân tích file `hsk_3_0_nightly_iphone_17_pro_max_edition.html` (1329 dòng).
+> **Đối tượng đánh giá**:
+> - `hsk_3_0_nightly_iphone_17_pro_max_edition.html` (1.612 dòng)
+> - `sw.js` (71 dòng)
+> - `manifest.webmanifest` (21 dòng)
+> - `icon.svg` (5 dòng)
 >
-> **Phiên bản**: Rev 2 — đã được audit thứ 2 đối chiếu trực tiếp với mã nguồn. Buck đã được chia lại theo đúng mức độ nghiêm trọng, bỏ 1 mục sai, sửa 2 giải pháp bị lỗi kỹ thuật và bổ sung 5 bug iOS/logic bị bỏ sót.
-
-## Tổng quan dự án
-
-App web một file (PWA-style) bằng tiếng Việt để học HSK 1–3, gồm 4 tab:
-
-- **Hôm nay**: Focus Timer (4 chặng) + Điểm danh 60p/15p + Heatmap 12 tuần + Badges.
-- **Lộ trình**: 3 cấp HSK, mỗi cấp có các chặng/tuần + checkbox hoàn thành + tiến độ %.
-- **Thẻ SRS**: Flashcard lọc theo level, Ẩn pinyin, Phát âm zh-CN, 4 nút đánh giá (Quên/Khó/Tốt/Dễ) **+ Nút "+CSV" mở modal nhập từ vựng** (line 351).
-- **Công cụ**: Lưới tài liệu (Chuẩn 3.0 / GitHub).
-
-- **Frontend**: HTML tĩnh + Tailwind CDN 3.4.17, lucide icons, canvas-confetti.
-- **Layout**: Giả iPhone 17 Pro Max (440px) trên desktop, edge-to-edge trên mobile.
-- **State**: Lưu trong `localStorage` key `hsk30_nightly_studio_v1` (theme, timer, checkedDates, completedUnits, cardRatings, customCards, xp, freezes...).
-- **Logic chính**: `computeMetrics()` tính streak/sessions, `doCheckIn(mode)` điểm danh + phát confetti, `renderAll()` vẽ lại toàn bộ UI, `renderResources()` vẽ lưới tài nguyên + bind modal CSV.
+> **Phiên bản tài liệu**: Rev 3 — Đánh giá độc lập sau đợt refactor toàn diện, kèm kiểm chứng cú pháp JS/JSON, test parser CSV và kiểm tra thực tế HTTP/CORS/SRI trên các CDN.
 
 ---
 
-## Bug cần sửa (Ưu tiên cao — P0)
+## 1. Tổng quan & Điểm sáng của bản code lại
 
-### 1. Bug trùng listener nghiêm trọng trong `renderResources` (line 936–1029)
-`renderResources()` gắn lại `addEventListener` cho `btn-open-import`, `btn-close-import`, `csv-file-input`, `btn-confirm-import`, `btn-clear-custom` **mỗi lần gọi**.
+Điểm tổng thể: **8.5 / 10 về kiến trúc & chất lượng mã nguồn** (tuy nhiên đang vướng **1 lỗi P0 CORS/SRI** cần gỡ ngay trước khi chạy thực tế trên trình duyệt).
 
-Mà `renderResources()` được gọi:
-- 1 lần bởi `renderAll()` khởi tạo,
-- mỗi lần user bấm filter "Tất cả / Chuẩn 3.0 / GitHub" (line 1314).
+Bản code lại đã giải quyết triệt để **14/14 mục P0 & P1** của đợt audit trước, đồng thời bổ sung bộ khung PWA:
 
-→ Bấm filter 3 lần rồi bấm "Nhập vào bộ thẻ" sẽ import cùng một bộ thẻ **3 lần** → duplicate cards. Cũng leak memory.
-
-**Fix**: Tách phần bind CSV modal ra `bindEvents()` (chỉ chạy 1 lần), `renderResources()` chỉ vẽ lưới tài nguyên.
-
-### 2. CSV parser không xử lý field có dấu phẩy trong ngoặc kép (line 945)
-`line.split(',')` sau khi strip `"` đầu/cuối → vỡ ngay khi nghĩa chứa `,` (rất phổ biến trong export Anki/SayMei).
-
-**Fix**: dùng parser RFC 4180 thật sự — duyệt ký tự, nhận diện `""` là dấu ngoặc kép thoát bên trong field, giữ nguyên cột trống (vd `白天,báitiān,,hsk1` phải ra 4 cột với cột meaning rỗng). KHÔNG dùng regex `matchAll(/(?:[^,"]+|"[^"]*")+/g)` vì nó sẽ bỏ qua dấu `,` giữa 2 field liền nhau và tụt toàn bộ cột phía sau. Tham chiếu: `String.split` thay bằng state-machine nhỏ, hoặc nhúng PapaParse (~20 KB).
-
-### 3. Timer drift (line 1149–1170)
-Dùng `setInterval(...,1000)` đếm `secondsRemaining--`. Qua 60 phút drift có thể 5–15s; nếu tab background thì trình duyệt throttle interval → drift nhiều hơn.
-
-**Fix**: khi start, lưu `endTime = Date.now() + secondsRemaining*1000`; mỗi tick tính `secondsRemaining = Math.ceil((endTime - Date.now())/1000)`.
-
-### 4. AudioContext leak (line 643–660) — hạ xuống P1
-Mỗi lần `playGentleChime()` tạo `new AudioContext()` không close. Sau vài chục lần bấm có thể visher hết quota của browser (Chrome giới hạn ~6 contexts). Lưu ý: bug iOS quan trọng hơn nằm ở chỗ khác — xem mục #15 bên dưới.
-
-**Fix**: dùng 1 `AudioContext` singleton, resume(), và `osc.stop()` rồi `ctx.suspend()`.
+- **Giao diện & UX tối ưu cho học buổi tối**:
+  - Bảng màu *Lacquer / Jade / Gold* dịu mắt, chống chớp sáng (FOUC) ngay trong `<head>` (line 11–25).
+  - Đồng bộ chính xác breakpoint `520px` giữa `.phone-shell`, `.bottom-nav`, `.ios-preview-bar` và `.ios-home-bar` (line 88–133), triệt tiêu lỗi tràn thanh điều hướng ở màn hình `520px–639px`.
+- **Quản lý State sạch, nhất quán & an toàn XSS**:
+  - Tách biệt hoàn toàn render và event binding: `renderResources()` thuần vẽ UI (line 1171–1189), toàn bộ sự kiện modal CSV chỉ gắn 1 lần trong `bindEvents()` (line 1542–1588).
+  - Hàm trung tâm `setDateMode(key, nextMode)` (line 802–834) đồng bộ tuyệt đối cộng/trừ XP và hoàn/trừ lượt Đóng băng giữa nút Điểm danh và thao tác bấm trên Heatmap.
+  - `computeMetrics()` (line 837–887) xử lý ngày `freeze` như cầu nối giữ chuỗi mà không cộng khống số ngày học thực tế; dùng `Math.round` tránh sai số giờ mùa hè (DST).
+  - Mọi dữ liệu thẻ người dùng nhập từ CSV đều render qua `.textContent` (line 1149–1167), an toàn trước XSS.
+- **CSV/TSV Parser chuẩn RFC 4180**:
+  - State-machine `parseCsvRow()` (line 739–770) xử lý đúng dấu phẩy nằm trong ngoặc kép, dấu `""` thoát, cột rỗng (`白天,báitiān,,hsk2`), file `.tsv` xuất từ Anki và tự khử UTF-8 BOM.
+- **Tương thích sâu với iOS Safari & Background Tab**:
+  - Singleton `AudioContext` được mở khóa trực tiếp trong user gesture qua `unlockAudio()` (line 698–708, 1315, 1373), khắc phục lỗi câm chuông trên iPhone và rò rỉ `AudioContext`.
+  - Đồng hồ đếm ngược tính theo mốc thời gian thực `timerEndTime = Date.now() + ...` kết hợp lắng nghe `visibilitychange` (line 1213–1239, 1271–1273), không bị trôi giờ khi khóa màn hình điện thoại.
+  - `ensureTodayTasksFresh()` (line 663–670) tự reset tiến độ chặng khi sang ngày mới; tách riêng ID chặng giữa chế độ `full60` và `tired15` (line 515–526).
+- **Accessibility (A11y) chuẩn chỉnh cho Modal**:
+  - Hỗ trợ `role="dialog"`, `aria-modal="true"`, đóng bằng phím `Esc`, click ra ngoài backdrop, bẫy tiêu điểm `Tab / Shift+Tab` và trả lại focus về nút mở ban đầu (line 904–924, 1276–1305).
 
 ---
 
-## Bug nhỏ (P1)
+## 2. Lỗi Nghiêm Trọng Cần Sửa Ngay (P0 — Blocker)
 
-### 5. `bestStreak` và phân biệt ngày freeze (line 686–695)
-- Freeze vẫn được tính là ngày liên tiếp (lưu vào `checkedDates`). Có thể chủ ý, nhưng header "X/7 ngày" đang đếm cả freeze làm milestone.
-- Thuật toán khi `diff > 1` reset về 1 (đếm chính ngày đó) — đúng, nhưng các ngày `freeze` nên tách biệt khỏi "ngày học". Ngoài ra khi xóa ô freeze trên heatmap cũng bị trừ `-50 XP` và không hoàn lại lượt băng đã dùng — gây mất oan XP.
-
-**Đề nghị**: tách "ngày học" vs "ngày giữ chuỗi" trong UI; khi xóa freeze phải hoàn lượt `freezesRemaining` và không trừ XP.
-
-### 6. Heatmap chỉnh sửa XP không nhất quán với `doCheckIn` (line 1206–1208)
-Bấm ô thêm `+50 XP`, đổi sang 15p đặt minutes=15 nhưng không `−30 XP`; xóa thì `−50 XP`. Trong khi `doCheckIn('tired15')` cho `+20 XP` (line 1066). Mâu thuẫn cộng XP giữa 2 đường vào.
-
-**Fix**: dùng chung hàm `setDateMode(key, mode)` centrally.
-
-### 7. Modals thiếu accessibility (line 440, 452)
-Reset modal và Import modal không:
-- Trap focus,
-- Đóng bằng phím Esc,
-- Click ra ngoài để đóng.
-
-→ Cần thêm cho đúng chuẩn PWA-grade.
-
-### 8. Flicker dark mode
-`html.dark` được set tĩnh trong `<html lang="vi" class="dark">` rồi `applyTheme()` toggle — flicker nhẹ nếu state lưu light.
-
-**Fix**: inline script trong `<head>` toggle trước render.
-
-### 9. Heatmap demo không khớp editable window
-`btn-load-demo` nạp 14 ngày (i=1..14) nhưng "editable" định nghĩa `i<=13` nên demo ngày `i=14` không editable, khó test.
-
-### 10. `stat-freezes` ẩn dư
-Line 157, 728 vẫn set textContent cho element hidden — dư, hoặc có ý định hiện sau.
-
-### 11. Thiếu SRI cho 3 CDN
-Không có Subresource Integrity cho Tailwind / lucide / confetti → rủi ro CDN bị xâm nhập.
-
-### 12. Tailwind CDN JIT runtime
-Không hoạt động offline, performance kém cho production. Nên build local.
-
-### 13. Thiếu PWA meta
-Đã có `apple-mobile-web-app-capable` nhưng **thiếu `manifest.json` + service worker** → không cài được trên Android Chrome, cũng không offline. Cũng không có favicon / `theme-color`.
+### P0-1. `cdn.tailwindcss.com` bị trình duyệt chặn cứng do gắn `integrity` + `crossorigin="anonymous"`
+- **Vị trí**: `hsk_3_0_nightly_iphone_17_pro_max_edition.html` (line 30)
+  ```html
+  <script src="https://cdn.tailwindcss.com/3.4.17" integrity="sha384-igm5BeiBt36UU4gqwWS7imYmelpTsZlQ45FZf+XBn9MuJbn4nQr7yx1yFydocC/K" crossorigin="anonymous"></script>
+  ```
+- **Hiện tượng & Nguyên nhân đã kiểm chứng**:
+  - Dù mã băm `sha384` khớp chính xác nội dung file, máy chủ `https://cdn.tailwindcss.com/3.4.17` **không trả về header `Access-Control-Allow-Origin`** (khác với `unpkg.com` và `cdn.jsdelivr.net` đều trả về `Access-Control-Allow-Origin: *`).
+  - Khi thẻ `<script>` bật `integrity` kèm `crossorigin="anonymous"`, trình duyệt bắt buộc kiểm tra CORS. Do thiếu header `Access-Control-Allow-Origin`, Chrome/Safari/Firefox **chặn hoàn toàn script Tailwind**, dẫn đến:
+    1. Line 34 văng lỗi `Uncaught ReferenceError: tailwind is not defined`.
+    2. Toàn bộ class Tailwind (bao gồm `.hidden`) mất tác dụng → 4 tab nội dung và 2 hộp thoại modal hiện chồng đè lên nhau, vỡ toàn bộ giao diện.
+- **Giải pháp**:
+  - **Cách 1 (Sửa nhanh 1 dòng)**: Xóa `integrity` và `crossorigin="anonymous"` ở riêng thẻ `<script src="https://cdn.tailwindcss.com/3.4.17"></script>` (giữ nguyên SRI cho `lucide` và `canvas-confetti` ở line 31–32).
+  - **Cách 2 (Khuyên dùng cho PWA production)**: Biên dịch sẵn file tĩnh `tailwind.css` bằng Tailwind CLI (`npx tailwindcss -i ... -o tailwind.css --minify`) và nhúng `<link rel="stylesheet" href="tailwind.css">`, đồng thời đưa `tailwind.css` vào `APP_SHELL` của `sw.js`. Cách này loại bỏ hoàn toàn phụ thuộc CDN runtime và hoạt động offline 100%.
 
 ---
 
-## Bổ sung sau audit thứ 2 (P0/P1 thật sự bị bỏ sót)
+## 3. Các lỗi nhỏ phát sinh / còn sót (P1)
 
-### 14. `state.todayTasks` không reset qua ngày mới (P0) — line 1158
-Khi hoàn thành các chặng timer, `state.todayTasks[cur.id] = true` được lưu vào localStorage nhưng **không gắn kèm ngày** (thiếu trường `todayTasksDate`). Sang ngày hôm sau mở app lên, các chặng vẫn hiện dấu ✓ xanh như đã học rồi.
+### P1-1. Lỗi `Response body is already used` và thiếu kiểm tra `r.ok` trong `sw.js`
+- **Vị trí**: `sw.js` (line 41–50)
+  ```js
+  if (req.mode === 'navigate') {
+    e.respondWith(
+      fetch(req).then(r => {
+        const c = caches.open(VERSION);
+        c.then(cache => cache.put('hsk_3_0_nightly_iphone_17_pro_max_edition.html', r.clone()));
+        return r;
+      }).catch(() => caches.match('hsk_3_0_nightly_iphone_17_pro_max_edition.html'))
+    );
+    return;
+  }
+  ```
+- **Vấn đề**:
+  1. `r.clone()` được gọi bất đồng bộ bên trong `c.then(...)` **sau khi** `return r;` đã giao stream `r` cho trình duyệt tiêu thụ → phát sinh lỗi `TypeError: Failed to execute 'clone' on 'Response': Response body is already used`.
+  2. Chưa kiểm tra `if (r && r.ok)` trước khi ghi vào cache, có nguy cơ ghi đè trang lỗi 404/500 đè lên bản cache HTML chính.
+- **Fix**: Clone đồng bộ trước khi `return r` (giống cách đã làm đúng ở line 55–58):
+  ```js
+  if (r && r.ok) {
+    const copy = r.clone();
+    caches.open(VERSION).then(cache => cache.put('hsk_3_0_nightly_iphone_17_pro_max_edition.html', copy));
+  }
+  ```
 
-Ngoài ra, 2 chặng `srs` và `winddown` **dùng chung id giữa chế độ 60p và 15p** (line 484–491) nên khi đổi qua lại giữa 2 chế độ sẽ bị "dính" trạng thái hoàn thành của nhau.
+### P1-2. Icon chuông báo (`#btn-sound-toggle`) không đồng bộ trạng thái khi tải lại trang
+- **Vị trí**: `hsk_3_0_nightly_iphone_17_pro_max_edition.html` (line 190–192, 926, 1195)
+- **Vấn đề**: HTML tĩnh mặc định render `<i data-lucide="volume-2">`. Nếu người dùng tắt chuông (`state.soundEnabled = false` đã lưu trong `localStorage`) rồi tải lại trang (F5), `renderHeaderAndStats()` / `renderAll()` không cập nhật lại nút `#btn-sound-toggle`, khiến chuông đang tắt nhưng icon vẫn hiện bật (`volume-2`).
+- **Fix**: Cập nhật `innerHTML` (hoặc `aria-pressed`) của `#btn-sound-toggle` ngay trong `renderHeaderAndStats()` trước khi `refreshIcons()` chạy.
 
-**Fix**:
-- Thêm `state.todayTasksDate = getTodayKey()`; trong `loadState()`/`renderTimer()`, nếu `todayTasksDate !== getTodayKey()` thì reset `todayTasks = {}`.
-- Đổi id block thành `srs_full`/`srs_tired`, `winddown_full`/`winddown_tired` để không xâm phạm state giữa 2 mode.
+### P1-3. Thiếu `saveState()` khi tạm dừng/đặt lại Timer và khi đổi bộ lọc cấp độ thẻ
+- **Vị trí**: `hsk_3_0_nightly_iphone_17_pro_max_edition.html` (line 1369–1387 và line 1483–1491)
+- **Vấn đề**:
+  - `tickTimer()` chỉ gọi `saveState()` khi hết sạch một chặng (`rem === 0`). Nếu đang học chặng 20 phút còn 8 phút mà bấm **Tạm dừng** (`btn-timer-toggle`) hoặc **Đặt lại** (`btn-timer-reset`) rồi đóng app mở lại, số giây còn lại bị quay về 20:00.
+  - Khi bấm chuyển bộ lọc cấp độ `.fc-level-btn` (`all / hsk1 / hsk2 / hsk3`), `state.flashcardLevel` và `state.flashcardIndex` thay đổi nhưng chưa gọi `saveState()`.
+- **Fix**: Thêm `saveState()` vào nhánh tạm dừng của `btn-timer-toggle`, vào `btn-timer-reset`, và vào handler của `.fc-level-btn`.
 
-### 15. Chuông báo hết giờ bị "câm" trên iPhone / iOS Safari (P0) — line 646–647
-Dù bản này làm riêng cho iPhone (`iphone_17_pro_max_edition`), `playGentleChime()` lại khởi tạo `new AudioContext()` bên trong `setInterval` lúc hết giờ — tức **ngoài tương tác chạm trực tiếp** của người dùng. WebKit/iOS chặn autoplay nên `AudioContext` bị khóa ở `suspended`, hết giờ không kêu.
+### P1-4. Nút "Thử 14 ngày" (`#btn-load-demo`) gây lệch XP nếu đã đánh dấu bài học/thẻ trước đó
+- **Vị trí**: `hsk_3_0_nightly_iphone_17_pro_max_edition.html` (line 1427–1447)
+- **Vấn đề**: Handler đặt `state.xp = 0` và `state.checkedDates = {}`, nhưng giữ nguyên `state.completedUnits` và `state.cardRatings` cũ rồi cộng cứng `state.xp += 60` cho `h1_u1`, `h1_u2`. Nếu người dùng đã tick `h1_u3` từ trước, sau khi nạp demo mà bỏ tick `h1_u3` sẽ bị âm hụt 30 XP so với thực tế.
+- **Fix**: Reset đồng bộ `state.completedUnits = { h1_u1: true, h1_u2: true }` và `state.cardRatings = {}` khi nạp dữ liệu mẫu (hoặc tính lại XP từ các unit/card hiện có).
 
-**Fix**: khởi tạo & `resume()` AudioContext ngay trong callback `click` của nút "Bắt đầu" (user gesture), rồi reuse context đó trong `setInterval`. Context toggled-on trong gesture sẽ không bị suspend.
-
-### 16. Vỡ thanh điều hướng ở màn hình 520px–639px (P0) — line 70 vs 414
-CSS tự viết bật khung điện thoại `.phone-shell` (rộng 440px) từ `@media (min-width: 520px)` (line 70), nhưng thanh `<nav>` bên dưới lại dùng class Tailwind `fixed sm:sticky` (line 414 — `sm:` của Tailwind = 640px). Ở khoảng rộng 520px–639px, khung điện thoại đã thu về 440px nhưng thanh tab bar vẫn `fixed` tràn hết chiều ngang cửa sổ trình duyệt → vỡ layout hẳn.
-
-**Fix**: thêm custom media query `@media (min-width: 520px) { nav { position: sticky; ... } }`, hoặc đổi `sm:sticky` → `[min-width:520px]:sticky` (Tailwind arbitrary variant), bỏ `fixed`.
-
-### 17. Bộ đếm flashcard + input file không đồng bộ (P1) — line 933, 975, 1003
-- Dòng chữ ghi "Đã ôn phiên này: X thẻ" (line 393), nhưng code lại hiển thị `Object.keys(state.cardRatings).length` (line 933) — là **tổng số thẻ đã đánh giá từ trước tới nay**, không phải phiên hiện tại.
-- Khi bấm "Xóa thẻ đã nhập" (line 1003) các ID thẻ cũ trong `cardRatings` cũng không được dọn theo → chỉ số đếm còn "kẹt" lại.
-- Input chọn file `#csv-file-input` (line 975) **không reset `e.target.value = ''`** sau khi đọc, nên nếu chọn lại đúng file CSV vừa chọn thì sự kiện `change` không chạy.
-
-**Fix**:
-- Thêm biến phiên `sessionReviewed = 0`, reset mỗi khi vào tab flashcard / đổi level; hiển thị biến này thay vì `cardRatings.length`.
-- Khi xóa custom cards, lọc `cardRatings` chỉ giữ lại ID thuộc `FLASHCARDS`.
-- Sau `reader.onload`, đặt `e.target.value = ''` (hoặc trong handler `change` sau khi đọc xong).
-
-### 18. Heatmap 12 tuần không căn theo Thứ trong tuần (P1) — line 833
-Vòng lặp vẽ thẳng 84 ô lùi từ hôm nay (`i = 83..0`) vào lưới `grid-rows-7`, khiến ô "Hôm nay" luôn nằm **cứng ở góc dưới cùng bên phải** bất kể hôm nay là thứ mấy. Mỗi ngày sang ngày mới, cả 84 ô sẽ bị dịch hàng dọc lên 1 bậc, khác với chuẩn lịch T2–CN cố định theo hàng.
-
-**Fix**: 
-- Tính `startOffset = (new Date(today).getDay() + 6) % 7` (số ngày từ T2 đến ngày đầu tiên của dải 84 ngày).
-- Pad `startOffset` ô blank ở đầu (chiếm chỗ từ T2 đến trước ngày đầu tiên).
-- Pad thêm ô blank ở cuối để lưới luôn = 7 hàng × N cột tròn. "Hôm nay" sẽ nằm đúng hàng của Thứ đó.
-
----
-
-## Đề xuất cải tiến tính năng (P2)
-
-### A. SRS thật (hiện chỉ là flashcard tĩnh)
-- Lưu `{id, ease, interval, dueDate, lastRating}` thay vì chỉ `cardRatings[id]=rating`.
-- Thuật toán SM-2 hoặc Leitner box; sắp xếp deck theo `dueDate`.
-- Badge "Hôm nay ôn N thẻ" trên tab Today.
-
-### B. PWA đầy đủ
-- Thêm `manifest.webmanifest` (name, icons 192/512, theme_color, display: standalone).
-- Service worker cache chính file HTML + Tailwind build local → dùng được offline (vital cho "nightly study").
-- Trước mắt: build Tailwind local thay CDN, đổi lucide sang SVG inline.
-
-### C. Sao lưu / Export
-- Nút "Xuất dữ liệu" tải `state.json`; "Nhập dữ liệu" paste JSON.
-- Hiện chỉ localStorage dễ mất khi clear browser.
-
-### D. UX học tập
-- Phím tắt desktop: `Space` flip, `1/2/3/4` để bốn nút rate, `←/→` chuyển thẻ, `P` phát âm.
-- Wake Lock API giữ màn hình sáng khi timer chạy.
-- **Nhắc lịch hằng ngày (22:00)**: xuất file `.ics` (Apple/Google Calendar) để user import — app web tĩnh không có Web Push server nên không thể tự nổ thông báo khi trình duyệt đã đóng. Web Notifications API chỉ hoạt động khi tab đang mở.
-- Modal Esc-to-close, click-outside, focus trap.
-- Modal xác nhận reset yêu cầu gõ "RESET" để tránh tay sai.
-
-### E. Heatmap / Streak / Freeze
-- Heatmap zoom/pan 12 → 24 → 52 tuần.
-- Freeze refills mỗi tháng (+2) thay vì chỉ reset.
-- Biểu đồ "tuần này" mini (bar chart 7 cột T2–CN).
-
-### F. Đa capability khác
-- Ôn tập theo chủ đề (lọc theo `tag` trong card).
-- Chế độ "thi thử" mini-test 10 câu trắc nghiệm dựa trên thẻ đã học.
-- Luyện viết tay Hán tự qua canvas (pointer events) + so sánh stroke order (chỉ HSK 2 có 100 chữ viết).
-
-### G. Code quality
-- Tách JS sang `app.js`, CSS sang `styles.css` (file HTML hiện 1329 dòng khó bảo trì).
-- Dùng ES module + một bundler nhẹ (Vite) → typecheck được.
-- Thêm localStorage schema version (`state.__version`) để migrate khi đổi schema.
-- `renderAll()` đang re-render tất cả; tách `renderCards`, `renderHeatmap`, `renderRoadmap` theo dirty flag.
+### P1-5. Tinh chỉnh `manifest.webmanifest`, iOS Home Screen Icon & Comment Anki
+- **Vị trí**: `manifest.webmanifest` (line 4, 13–20), `icon.svg` (line 3), `hsk_3_0_nightly_iphone_17_pro_max_edition.html` (line 9, 780)
+- **Vấn đề**:
+  1. Lỗi gõ chữ trong `manifest.webmanifest` line 4: `"lo referenced theo chuẩn HSK 3.0."` → nên sửa thành `"lộ trình theo chuẩn HSK 3.0."`.
+  2. `manifest.webmanifest` khai báo `"purpose": "any maskable"` chung trên `icon.svg`, trong khi `icon.svg` có khung viền sát mép (`x="3" y="3"` trên `viewBox="0 0 64 64"`), sẽ bị cắt lẹm viền vàng trên Android maskable icon. Nên đổi thành `"purpose": "any"` (hoặc tách riêng file maskable có vùng an toàn 80%).
+  3. iOS Safari khi "Add to Home Screen" bỏ qua SVG icon trong manifest và cần thẻ `<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">`.
+  4. Trong `parseCsvLines()` (line 781), thêm điều kiện `if (hanzi.startsWith('#')) return;` để bỏ qua các dòng metadata đầu file của Anki (như `#separator:tab`, `#tags:hsk1,hsk2`).
 
 ---
 
-## Bảng ưu tiên thực thi (Rev 2)
+## 4. Đề xuất nâng cấp tính năng tiếp theo (P2)
 
-| Mức | Việc | Lý do |
-|---|---|---|
-| P0 | Fix bug trùng listener trong `renderResources` (#1) | Gây duplicate cards khi user dùng thử; đồng thời tách CSV modal binding ra `bindEvents()` |
-| P0 | Fix CSV parser RFC 4180 thật sự (#2) | Import thực tế hay vỡ; không dùng regex gợi ý cũ |
-| P0 | Timer dùng timestamp thay vì `--` (#3) | Đúng cho 60 phút + tab background |
-| P0 | `todayTasks` reset theo ngày + đổi id block chung (#14) | Sáng hôm sau vẫn hiện ✓ xanh sai; 2 mode xâm phạm state của nhau |
-| P0 | AudioContext resume trong click gesture (#15) | Chuông câm trên iPhone — đây mới là bug iOS thật, quan trọng hơn leak |
-| P0 | Đồng bộ breakpoint nav 520px (#16) | Vỡ layout 520–639px |
-| P1 | Heatmap XP nhất quán qua `setDateMode()` (#6) | Mâu thuẫn +50/−50 XP giữa 2 đường vào |
-| P1 | Freeze: hoàn lượt + không trừ XP khi xóa (#5) | Mất oan XP + lượt băng |
-| P1 | Bộ đếm flashcard phiên + dọn cardRatings + reset input (#17) | Đếm sai, import lại không chạy change |
-| P1 | Heatmap căn theo Thứ (#18) | "Hôm nay" sai hàng mỗi ngày |
-| P1 | Modal accessibility (Esc + click outside + focus) (#7) | PWA-grade |
-| P1 | AudioContext singleton để tránh leak (#4) | Hạ từ P0 — chuông thưa nên ít gây overflow |
-| P1 | Flicker dark mode (#8), Heatmap demo editable (#9), SRI (#11) | Dọn dẹp nhỏ |
-| P2 | Wake Lock API + xuất lịch `.ics` (#D) | Đồng hành "nightly" khả thi với static app |
-| P2 | Export/Import JSON state (#C) | Chống mất dữ liệu |
-| P2 | SRS thật (SM-2 + dueDate) (#A) | Đúng nghĩa "SRS" trên UI |
-| P3 | PWA manifest + SW offline (#B) | Cài đặt & dùng offline |
-| P3 | Tách file HTML/JS/CSS (#G) | Bảo trì dài hạn |
-| P3 | Tailwind build local + SRI (#11, #12) | Production-grade |
+### A. Thuật toán SRS thực thụ (SM-2 rút gọn)
+- Hiện tại 4 nút `Quên / Khó / Tốt / Dễ` chỉ lưu nhãn vào `cardRatings[id]` và lật vòng tròn `(flashcardIndex + 1) % deck.length` (line 1523–1538).
+- **Đề xuất**: Lưu cấu trúc `{ interval, ease, reps, dueDate }` trong `state.srs[card.id]`:
+  - `again`: `reps = 0`, `interval = 0` (ôn lại ngay trong phiên / hôm nay).
+  - `hard`: `interval = Math.max(1, Math.round(interval * 1.2))`, `ease = Math.max(1.3, ease - 0.15)`.
+  - `good`: `interval = reps === 0 ? 1 : reps === 1 ? 3 : Math.round(interval * ease)`.
+  - `easy`: `interval = reps === 0 ? 4 : Math.round(interval * ease * 1.3)`, `ease += 0.15`.
+- Hiển thị số lượng **"Cần ôn hôm nay: N thẻ"** ngay trên Tab *Hôm nay* và Tab *Thẻ SRS*.
 
-**Lộ trình gợi ý**: Làm hết P0 (6 mục) + P1 (8 mục) trong 1 lượt sửa (giữ nguyên một file HTML để không phá workflow hiện tại), sau đó mới chuyển sang P2/P3 tùy nhu cầu.
+### B. Sao lưu & Khôi phục dữ liệu (`.json`)
+- Vì toàn bộ dữ liệu nằm trong `localStorage`, người dùng iOS xóa lịch sử Safari sẽ mất chuỗi ngày học và thẻ tự nhập.
+- **Đề xuất**: Thêm 2 nút gọn ở cuối Tab *Công cụ* (hoặc cạnh nút *Đặt lại*): **Xuất bản sao lưu (`.json`)** và **Khôi phục từ file (`.json`)** kèm kiểm tra phiên bản schema (`state.__version = 1`).
 
-**Điểm đánh giá Rev 2**: 10/10 checklist — đã bỏ 1 mục sai (`getFilteredCards`), sửa 2 giải pháp kỹ thuật (regex CSV, Notification→`.ics`), bổ sung 5 bug iOS/logic bị bỏ sót (#14–#18).
+### C. Trải nghiệm học buổi tối (Wake Lock + Phím tắt + Lịch nhắc `.ics`)
+- **Screen Wake Lock API**: Tự giữ sáng màn hình điện thoại trong 3 chặng đầu của Timer (`srs`, `input`, `output`), và tự động `release()` ở chặng 4 (`winddown` — *"Tắt màn hình sáng, nghe nhại trước khi ngủ"*).
+- **Phím tắt khi dùng trên máy tính**: `1 / 2 / 3 / 4` chấm điểm thẻ, `P` nghe phát âm, `← / →` chuyển thẻ.
+- **Nhắc học 22:00**: Nút tải file lịch `.ics` định kỳ hằng tối để thêm trực tiếp vào Apple Calendar / Google Calendar (không cần backend Web Push).
+
+### D. Mở rộng dữ liệu từ vựng HSK 3.0 tích hợp sẵn
+- Bộ thẻ mặc định hiện có 18 từ mẫu (6 từ mỗi cấp). Có thể tách gói dữ liệu JSON tĩnh (`data/hsk1-3.json` do `sw.js` precache) chứa trọn bộ từ cốt lõi hoặc bộ 50–100 từ khởi đầu mỗi cấp kèm âm Hán–Việt.
+
+---
+
+## 5. Bảng thứ tự ưu tiên thực thi
+
+| Ưu tiên | Hạng mục | Tệp liên quan | Mức độ ảnh hưởng |
+|---|---|---|---|
+| **P0** | Gỡ `integrity` + `crossorigin` khỏi `cdn.tailwindcss.com` (hoặc build `tailwind.css` local) | `hsk_3_0_nightly_...html:30` | Chặn đứng lỗi CORS làm sập toàn bộ giao diện |
+| **P1** | Sửa `r.clone()` đồng bộ + kiểm tra `r.ok` trong nhánh `navigate` | `sw.js:43-47` | Tránh lỗi runtime Service Worker & tránh cache nhầm trang 404 |
+| **P1** | Đồng bộ icon `#btn-sound-toggle` trong `renderHeaderAndStats()` | `hsk_3_0_nightly_...html:926` | Hiển thị đúng trạng thái âm thanh sau khi F5 |
+| **P1** | Bổ sung `saveState()` cho pause/reset Timer & đổi level Flashcard | `hsk_3_0_nightly_...html:1371,1384,1488` | Giữ nguyên trạng thái dở dang khi đóng/mở lại app |
+| **P1** | Reset đồng bộ `completedUnits` & `cardRatings` trong `#btn-load-demo` | `hsk_3_0_nightly_...html:1430` | Tránh lệch điểm XP sau khi bấm thử dữ liệu mẫu |
+| **P1** | Sửa typo manifest, tách `maskable`, thêm `apple-touch-icon` & lọc `#` CSV | `manifest.webmanifest`, `html` | Chuẩn hóa cài đặt PWA trên cả iOS & Android |
+| **P2** | Thuật toán SRS SM-2 + hàng đợi thẻ đến hạn (`dueDate`) | `hsk_3_0_nightly_...html` | Nâng cấp từ lật thẻ tuần tự sang lặp lại ngắt quãng thực sự |
+| **P2** | Xuất / Nhập file sao lưu tiến độ `.json` | `hsk_3_0_nightly_...html` | Bảo vệ dữ liệu học tập dài hạn cho người dùng |
+| **P2** | Screen Wake Lock API theo từng chặng + xuất lịch nhắc `.ics` | `hsk_3_0_nightly_...html` | Tối ưu trải nghiệm học thực tế trên điện thoại buổi tối |

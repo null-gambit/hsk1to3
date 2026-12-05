@@ -9,7 +9,10 @@ const VERSION = 'hsk30-v1';
 const APP_SHELL = [
   'hsk_3_0_nightly_iphone_17_pro_max_edition.html',
   'manifest.webmanifest',
-  'icon.svg'
+  'icon.svg',
+  'maskable-icon.svg',
+  'apple-touch-icon.png',
+  'data/hsk1-3.json'
 ];
 
 self.addEventListener('install', e => {
@@ -41,8 +44,10 @@ self.addEventListener('fetch', e => {
   if (req.mode === 'navigate') {
     e.respondWith(
       fetch(req).then(r => {
-        const c = caches.open(VERSION);
-        c.then(cache => cache.put('hsk_3_0_nightly_iphone_17_pro_max_edition.html', r.clone()));
+        if (r && r.ok) {
+          const copy = r.clone();
+          caches.open(VERSION).then(cache => cache.put('hsk_3_0_nightly_iphone_17_pro_max_edition.html', copy));
+        }
         return r;
       }).catch(() => caches.match('hsk_3_0_nightly_iphone_17_pro_max_edition.html'))
     );
