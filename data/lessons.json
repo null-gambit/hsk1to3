@@ -1280,7 +1280,7 @@
           "id": "g2_04",
           "title": "Câu hỏi chọn lựa với 还是",
           "formula": "用\"还是\"连接的选择问句：A 还是 B？",
-          "note": "Dùng \"还是\" để hỏi chọn giữa 2 phương án. (Đã chuyển 如果…就… sang HSK3 vì đúng cấp)",
+          "note": "Dùng \"还是\" để hỏi chọn giữa 2 phương án. (Đã chuyển 如果…就… sang HSK3 vì đúng cấp).",
           "examples": [
             {
               "zh": "你喝茶还是喝咖啡？",
@@ -1633,7 +1633,7 @@
           "id": "g3_03",
           "title": "Câu đệ tiến 不但……，而且…… (HSK3)",
           "formula": "不但 + A, 而且 + B",
-          "note": "Không những...mà còn... Cấu trúc HSK 3.0/2025 — entry 87 của HSK 3 grammar. Không dùng 不仅 (HSK4).",
+          "note": "Không những...mà còn... Cấu trúc HSK 3.0/2025 — entry 87 của HSK 3 grammar.",
           "examples": [
             {
               "zh": "他不但聪明，而且很努力。",
@@ -1769,7 +1769,7 @@
           "id": "g3_05",
           "title": "Cấu trúc đệ tăng 越……越…… (HSK3)",
           "formula": "越……越……",
-          "note": "Càng...càng... Cấu trúc HSK3 entry 49. Không dùng 尤其 (HSK4).",
+          "note": "Càng...càng... Cấu trúc HSK3 entry 49.",
           "examples": [
             {
               "zh": "天气越来越冷了。",
@@ -1782,7 +1782,7 @@
           "id": "g3_09",
           "title": "Câu giả thiết 如果……，就…… (HSK3)",
           "formula": "如果……，就……",
-          "note": "Nếu...thì... Cấu trúc HSK3 entry 89. Đã chuyển lên đúng cấp (trước đây dạy ở HSK2 — sai).",
+          "note": "Nếu...thì... Cấu trúc HSK3 entry 89.",
           "examples": [
             {
               "zh": "如果明天下雨，我就不去。",
@@ -1850,7 +1850,7 @@
           "id": "g3_06",
           "title": "Cấu trúc đối tượng 对……来说 (HSK3)",
           "formula": "对……来说",
-          "note": "Đối với... mà nói. Cấu trúc HSK3 entry 46. Không dùng 印象 (từ HSK4).",
+          "note": "Đối với... mà nói. Cấu trúc HSK3 entry 46.",
           "examples": [
             {
               "zh": "对我来说，学习汉语很有意思。",
@@ -1918,7 +1918,7 @@
           "id": "g3_07",
           "title": "Câu thừa tiếp 先……再/然后…… (HSK3)",
           "formula": "先……，再/然后……",
-          "note": "Trước tiên...rồi sau đó... Cấu trúc HSK3 entry 82. Không dùng 首先/其次 (HSK4).",
+          "note": "Trước tiên...rồi sau đó... Cấu trúc HSK3 entry 82.",
           "examples": [
             {
               "zh": "我先吃饭，然后再去图书馆。",
