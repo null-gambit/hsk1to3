@@ -1,0 +1,1612 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0E1110">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23161B19'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%23D4A359' stroke-width='3'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='32' font-weight='700' fill='%23D4A359' font-family='sans-serif'%3E%E6%B1%89%3C/text%3E%3C/svg%3E">
+<title>HSK 3.0 Nightly — iPhone 17 Pro Max Edition</title>
+<script>
+  (function() {
+    try {
+      var raw = localStorage.getItem('hsk30_nightly_studio_v1');
+      if (raw) {
+        var parsed = JSON.parse(raw);
+        if (parsed && parsed.theme === 'light') {
+          document.documentElement.classList.remove('dark');
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', '#F4F1EA');
+        }
+      }
+    } catch (e) {}
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="manifest" href="manifest.webmanifest">
+<script src="https://cdn.tailwindcss.com/3.4.17" integrity="sha384-igm5BeiBt36UU4gqwWS7imYmelpTsZlQ45FZf+XBn9MuJbn4nQr7yx1yFydocC/K" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" integrity="sha384-ieG+IKD0d/ZPXyCBTMVAbqsQdns8QGJR/e26WMw7M4fkaI/rHcS/YIoi+ah9WGge" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js" integrity="sha384-sPwMflxqfAN+Q5mvlkLmHiX3PORGbZSXHiSGPTXT9VHCD/AB+b+r+vJWsqprv+7k" crossorigin="anonymous"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        colors: {
+          lacquer: '#0E1110',
+          slatejade: '#161B19',
+          lacquerborder: '#262F2B',
+          ivory: '#EAE6DF',
+          jade: '#2E8B6E',
+          gold: '#D4A359'
+        },
+        fontFamily: {
+          sans: ['Be Vietnam Pro', 'Noto Sans SC', 'sans-serif'],
+          zh: ['Noto Sans SC', 'Be Vietnam Pro', 'sans-serif'],
+          mono: ['JetBrains Mono', 'monospace']
+        }
+      }
+    }
+  };
+</script>
+<style>
+  :root {
+    --bg-outer: #E8E3D9;
+    --bg-main: #F4F1EA;
+    --bg-card: #FCFBF8;
+    --bg-inset: #EAE6DD;
+    --border-hair: #D8D2C5;
+    --text-main: #181F1C;
+    --text-muted: #5A6660;
+    --jade: #247259;
+    --gold: #A67934;
+  }
+  html.dark {
+    --bg-outer: #060807;
+    --bg-main: #0E1110;
+    --bg-card: #161B19;
+    --bg-inset: #1C2320;
+    --border-hair: #262F2B;
+    --text-main: #EAE6DF;
+    --text-muted: #93A09A;
+    --jade: #2E8B6E;
+    --gold: #D4A359;
+  }
+  * { -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: 'Be Vietnam Pro', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow-x: hidden;
+  }
+  /* Synchronized 520px breakpoint for phone shell, bottom nav, and iOS preview bars */
+  .bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+  }
+  .ios-preview-bar { display: none; }
+  .ios-home-bar { display: none; }
+
+  @media (min-width: 520px) {
+    body {
+      background-color: var(--bg-outer);
+      display: flex;
+      justify-content: center;
+      padding: 20px 16px;
+      min-height: 100vh;
+    }
+    .phone-shell {
+      width: 440px;
+      max-width: 100%;
+      min-height: 880px;
+      background-color: var(--bg-main);
+      border: 1px solid var(--border-hair);
+      border-radius: 48px;
+      overflow: hidden;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(234, 230, 223, 0.08);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+    .bottom-nav {
+      position: sticky;
+      bottom: 0;
+    }
+    .ios-preview-bar { display: flex; }
+    .ios-home-bar { display: flex; }
+  }
+  @media (max-width: 519px) {
+    .phone-shell {
+      width: 100%;
+      min-height: 100dvh;
+      background-color: var(--bg-main);
+      display: flex;
+      flex-direction: column;
+    }
+  }
+  .lacquer-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-hair);
+    box-shadow: inset 0 1px 0 rgba(234, 230, 223, 0.05);
+  }
+  html:not(.dark) .lacquer-card {
+    box-shadow: 0 1px 2px rgba(14, 17, 16, 0.04);
+  }
+  .lacquer-inset {
+    background-color: var(--bg-inset);
+    border: 1px solid var(--border-hair);
+  }
+  .text-muted { color: var(--text-muted); }
+  .tabular-nums { font-variant-numeric: tabular-nums; }
+  .safe-top { padding-top: max(10px, env(safe-area-inset-top)); }
+  .safe-bottom { padding-bottom: max(12px, env(safe-area-inset-bottom)); }
+  .heatmap-cell { transition: transform 0.12s ease; }
+  .heatmap-cell:active { transform: scale(1.2); }
+  ::-webkit-scrollbar { width: 4px; height: 4px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: rgba(212, 163, 89, 0.25); border-radius: 999px; }
+</style>
+</head>
+<body>
+
+  <div class="phone-shell">
+
+    <!-- Subtle Dynamic Island Indicator (Desktop preview >= 520px only) -->
+    <div class="ios-preview-bar items-center justify-between px-7 pt-3 pb-1 text-[11px] font-semibold text-muted select-none">
+      <span id="ios-clock" class="tabular-nums">22:00</span>
+      <div class="w-24 h-6 rounded-full bg-[#060807] border border-[#262F2B]/70"></div>
+      <div class="flex items-center gap-1.5">
+        <i data-lucide="wifi" class="w-3.5 h-3.5"></i>
+        <i data-lucide="battery-full" class="w-4 h-4"></i>
+      </div>
+    </div>
+
+    <!-- Compact Mobile App Header -->
+    <header class="sticky top-0 z-30 safe-top px-4 pb-2.5 border-b border-[#D8D2C5]/70 dark:border-[#262F2B]/80 bg-[#F4F1EA]/92 dark:bg-[#0E1110]/92 backdrop-blur-md">
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2 min-w-0">
+          <div class="w-8 h-8 rounded-xl bg-[#161B19] border border-[#D4A359]/50 flex items-center justify-center text-[#D4A359] font-zh font-bold text-sm shrink-0">汉</div>
+          <div class="min-w-0">
+            <div class="font-bold text-sm tracking-tight leading-tight truncate">HSK 3.0 Nightly</div>
+            <div id="today-date-label" class="text-[11px] text-muted leading-tight truncate"></div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-1.5 shrink-0">
+          <div class="flex items-center gap-1 px-2 py-1 rounded-full bg-[#D4A359]/12 border border-[#D4A359]/30 text-[#A67934] dark:text-[#D4A359] text-xs font-bold tabular-nums" title="Chuỗi ngày học liên tiếp">
+            <i data-lucide="flame" class="w-3.5 h-3.5 fill-[#D4A359]/30"></i>
+            <span id="hdr-streak">0</span>
+          </div>
+          <div class="flex items-center gap-0.5 px-2 py-1 rounded-full bg-[#2E8B6E]/12 border border-[#2E8B6E]/30 text-[#247259] dark:text-[#2E8B6E] text-[11px] font-semibold tabular-nums" title="Điểm XP">
+            <span id="stat-xp">0</span><span>XP</span>
+          </div>
+          <button id="btn-sound-toggle" type="button" class="w-8 h-8 rounded-xl flex items-center justify-center hover:bg-[#EAE6DD] dark:hover:bg-[#1C2320] text-muted transition" title="Chuông báo">
+            <i data-lucide="volume-2" class="w-4 h-4"></i>
+          </button>
+          <button id="btn-theme-toggle" type="button" class="w-8 h-8 rounded-xl flex items-center justify-center hover:bg-[#EAE6DD] dark:hover:bg-[#1C2320] text-muted transition" title="Giao diện Sáng / Tối">
+            <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
+            <i data-lucide="moon" class="w-4 h-4 block dark:hidden"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Scrollable Mobile Content Area -->
+    <main class="flex-1 px-4 pt-4 pb-24 space-y-4 overflow-y-auto">
+
+      <!-- TAB 1: TODAY -->
+      <section id="panel-today" class="tab-panel space-y-4">
+
+        <!-- 1. Focus Timer Card -->
+        <div class="rounded-3xl lacquer-card p-5">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span id="timer-block-badge" class="text-xs font-mono font-semibold text-[#A67934] dark:text-[#D4A359]">Chặng 1 / 4</span>
+            <div class="inline-flex rounded-xl lacquer-inset p-0.5 text-[11px] font-semibold">
+              <button type="button" id="mode-full60" class="px-2.5 py-1 rounded-lg transition">60p chuẩn</button>
+              <button type="button" id="mode-tired15" class="px-2.5 py-1 rounded-lg transition">15p tăng ca</button>
+            </div>
+          </div>
+
+          <div class="flex flex-col items-center text-center my-2">
+            <div class="relative w-44 h-44 flex items-center justify-center">
+              <svg class="w-44 h-44 -rotate-90" viewBox="0 0 180 180">
+                <circle cx="90" cy="90" r="80" fill="none" stroke="currentColor" stroke-width="7" class="text-[#DCD6C9] dark:text-[#262F2B]"/>
+                <circle id="timer-ring" cx="90" cy="90" r="80" fill="none" stroke="#2E8B6E" stroke-width="7" stroke-linecap="round" stroke-dasharray="502.65" stroke-dashoffset="0" class="transition-all duration-300"/>
+              </svg>
+              <div class="absolute inset-0 flex flex-col items-center justify-center">
+                <span id="timer-display" class="font-mono text-4xl font-bold tracking-tight tabular-nums">10:00</span>
+                <span id="timer-block-title" class="text-xs font-semibold text-muted mt-1">Quét thẻ SRS</span>
+              </div>
+            </div>
+
+            <p id="timer-block-desc" class="text-xs text-muted max-w-[280px] mt-3 leading-relaxed">
+              Ôn nhanh 15–25 thẻ cũ, đọc to thanh điệu.
+            </p>
+
+            <div class="flex items-center justify-center gap-2.5 mt-4 w-full">
+              <button type="button" id="btn-timer-reset" class="w-11 h-11 rounded-2xl border border-[#D8D2C5] dark:border-[#262F2B] active:scale-95 flex items-center justify-center text-muted transition" title="Đặt lại chặng">
+                <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+              </button>
+              <button type="button" id="btn-timer-toggle" class="flex-1 max-w-[190px] h-11 inline-flex items-center justify-center gap-2 rounded-2xl bg-[#2E8B6E] active:scale-[0.98] text-[#EAE6DF] font-bold text-sm shadow-[inset_0_1px_0_rgba(234,230,223,0.2)] transition">
+                <i data-lucide="play" class="w-4 h-4"></i>
+                <span>Bắt đầu</span>
+              </button>
+              <button type="button" id="btn-timer-next" class="w-11 h-11 rounded-2xl border border-[#D8D2C5] dark:border-[#262F2B] active:scale-95 flex items-center justify-center text-muted transition" title="Chuyển chặng kế">
+                <i data-lucide="skip-forward" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </div>
+
+          <div id="timer-blocks" class="grid grid-cols-4 gap-1.5 pt-4 mt-4 border-t border-[#D8D2C5]/70 dark:border-[#262F2B]"></div>
+        </div>
+
+        <!-- 2. Streak & Daily Check-in Card -->
+        <div class="rounded-3xl lacquer-card p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <div class="flex items-baseline gap-2">
+              <span id="stat-streak" class="text-4xl font-bold tabular-nums text-[#A67934] dark:text-[#D4A359]">0</span>
+              <span class="text-xs font-semibold text-muted">ngày học liên tiếp</span>
+            </div>
+            <span id="today-status-pill" class="px-2.5 py-1 rounded-full text-[11px] font-semibold lacquer-inset text-muted">Chưa điểm danh</span>
+          </div>
+
+          <div class="flex items-center justify-between text-[11px] text-muted">
+            <span>Kỷ lục: <strong id="stat-best" class="text-[#181F1C] dark:text-[#EAE6DF]">0</strong> · Học <strong id="stat-sessions" class="text-[#181F1C] dark:text-[#EAE6DF]">0</strong> buổi (<span id="stat-hours">0.0</span>h)</span>
+            <span id="milestone-label" class="font-mono text-[#A67934] dark:text-[#D4A359] font-semibold">0/7</span>
+          </div>
+
+          <div class="w-full h-1.5 rounded-full bg-[#EAE6DD] dark:bg-[#0E1110] overflow-hidden">
+            <div id="milestone-bar" class="h-full rounded-full bg-[#D4A359] transition-all duration-500" style="width: 0%"></div>
+          </div>
+
+          <div class="space-y-2 pt-1">
+            <button type="button" id="btn-checkin-60" class="w-full h-12 flex items-center justify-center gap-2 rounded-2xl bg-[#2E8B6E] active:scale-[0.98] text-[#EAE6DF] font-bold text-sm shadow-[inset_0_1px_0_rgba(234,230,223,0.2)] transition">
+              <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+              <span>Điểm danh 60 phút</span>
+              <span class="font-mono text-[11px] bg-[#0E1110]/25 px-1.5 py-0.5 rounded-md">+50 XP</span>
+            </button>
+
+            <div class="grid grid-cols-2 gap-2">
+              <button type="button" id="btn-checkin-15" class="h-11 flex items-center justify-center gap-1.5 rounded-2xl bg-[#D4A359]/12 border border-[#D4A359]/35 text-[#A67934] dark:text-[#D4A359] font-semibold text-xs active:scale-[0.98] transition">
+                <i data-lucide="zap" class="w-3.5 h-3.5"></i>
+                <span>15p tăng ca</span>
+              </button>
+              <button type="button" id="btn-checkin-freeze" class="h-11 flex items-center justify-center gap-1.5 rounded-2xl border border-[#D8D2C5] dark:border-[#262F2B] text-muted font-semibold text-xs active:scale-[0.98] transition">
+                <i data-lucide="snowflake" class="w-3.5 h-3.5 text-[#D4A359]"></i>
+                <span>Đóng băng (<span id="freeze-btn-count">2</span>)</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-[#D8D2C5]/70 dark:border-[#262F2B]">
+            <div class="flex items-center justify-between text-[11px] mb-2">
+              <span id="stat-rank" class="font-semibold">Tân binh HSK 1</span>
+              <span class="text-muted">Huy hiệu</span>
+            </div>
+            <div id="badges-grid" class="grid grid-cols-6 gap-1.5"></div>
+          </div>
+        </div>
+
+        <!-- 3. Calendar-Aligned 12-Week Mobile Heatmap (Mon-Sun) -->
+        <div class="rounded-3xl lacquer-card p-5">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <h2 class="text-sm font-bold">Chuỗi 12 tuần</h2>
+            <div class="flex items-center gap-2">
+              <button type="button" id="btn-load-demo" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-[#D4A359]/12 border border-[#D4A359]/30 text-[#A67934] dark:text-[#D4A359] active:scale-95 transition">Thử 14 ngày</button>
+              <button type="button" id="btn-open-reset" class="px-2 py-1 rounded-lg text-[11px] font-medium text-muted">Đặt lại</button>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-2 overflow-x-auto pb-1">
+            <!-- Fixed Mon-Sun weekday labels -->
+            <div class="grid grid-rows-7 gap-1.5 text-[10px] font-mono text-muted shrink-0 select-none pt-0.5">
+              <span class="h-[22px] leading-[22px]">T2</span>
+              <span class="h-[22px] leading-[22px]"></span>
+              <span class="h-[22px] leading-[22px]">T4</span>
+              <span class="h-[22px] leading-[22px]"></span>
+              <span class="h-[22px] leading-[22px]">T6</span>
+              <span class="h-[22px] leading-[22px]"></span>
+              <span class="h-[22px] leading-[22px]">CN</span>
+            </div>
+            <div id="heatmap-grid" class="grid grid-flow-col grid-rows-7 gap-1.5 w-max"></div>
+          </div>
+
+          <div class="flex items-center justify-between mt-3 pt-2.5 border-t border-[#D8D2C5]/60 dark:border-[#262F2B] text-[10px] text-muted">
+            <span id="heatmap-hover-info" class="truncate max-w-[175px]">Chạm ô 14 ngày gần nhất</span>
+            <div class="flex items-center gap-2.5 shrink-0">
+              <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-[#6E7D77] inline-block"></span> Băng</span>
+              <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-[#D4A359] inline-block"></span> 15p</span>
+              <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-[#2E8B6E] inline-block"></span> 60p</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: MOBILE ROADMAP -->
+      <section id="panel-roadmap" class="tab-panel hidden space-y-4">
+        <div class="rounded-3xl lacquer-card p-5">
+          <div class="grid grid-cols-3 rounded-2xl lacquer-inset p-1 text-xs font-semibold mb-4">
+            <button type="button" data-level="hsk1" class="level-btn py-2 rounded-xl transition">HSK 1</button>
+            <button type="button" data-level="hsk2" class="level-btn py-2 rounded-xl transition">HSK 2</button>
+            <button type="button" data-level="hsk3" class="level-btn py-2 rounded-xl transition">HSK 3</button>
+          </div>
+
+          <div id="level-summary" class="grid grid-cols-2 gap-2 mb-4"></div>
+
+          <div class="mb-4">
+            <div class="flex items-center justify-between text-xs mb-1.5">
+              <span id="level-progress-text" class="font-semibold">HSK 1</span>
+              <span id="level-progress-pct" class="font-mono text-[#247259] dark:text-[#2E8B6E] font-semibold">0%</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-[#EAE6DD] dark:bg-[#0E1110] overflow-hidden">
+              <div id="level-progress-bar" class="h-full rounded-full bg-[#2E8B6E] transition-all duration-300" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <div id="roadmap-units" class="space-y-2"></div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2 text-xs">
+          <div class="p-3.5 rounded-2xl lacquer-card">
+            <div class="font-mono text-[11px] text-[#A67934] dark:text-[#D4A359] font-semibold">T2 – T5</div>
+            <div class="font-semibold mt-0.5">Nạp 6–8 từ/tối</div>
+          </div>
+          <div class="p-3.5 rounded-2xl lacquer-card">
+            <div class="font-mono text-[11px] text-[#247259] dark:text-[#2E8B6E] font-semibold">Thứ 6</div>
+            <div class="font-semibold mt-0.5">Cai Pinyin &amp; Nói 90s</div>
+          </div>
+          <div class="p-3.5 rounded-2xl lacquer-card">
+            <div class="font-mono text-[11px] text-[#A67934] dark:text-[#D4A359] font-semibold">Thứ 7</div>
+            <div class="font-semibold mt-0.5">Mini-test &amp; Học bù</div>
+          </div>
+          <div class="p-3.5 rounded-2xl lacquer-card">
+            <div class="font-mono text-[11px] text-muted font-semibold">Chủ nhật</div>
+            <div class="font-semibold mt-0.5">Nghỉ chủ động</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: MOBILE FLASHCARDS -->
+      <section id="panel-flashcards" class="tab-panel hidden space-y-4">
+        <div class="rounded-3xl lacquer-card p-5">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <div class="inline-flex rounded-xl lacquer-inset p-0.5 text-[11px] font-semibold">
+              <button type="button" data-fc-level="all" class="fc-level-btn px-2.5 py-1.5 rounded-lg transition">Tất cả</button>
+              <button type="button" data-fc-level="hsk1" class="fc-level-btn px-2 py-1.5 rounded-lg transition">1</button>
+              <button type="button" data-fc-level="hsk2" class="fc-level-btn px-2 py-1.5 rounded-lg transition">2</button>
+              <button type="button" data-fc-level="hsk3" class="fc-level-btn px-2 py-1.5 rounded-lg transition">3</button>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <button type="button" id="btn-open-import" class="px-2.5 py-1.5 rounded-xl bg-[#D4A359]/15 border border-[#D4A359]/35 text-[#A67934] dark:text-[#D4A359] text-[11px] font-semibold active:scale-95 transition">
+                + CSV
+              </button>
+              <button type="button" id="btn-toggle-pinyin" class="px-2.5 py-1.5 rounded-xl border border-[#D8D2C5] dark:border-[#262F2B] text-[11px] font-semibold transition">
+                Cai Pinyin: Tắt
+              </button>
+            </div>
+          </div>
+
+          <div id="flashcard-box" role="button" tabindex="0" class="cursor-pointer rounded-2xl lacquer-inset active:scale-[0.99] p-6 min-h-[290px] flex flex-col items-center justify-center text-center transition select-none">
+            <div class="flex items-center justify-between w-full mb-4">
+              <span id="fc-badge" class="text-[11px] font-mono font-semibold text-[#A67934] dark:text-[#D4A359]">HSK 1</span>
+              <span id="fc-counter" class="text-xs font-mono text-muted">1 / 18</span>
+            </div>
+
+            <div id="fc-hanzi" class="font-zh text-6xl font-bold tracking-wide my-3">白天</div>
+            <div id="fc-pinyin" class="text-lg font-mono text-[#A67934] dark:text-[#D4A359]">báitiān</div>
+
+            <div id="fc-back" class="hidden w-full mt-5 pt-4 border-t border-[#D8D2C5] dark:border-[#262F2B] space-y-1.5">
+              <div id="fc-meaning" class="text-lg font-bold text-[#247259] dark:text-[#2E8B6E]">Ban ngày</div>
+              <div id="fc-hanviet" class="text-xs text-muted">Hán–Việt: Bạch thiên</div>
+              <div id="fc-example" class="font-zh text-sm pt-1"></div>
+            </div>
+
+            <div id="fc-tap-hint" class="text-xs text-muted mt-6">Chạm thẻ để xem nghĩa</div>
+          </div>
+
+          <button type="button" id="btn-speak-card" class="w-full h-11 mt-3 inline-flex items-center justify-center gap-2 rounded-2xl border border-[#D8D2C5] dark:border-[#262F2B] active:scale-[0.98] text-xs font-semibold transition">
+            <i data-lucide="volume-2" class="w-4 h-4 text-[#D4A359]"></i>
+            <span>Nghe phát âm (zh-CN)</span>
+          </button>
+
+          <div class="grid grid-cols-4 gap-2 mt-3">
+            <button type="button" data-rate="again" class="rate-btn h-11 rounded-xl border border-[#D8D2C5] dark:border-[#262F2B] text-muted text-xs font-semibold active:scale-95 transition">Quên</button>
+            <button type="button" data-rate="hard" class="rate-btn h-11 rounded-xl bg-[#D4A359]/15 text-[#A67934] dark:text-[#D4A359] text-xs font-semibold active:scale-95 transition">Khó</button>
+            <button type="button" data-rate="good" class="rate-btn h-11 rounded-xl bg-[#2E8B6E]/20 text-[#247259] dark:text-[#2E8B6E] text-xs font-semibold active:scale-95 transition">Tốt</button>
+            <button type="button" data-rate="easy" class="rate-btn h-11 rounded-xl bg-[#2E8B6E] text-[#EAE6DF] text-xs font-semibold active:scale-95 transition">Dễ</button>
+          </div>
+
+          <div class="text-center text-[11px] text-muted mt-3">
+            Đã ôn phiên này: <span id="fc-reviewed-count" class="font-mono font-semibold text-[#181F1C] dark:text-[#EAE6DF]">0</span> thẻ
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: MOBILE RESOURCES -->
+      <section id="panel-resources" class="tab-panel hidden">
+        <div class="rounded-3xl lacquer-card p-5">
+          <div class="grid grid-cols-3 rounded-2xl lacquer-inset p-1 text-xs font-semibold mb-4">
+            <button type="button" data-res-filter="all" class="res-filter-btn py-1.5 rounded-xl transition">Tất cả</button>
+            <button type="button" data-res-filter="official" class="res-filter-btn py-1.5 rounded-xl transition">Chuẩn 3.0</button>
+            <button type="button" data-res-filter="github" class="res-filter-btn py-1.5 rounded-xl transition">GitHub</button>
+          </div>
+
+          <div id="resources-grid" class="space-y-2.5"></div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Native iOS Bottom Tab Bar (Synced to 520px breakpoint via .bottom-nav) -->
+    <nav class="bottom-nav z-30 safe-bottom px-3 pt-2 border-t border-[#D8D2C5]/80 dark:border-[#262F2B] bg-[#FCFBF8]/92 dark:bg-[#161B19]/92 backdrop-blur-xl" aria-label="Điều hướng chính">
+      <div class="grid grid-cols-4 gap-1">
+        <button type="button" data-tab="today" class="tab-btn flex flex-col items-center justify-center py-1.5 rounded-2xl gap-1 transition">
+          <i data-lucide="timer" class="w-5 h-5"></i>
+          <span class="text-[10px] font-semibold">Hôm nay</span>
+        </button>
+        <button type="button" data-tab="roadmap" class="tab-btn flex flex-col items-center justify-center py-1.5 rounded-2xl gap-1 transition">
+          <i data-lucide="map" class="w-5 h-5"></i>
+          <span class="text-[10px] font-semibold">Lộ trình</span>
+        </button>
+        <button type="button" data-tab="flashcards" class="tab-btn flex flex-col items-center justify-center py-1.5 rounded-2xl gap-1 transition">
+          <i data-lucide="layers" class="w-5 h-5"></i>
+          <span class="text-[10px] font-semibold">Thẻ SRS</span>
+        </button>
+        <button type="button" data-tab="resources" class="tab-btn flex flex-col items-center justify-center py-1.5 rounded-2xl gap-1 transition">
+          <i data-lucide="book-open" class="w-5 h-5"></i>
+          <span class="text-[10px] font-semibold">Công cụ</span>
+        </button>
+      </div>
+      <div class="ios-home-bar justify-center pt-2">
+        <div class="w-32 h-1 rounded-full bg-[#262F2B]"></div>
+      </div>
+    </nav>
+
+    <!-- In-Shell Reset Modal -->
+    <div id="reset-modal" role="dialog" aria-modal="true" aria-labelledby="reset-modal-title" class="hidden fixed inset-0 z-50 bg-[#0E1110]/80 backdrop-blur-sm flex items-center justify-center p-5">
+      <div class="modal-dialog lacquer-card rounded-3xl max-w-xs w-full p-5 shadow-2xl">
+        <h3 id="reset-modal-title" class="text-base font-bold">Đặt lại dữ liệu học tập?</h3>
+        <p class="text-xs text-muted mt-1.5 leading-relaxed">Xóa chuỗi điểm danh, XP và tiến độ bài học hiện tại.</p>
+        <div class="grid grid-cols-2 gap-2 mt-5">
+          <button type="button" id="btn-cancel-reset" class="h-10 rounded-xl border border-[#D8D2C5] dark:border-[#262F2B] text-xs font-semibold transition">Hủy</button>
+          <button type="button" id="btn-confirm-reset" class="h-10 rounded-xl bg-[#A33B32] text-[#EAE6DF] text-xs font-semibold transition">Đặt lại</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- In-Shell Import CSV Modal -->
+    <div id="import-modal" role="dialog" aria-modal="true" aria-labelledby="import-modal-title" class="hidden fixed inset-0 z-50 bg-[#0E1110]/80 backdrop-blur-sm flex items-center justify-center p-4">
+      <div class="modal-dialog lacquer-card rounded-3xl max-w-sm w-full p-5 shadow-2xl space-y-3">
+        <div class="flex items-center justify-between">
+          <h3 id="import-modal-title" class="text-base font-bold">Nhập từ vựng CSV / Anki</h3>
+          <button type="button" id="btn-close-import" aria-label="Đóng" class="p-1 text-muted hover:text-[#EAE6DF]"><i data-lucide="x" class="w-4 h-4"></i></button>
+        </div>
+        <p class="text-[11px] text-muted leading-relaxed">
+          Chọn file <span class="font-mono">.csv/.tsv</span> (từ SayMei hoặc Anki) hoặc dán mỗi dòng: <span class="font-mono text-[#D4A359]">Chữ Hán, Pinyin, "Nghĩa, giải thích", hsk1</span>
+        </p>
+        <label class="block w-full py-2.5 px-3 rounded-xl border border-dashed border-[#D4A359]/45 bg-[#D4A359]/8 text-center text-xs font-semibold text-[#A67934] dark:text-[#D4A359] cursor-pointer">
+          <span>Chọn file CSV từ máy</span>
+          <input type="file" id="csv-file-input" accept=".csv,.tsv,.txt" class="hidden">
+        </label>
+        <textarea id="csv-paste-input" rows="4" placeholder="你好, nǐ hǎo, Xin chào, hsk1&#10;爱, ài, &quot;Yêu, thích&quot;, hsk1" class="w-full rounded-xl lacquer-inset p-3 text-xs font-mono focus:outline-none focus:border-[#2E8B6E]"></textarea>
+        <div class="flex items-center justify-between gap-2 pt-1">
+          <button type="button" id="btn-clear-custom" class="text-[11px] text-muted underline">Xóa thẻ đã nhập</button>
+          <button type="button" id="btn-confirm-import" class="px-4 h-10 rounded-xl bg-[#2E8B6E] text-[#EAE6DF] text-xs font-bold active:scale-95 transition">Nhập vào bộ thẻ</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Top-Centered Toast -->
+    <div id="toast" class="fixed top-16 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 -translate-y-2 transition-all duration-200 max-w-[340px] w-max rounded-full bg-[#161B19] border border-[#D4A359]/45 text-[#EAE6DF] px-4 py-2 text-xs font-semibold shadow-2xl text-center"></div>
+
+  </div><!-- /.phone-shell -->
+
+<script>
+(function() {
+  const STORAGE_KEY = 'hsk30_nightly_studio_v1';
+
+  const TIMER_MODES = {
+    full60: [
+      { id: 'srs_full', label: 'SRS', mins: 10, title: 'Quét thẻ SRS', desc: 'Ôn nhanh 15–25 thẻ cũ, đọc to thanh điệu.' },
+      { id: 'input_full', label: 'Bài mới', mins: 20, title: 'Nạp bài mới', desc: 'Học 6–8 từ mới + 1 mẫu câu từ New HSK 3.0.' },
+      { id: 'output_full', label: 'Đầu ra', mins: 15, title: 'Đặt câu & Chữ', desc: 'Gõ 3 câu ứng dụng; từ HSK 2 viết 3–5 chữ.' },
+      { id: 'winddown_full', label: 'Nghe nhẹ', mins: 15, title: 'Nghe thả lỏng', desc: 'Tắt màn hình sáng, nghe nhại trước khi ngủ.' }
+    ],
+    tired15: [
+      { id: 'srs_tired', label: 'SRS nhanh', mins: 7, title: 'Quét SRS nhanh', desc: 'Ôn 10–15 thẻ cũ quan trọng, không nạp từ mới.' },
+      { id: 'winddown_tired', label: 'Nghe chuỗi', mins: 8, title: 'Nghe giữ chuỗi', desc: 'Bật audio hẹn giờ tắt, nhẩm nhẹ rồi đi ngủ.' }
+    ]
+  };
+
+  const ROADMAP_DATA = {
+    hsk1: {
+      title: 'HSK 1',
+      vocab: '300 từ',
+      readChars: '246 chữ đọc',
+      writeChars: '0 viết tay',
+      exam: '40 câu · ~40p',
+      units: [
+        { id: 'h1_u1', week: 'Tuần 1', title: '4 thanh điệu, vận mẫu đơn & chào hỏi' },
+        { id: 'h1_u2', week: 'Tuần 2', title: 'Thanh mẫu khó (j/q/x, z/c/s, zh/ch/sh)' },
+        { id: 'h1_u3', week: 'Tuần 3', title: 'Thời gian, ngày tháng & 15 bộ thủ cơ bản' },
+        { id: 'h1_u4', week: 'Tuần 4', title: 'Ăn uống, hỏi giá + Kiểm tra chặng 1' },
+        { id: 'h1_u5', week: 'Tuần 5–6', title: 'Gia đình, nhà ở & phương hướng' },
+        { id: 'h1_u6', week: 'Tuần 7–8', title: 'Công ty, lịch đi làm & phương tiện' },
+        { id: 'h1_u7', week: 'Tuần 9–10', title: 'Mua sắm, thời tiết & sức khỏe' },
+        { id: 'h1_u8', week: 'Tuần 11–12', title: 'Sở thích, điện thoại & đủ 300 từ' },
+        { id: 'h1_u9', week: 'Tuần 13–14', title: 'Ôn 66 ngữ pháp & Thi thử HSK 1' }
+      ]
+    },
+    hsk2: {
+      title: 'HSK 2',
+      vocab: '500 từ',
+      readChars: '371 chữ đọc',
+      writeChars: '100 viết tay',
+      exam: '60 câu · ~60p (Viết)',
+      units: [
+        { id: 'h2_u1', week: 'Tuần 15–16', title: 'Viết tay 20 chữ đầu & câu trạng thái' },
+        { id: 'h2_u2', week: 'Tuần 17–18', title: 'Đặt vé, du lịch & hỏi đường' },
+        { id: 'h2_u3', week: 'Tuần 19–20', title: 'Văn phòng, nhờ giúp đỡ & sắp xếp câu' },
+        { id: 'h2_u4', week: 'Tuần 21–22', title: 'Mua sắm online & cai Pinyin Thứ 6' },
+        { id: 'h2_u5', week: 'Tuần 23–24', title: 'Sức khỏe, thể thao & +50 chữ viết' },
+        { id: 'h2_u6', week: 'Tuần 25–27', title: 'Kế hoạch & đủ 500 từ, 100 chữ viết' },
+        { id: 'h2_u7', week: 'Tuần 28–30', title: 'Ôn 141 ngữ pháp & 3 đề thi thử HSK 2' }
+      ]
+    },
+    hsk3: {
+      title: 'HSK 3',
+      vocab: '1.000 từ',
+      readChars: '655 chữ đọc',
+      writeChars: '250 viết tay',
+      exam: 'Viết 83p + Nói 15p',
+      units: [
+        { id: 'h3_u1', week: '3A · Th.8', title: 'Từ vựng mới & câu chữ 把 / 被' },
+        { id: 'h3_u2', week: '3A · Th.9', title: 'Đọc đoạn 150 chữ & +50 chữ viết' },
+        { id: 'h3_u3', week: '3A · Th.10', title: 'Công việc, công nghệ & kiểm tra 3A' },
+        { id: 'h3_u4', week: '3B · Th.11', title: 'Câu phức & viết câu theo tranh' },
+        { id: 'h3_u5', week: '3B · Th.12', title: 'Văn hóa & đủ 1.000 từ, 250 chữ viết' },
+        { id: 'h3_u6', week: '3B · Th.13', title: 'Chuyên sâu Khẩu ngữ 15p (nói 90s)' },
+        { id: 'h3_u7', week: '3B · Th.14', title: 'Thi thử trọn bộ Viết + Nói (HSK Mock)' }
+      ]
+    }
+  };
+
+  const FLASHCARDS = [
+    { id: 'c1', level: 'hsk1', hanzi: '白天', pinyin: 'báitiān', meaning: 'Ban ngày', hanviet: 'Bạch thiên', example: '我白天在公司工作。' },
+    { id: 'c2', level: 'hsk1', hanzi: '包子', pinyin: 'bāozi', meaning: 'Bánh bao', hanviet: 'Bao tử (bánh có vỏ bọc, tránh nhầm dạ dày)', example: '早上我吃了两个包子。' },
+    { id: 'c3', level: 'hsk1', hanzi: '公司', pinyin: 'gōngsī', meaning: 'Công ty', hanviet: 'Công ty', example: '我的公司离家很近。' },
+    { id: 'c4', level: 'hsk1', hanzi: '工作', pinyin: 'gōngzuò', meaning: 'Công việc / Làm việc', hanviet: 'Công tác', example: '你每天工作几个小时？' },
+    { id: 'c5', level: 'hsk1', hanzi: '手机', pinyin: 'shǒujī', meaning: 'Điện thoại di động', hanviet: 'Thủ cơ', example: '睡觉前不要一直看手机。' },
+    { id: 'c6', level: 'hsk1', hanzi: '爱', pinyin: 'ài', meaning: 'Yêu, thích', hanviet: 'Ái', example: '我爱喝热茶。' },
+    { id: 'c7', level: 'hsk2', hanzi: '爱好', pinyin: 'àihào', meaning: 'Sở thích', hanviet: 'Ái hảo', example: '你的业余爱好是什么？' },
+    { id: 'c8', level: 'hsk2', hanzi: '帮', pinyin: 'bāng', meaning: 'Giúp đỡ', hanviet: 'Bang', example: '请帮我看看这个句子。' },
+    { id: 'c9', level: 'hsk2', hanzi: '足球', pinyin: 'zúqiú', meaning: 'Bóng đá', hanviet: 'Túc cầu', example: '周末我和同事去踢足球。' },
+    { id: 'c10', level: 'hsk2', hanzi: '白色', pinyin: 'báisè', meaning: 'Màu trắng', hanviet: 'Bạch sắc', example: '他今天穿了一件白色衬衫。' },
+    { id: 'c11', level: 'hsk2', hanzi: '班', pinyin: 'bān', meaning: 'Lớp học / Ca làm việc', hanviet: 'Ban', example: '我每天晚上六点下班。' },
+    { id: 'c12', level: 'hsk2', hanzi: '啊', pinyin: 'a', meaning: 'A / À (trợ từ ngữ khí)', hanviet: 'A (trợ từ cảm thán)', example: '今天天气真好啊！' },
+    { id: 'c13', level: 'hsk3', hanzi: '安静', pinyin: 'ānjìng', meaning: 'Yên tĩnh', hanviet: 'An tĩnh', example: '晚上十点以后房间很安静。' },
+    { id: 'c14', level: 'hsk3', hanzi: '安全', pinyin: 'ānquán', meaning: 'An toàn', hanviet: 'An toàn', example: '回家路上请注意安全。' },
+    { id: 'c15', level: 'hsk3', hanzi: '爱人', pinyin: 'àiren', meaning: 'Vợ / Chồng', hanviet: 'Ái nhân', example: '周末我和爱人一起做饭。' },
+    { id: 'c16', level: 'hsk3', hanzi: '矮', pinyin: 'ǎi', meaning: 'Thấp, lùn', hanviet: 'Ải', example: '这棵树比那棵矮一点。' },
+    { id: 'c17', level: 'hsk3', hanzi: '习惯', pinyin: 'xíguàn', meaning: 'Thói quen', hanviet: 'Tập quán', example: '我已经习惯睡前学汉语了。' },
+    { id: 'c18', level: 'hsk3', hanzi: '锻炼', pinyin: 'duànliàn', meaning: 'Rèn luyện', hanviet: 'Đoán luyện', example: '工作再忙也要锻炼身体。' }
+  ];
+
+  const BUILTIN_CARD_IDS = new Set(FLASHCARDS.map(c => c.id));
+
+  const RESOURCES = [
+    { cat: 'official', tag: 'Chuẩn 3.0', name: 'Giáo trình New HSK (FLTRP)', url: 'https://hoc-ba.edu.vn/cam-nang-hsk-hskk/giao-trinh-new-hsk-3-0', desc: 'Bộ sách chính thống bản 2025, đã có bản tiếng Việt.' },
+    { cat: 'official', tag: 'App CTI', name: 'HSK GO & HSK Mock', url: 'https://hskmock.com/en/blog/618.html', desc: 'Học HSK 1–3 trên điện thoại và thi thử chuẩn 3.0.' },
+    { cat: 'official', tag: 'Từ vựng', name: 'Danh sách 300–500–1.000 từ', url: 'https://www.saymei.app/tools/hsk-vocabulary-list', desc: 'Tải CSV/PDF bản 2025 nhập thẳng vào Anki.' },
+    { cat: 'github', tag: 'GitHub', name: 'Anki + Review Heatmap (5 thẻ/ngày)', url: 'https://github.com/thomashirtz/awesome-chinese-learning', desc: 'Cấu hình nhẹ cho người đi làm + giữ chuỗi trực quan.' },
+    { cat: 'github', tag: 'GitHub', name: 'Zhongwen Pop-up Dictionary', url: 'https://github.com/thomashirtz/awesome-chinese-learning', desc: 'Hover tra từ trên web/Netflix, nhấn R lưu về Anki.' },
+    { cat: 'github', tag: 'GitHub', name: 'Pleco & Podcast Addict', url: 'https://github.com/thomashirtz/awesome-chinese-learning', desc: 'Tra bộ thủ và hẹn giờ tắt audio trước khi ngủ.' }
+  ];
+
+  const BADGES = [
+    { id: 'b1', name: 'Khởi hành (1 buổi)', req: s => s.totalSessions >= 1, icon: 'sparkles' },
+    { id: 'b2', name: 'Tuần đầu (7 ngày)', req: s => s.bestStreak >= 7, icon: 'flame' },
+    { id: 'b3', name: 'Bền bỉ (14 ngày)', req: s => s.bestStreak >= 14, icon: 'shield' },
+    { id: 'b4', name: 'Thói quen (30 ngày)', req: s => s.bestStreak >= 30, icon: 'crown' },
+    { id: 'b5', name: 'Lên bài (3 chặng)', req: s => s.completedUnitsCount >= 3, icon: 'book-marked' },
+    { id: 'b6', name: 'Chăm ôn (10 thẻ)', req: s => s.reviewedCards >= 10, icon: 'layers' }
+  ];
+
+  const MODE_XP = { full60: 50, tired15: 20, freeze: 0 };
+  const MODE_MINS = { full60: 60, tired15: 15, freeze: 0 };
+
+  let state = {
+    theme: 'dark',
+    activeTab: 'today',
+    timerMode: 'full60',
+    currentBlockIndex: 0,
+    secondsRemaining: 600,
+    soundEnabled: true,
+    checkedDates: {},
+    todayTasks: {},
+    todayTasksDate: '',
+    completedUnits: {},
+    activeLevel: 'hsk1',
+    flashcardLevel: 'all',
+    flashcardIndex: 0,
+    flashcardFlipped: false,
+    hidePinyin: false,
+    cardRatings: {},
+    customCards: [],
+    freezesRemaining: 2,
+    xp: 0
+  };
+
+  let timerRunning = false;
+  let timerInterval = null;
+  let timerEndTime = null;
+  let toastTimeout = null;
+  let currentResFilter = 'all';
+  let sessionReviewed = 0;
+  let sharedAudioCtx = null;
+  let activeModalId = null;
+  let lastFocusedEl = null;
+
+  function formatDateKey(d) {
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  }
+
+  function getTodayKey() { return formatDateKey(new Date()); }
+
+  function ensureTodayTasksFresh() {
+    const today = getTodayKey();
+    if (state.todayTasksDate !== today) {
+      state.todayTasks = {};
+      state.todayTasksDate = today;
+      saveState();
+    }
+  }
+
+  function loadState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) state = Object.assign({}, state, JSON.parse(raw));
+    } catch (e) {}
+    ensureTodayTasksFresh();
+  }
+
+  function saveState() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+  }
+
+  function showToast(msg) {
+    const el = document.getElementById('toast');
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.remove('opacity-0', '-translate-y-2');
+    el.classList.add('opacity-100', 'translate-y-0');
+    if (toastTimeout) clearTimeout(toastTimeout);
+    toastTimeout = setTimeout(() => {
+      el.classList.remove('opacity-100', 'translate-y-0');
+      el.classList.add('opacity-0', '-translate-y-2');
+    }, 2400);
+  }
+
+  /* Singleton AudioContext unlocked in user gesture (fixes iOS Safari silent chime + leak) */
+  function unlockAudio() {
+    if (!state.soundEnabled) return;
+    try {
+      const AudioCtx = window.AudioContext || window.webkitAudioContext;
+      if (!AudioCtx) return;
+      if (!sharedAudioCtx) sharedAudioCtx = new AudioCtx();
+      if (sharedAudioCtx.state === 'suspended') {
+        sharedAudioCtx.resume().catch(() => {});
+      }
+    } catch (e) {}
+  }
+
+  function playGentleChime() {
+    if (!state.soundEnabled) return;
+    try {
+      const AudioCtx = window.AudioContext || window.webkitAudioContext;
+      if (!AudioCtx) return;
+      if (!sharedAudioCtx) sharedAudioCtx = new AudioCtx();
+      const ctx = sharedAudioCtx;
+      const playTone = () => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(528, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(660, ctx.currentTime + 0.25);
+        gain.gain.setValueAtTime(0.08, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.7);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        osc.stop(ctx.currentTime + 0.75);
+      };
+      if (ctx.state === 'suspended') {
+        ctx.resume().then(playTone).catch(() => {});
+      } else {
+        playTone();
+      }
+    } catch (e) {}
+  }
+
+  /* RFC 4180 CSV/TSV state-machine parser (preserves empty columns & quoted commas/escaped quotes) */
+  function parseCsvRow(line, sep) {
+    const out = [];
+    let cur = '';
+    let inQuotes = false;
+    for (let i = 0; i < line.length; i++) {
+      const ch = line[i];
+      if (inQuotes) {
+        if (ch === '"') {
+          if (i + 1 < line.length && line[i + 1] === '"') {
+            cur += '"';
+            i++;
+          } else {
+            inQuotes = false;
+          }
+        } else {
+          cur += ch;
+        }
+      } else {
+        if (ch === '"' && cur.trim().length === 0) {
+          cur = '';
+          inQuotes = true;
+        } else if (ch === sep) {
+          out.push(cur.trim());
+          cur = '';
+        } else {
+          cur += ch;
+        }
+      }
+    }
+    out.push(cur.trim());
+    return out;
+  }
+
+  function parseCsvLines(text) {
+    const lines = text.split(/\r?\n/).filter(l => l.trim().length > 0);
+    const added = [];
+    lines.forEach((line, idx) => {
+      const sep = line.includes('\t') ? '\t' : ',';
+      const parts = parseCsvRow(line, sep);
+      if (parts.length < 2) return;
+      const hanzi = parts[0];
+      const lower = hanzi.toLowerCase();
+      if (!hanzi || lower === 'hanzi' || lower === 'word' || lower === 'simplified') return;
+      const pinyin = parts[1] || '';
+      const meaning = parts[2] || 'Từ mới đã nhập';
+      const rawLv = (parts[3] || '').toLowerCase();
+      const level = ['hsk1', 'hsk2', 'hsk3'].includes(rawLv)
+        ? rawLv
+        : (rawLv === '1' ? 'hsk1' : rawLv === '2' ? 'hsk2' : rawLv === '3' ? 'hsk3' : 'hsk1');
+      added.push({
+        id: 'u_' + Date.now() + '_' + idx,
+        level,
+        hanzi,
+        pinyin,
+        meaning,
+        hanviet: 'Từ tự nhập (CSV)',
+        example: parts[4] || ''
+      });
+    });
+    return added;
+  }
+
+  /* Centralized date-mode mutator (consistent XP & freeze accounting across Check-in and Heatmap) */
+  function setDateMode(key, nextMode) {
+    const prev = state.checkedDates[key] || null;
+    const prevMode = prev ? prev.mode : null;
+    if (prevMode === nextMode) return { ok: true, changed: false };
+
+    // Validate freeze availability before mutating
+    if (nextMode === 'freeze' && prevMode !== 'freeze') {
+      if (state.freezesRemaining <= 0) {
+        return { ok: false, reason: 'no_freeze' };
+      }
+    }
+
+    // Restore freeze if moving away from freeze
+    if (prevMode === 'freeze' && nextMode !== 'freeze') {
+      state.freezesRemaining += 1;
+    }
+    // Consume freeze if moving into freeze
+    if (nextMode === 'freeze' && prevMode !== 'freeze') {
+      state.freezesRemaining = Math.max(0, state.freezesRemaining - 1);
+    }
+
+    // Adjust XP cleanly by exact delta
+    const prevXp = prevMode ? (MODE_XP[prevMode] || 0) : 0;
+    const nextXp = nextMode ? (MODE_XP[nextMode] || 0) : 0;
+    state.xp = Math.max(0, state.xp + (nextXp - prevXp));
+
+    if (nextMode) {
+      state.checkedDates[key] = { mode: nextMode, minutes: MODE_MINS[nextMode] || 0 };
+    } else {
+      delete state.checkedDates[key];
+    }
+    return { ok: true, changed: true };
+  }
+
+  /* Streak counts active study days; freeze days bridge gaps without adding +1 to study streak */
+  function computeMetrics() {
+    const keys = Object.keys(state.checkedDates).sort();
+    let totalSessions = 0;
+    let totalMinutes = 0;
+    keys.forEach(k => {
+      const item = state.checkedDates[k];
+      if (item && item.mode !== 'freeze') {
+        totalSessions += 1;
+        totalMinutes += (item.minutes || 0);
+      }
+    });
+
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+    let cursor = new Date(today);
+    if (!state.checkedDates[formatDateKey(cursor)]) cursor.setDate(cursor.getDate() - 1);
+    let currentStreak = 0;
+    while (state.checkedDates[formatDateKey(cursor)]) {
+      const rec = state.checkedDates[formatDateKey(cursor)];
+      if (rec.mode !== 'freeze') currentStreak += 1;
+      cursor.setDate(cursor.getDate() - 1);
+    }
+
+    let bestStreak = 0;
+    let run = 0;
+    let prevDate = null;
+    keys.forEach(k => {
+      const p = k.split('-').map(Number);
+      const d = new Date(p[0], p[1] - 1, p[2]);
+      const rec = state.checkedDates[k];
+      const inc = rec && rec.mode !== 'freeze' ? 1 : 0;
+      if (prevDate) {
+        const diff = Math.round((d - prevDate) / 86400000);
+        if (diff === 1) run += inc;
+        else if (diff > 1) run = inc;
+      } else {
+        run = inc;
+      }
+      if (run > bestStreak) bestStreak = run;
+      prevDate = d;
+    });
+
+    return {
+      totalSessions,
+      totalMinutes,
+      currentStreak,
+      bestStreak,
+      completedUnitsCount: Object.values(state.completedUnits).filter(Boolean).length,
+      reviewedCards: Object.keys(state.cardRatings).length
+    };
+  }
+
+  function getRankTitle(xp) {
+    if (xp >= 1500) return 'Chiến binh HSK 3';
+    if (xp >= 700) return 'Học viên HSK 2';
+    if (xp >= 250) return 'Giữ chuỗi HSK 1';
+    return 'Tân binh HSK 1';
+  }
+
+  function applyTheme() {
+    const isDark = state.theme === 'dark';
+    document.documentElement.classList.toggle('dark', isDark);
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', isDark ? '#0E1110' : '#F4F1EA');
+  }
+
+  /* Modal accessibility helpers (Esc, backdrop click, focus trap) */
+  function openModal(id) {
+    const modal = document.getElementById(id);
+    if (!modal) return;
+    lastFocusedEl = document.activeElement;
+    activeModalId = id;
+    modal.classList.remove('hidden');
+    refreshIcons();
+    const firstFocusable = modal.querySelector('button, [href], input:not([type="hidden"]), textarea, [tabindex]:not([tabindex="-1"])');
+    if (firstFocusable) firstFocusable.focus();
+  }
+
+  function closeModal(id) {
+    const modal = document.getElementById(id);
+    if (!modal) return;
+    modal.classList.add('hidden');
+    if (activeModalId === id) activeModalId = null;
+    if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') {
+      lastFocusedEl.focus();
+      lastFocusedEl = null;
+    }
+  }
+
+  function renderHeaderAndStats() {
+    const m = computeMetrics();
+    document.getElementById('hdr-streak').textContent = m.currentStreak;
+    document.getElementById('stat-streak').textContent = m.currentStreak;
+    document.getElementById('stat-best').textContent = m.bestStreak;
+    document.getElementById('stat-xp').textContent = state.xp;
+    document.getElementById('stat-rank').textContent = getRankTitle(state.xp);
+    document.getElementById('stat-sessions').textContent = m.totalSessions;
+    document.getElementById('stat-hours').textContent = (m.totalMinutes / 60).toFixed(1);
+    document.getElementById('freeze-btn-count').textContent = state.freezesRemaining;
+
+    const todayRec = state.checkedDates[getTodayKey()];
+    const pill = document.getElementById('today-status-pill');
+    if (todayRec) {
+      if (todayRec.mode === 'full60') {
+        pill.textContent = 'Xong 60p ✓';
+        pill.className = 'px-2.5 py-1 rounded-full text-[11px] font-semibold bg-[#2E8B6E]/20 border border-[#2E8B6E]/40 text-[#247259] dark:text-[#2E8B6E]';
+      } else if (todayRec.mode === 'tired15') {
+        pill.textContent = 'Giữ chuỗi 15p ✓';
+        pill.className = 'px-2.5 py-1 rounded-full text-[11px] font-semibold bg-[#D4A359]/18 border border-[#D4A359]/40 text-[#A67934] dark:text-[#D4A359]';
+      } else {
+        pill.textContent = 'Đóng băng ❄️';
+        pill.className = 'px-2.5 py-1 rounded-full text-[11px] font-semibold lacquer-inset text-muted';
+      }
+    } else {
+      pill.textContent = 'Chưa điểm danh';
+      pill.className = 'px-2.5 py-1 rounded-full text-[11px] font-semibold lacquer-inset text-muted';
+    }
+
+    const milestones = [7, 14, 30, 60, 100];
+    const nextTarget = milestones.find(x => m.currentStreak < x) || 100;
+    const pct = Math.min(100, Math.round((m.currentStreak / nextTarget) * 100));
+    document.getElementById('milestone-label').textContent = `${m.currentStreak}/${nextTarget} ngày`;
+    document.getElementById('milestone-bar').style.width = `${pct}%`;
+
+    document.getElementById('badges-grid').innerHTML = BADGES.map(b => {
+      const ok = b.req(m);
+      return `
+        <div title="${b.name}" class="h-9 rounded-xl border flex items-center justify-center transition ${ok
+          ? 'border-[#D4A359]/50 bg-[#D4A359]/15 text-[#D4A359]'
+          : 'border-[#D8D2C5] dark:border-[#262F2B] bg-[#EAE6DD]/60 dark:bg-[#1C2320]/60 text-muted opacity-45'}">
+          <i data-lucide="${b.icon}" class="w-4 h-4"></i>
+        </div>
+      `;
+    }).join('');
+  }
+
+  function renderTabs() {
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      const isAct = btn.dataset.tab === state.activeTab;
+      btn.className = `tab-btn flex flex-col items-center justify-center py-1.5 rounded-2xl gap-1 transition ${
+        isAct
+          ? 'text-[#247259] dark:text-[#2E8B6E] bg-[#2E8B6E]/12'
+          : 'text-muted hover:text-[#181F1C] dark:hover:text-[#EAE6DF]'
+      }`;
+    });
+    document.querySelectorAll('.tab-panel').forEach(p => {
+      p.classList.toggle('hidden', p.id !== `panel-${state.activeTab}`);
+    });
+  }
+
+  function renderTimer() {
+    ensureTodayTasksFresh();
+    const blocks = TIMER_MODES[state.timerMode];
+    if (state.currentBlockIndex >= blocks.length) state.currentBlockIndex = 0;
+    const active = blocks[state.currentBlockIndex];
+
+    const btn60 = document.getElementById('mode-full60');
+    const btn15 = document.getElementById('mode-tired15');
+    btn60.className = `px-2.5 py-1 rounded-lg transition ${state.timerMode === 'full60' ? 'bg-[#FCFBF8] dark:bg-[#161B19] text-[#181F1C] dark:text-[#EAE6DF] shadow-sm' : 'text-muted'}`;
+    btn15.className = `px-2.5 py-1 rounded-lg transition ${state.timerMode === 'tired15' ? 'bg-[#FCFBF8] dark:bg-[#161B19] text-[#181F1C] dark:text-[#EAE6DF] shadow-sm' : 'text-muted'}`;
+
+    const blocksEl = document.getElementById('timer-blocks');
+    blocksEl.className = `grid gap-1.5 pt-4 mt-4 border-t border-[#D8D2C5]/70 dark:border-[#262F2B] ${blocks.length === 4 ? 'grid-cols-4' : 'grid-cols-2'}`;
+    blocksEl.innerHTML = blocks.map((b, idx) => {
+      const isCur = idx === state.currentBlockIndex;
+      const isDone = !!state.todayTasks[b.id];
+      return `
+        <button type="button" data-block-idx="${idx}" class="block-pill px-2 py-2 rounded-xl border text-center transition ${
+          isCur
+            ? 'border-[#D4A359] bg-[#D4A359]/12'
+            : isDone
+              ? 'border-[#2E8B6E]/50 bg-[#2E8B6E]/10'
+              : 'border-[#D8D2C5] dark:border-[#262F2B]'
+        }">
+          <div class="text-[10px] font-mono ${isCur ? 'text-[#A67934] dark:text-[#D4A359] font-semibold' : 'text-muted'}">${b.mins}p${isDone ? ' ✓' : ''}</div>
+          <div class="text-[11px] font-semibold truncate mt-0.5">${b.label}</div>
+        </button>
+      `;
+    }).join('');
+
+    const totalSec = active.mins * 60;
+    const mins = Math.floor(state.secondsRemaining / 60);
+    const secs = state.secondsRemaining % 60;
+    document.getElementById('timer-display').textContent = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+    document.getElementById('timer-block-badge').textContent = `Chặng ${state.currentBlockIndex + 1} / ${blocks.length}`;
+    document.getElementById('timer-block-title').textContent = active.title;
+    document.getElementById('timer-block-desc').textContent = active.desc;
+
+    const circ = 502.65;
+    const progress = totalSec > 0 ? (1 - state.secondsRemaining / totalSec) : 0;
+    document.getElementById('timer-ring').style.strokeDashoffset = (circ * (1 - progress)).toFixed(2);
+
+    const toggleBtn = document.getElementById('btn-timer-toggle');
+    toggleBtn.innerHTML = timerRunning
+      ? '<i data-lucide="pause" class="w-4 h-4"></i><span>Tạm dừng</span>'
+      : '<i data-lucide="play" class="w-4 h-4"></i><span>Bắt đầu</span>';
+  }
+
+  /* Calendar-aligned 12-week heatmap: Row 1 = Monday (T2), Row 7 = Sunday (CN) */
+  function renderHeatmap() {
+    const grid = document.getElementById('heatmap-grid');
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+
+    const startDate = new Date(today);
+    startDate.setDate(today.getDate() - 83);
+    const startOffset = (startDate.getDay() + 6) % 7; // Mon=0 .. Sun=6
+    const totalCells = startOffset + 84;
+    const endPad = (7 - (totalCells % 7)) % 7;
+
+    const cells = [];
+    for (let p = 0; p < startOffset; p++) {
+      cells.push('<span class="w-[22px] h-[22px] block" aria-hidden="true"></span>');
+    }
+
+    for (let i = 83; i >= 0; i--) {
+      const d = new Date(today);
+      d.setDate(today.getDate() - i);
+      const key = formatDateKey(d);
+      const rec = state.checkedDates[key];
+      const editable = i <= 14; // Synced with 14-day demo window
+      let colorCls = 'bg-[#E2DDD2] dark:bg-[#1E2623]';
+      let statusLabel = 'Nghỉ';
+      if (rec) {
+        if (rec.mode === 'full60') { colorCls = 'bg-[#2E8B6E]'; statusLabel = '60p chuẩn'; }
+        else if (rec.mode === 'tired15') { colorCls = 'bg-[#D4A359]'; statusLabel = '15p tăng ca'; }
+        else { colorCls = 'bg-[#6E7D77]'; statusLabel = 'Đóng băng'; }
+      }
+      const isToday = i === 0;
+      cells.push(`
+        <button type="button" data-date="${key}" data-editable="${editable ? '1' : '0'}" data-status="${statusLabel}"
+          class="heatmap-cell w-[22px] h-[22px] rounded-[5px] ${colorCls} ${isToday ? 'ring-2 ring-[#D4A359] ring-offset-1 ring-offset-[#FCFBF8] dark:ring-offset-[#161B19]' : ''} ${editable ? 'cursor-pointer' : 'cursor-default'}"
+          title="${key}: ${statusLabel}"></button>
+      `);
+    }
+
+    for (let e = 0; e < endPad; e++) {
+      cells.push('<span class="w-[22px] h-[22px] block" aria-hidden="true"></span>');
+    }
+
+    grid.innerHTML = cells.join('');
+  }
+
+  function renderRoadmap() {
+    document.querySelectorAll('.level-btn').forEach(btn => {
+      const isAct = btn.dataset.level === state.activeLevel;
+      btn.className = `level-btn py-2 rounded-xl transition ${isAct ? 'bg-[#FCFBF8] dark:bg-[#161B19] text-[#A67934] dark:text-[#D4A359] shadow-sm' : 'text-muted'}`;
+    });
+
+    const data = ROADMAP_DATA[state.activeLevel];
+    document.getElementById('level-summary').innerHTML = `
+      <div class="p-3 rounded-xl lacquer-inset"><div class="text-[10px] text-muted">Từ vựng</div><div class="text-sm font-bold text-[#A67934] dark:text-[#D4A359]">${data.vocab}</div></div>
+      <div class="p-3 rounded-xl lacquer-inset"><div class="text-[10px] text-muted">Nhận diện</div><div class="text-sm font-bold">${data.readChars}</div></div>
+      <div class="p-3 rounded-xl lacquer-inset"><div class="text-[10px] text-muted">Viết tay</div><div class="text-sm font-bold">${data.writeChars}</div></div>
+      <div class="p-3 rounded-xl lacquer-inset"><div class="text-[10px] text-muted">Kỳ thi</div><div class="text-xs font-bold mt-0.5">${data.exam}</div></div>
+    `;
+
+    const total = data.units.length;
+    const done = data.units.filter(u => state.completedUnits[u.id]).length;
+    const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+    document.getElementById('level-progress-text').textContent = `${data.title} (${done}/${total} chặng)`;
+    document.getElementById('level-progress-pct').textContent = `${pct}%`;
+    document.getElementById('level-progress-bar').style.width = `${pct}%`;
+
+    document.getElementById('roadmap-units').innerHTML = data.units.map(u => {
+      const checked = !!state.completedUnits[u.id];
+      return `
+        <label class="flex items-center gap-2.5 p-3 min-h-[48px] rounded-2xl border cursor-pointer transition ${
+          checked
+            ? 'border-[#2E8B6E]/45 bg-[#2E8B6E]/10'
+            : 'border-[#D8D2C5] dark:border-[#262F2B]'
+        }">
+          <input type="checkbox" data-unit-id="${u.id}" ${checked ? 'checked' : ''} class="unit-cb w-4 h-4 accent-[#2E8B6E] rounded shrink-0">
+          <span class="font-mono text-[10px] px-1.5 py-0.5 rounded lacquer-inset text-[#A67934] dark:text-[#D4A359] font-semibold shrink-0">${u.week}</span>
+          <span class="text-xs font-medium flex-1 leading-snug ${checked ? 'line-through text-muted' : ''}">${u.title}</span>
+          ${checked ? '<span class="text-[10px] font-mono text-[#2E8B6E] shrink-0">+30</span>' : ''}
+        </label>
+      `;
+    }).join('');
+  }
+
+  function getAllCards() {
+    return FLASHCARDS.concat(Array.isArray(state.customCards) ? state.customCards : []);
+  }
+
+  function getFilteredCards() {
+    const all = getAllCards();
+    return state.flashcardLevel === 'all' ? all : all.filter(c => c.level === state.flashcardLevel);
+  }
+
+  function renderFlashcards() {
+    document.querySelectorAll('.fc-level-btn').forEach(btn => {
+      const isAct = btn.dataset.fcLevel === state.flashcardLevel;
+      btn.className = `fc-level-btn px-2.5 py-1.5 rounded-lg transition ${isAct ? 'bg-[#FCFBF8] dark:bg-[#161B19] text-[#A67934] dark:text-[#D4A359] shadow-sm' : 'text-muted'}`;
+    });
+    document.getElementById('btn-toggle-pinyin').textContent = `Cai Pinyin: ${state.hidePinyin ? 'Bật' : 'Tắt'}`;
+
+    const deck = getFilteredCards();
+    if (deck.length === 0) {
+      document.getElementById('fc-badge').textContent = state.flashcardLevel.toUpperCase();
+      document.getElementById('fc-counter').textContent = '0 / 0';
+      document.getElementById('fc-hanzi').textContent = '—';
+      document.getElementById('fc-pinyin').textContent = 'Chưa có thẻ ở cấp này — bấm + CSV';
+      document.getElementById('fc-back').classList.add('hidden');
+      document.getElementById('fc-tap-hint').classList.add('hidden');
+      document.getElementById('fc-reviewed-count').textContent = sessionReviewed;
+      return;
+    }
+
+    if (state.flashcardIndex >= deck.length) state.flashcardIndex = 0;
+    const card = deck[state.flashcardIndex];
+
+    document.getElementById('fc-badge').textContent = card.level.toUpperCase();
+    document.getElementById('fc-counter').textContent = `${state.flashcardIndex + 1} / ${deck.length}`;
+    document.getElementById('fc-hanzi').textContent = card.hanzi;
+
+    const pinyinEl = document.getElementById('fc-pinyin');
+    if (state.hidePinyin && !state.flashcardFlipped) {
+      pinyinEl.textContent = '•••';
+      pinyinEl.className = 'text-sm font-mono text-muted mt-1';
+    } else {
+      pinyinEl.textContent = card.pinyin;
+      pinyinEl.className = 'text-lg font-mono text-[#A67934] dark:text-[#D4A359]';
+    }
+
+    document.getElementById('fc-meaning').textContent = card.meaning;
+    document.getElementById('fc-hanviet').textContent = `Hán–Việt: ${card.hanviet}`;
+    document.getElementById('fc-example').textContent = card.example;
+    document.getElementById('fc-back').classList.toggle('hidden', !state.flashcardFlipped);
+    document.getElementById('fc-tap-hint').classList.toggle('hidden', state.flashcardFlipped);
+    document.getElementById('fc-reviewed-count').textContent = sessionReviewed;
+  }
+
+  /* Pure render function: ZERO event listener binding inside */
+  function renderResources(filter) {
+    const activeFilter = filter || 'all';
+    document.querySelectorAll('.res-filter-btn').forEach(btn => {
+      const isAct = btn.dataset.resFilter === activeFilter;
+      btn.className = `res-filter-btn py-1.5 rounded-xl transition ${isAct ? 'bg-[#FCFBF8] dark:bg-[#161B19] text-[#A67934] dark:text-[#D4A359] shadow-sm' : 'text-muted'}`;
+    });
+
+    const list = activeFilter === 'all' ? RESOURCES : RESOURCES.filter(r => r.cat === activeFilter);
+    document.getElementById('resources-grid').innerHTML = list.map(r => `
+      <a href="${r.url}" target="_blank" rel="noopener noreferrer" class="group flex items-start justify-between gap-3 p-3.5 rounded-2xl lacquer-inset active:scale-[0.99] transition">
+        <div class="min-w-0">
+          <span class="text-[10px] font-mono font-semibold px-2 py-0.5 rounded ${r.cat === 'official' ? 'bg-[#2E8B6E]/20 text-[#247259] dark:text-[#2E8B6E]' : 'bg-[#D4A359]/18 text-[#A67934] dark:text-[#D4A359]'}">${r.tag}</span>
+          <h3 class="text-xs font-bold mt-1.5">${r.name}</h3>
+          <p class="text-[11px] text-muted mt-0.5 leading-relaxed">${r.desc}</p>
+        </div>
+        <i data-lucide="arrow-up-right" class="w-4 h-4 text-muted shrink-0 mt-1"></i>
+      </a>
+    `).join('');
+  }
+
+  function refreshIcons() {
+    if (window.lucide && typeof window.lucide.createIcons === 'function') window.lucide.createIcons();
+  }
+
+  function renderAll() {
+    applyTheme();
+    renderHeaderAndStats();
+    renderTabs();
+    renderTimer();
+    renderHeatmap();
+    renderRoadmap();
+    renderFlashcards();
+    renderResources(currentResFilter);
+    refreshIcons();
+  }
+
+  function stopTimer() {
+    if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+    timerRunning = false;
+    timerEndTime = null;
+  }
+
+  function tickTimer() {
+    if (!timerRunning || !timerEndTime) return;
+    const rem = Math.max(0, Math.ceil((timerEndTime - Date.now()) / 1000));
+    if (rem !== state.secondsRemaining) {
+      state.secondsRemaining = rem;
+      if (rem === 0) {
+        stopTimer();
+        playGentleChime();
+        ensureTodayTasksFresh();
+        const blocks = TIMER_MODES[state.timerMode];
+        const cur = blocks[state.currentBlockIndex];
+        state.todayTasks[cur.id] = true;
+        if (state.currentBlockIndex < blocks.length - 1) {
+          state.currentBlockIndex += 1;
+          state.secondsRemaining = blocks[state.currentBlockIndex].mins * 60;
+          showToast(`Xong ${cur.label}! Sang chặng tiếp theo.`);
+        } else {
+          doCheckIn(state.timerMode);
+        }
+        saveState();
+        renderTimer();
+        refreshIcons();
+        return;
+      }
+      renderTimer();
+    }
+  }
+
+  function doCheckIn(mode) {
+    const key = getTodayKey();
+    const res = setDateMode(key, mode);
+    if (!res.ok) {
+      if (res.reason === 'no_freeze') showToast('Hết lượt đóng băng tháng này!');
+      return;
+    }
+    if (mode === 'freeze') {
+      showToast('Đã đóng băng chuỗi hôm nay ❄️');
+    } else {
+      showToast(mode === 'full60' ? 'Điểm danh 60p thành công (+50 XP)!' : 'Giữ chuỗi 15p thành công (+20 XP)!');
+      if (typeof window.confetti === 'function') {
+        window.confetti({ particleCount: 50, spread: 55, origin: { y: 0.7 }, colors: ['#2E8B6E', '#D4A359', '#EAE6DF'] });
+      }
+    }
+    saveState();
+    renderHeaderAndStats();
+    renderHeatmap();
+    refreshIcons();
+  }
+
+  function bindEvents() {
+    const now = new Date();
+    document.getElementById('today-date-label').textContent = now.toLocaleDateString('vi-VN', { weekday: 'short', day: '2-digit', month: '2-digit' });
+    const clockEl = document.getElementById('ios-clock');
+    if (clockEl) {
+      clockEl.textContent = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+    }
+
+    // Immediate catch-up when returning from background tab / locked iPhone screen
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden && timerRunning) tickTimer();
+    });
+
+    // Global keyboard handler for modal Esc + Focus Trap
+    document.addEventListener('keydown', e => {
+      if (!activeModalId) return;
+      if (e.key === 'Escape') {
+        closeModal(activeModalId);
+        return;
+      }
+      if (e.key === 'Tab') {
+        const modal = document.getElementById(activeModalId);
+        if (!modal) return;
+        const focusables = Array.from(modal.querySelectorAll('button, [href], input:not([type="hidden"]), textarea, [tabindex]:not([tabindex="-1"])')).filter(el => !el.disabled && el.offsetParent !== null);
+        if (focusables.length === 0) return;
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
+    });
+
+    // Backdrop click to close modals
+    ['reset-modal', 'import-modal'].forEach(id => {
+      const overlay = document.getElementById(id);
+      overlay.addEventListener('click', e => {
+        if (e.target === overlay) closeModal(id);
+      });
+    });
+
+    document.getElementById('btn-theme-toggle').addEventListener('click', () => {
+      state.theme = state.theme === 'dark' ? 'light' : 'dark';
+      saveState();
+      applyTheme();
+    });
+
+    document.getElementById('btn-sound-toggle').addEventListener('click', () => {
+      state.soundEnabled = !state.soundEnabled;
+      if (state.soundEnabled) unlockAudio();
+      saveState();
+      showToast(state.soundEnabled ? 'Bật chuông báo' : 'Tắt chuông báo');
+      document.getElementById('btn-sound-toggle').innerHTML = state.soundEnabled
+        ? '<i data-lucide="volume-2" class="w-4 h-4"></i>'
+        : '<i data-lucide="volume-x" class="w-4 h-4"></i>';
+      refreshIcons();
+    });
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.activeTab = btn.dataset.tab;
+        if (state.activeTab === 'flashcards') {
+          sessionReviewed = 0;
+          renderFlashcards();
+        }
+        saveState();
+        renderTabs();
+        refreshIcons();
+      });
+    });
+
+    document.getElementById('mode-full60').addEventListener('click', () => {
+      stopTimer();
+      state.timerMode = 'full60';
+      state.currentBlockIndex = 0;
+      state.secondsRemaining = TIMER_MODES.full60[0].mins * 60;
+      saveState();
+      renderTimer();
+      refreshIcons();
+    });
+
+    document.getElementById('mode-tired15').addEventListener('click', () => {
+      stopTimer();
+      state.timerMode = 'tired15';
+      state.currentBlockIndex = 0;
+      state.secondsRemaining = TIMER_MODES.tired15[0].mins * 60;
+      saveState();
+      renderTimer();
+      refreshIcons();
+    });
+
+    document.getElementById('timer-blocks').addEventListener('click', e => {
+      const pill = e.target.closest('.block-pill');
+      if (!pill) return;
+      stopTimer();
+      const idx = Number(pill.dataset.blockIdx);
+      state.currentBlockIndex = idx;
+      state.secondsRemaining = TIMER_MODES[state.timerMode][idx].mins * 60;
+      saveState();
+      renderTimer();
+      refreshIcons();
+    });
+
+    document.getElementById('btn-timer-toggle').addEventListener('click', () => {
+      if (timerRunning) {
+        stopTimer();
+      } else {
+        unlockAudio(); // Unlock iOS Safari AudioContext inside user gesture
+        timerRunning = true;
+        timerEndTime = Date.now() + state.secondsRemaining * 1000;
+        timerInterval = setInterval(tickTimer, 250);
+      }
+      renderTimer();
+      refreshIcons();
+    });
+
+    document.getElementById('btn-timer-reset').addEventListener('click', () => {
+      stopTimer();
+      state.secondsRemaining = TIMER_MODES[state.timerMode][state.currentBlockIndex].mins * 60;
+      renderTimer();
+      refreshIcons();
+    });
+
+    document.getElementById('btn-timer-next').addEventListener('click', () => {
+      stopTimer();
+      ensureTodayTasksFresh();
+      const blocks = TIMER_MODES[state.timerMode];
+      state.todayTasks[blocks[state.currentBlockIndex].id] = true;
+      state.currentBlockIndex = (state.currentBlockIndex + 1) % blocks.length;
+      state.secondsRemaining = blocks[state.currentBlockIndex].mins * 60;
+      saveState();
+      renderTimer();
+      refreshIcons();
+    });
+
+    document.getElementById('btn-checkin-60').addEventListener('click', () => doCheckIn('full60'));
+    document.getElementById('btn-checkin-15').addEventListener('click', () => doCheckIn('tired15'));
+    document.getElementById('btn-checkin-freeze').addEventListener('click', () => doCheckIn('freeze'));
+
+    /* Heatmap click uses centralized setDateMode() for exact XP & freeze consistency */
+    const hmGrid = document.getElementById('heatmap-grid');
+    hmGrid.addEventListener('click', e => {
+      const cell = e.target.closest('.heatmap-cell');
+      if (!cell) return;
+      const key = cell.dataset.date;
+      if (cell.dataset.editable !== '1') {
+        document.getElementById('heatmap-hover-info').textContent = `${key} · ${cell.dataset.status}`;
+        return;
+      }
+      const cur = state.checkedDates[key];
+      const nextMode = !cur ? 'full60' : (cur.mode === 'full60' ? 'tired15' : null);
+      setDateMode(key, nextMode);
+      saveState();
+      renderHeaderAndStats();
+      renderHeatmap();
+      refreshIcons();
+      const updated = state.checkedDates[key];
+      const lbl = !updated ? 'Nghỉ' : (updated.mode === 'full60' ? '60p chuẩn' : '15p tăng ca');
+      document.getElementById('heatmap-hover-info').textContent = `${key} · ${lbl}`;
+    });
+
+    document.getElementById('btn-load-demo').addEventListener('click', () => {
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+      state.checkedDates = {};
+      state.xp = 0;
+      state.freezesRemaining = 2;
+      for (let i = 1; i <= 14; i++) {
+        const d = new Date(today);
+        d.setDate(today.getDate() - i);
+        const key = formatDateKey(d);
+        if (i === 5) setDateMode(key, 'tired15');
+        else if (i === 10) setDateMode(key, 'freeze');
+        else setDateMode(key, 'full60');
+      }
+      state.completedUnits['h1_u1'] = true;
+      state.completedUnits['h1_u2'] = true;
+      state.xp += 60;
+      saveState();
+      renderAll();
+      showToast('Đã nạp chuỗi mẫu 14 ngày!');
+    });
+
+    document.getElementById('btn-open-reset').addEventListener('click', () => openModal('reset-modal'));
+    document.getElementById('btn-cancel-reset').addEventListener('click', () => closeModal('reset-modal'));
+    document.getElementById('btn-confirm-reset').addEventListener('click', () => {
+      stopTimer();
+      state.checkedDates = {};
+      state.todayTasks = {};
+      state.todayTasksDate = getTodayKey();
+      state.completedUnits = {};
+      state.cardRatings = {};
+      state.customCards = [];
+      state.freezesRemaining = 2;
+      state.xp = 0;
+      sessionReviewed = 0;
+      saveState();
+      closeModal('reset-modal');
+      renderAll();
+      showToast('Đã đặt lại dữ liệu.');
+    });
+
+    document.querySelectorAll('.level-btn').forEach(btn => {
+      btn.addEventListener('click', () => { state.activeLevel = btn.dataset.level; saveState(); renderRoadmap(); });
+    });
+
+    document.getElementById('roadmap-units').addEventListener('change', e => {
+      const cb = e.target.closest('.unit-cb');
+      if (!cb) return;
+      state.completedUnits[cb.dataset.unitId] = cb.checked;
+      state.xp = Math.max(0, state.xp + (cb.checked ? 30 : -30));
+      saveState();
+      renderRoadmap();
+      renderHeaderAndStats();
+      refreshIcons();
+    });
+
+    document.querySelectorAll('.fc-level-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.flashcardLevel = btn.dataset.fcLevel;
+        state.flashcardIndex = 0;
+        state.flashcardFlipped = false;
+        sessionReviewed = 0;
+        renderFlashcards();
+      });
+    });
+
+    document.getElementById('btn-toggle-pinyin').addEventListener('click', () => {
+      state.hidePinyin = !state.hidePinyin;
+      saveState();
+      renderFlashcards();
+    });
+
+    const fcBox = document.getElementById('flashcard-box');
+    const flip = () => {
+      if (getFilteredCards().length === 0) return;
+      state.flashcardFlipped = !state.flashcardFlipped;
+      renderFlashcards();
+    };
+    fcBox.addEventListener('click', flip);
+    fcBox.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } });
+
+    document.getElementById('btn-speak-card').addEventListener('click', () => {
+      const deck = getFilteredCards();
+      if (deck.length === 0) return;
+      const card = deck[state.flashcardIndex];
+      if ('speechSynthesis' in window) {
+        try {
+          window.speechSynthesis.cancel();
+          const u = new SpeechSynthesisUtterance(card.hanzi);
+          u.lang = 'zh-CN';
+          u.rate = 0.85;
+          window.speechSynthesis.speak(u);
+        } catch (err) { showToast('Không thể phát âm trên trình duyệt này.'); }
+      }
+    });
+
+    document.querySelectorAll('.rate-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const deck = getFilteredCards();
+        if (deck.length === 0) return;
+        const card = deck[state.flashcardIndex];
+        const rating = btn.dataset.rate;
+        if (!state.cardRatings[card.id] && (rating === 'good' || rating === 'easy')) state.xp += 5;
+        state.cardRatings[card.id] = rating;
+        sessionReviewed += 1;
+        state.flashcardIndex = (state.flashcardIndex + 1) % deck.length;
+        state.flashcardFlipped = false;
+        saveState();
+        renderFlashcards();
+        renderHeaderAndStats();
+        refreshIcons();
+      });
+    });
+
+    /* CSV Import modal listeners bound ONCE in bindEvents() */
+    document.getElementById('btn-open-import').addEventListener('click', () => openModal('import-modal'));
+    document.getElementById('btn-close-import').addEventListener('click', () => closeModal('import-modal'));
+    document.getElementById('csv-file-input').addEventListener('change', e => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        document.getElementById('csv-paste-input').value = String(ev.target.result || '');
+        e.target.value = ''; // Allow re-selecting the exact same file
+        showToast('Đã đọc file — bấm "Nhập vào bộ thẻ" để lưu.');
+      };
+      reader.readAsText(file);
+    });
+    document.getElementById('btn-confirm-import').addEventListener('click', () => {
+      const raw = document.getElementById('csv-paste-input').value;
+      const parsed = parseCsvLines(raw);
+      if (parsed.length === 0) {
+        showToast('Chưa nhận diện được dòng hợp lệ (Chữ Hán, Pinyin, Nghĩa).');
+        return;
+      }
+      if (!Array.isArray(state.customCards)) state.customCards = [];
+      state.customCards = state.customCards.concat(parsed);
+      sessionReviewed = 0;
+      saveState();
+      document.getElementById('csv-paste-input').value = '';
+      closeModal('import-modal');
+      state.flashcardLevel = 'all';
+      state.flashcardIndex = getAllCards().length - parsed.length;
+      state.flashcardFlipped = false;
+      renderFlashcards();
+      showToast(`Đã nhập thành công ${parsed.length} thẻ mới!`);
+    });
+    document.getElementById('btn-clear-custom').addEventListener('click', () => {
+      state.customCards = [];
+      // Prune cardRatings belonging to deleted custom cards
+      Object.keys(state.cardRatings).forEach(id => {
+        if (!BUILTIN_CARD_IDS.has(id)) delete state.cardRatings[id];
+      });
+      sessionReviewed = 0;
+      saveState();
+      state.flashcardIndex = 0;
+      state.flashcardFlipped = false;
+      closeModal('import-modal');
+      renderFlashcards();
+      renderHeaderAndStats();
+      showToast('Đã xóa các thẻ tự nhập.');
+    });
+
+    document.querySelectorAll('.res-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentResFilter = btn.dataset.resFilter;
+        renderResources(currentResFilter);
+        refreshIcons();
+      });
+    });
+  }
+
+  /* Register Service Worker for offline use + installable PWA on any phone */
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js').catch(() => {});
+    });
+  }
+
+  loadState();
+  bindEvents();
+  renderAll();
+})();
+</script>
+</body>
+</html>
