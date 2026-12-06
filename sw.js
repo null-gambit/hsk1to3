@@ -5,7 +5,7 @@
  *  - stale-while-revalidate for cross-origin CDN (Tailwind/lucide/confetti) and Google Fonts
  *  - fallback to cached shell for navigation
  */
-const VERSION = 'hsk30-v6';
+const VERSION = 'hsk30-v7';
 const APP_SHELL = [
   'index.html',
   'hsk_3_nightly.html',
