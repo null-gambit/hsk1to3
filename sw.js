@@ -30,6 +30,7 @@ const APP_SHELL = [
   'src/domain/csv-backup.js',
   'src/domain/quiz-engine.js',
   'src/features/timer-view.js',
+  'src/features/heatmap-view.js',
   'src/features/flashcards-view.js',
   'src/features/roadmap-view.js',
   'src/features/stage-input.js',
