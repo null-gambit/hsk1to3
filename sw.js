@@ -5,7 +5,7 @@
  *  - stale-while-revalidate for cross-origin CDN (Tailwind/lucide/confetti) and Google Fonts
  *  - fallback to cached shell for navigation
  */
-const VERSION = 'hsk30-v7';
+const VERSION = 'hsk30-dev';
 const APP_SHELL = [
   'index.html',
   'hsk_3_nightly.html',
@@ -13,9 +13,32 @@ const APP_SHELL = [
   'icon.svg',
   'maskable-icon.svg',
   'apple-touch-icon.png',
-  'data/hsk1-3.json',
+  'assets/styles.css',
+  'data/deck-hsk1.json',
+  'data/deck-hsk2.json',
+  'data/deck-hsk3.json',
   'data/lessons.json',
-  'data/winddown.json'
+  'data/winddown.json',
+  'src/app.js',
+  'src/core/dom.js',
+  'src/core/state.js',
+  'src/core/catalog.js',
+  'src/core/audio.js',
+  'src/core/modal.js',
+  'src/domain/srs.js',
+  'src/domain/streak.js',
+  'src/domain/csv-backup.js',
+  'src/domain/quiz-engine.js',
+  'src/features/timer-view.js',
+  'src/features/flashcards-view.js',
+  'src/features/roadmap-view.js',
+  'src/features/stage-input.js',
+  'src/features/stage-output.js',
+  'src/features/stage-winddown.js',
+  'src/features/handwriting-canvas.js',
+  'src/features/speaking-recorder.js',
+  'src/features/quiz-modal.js',
+  'src/features/settings-view.js'
 ];
 
 self.addEventListener('install', e => {

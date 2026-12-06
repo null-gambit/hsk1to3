@@ -1,0 +1,176 @@
+/**
+ * HSK 3.0 Nightly Studio — Source CSS for Tailwind CLI compile step.
+ *
+ * Run: `npm run build:css`  ->  emits ./assets/styles.css (minified)
+ *
+ * This file defines:
+ *   1. Tailwind base/components/utilities directives.
+ *   2. Semantic CSS Variables for Light/Dark mode (Design Tokens).
+ *   3. App-shell component classes not expressed as Tailwind utilities
+ *      (`.phone-shell`, `.lacquer-card`, `.bottom-nav`, `.safe-top`...).
+ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ------------------------------------------------------------------ *
+ * 1. Semantic Design Tokens — Light (default) & Dark (.dark on <html>)
+ * ------------------------------------------------------------------ */
+:root {
+  --bg-outer:    #E8E3D9;
+  --bg-main:     #F4F1EA;
+  --bg-card:     #FCFBF8;
+  --bg-inset:    #EAE6DD;
+  --border-hair: #D8D2C5;
+  --text-main:   #181F1C;
+  --text-muted:  #5A6660;
+  --accent-jade: #247259;
+  --accent-gold: #A67934;
+  --status-danger: #A33B32;
+  --status-freeze: #4AA9D8;
+  --heatmap-empty: #ECE6DC;
+  --ring-track: #D9D2C5;
+  --ivory: #1A201D;
+}
+
+html.dark {
+  --bg-outer:    #060807;
+  --bg-main:     #0E1110;
+  --bg-card:     #161B19;
+  --bg-inset:    #1C2320;
+  --border-hair: #262F2B;
+  --text-main:   #EAE6DF;
+  --text-muted:  #93A09A;
+  --accent-jade: #2E8B6E;
+  --accent-gold: #D4A359;
+  --status-danger: #C2453A;
+  --status-freeze: #6BC0E8;
+  --heatmap-empty: #212725;
+  --ring-track: #20292A;
+  --ivory: #EAE6DF;
+}
+
+/* ------------------------------------------------------------------ *
+ * 2. App Shell — base behaviour
+ * ------------------------------------------------------------------ */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family: 'Be Vietnam Pro', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Bottom navigation is fixed on phones, sticky inside the phone-shell preview on desktop */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+.ios-preview-bar { display: none; }
+.ios-home-bar { display: none; }
+
+@media (min-width: 520px) {
+  body {
+    background-color: var(--bg-outer);
+    display: flex;
+    justify-content: center;
+    padding: 20px 16px;
+    min-height: 100vh;
+  }
+  .phone-shell {
+    width: 440px;
+    max-width: 100%;
+    min-height: 880px;
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-hair);
+    border-radius: 48px;
+    overflow: hidden;
+    box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(234, 230, 223, 0.08);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+  }
+  .bottom-nav {
+    position: sticky;
+    bottom: 0;
+  }
+  .ios-preview-bar { display: flex; }
+  .ios-home-bar { display: flex; }
+}
+
+@media (max-width: 519px) {
+  .phone-shell {
+    width: 100%;
+    min-height: 100dvh;
+    background-color: var(--bg-main);
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+/* ------------------------------------------------------------------ *
+ * 3. Component utility classes
+ * ------------------------------------------------------------------ */
+.lacquer-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-hair);
+  box-shadow: inset 0 1px 0 rgba(234, 230, 223, 0.05);
+}
+html:not(.dark) .lacquer-card {
+  box-shadow: 0 1px 2px rgba(14, 17, 16, 0.04);
+}
+
+.lacquer-inset {
+  background-color: var(--bg-inset);
+  border: 1px solid var(--border-hair);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.safe-top {
+  padding-top: max(10px, env(safe-area-inset-top));
+}
+
+.safe-bottom {
+  padding-bottom: max(12px, env(safe-area-inset-bottom));
+}
+
+.heatmap-cell {
+  transition: transform 0.12s ease;
+}
+.heatmap-cell:active {
+  transform: scale(1.2);
+}
+
+/* Slim scrollbars — warm gold hint */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 163, 89, 0.25);
+  border-radius: 999px;
+}
+
+/* Reduced motion — respect OS preference for vestibular comfort */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  button:active { transform: none !important; }
+}

@@ -1,9 +1,14 @@
-# Archives & local design mocks (exclude from GitHub Pages deploy)
+# Build output
+dist/
+
+# Backups, archives & local design mocks (exclude from repo & deploy)
+*.bak
+*.bak.*
 *.zip
 design_*.html
 REVIEW_PROMPT.md
 
-# OS / Editor
+# OS / Editor / Node
 .DS_Store
 Thumbs.db
 node_modules/

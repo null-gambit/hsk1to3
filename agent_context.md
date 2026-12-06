@@ -1,24 +1,45 @@
 # Agent Context — HSK 3.0 Nightly Studio
 
-Bản tham chiếu cho AI agent khi làm việc với dự án này — đặc biệt khi mở rộng sang HSK4 trở đi. Cập nhật lần cuối: 2026-12-05 sau khi rebuild deck HSK1-3 (commit `459231d`, `ceb841b`).
+Bản tham chiếu cho AI agent khi làm việc với dự án này — đặc biệt khi mở rộng sang HSK4 trở đi. Cập nhật lần cuối: 2026-12-06 sau khi hoàn tất Pha 4 refactor ( kiến trúc v4 Modular: tách `hsk_3_nightly.html` 4.256 dòng thành 21 module ES, biên dịch CSS tĩnh, viết 4 bộ unit test `node --test`).
 
-## 1. Tổng quan dự án
+## 1. Tổng quan dự án (kiến trúc v4 — Modular ES Modules)
 
-`HSK1to3` là web app tiếng Việt học HSK 3.0 (bản 2025 syllabus). Tệp nặng là `hsk_3_nightly.html` (SPA, tự chứa JS/CSS inline), đi kèm:
+`HSK1to3` là web app tiếng Việt học HSK 3.0 (bản 2025 syllabus). Đã hoàn tất refactor từ single-file monolith sang kiến trúc **Zero-Framework Native ES Modules**. Cấu trúc thư mục:
 
 ```
 HSK1to3/
-├── hsk_3_nightly.html   # SPA chính (~4000 dòng, TailwindCDN + vanilla JS)
-├── sw.js                # Service Worker precache (version `hsk30-v...`)
-├── index.html           # con trỏ.redirect tới hsk_3_nightly.html
+├── index.html                  # App shell HTML chính (502 dòng markup, <script type="module" src="src/app.js">)
+├── hsk_3_nightly.html          # Cổng redirect tới index.html (bảo toàn bookmark/PWA cũ)
+├── sw.js                       # Service Worker root — APP_SHELL đầy đủ. dist/sw.js do build_dist tự sinh hash SHA-256.
+├── manifest.webmanifest
+├── package.json                # Tailwind CLI 3.4.17 devDep + script `build:css`, `test`, `build:dist`, `validate`
+├── tailwind.config.mjs         # darkMode:'class', content: index.html + src/**/*.js, semantic tokens -> var(--...)
+├── assets/
+│   └── styles.css              # CSS biên dịch tĩnh minified (~21.7 KB) — KHÔNG còn CDN Tailwind runtime
 ├── data/
-│   ├── hsk1-3.json      # Deck SRS — hiện 990 cards (HSK1:302, HSK2:197, HSK3:491)
-│   ├── lessons.json     # 23 bài giảng (lessons[h1_u1..h3_u7])
-│   └── winddown.json    # hội thoại chậm cho Chặng 4
-├── plan.md              # Kế hoạch nâng cấp v3
-├── propose.md           # Đề xuất v2
-├── REVIEW_v3_fixes.md   # Nhật ký post-merge hardening
-└── PLAN.md              # Kế hoạch Phase 2 (gắn 990 thẻ vào lessons)
+│   ├── deck-hsk1.json          # 302 thẻ HSK 1 (schema v3) — tách theo cấp, không còn hsk1-3.json tổng
+│   ├── deck-hsk2.json          # 197 thẻ HSK 2 (schema v3)
+│   ├── deck-hsk3.json          # 491 thẻ HSK 3 (schema v3)
+│   ├── lessons.json            # Schema v3: metadata 3 cấp + 23 bài giảng + speakingTopics + scrambleSentences + grammarPatterns
+│   └── winddown.json           # 6 đoạn nghe thả lỏng Chặng 4
+├── src/
+│   ├── app.js                  # Boot, điều phối chuyển Tab, phím tắt (304 dòng)
+│   ├── core/                   # state.js (v3+ migration), catalog.js (Map<cardId>/Map<hanzi>), audio.js (TTS dispatcher), modal.js (focus-trap), dom.js
+│   ├── domain/                 # srs.js (SM-2), streak.js (XP/Freeze), csv-backup.js (RFC 4180/ics), quiz-engine.js — thuần logic, testable bằng `node --test`
+│   ├── features/               # 11 module UI: timer-view, heatmap-view, flashcards, roadmap, stage-input/output/winddown, handwriting-canvas, speaking-recorder, quiz-modal, settings-view
+│   └── styles/
+│       └── main.css            # Tailwind directives + CSS Variables Light/Dark + component classes (.phone-shell/.lacquer-card/.bottom-nav...)
+├── scripts/
+│   ├── validate_data.py        # Kiểm định JSON, Hán-Việt, tham chiếu — chạy trong CI
+│   └── build_dist.mjs          # Đóng gói dist/ sạch + băm SHA-256 cho VERSION sw.js + tuỳ chọn --single-file portable
+├── tests/
+│   ├── srs.test.mjs            # 10 tests: SM-2 interval/ease/reps cho 4 rating, due-level filter, sort order
+│   ├── streak.test.mjs         # 14 tests: XP/Freeze accounting, computeMetrics, badges, day mode pill, lesson completion
+│   ├── csv.test.mjs            # 16 tests: RFC 4180 quotes/BOM/Anki comments, backupV3 round-trip, .ics shape
+│   └── migration.test.mjs      # 8 tests: c1..c18 remap, extraCards filter, default coerce, __exportedAt strip
+├── plan.md                      # Kế hoạch refactor v4 — đã đánh dấu hoàn thành tất cả 4 pha
+├── propose.md                   # Đề xuất v4 (Rev 4)
+└── agent_context.md             # Tài liệu này
 ```
 
 Người dùng học theo nhịp 5+1+1 (T2-T5 nạp bài mới + T6 nói 90s + T7 mini-test + CN nghỉ). 4 chặng mỗi tối: SRS 10p → Bài mới 20p → Đầu ra 15p → Nghe nhẹ 15p. Đọc `plan.md` để hiểu đầy đủ.
@@ -66,12 +87,13 @@ Tệp grammar: `New HSK (2025)/HSK Grammar/json/HSK N.json`. Mỗi entry là dic
 
 ## 4. Schema dữ liệu
 
-### 4.1. Deck card — `data/hsk1-3.json`
+### 4.1. Deck card — `data/deck-hsk1.json` (v3 schema)
 
 ```json
 {
-  "schema": 2,
-  "name": "HSK 3.0 Nightly — Bộ từ mở rộng (mẫu)",
+  "schema": 3,
+  "level": "hsk1",
+  "name": "HSK 3.0 Nightly — Deck HSK 1",
   "cards": [
     {
       "id": "x131",
@@ -96,18 +118,24 @@ Quy ước:
 - `meaning`: tiếng Việt, thường lowercase trừ tên riêng (中国, 北京, HSK...).
 - `example`: câu Hán 5-15 ký tự, chỉ dùng vocab cùng cấp hoặc thấp hơn (không leap HSK4+ vocab vào ví dụ HSK2).
 
-### 4.2. Lesson — `data/lessons.json`
+### 4.2. Lesson — `data/lessons.json` (v3 schema)
 
 ```json
 {
-  "schema": 2,
+  "schema": 3,
   "name": "...",
   "grammarTotals": {"hsk1": 70, "hsk2": 148, "hsk3": 244},
+  "levels": {
+    "hsk1": {"id":"hsk1","title":"HSK 1","vocab":"300 từ","readChars":"246 chữ đọc","writeChars":"0 viết tay","exam":"40 câu ~40p","grammarTotal":70,"unitIds":["h1_u1",...]},
+    "hsk2": {...},
+    "hsk3": {...}
+  },
   "lessons": {
     "h1_u1": {
       "id": "h1_u1",
       "level": "hsk1",
       "type": "phonetics",        // hoặc "radicals", "standard"
+      "week": "Tuần 1",
       "title": "...",
       "pairs": [...],              // chỉ cho type=phonetics
       "miniCheck": [...],          // chỉ cho type=phonetics
@@ -119,14 +147,18 @@ Quy ước:
       ],
       "writeChars": []             // 3-5 chữ Hán để Chặng 3 luyện viết tay
     }
-  }
+  },
+  "speakingTopics":    { "hsk1": [...], "hsk2": [...], "hsk3": [...] },
+  "scrambleSentences": { "hsk1": [...], "hsk2": [...], "hsk3": [...] },
+  "grammarPatterns":   { "hsk1": [...], "hsk2": [...], "hsk3": [...] }
 }
 ```
 
-Quan trọng:
-- Mỗi `vocab[].id` PHẢI trỏ tới một card tồn tại trong deck. Agent phải verify zero broken refs sau mỗi thay đổi.
+Quan trọng (v4):
+- Mỗi `vocab[].id` PHẢI trỏ tới một card tồn tại trong `data/deck-hsk*.json` cùng cấp. `scripts/validate_data.py` tự chặn zero broken refs.
 - 23 lesson IDs cố định: `h1_u1`→`h1_u9`, `h2_u1`→`h2_u7`, `h3_u1`→`h3_u7`. Không đổi ID.
 - `grammarTotals` phải khớp số đếm thực tế trong `krmanik/HSK-3.0/.../HSK N.json`.
+- `speakingTopics`, `scrambleSentences`, `grammarPatterns` đã gộp về `data/lessons.json` (single source of truth) — không còn `SPEAKING_TOPICS`/`SCRAMBLE_SENTENCES`/`ROADMAP_DATA` inline trong JS nữa. Lấy qua `getSpeakingTopics(level)` / `getScrambleSentences(level)` / `getGrammarPatterns(level)` trong `src/core/catalog.js`.
 
 ## 5. Quy ước Pinyin & Hán-Việt
 
@@ -216,33 +248,49 @@ PHASE 4: AUDIT Hán-Việt
 15. Update inline vocab[].hanviet trong lessons.json nếu sync.
 
 PHASE 5: WRITE BACK + COMMIT
-16. Backup trước: cp data/hsk1-3.json data/hsk1-3.json.bak.<reason>
-17. Write JSON with ensure_ascii=False indent=2.
-18. Validate: json.load + zero broken refs (vocab[].id must exist in deck.cards).
-19. Commit theo conventional commits: 
+16. Backup trước: cp data/deck-hsk<N>.json data/deck-hsk<N>.json.bak.<reason>
+17. Write JSON with ensure_ascii=False indent=2 vào `data/deck-hsk<N>.json` (không còn `hsk1-3.json` tổng).
+18. Validate: `python3 scripts/validate_data.py` phải pass với 0 lỗi (đã che broken refs, HV, sai cấp, duplicate).
+19. Commit theo conventional commits:
     fix(hsk-data): align deck with krmanik/HSK-3.0 (2025 syllabus)
     expand(hsk1): deck now has full 300-word HSK1 coverage
     fix(hv): audit Hán-Việt against ph0ngp + binhbuithithanh
+    feat(css): biên dịch Tailwind tĩnh assets/styles.css (Pha 4.1)
+    feat(tests): thêm 4 bộ unit test node --test (Pha 4.3)
 ```
 
-## 8. Validation checklist (sau mỗi lần sửa)
+## 8. Validation checklist (sau mỗi lần sửa — tương ứng với cổng CI `.github/workflows/deploy.yml`)
 
-- [ ] `data/hsk1-3.json` parse JSON thành công
-- [ ] `data/lessons.json` parse JSON thành công
+**Cổng dữ liệu (Python)** — `python3 scripts/validate_data.py`:
+- [ ] `data/deck-hsk1..3.json` parse JSON thành công và `schema: 3`
+- [ ] `data/lessons.json` parse JSON thành công, `schema: 3`, có `levels` + `lessons` + `speakingTopics` + `scrambleSentences` + `grammarPatterns`
 - [ ] Mỗi card có đủ 6 field: id, level, hanzi, pinyin, hanviet, meaning, example (không rỗng)
-- [ ] Mỗi lesson.vocab[].id tồn tại trong deck.cards (zero broken refs)
+- [ ] Mỗi lesson.vocab[].id tồn tại trong deck cùng cấp (zero broken refs)
 - [ ] Mỗi card.level khớp first-appear-level trong repo
-- [ ] HV không chứa ký tự ngoài bảng chữ cái Việt (no ş, no Cyrillic, no digits)
+- [ ] HV không chứa ký tự ngoài bảng chữ cái Việt (no ş, no Cyrillic, no digits); viết hoa đầu từ; số token = số chữ Hán (trừ hậu tố `儿`)
 - [ ] Pinyin của 谁 là `shéi`, 怎么 là `zěnme`, 什么 là `shénme`
 - [ ] Không có từ Việt thuần lọt vào hanviet (vd "Cơm", "Bánh mì", "Mì")
 - [ ] Mỗi cấp có đúng số từ source (HSK1=300, HSK2 cumulative=497, HSK3=988)
 - [ ] lessons.grammarTotals khớp số entries累积 trong repo
+- [ ] Từ vựng trong `speakingTopics`/`scrambleSentences` không lọt từ vượt cấp HSK 4+
 
-Script đã có sẵn và chạy được (cần /tmp/hskvenv):
+**Cổng unit test (Node)** — `node --test tests/*.test.mjs` (48 tests):
+- [ ] `tests/srs.test.mjs` — 10 tests SM-2 algorithm & deck filter
+- [ ] `tests/streak.test.mjs` — 14 tests XP/Freeze, computeMetrics, badge rule
+- [ ] `tests/csv.test.mjs` — 16 tests RFC 4180 + backup v3 round-trip + .ics
+- [ ] `tests/migration.test.mjs` — 8 tests migration v1/v2→v3 (c1..c18 remap)
+
+**Cổng build** — `npm run build:css && node scripts/build_dist.mjs --single-file`:
+- [ ] `assets/styles.css` sinh ra ≤ 25 KB (Tailwind CLI v3.4.17 minified)
+- [ ] `dist/` chỉ chứa 34 file sản phẩm (index.html, hsk_3_nightly.html redirect, manifest, icons, assets/, src/**/*.js, data/*.json, sw.js)
+- [ ] `dist/sw.js` có `APP_SHELL` đầy đủ tự sinh và `VERSION='hsk30-<sha256-10>'`
+- [ ] `dist/hsk_nightly_portable.html` (~600 KB) chạy được qua `file://`
+
+Script reference (chỉ dùng khi audit Hán-Việt mở rộng HSK4+):
 - `/tmp/hsk_work/verify_hv.py` — đối chiếu HV từng char với ph0ngp
 - `/tmp/hsk_work/audit_conflicts.py` — report 59 conflicts giữa 2 nguồn
 - `/tmp/hsk_work/merge_hv_v3.py` — apply HV fix vào deck thật (ghi file)
-- Output: 0 unresolved, 0 ký tự lạ, 0 broken refs.
+- Output mong đợi: 0 unresolved, 0 ký tự lạ, 0 broken refs.
 
 ## 9. Gotchas đã gặp
 
@@ -264,95 +312,90 @@ Script đã có sẵn và chạy được (cần /tmp/hskvenv):
 | `e22477b` | Mở rộng HSK1 đủ 300 từ (268 thẻ mới x131..x1298) |
 | `459231d` | Mở rộng HSK2 (184 thẻ) + HSK3 (458 thẻ) → deck 990 cards |
 | `ceb841b` | Audit HV với ph0ngp + binhbuithithanh, 692 cards cập nhật, 52 inline lesson HV synced |
+| Pha 1-2 (commits trước Pha 4) | Tách `data/deck-hsk1..3.json` (schema v3), gộp metadata vào `data/lessons.json`, nâng cấp `State v3` + `CatalogStore` (`src/core/state.js`, `src/core/catalog.js`) |
+| Pha 3 (commits trước Pha 4) | Tách ES Modules: `src/core/*`, `src/domain/*`, `src/features/*`, `src/app.js`; `index.html` dùng `<script type="module">` |
+| Pha 4 (2026-12-06) | Tailwind static CSS (`tailwind.config.mjs` + `src/styles/main.css` → `assets/styles.css` 21.7 KB), `npm ci` + `npm run build:css` vào CI, `sw.js` root dùng APP_SHELL đầy đủ, `tests/*.test.mjs` 48 test pass, `build_dist.mjs --single-file` sinh portable 601 KB |
 
 Backup files: `data/*.bak.pre-fix` (pre-phase-1), `data/*.bak.pre-hvfix` (pre-phase-4).
 
-## 11. Phối hợp nhiều Agent song song (multi-agent coordination)
+## 11. Phối hợp nhiều Agent song song (multi-agent coordination — kiến trúc v4)
 
-Dự án này thường xuyên có ≥2 agent chạy đồng thời (user spawn song song). Nếu không chia boundary rõ, các agent sẽ giẫm chân nhau — đặc biệt tại `hsk_3_nightly.html` vì file này chứa nhiều inline JSON lớn (BUILTIN_LESSONS, BUILTIN_EXTRA_CARDS, BUILTIN_WINDDOWN) mà mọi agent đều phải re-sync.
+Sau refactor v4, mọi `BUILTIN_*` inline đã bị gỡ khỏi `hsk_3_nightly.html`. Nguồn chân lý duy nhất là `data/*.json`. Vấn đề xung đột nội tuyến đã hoàn toàn biến mất; ranh giới giữa các agent giờ là ranh giới module/domain.
 
-### 11.1. Lịch sử xung đột đã gặp
+### 11.0. Nguyên tắc cơ bản
+
+1. **Single source of truth** — không còn "khối nội tuyến" nào để re-sync. Agent sửa `data/*.json` → app tự động thấy (đọc qua `fetch('./data/...')` trong `catalog.js`).
+2. **Mỗi tệp ≤ 400 dòng** — agent có thể yên tâm `write_file` (overwrite) trên một module nhỏ mà không lo đè edit của người khác ở module khác.
+3. **Domain modules (`src/domain/*`) KHÔNG phụ thuộc DOM** — agent có thể refactor/sửa và verify bằng `node --test tests/*.test.mjs` độc lập với UI.
+4. `dist/` và `tests/` được tạo/sinh tự động từ mã nguồn root — agent có thể xoá thư mục này bất cứ lúc nào và tái sinh bằng `npm run build:css && node scripts/build_dist.mjs`.
+
+### 11.1. Phân chia theo module (chính, dùng khi có thể)
+
+| Agent phụ trách | Tệp được chạm | Tệp KHÔNG được chạm |
+|---|---|---|
+| Học liệu (vocab/grammar/lesson) | `data/deck-hsk1..3.json`, `data/lessons.json`, `data/winddown.json`, `scripts/validate_data.py` | `src/*`, `index.html`, `assets/*` |
+| Domain logic (SRS/streak/quiz/CSV) | `src/domain/*.js`, `tests/*.test.mjs` (của domain đó) | `src/features/*`, `src/core/*`, `data/*` |
+| Core/store (state v3, catalog, audio, modal, dom) | `src/core/*.js` + `tests/migration.test.mjs` (cho state) | `src/domain/*`, `src/features/*`, `data/*` |
+| Feature UI (timer/flashcards/stage/quiz) | `src/features/*.js` tương ứng, có thể thêm `index.html` markup | `src/domain/*`, `src/core/*`, `data/*` |
+| CSS/Design tokens | `tailwind.config.mjs`, `src/styles/main.css`, `assets/styles.css` (output) | mọi tệp JS, mọi tệp data |
+| Build/CI/Service Worker | `scripts/build_dist.mjs`, `sw.js`, `.github/workflows/deploy.yml`, `package.json` | `src/*`, `data/*`, `index.html` |
+| Review/Cleanup | chỉ ghi audit reports, KHÔNG sửa file | (tất cả) |
+
+### 11.2. Quy ước phối hợp khi sửa cùng module
+
+Nếu hai agent đều phải sửa cùng một feature (vd cả hai sửa `timer-view.js`), dùng **git worktree** để cô lập:
+```
+git worktree add ../HSK-timer-fix agent-timer
+# Mỗi agent làm việc độc lập, tạo PR riêng, user merge
+```
+
+### 11.3. Workflow verify chuẩn (sau mỗi /edit trên tệp nào)
+
+| Kiểu sửa | Lệnh verify tối thiểu |
+|---|---|
+| Sửa `src/domain/*.js` | `node --test tests/<module>.test.mjs` |
+| Sửa `src/core/state.js` (migration) | `node --test tests/migration.test.mjs` |
+| Sửa `src/core/dom.js`, `catalog.js`, `audio.js`, `modal.js` | `node --test tests/*.test.mjs` (smoke toàn bộ) |
+| Sửa `src/features/*.js` | `node --check src/features/<file>.js` (cú pháp); chạy thử thủ công trên trình duyệt |
+| Sửa `src/styles/main.css` hoặc `tailwind.config.mjs` | `npm run build:css` + kiểm `wc -c assets/styles.css` |
+| Sửa `data/*.json` | `python3 scripts/validate_data.py` (chặn broken refs / sai cấp / sai HV) |
+| Sửa `sw.js`, `scripts/build_dist.mjs` | `node scripts/build_dist.mjs --single-file` (chặn thiếu APP_SHELL) |
+| Sửa `index.html` / `hsk_3_nightly.html` | manually load `index.html` trong trình duyệt, kiểm Console |
+
+Chốt hạ trước commit:
+```
+python3 scripts/validate_data.py && \
+node --test tests/*.test.mjs && \
+npm run build:css && \
+node scripts/build_dist.mjs --single-file
+```
+Lệnh này chính là cổng CI trong `.github/workflows/deploy.yml`.
+
+### 11.4. User vẫn đóng vai merge coordinator
+
+User/agent duy nhất được `git commit` trên `branch main`. Subagent (delegate_task) **KHÔNG** được commit ngoài scope. Khi spawn nhiều agent, ghi rõ trong prompt:
+- "Phạm vi: chỉ edit <file_list>"
+- "Verify bằng <command> trước khi báo xong"
+- "KHÔNG git commit — báo tôi merge"
+
+### 11.5. Lịch sử xung đột đã gặp (trước v4, không cònảy ra sau refactor)
 
 | Commit | Vấn đề |
 |---|---|
-| `1e2ea82`, `4844f10` | Subagent tự commit `hsk_3_nightly.html` ngoài scope → agent khác phải re-sync, làm mất dấu `=` (`let lessonsPack BUILTIN_LESSONS`) → app trắng trang cho đến khi `node --check` phát hiện. |
-| Phase B 2026-12-05 | Agent A fix broken refs trong `data/lessons.json`, nhưng inline `BUILTIN_LESSONS` trong `hsk_3_nightly.html` vẫn STALE broken refs → học viên file:// vẫn gặp lỗi. |
+| `1e2ea82`, `4844f10` | Subagent commit `hsk_3_nightly.html` ngoài scope → re-sync gây mất `=` (`let lessonsPack BUILTIN_LESSONS`) → trắng trang. Đã giải quyết vĩnh viễn vì `BUILTIN_*` đã gỡ khỏi HTML sau v4. |
+| Phase B 2026-12-05 | Inline `BUILTIN_LESSONS` STALE broken refs sau khi sửa `data/lessons.json`. Đã giải quyết vì inline không còn tồn tại. |
 
-Bài học: **agent phải verify tác động không chỉ ở file chỉnh sửa mà cả file phụ thuộc**.
+**Sau v4: hai pattern xung đột trên không còn khả thi — agent có thể yên tâm sửa `data/*.json` mà không cần re-sync nào.**
 
-### 11.2. Phân chia theo FILE (chính, dùng khi có thể)
+## 12. Khi mở rộng HSK4+ (trên kiến trúc v4)
 
-| Agent phụ trách | File được edit | File KHÔNG được chạm |
-|---|---|---|
-| Deck/Lessons | `data/hsk1-3.json`, `data/lessons.json`, `data/winddown.json` (nếu sửa lesson vocab) | `hsk_3_nightly.html`, `sw.js` |
-| UI/Sync | `hsk_3_nightly.html` (toàn bộ inline blocks), `sw.js` | `data/*.json` |
-| Review/Cleanup | chỉ ghi audit reports, KHÔNG sửa file data | chỉ ghi reports/*.md |
-
-### 11.3. Quy ước boundary cho `hsk_3_nightly.html`
-
-File này cần coordination cao vì các inline block. Khi một agent sửa `data/lessons.json` → phải báo rõ trong commit message để "UI agent" pick-up re-sync `const BUILTIN_LESSONS = {...};` block. Anchor block là:
-
-```
-const BUILTIN_LESSONS = {...};\n  let lessonsPack = BUILTIN_LESSONS;
-const BUILTIN_EXTRA_CARDS = [...];
-const BUILTIN_WINDDOWN = {...};\n  let winddownPack = BUILTIN_WINDDOWN;
-```
-
-Nếu UI agent đến sau:
-- Đọc `data/lessons.json` → serialize with `json.dumps(lessons, ensure_ascii=False, separators=(',',':'))`
-- Replace toàn bộ block `const BUILTIN_LESSONS = ...; let lessonsPack = BUILTIN_LESSONS;` bằng chuỗi mới
-- Sau khi write xong, **bắt buộc** chạy `node --check` trên trích xuất `<script>` cuối file để bắt syntax error (như 案例 `let lessonsPack BUILTIN_LESSONS` thiếu `=`)
-- Chi tiết workflow: `<execute_code>` → đọc HTML → regex replace → write → extract script[5] → `node --check`
-
-### 11.4. Khi bắt buộc chạy song song trong cùng file
-
-Nếu hai agent đều phải sửa `hsk_3_nightly.html`, dùng **anchor substring** chứ không "rewrite toàn file":
-- Agent A chỉ patch một số `<tbody>` được định danh bằng id
-- Agent B chỉ patch phần gồm `TIMER_MODES = {...}`
-- Cả hai dùng `patch` (find-replace) thay vì `write_file`
-
-KHÔNG dùng `write_file` trên file 4000+ dòng — sẽ đè lên edit của agent khác.
-
-### 11.5. User đóng vai merge coordinator
-
-User/agent duy nhất được phép:
-- `git commit` lên branch `main`
-- Review `git diff` trước commit, đảm bảo không có file ngoài scope
-- Báo cho các agent khác biết boundary đã thay đổi (vd "phase B đã sync inline")
-
-Subagent (delegate_task) **KHÔNG** được git commit ngoài scope đã được giao. User CÓ THỂ dùng `delegate_task` với `toolsets=['file','terminal']` nhưng phải ghi workflow kiểm tra commit trong context của subagent.
-
-### 11.6. Prompt mẫu cho user khi spawn nhiều agent
-
-Template gợi ý (đưa vào `context` của delegate_task hoặc prompt):
-
-```
-Phạm vi (scope): bạn chỉ edit <file_list>.
-KHÔNG chạm file ngoài scope, kể cả inline JSON trong hsk_3_nightly.html.
-KHÔNG git commit ngoài scope — báo tôi để tôi merge.
-Khi commit xong, ghi rõ trong message:
-  - file đã chạm
-  - lý do
-  - flag "NEEDS_INLINE_SYNC" nếu trực/indirect chạm lessons.json/deck
-Sau khi sửa, verify độc lập bằng script (KHÔNG tin self-report). Ví dụ:
-  - phase A deck fix → script check 0 pinyin-split, 0 short câu
-  - phase B lessons fix → script check 0 broken refs, 0 lệch cấp
-  - inline sync → `node --check` PASS + so obj của nội tuyến = obj của file data
-```
-
-### 11.7. Quy trình tối ưu recommend
-
-1. **Single-agent theo task**: nếu task < 10 phút, đừng tách.
-2. **Multi-agent theo file**: chia theo §11.2; báo trong prompt mỗi agent "agent khác đang sửa file X, đừng chạm".
-3. **Lock file** (cách mount-breaker): tạo `/tmp/hsk_project.lock` chứa agent ID/session ID, agent khác `cat` xem → chờ 30s và thử lại. Lưu ý cuối vòng xoá lock. Đơn giản nhưng chỉ đáng tin khi agents chạy cùng git branch và có khả năng giao tiếp ngoại tuyến (out-of-band).
-4. **Git worktree** (cách cô lập mạnh nhất): `git worktree add ../HSK-deck-fix agent-deck-fix` → mỗi agent có working dir riêng → commit lên branch riêng → user merge. Không chạy inline sync trừ khi coordinator yêu cầu.
-
-## 12. Khi mở rộng HSK4+
-
-1. Tạo thêm `data/hsk4.json` (gọn hơn một file khổng lồ) HOẶC tiếp tục append vào `hsk1-3.json` (dễ hơn cho SRS hiện có). Quyết định theo UX; file `hsk1-3.json` đã được hardcode tên trong `hsk_3_nightly.html` và `sw.js` precache.
-2. ID prefix `x4` cho card HSK4, bắt đầu `x41` → `xnNN` (n=4). Tránh id collission: dùng `x4NNN` 3-digit vì HSK4 ≈ 600+ từ.
-3. Đừng cố gom quanto vào `grammarTotals` đang có — thêm field `hsk4` mới: `{"hsk1":70,"hsk2":148,"hsk3":244,"hsk4":<count>}`.
-4. lessons.json: thêm 7 bài `h4_u1`..`h4_u7` vào object `lessons`. Schema lesson giữ nguyên.
-5. Source: `binhbuithithanh/hanzi-sino-vietnamese` chỉ có 115 ký tự HSK4, **không đủ** phải dựa vào `ph0ngp` + OpenCC + (có thể) dict Hán Nôm hvdic.thivien.net offline.
-6. Hàm OpenCC s2t dùng nhiều chỗ → cài 1 lần vào /tmp/hskvenv rồi dùng lại.
-7. Khi liên kết vào `sw.js` precache: nếu tách ra file mới `data/hsk4.json`, tăng `VERSION = 'hsk30-v...'` và thêm vào `APP_SHELL`.
+1. **Tạo thêm `data/deck-hsk4.json` (schema v3) — không append vào deck-hsk1..3.json.** Tách rời cấp dữ liệu theo level giúp lazy-load qua `loadLevelDeck(level)` sẵn có trong `src/core/catalog.js`. Chỉ cần thêm `'hsk4'` vào `lessons.json.levels` để `getAvailableLevels()` tự nhận cấp mới.
+2. **ID prefix `x4`** cho card HSK4, bắt đầu `x4NNN` (3-digit để tránh collision với HSK1-3). Khuyến nghị dùng `x4001`→`x4xxx` cho tổng ~1.000-1.300 từ của HSK4.
+3. Thêm `hsk4` vào `lessons.json.levels`: `{"unitIds":["h4_u1",...],"grammarTotal":<count>,"vocab":"1.300 từ",...}` và cập nhật `grammarTotals`: `{"hsk1":70,"hsk2":148,"hsk3":244,"hsk4":<count>}`.
+4. lessons.json: thêm 7 bài `h4_u1`..`h4_u7` vào object `lessons`. Schema lesson giữ nguyên (chỉ phải gán `week` cho từng bài theo §2 v3).
+5. Thêm `hsk4` vào `speakingTopics`, `scrambleSentences`, `grammarPatterns` trong `lessons.json` (cùng schema).
+6. Source: `binhbuithithanh/hanzi-sino-vietnamese` chỉ có 115 ký tự HSK4, **không đủ** phải dựa vào `ph0ngp` + OpenCC + (có thể) dict Hán Nôm hvdic.thivien.net offline.
+7. Hàm OpenCC s2t dùng nhiều chỗ → cài 1 lần vào /tmp/hskvenv rồi dùng lại (`uv pip install --python /tmp/hskvenv/bin/python pypinyin opencc`).
+8. **Service Worker precache**: nếu muốn precache (offline ngay lần đầu cho HSK4), thêm `'data/deck-hsk4.json'` vào APP_SHELL của `sw.js` root. Tuy nhiên `initCatalog(['hsk1','hsk2','hsk3'])` hiện tại không tải HSK4 upfront — lazy fetch qua `loadLevelDeck('hsk4')`. Cân nhắc: thêm `'hsk4'` vào tham số `initCatalog` nếu muốn precache ngay.
+9. **Workspace UI**: thêm nút `HSK 4` vào `roadmap-level-switcher` và `fc-level-switcher` trong `index.html` (chỉ là bảng data-level); không cần sửa JS vì event delegation đã dùng `data-level`/`data-fc-level`.
+10. **Build cho HSK4**: chỉ cần chạy lại `npm run build:css` và `node scripts/build_dist.mjs --single-file` → `dist/` tự cập nhật, `sw.js VERSION` tự băm hash SHA-256 mới (không cần nâng version thủ công).

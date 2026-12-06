@@ -1,204 +1,130 @@
-# Kế Hoạch Nâng Cấp HSK 3.0 Nightly Studio — Tự Khép Kín Chặng 2–4
+# Kế Hoạch Thực Thi Refactor Kiến Trúc v4 (Modular) — HSK 3.0 Nightly Studio
 
-Tài liệu đặc tả kế hoạch bổ sung nội dung và công cụ học tập cho **Chặng 2 (Bài mới)**, **Chặng 3 (Đầu ra)** và **Chặng 4 (Nghe nhẹ)** cùng **nhịp tuần 5+1+1**, bám sát 2 bản thiết kế gốc (*Lộ trình HSK 1–3 chuẩn HSK 3.0 bản 2025* và *Chương trình tự học 60 phút trước khi ngủ cho người đi làm*) trên nền mã nguồn hiện tại (`hsk_3_nightly.html`, `sw.js`, `data/hsk1-3.json`).
+> **Phiên bản**: v4.0 (2026-12-06) — Triển khai theo đặc tả tại `propose.md` (Rev 4)
+> **Mục tiêu**: Chuyển đổi từ cấu trúc Single-File Monolith (`hsk_3_nightly.html` — 4.256 dòng) sang kiến trúc **Zero-Framework Native ES Modules**, tách kho học liệu tĩnh khỏi `localStorage` (`State v3`), biên dịch CSS tĩnh với Semantic Design Tokens, và thiết lập cổng kiểm định tự động + đóng gói PWA sạch sẵn sàng mở rộng HSK 4–6.
+> **Cam kết tương thích**: Giữ nguyên 100% tính năng/UX hiện tại (4 chặng học tối, nhịp tuần 5+1+1, SRS SM-2, Ghi âm 90s, Viết chữ Canvas, Nghe thả lỏng + Dim OLED, Mini-test) và tương thích ngược tuyệt đối với dữ liệu `localStorage` / file sao lưu `.json` v1–v2.
 
-## 1. Hiện trạng & Khoảng trống cần lấp
+> **Trạng thái nghiệm thu (2026-12-06)**: Pha 1, 2, 3 và Pha 4 đã hoàn tất trên branch `main` (locally) — `python3 scripts/validate_data.py` trả 0 lỗi, `node --test tests/*.test.mjs` đạt 48/48 pass, `npm run build:css` xuất `assets/styles.css` 21.7 KB, `node scripts/build_dist.mjs --single-file` sinh `dist/` 34 files + `VERSION=hsk30-78d58555ee` + portable HTML 601 KB. Do môi trường không có Chrome Headless, tiêu chí #7 (không lỗi Console trên trình duyệt) còn chờ nghiệm thu thủ công.
 
-| Thành phần | Hiện trạng trong mã nguồn | Khoảng trống so với 2 bản thiết kế | 
-| ----- | ----- | ----- | 
-| **Chặng 1 — SRS (10p / 7p)** | Đã hoàn chỉnh: 98 thẻ (18 builtin + 80 trong `data/hsk1-3.json`), thuật toán SM-2 (`state.srs`), phát âm `speechSynthesis`, ẩn Pinyin, nhập CSV/TSV | Đã đủ dùng; chỉ cần thêm cầu nối nhận từ mới đẩy sang từ Chặng 2 | 
-| **Chặng 2 — Bài mới (20p)** | Mới có đồng hồ đếm ngược và danh sách 23 unit tĩnh trong `ROADMAP_DATA` (9 HSK 1, 7 HSK 2, 7 HSK 3) | Thiếu bài giảng chi tiết theo từng unit, thiếu dạng bài nền tảng (thanh điệu, thanh mẫu khó, 15 bộ thủ), chưa theo dõi tiến độ ngữ pháp (`66 / 141 / 237`) | 
-| **Chặng 3 — Đầu ra (15p)** | Chỉ hiển thị dòng mô tả tĩnh *"Gõ 3 câu ứng dụng; từ HSK 2 viết 3–5 chữ"* | Thiếu ô gõ 3 câu + kiểm tra từ khóa, thiếu sổ câu đã viết, thiếu khung tập viết `<canvas>` cho HSK 2–3, thiếu chế độ **Nói 90s** cho Thứ 6 và Khẩu ngữ HSK 3 | 
-| **Chặng 4 — Nghe nhẹ (15p / 8p)** | Đã có `releaseWakeLock()` tự nhả giữ sáng màn hình ở chặng `winddown` | Thiếu trình phát audio/TTS chạy nối tiếp có khoảng lặng nhại theo (*shadowing*), thiếu chế độ tối OLED và tự ngắt theo Sleep Timer | 
-| **Nhịp tuần 5+1+1** | Mới hiển thị 4 thẻ chú thích tĩnh ở cuối `#panel-roadmap` | Chưa có logic tự đổi gợi ý theo thứ trong tuần (T6 tự bật Cai Pinyin + Nói 90s, T7 mở Mini-test, CN chế độ nghỉ chủ động) | 
+---
 
-## 2. Kiến trúc tích hợp tổng thể (Mobile-first & Offline 100%)
+## 1. Cấu Trúc Thư Mục Đích (v4 Modular)
 
-### 2.1. Giao diện: Không gian chặng động (`#stage-workspace`)
-
-* Giữ nguyên 4 tab đáy chuẩn iPhone (`.bottom-nav`, breakpoint `520px`) và bảng màu **Neo-Shanghai Lacquer** (`#0E1110`, `#161B19`, `#2E8B6E`, `#D4A359`).
-
-* Đặt một thẻ `#stage-workspace` ngay dưới `#timer-blocks` trong `#panel-today`. Khi người dùng chọn hoặc chuyển chặng trong Focus Timer, `#stage-workspace` tự chuyển đúng công cụ của chặng đó mà không cần rời đồng hồ:
-
-  * `srs_full` / `srs_tired`: tóm tắt số thẻ đến hạn (`countDueToday()`) + nút nhảy nhanh sang Tab *Thẻ SRS*.
-
-  * `input_full`: bài giảng hiện tại (`state.activeLessonId`) + nút đổi bài.
-
-  * `output_full`: chuyển đổi gọn giữa **Gõ 3 câu**, **Nói 90s** (nổi bật vào Thứ 6 & HSK 3) và **Viết chữ** (tự hiện từ HSK 2).
-
-  * `winddown_full` / `winddown_tired`: trình phát nghe thả lỏng + nút **Màn hình ngủ (Dim OLED)**.
-
-* Thêm một thanh **Nhịp hôm nay (Day Mode Pill)** nhỏ ở đầu `#panel-today` tự nhận diện thứ hiện tại (`new Date().getDay()`):
-
-  * **T2–T5**: Nhịp chuẩn (Nạp 6–8 từ/tối).
-
-  * **Thứ 6**: Tự đề xuất bật `state.hidePinyin = true` (Cai Pinyin) và mở mặc định tab **Nói 90s** ở Chặng 3.
-
-  * **Thứ 7**: Hiển thị nút **Làm Mini-test tuần (10 câu)** ngay trên thẻ Timer.
-
-  * **Chủ nhật**: Gợi ý *Nghỉ chủ động* (chỉ ôn thẻ đến hạn hoặc nghe Chặng 4, không ép nạp bài mới).
-
-### 2.2. Dữ liệu tĩnh & Offline Cache (`sw.js`)
-
-Tách dữ liệu học thành các tệp JSON tĩnh đặt trong thư mục `data/`, tải lười (lazy-fetch) khi mở chặng tương ứng và precache qua Service Worker:
-
-* `data/hsk1-3.json` (đã có): kho từ vựng mở rộng (hướng tới mở rộng dần đủ 300 / 500 / 1.000 từ).
-
-* `data/lessons.json` (mới): nội dung 23 bài giảng khớp 1-1 theo `unit.id` trong `ROADMAP_DATA` (`h1_u1` … `h3_u7`).
-
-* `data/winddown.json` (mới): các đoạn hội thoại chậm & truyện ngắn HSK 1–3 cho Chặng 4.
-
-* Cập nhật `sw.js`: tăng `VERSION = 'hsk30-v3'` và đưa `data/lessons.json`, `data/winddown.json` vào `APP_SHELL`.
-
-### 2.3. Nâng cấp Schema `state` (`__version: 2`)
-
-Giữ tương thích ngược 100% với bản sao lưu `__version: 1` trong `loadState()` và `#btn-import-json`, bổ sung các trường:
-
-```
-{
-  "activeLessonId": "h1_u1",
-  "lessonGrammarDone": {},
-  "dailySentences": {
-    "2026-12-05": [
-      { "id": "s1", "word": "公司", "text": "我的公司离家很近。", "ts": 1764940000000 }
-    ]
-  },
-  "speakingLogs": {
-    "2026-12-05": { "topic": "Giới thiệu một ngày đi làm", "durationSec": 90 }
-  },
-  "quizHistory": [],
-  "winddownPrefs": {
-    "source": "today",
-    "rate": 0.85,
-    "repeat": 2,
-    "pauseMs": 2500
-  }
-}
-
+```text
+HSK1to3/
+├── index.html                  # App shell HTML chính (~430 dòng markup, không chứa inline JSON/logic)
+├── hsk_3_nightly.html          # Cổng redirect tương thích ngược về index.html (bảo toàn bookmark/PWA cũ)
+├── sw.js                       # Service Worker precache toàn bộ shell + CSS tĩnh + ES modules + data
+├── manifest.webmanifest        # Cấu hình PWA (start_url -> index.html)
+├── tailwind.config.mjs         # Cấu hình Tailwind CLI + Semantic Design Tokens
+├── assets/
+│   └── styles.css              # CSS biên dịch tĩnh minified (~18–22 KB, thay thế CDN runtime)
+├── data/
+│   ├── deck-hsk1.json          # 302 thẻ HSK 1 (schema v3)
+│   ├── deck-hsk2.json          # 197 thẻ HSK 2 (schema v3)
+│   ├── deck-hsk3.json          # 491 thẻ HSK 3 (schema v3)
+│   ├── lessons.json            # Schema v3: Metadata lộ trình 3 cấp + 23 bài giảng + câu ghép & chủ đề nói chuẩn cấp
+│   └── winddown.json           # Các đoạn nghe thả lỏng Chặng 4
+├── src/
+│   ├── styles/
+│   │   └── main.css            # Nguồn CSS Variables (Light/Dark tokens) + Tailwind directives
+│   ├── app.js                  # Điểm khởi chạy (boot), chuyển Tab, phím tắt toàn cục, Settings/Backup, Check-in
+│   ├── core/
+│   │   ├── state.js            # Quản lý state v3, pub/sub nhẹ, migration v1/v2→v3, debounced saveState (150ms)
+│   │   ├── catalog.js          # Tải & lập chỉ mục Map<cardId, Card> O(1) cho decks/lessons/winddown + lazy-load HSK 4+
+│   │   ├── audio.js            # Singleton AudioContext + bộ điều phối speechSynthesis chống chồng chéo (preemption token)
+│   │   ├── modal.js            # Quản lý focus-trap, Esc, backdrop, đóng/mở a11y cho mọi modal & Dim OLED
+│   │   └── dom.js              # Hàm tiện ích escapeHtml, isPlainObj, formatDateKey, getTodayKey, toast, theme, confetti
+│   ├── domain/
+│   │   ├── srs.js              # Thuật toán SM-2 thuần, hàng đợi thẻ đến hạn, lọc theo cấp HSK
+│   │   ├── streak.js           # setDateMode, computeMetrics, hệ thống huy hiệu, Day Mode 5+1+1, tiến độ hoàn thành bài
+│   │   ├── csv-backup.js       # Parser CSV/TSV RFC 4180, xuất/nhập JSON v3 (tương thích v1/v2), xuất lịch .ics
+│   │   └── quiz-engine.js      # Engine sinh đề Mini-test Thứ 7 & Kiểm tra chặng thuần dữ liệu
+│   └── features/
+│       ├── timer-view.js       # Đồng hồ 4 chặng, Wake Lock API, dirty-check renderTimerBlocks, Heatmap 12 tuần
+│       ├── flashcards-view.js  # Giao diện lật thẻ SRS, phím tắt 1-4/Space/P/←→, modal nhập CSV
+│       ├── roadmap-view.js     # Giao diện Lộ trình, tiến độ ngữ pháp & tự động hoàn thành bài (+30 XP)
+│       ├── stage-input.js      # Chặng 2: Render bài giảng (phonetics / radicals / standard), đẩy SRS, hội thoại
+│       ├── stage-output.js     # Chặng 3: Đặt 3 câu, Ghép câu, Nói 90s (MediaRecorder), Canvas viết chữ ô điền tự
+│       ├── stage-winddown.js   # Chặng 4: TTS Shadowing, Local Audio + MediaSession, Sleep Timer fade-out, Dim OLED
+│       └── quiz-modal.js       # Giao diện làm bài Mini-test & đẩy từ sai về hàng đợi SRS hôm nay
+├── scripts/
+│   ├── validate_data.py        # Kiểm định JSON schema, tham chiếu ID, quy tắc Hán-Việt, chặn từ vượt cấp HSK 4+
+│   └── build_dist.mjs          # Đóng gói dist/ sạch + tự băm SHA-256 cho VERSION sw.js + tuỳ chọn --single-file
+└── tests/
+    ├── srs.test.mjs            # Unit test SM-2 & lọc thẻ đến hạn (`node --test`)
+    ├── streak.test.mjs         # Unit test chuỗi ngày, XP, Freeze accounting & giao mùa/năm mới
+    ├── csv.test.mjs            # Unit test RFC 4180 CSV/TSV, UTF-8 BOM, Anki comments & Backup v3
+    └── migration.test.mjs      # Unit test nâng cấp state v1 (c1..c18) & v2 (extraCards 80/990 thẻ) sang v3
 ```
 
-Lưu ý: tệp ghi âm giọng nói ở mục **Nói 90s** chỉ giữ tạm trong phiên bằng `URL.createObjectURL(blob)` (không lưu vào `localStorage` để tránh đầy dung lượng 5MB trên Safari).
+---
 
-## 3. Chặng 2 (20p — Nạp bài mới): Hệ thống Bài giảng gắn Lộ trình
+## 2. Đặc Tả Kỹ Thuật Chi Tiết Từng Pha
 
-### 3.1. Ba khuôn mẫu (Template) bài giảng trong `data/lessons.json`
+### Pha 1: Chốt Chặn Chất Lượng, Đóng Gói `dist/` & CI/CD Sạch
+- [x] **1.1. Cập nhật `.gitignore`**: Loại bỏ `dist/`, `.bak`, `*.bak.*`, và tệp tạm khỏi kho mã nguồn.
+- [x] **1.2. Xây dựng `scripts/validate_data.py`**:
+  - Kiểm tra cú pháp JSON & schema của `data/deck-hsk*.json`, `data/lessons.json`, `data/winddown.json`.
+  - Xác nhận 0 tham chiếu hỏng (`lesson.vocab[].id` khớp 100% với thẻ cùng cấp trong deck), 0 trùng ID, 0 trùng Hanzi.
+  - Kiểm tra quy tắc Hán-Việt: số âm tiết khớp số chữ Hán (trừ hậu tố `儿`), viết hoa đầu từ, không chứa từ thuần Việt đen (`Húp`, `Cơm`, `Mì`, `Bánh`, `Nước`, `Thịt`, `Rau`, `Sữa`), không sót chữ Hán trong trường tiếng Việt (`meaning`, `note`).
+  - Kiểm định từ vựng trong `speakingTopics` và `scrambleSentences` không lọt từ vượt cấp HSK 4+.
+- [x] **1.3. Xây dựng `scripts/build_dist.mjs`**:
+  - Xuất thư mục `dist/` chỉ chứa đúng tài nguyên sản phẩm cuối (`index.html`, `hsk_3_nightly.html`, `manifest.webmanifest`, icons, `.nojekyll`, `assets/`, `src/`, `data/deck-hsk*.json`, `data/lessons.json`, `data/winddown.json`).
+  - Tự động tính mã băm SHA-256 rút gọn từ toàn bộ nội dung tệp trong `dist/` và ghi vào `const VERSION = 'hsk30-<hash>'` cùng danh sách `APP_SHELL` đầy đủ trong `dist/sw.js`.
+  - Hỗ trợ cờ `--single-file` sinh tệp `dist/hsk_nightly_portable.html` độc lập (nhúng sẵn CSS + dữ liệu JSON + bundle module) cho nhu cầu chạy trực tiếp qua `file://`.
+- [x] **1.4. Nâng cấp `.github/workflows/deploy.yml`**:
+  - Thiết lập pipeline cổng kiểm định: Setup Python & Node 22 (cache npm) → `npm ci` → `python3 scripts/validate_data.py` → `node --test tests/*.test.mjs` → `npm run build:css` → `node scripts/build_dist.mjs` → Upload duy nhất thư mục `dist/` lên GitHub Pages.
 
-Thay vì ép mọi bài vào 1 khuôn duy nhất, dùng trường `type` để bám sát lộ trình HSK 3.0:
+### Pha 2: State Schema v3 & Hợp Nhất Nguồn Chân Lý Học Liệu (`data/`)
+- [x] **2.1. Tách kho thẻ tĩnh theo cấp HSK**:
+  - Tách `data/hsk1-3.json` (990 thẻ) thành `data/deck-hsk1.json` (302 thẻ), `data/deck-hsk2.json` (197 thẻ), `data/deck-hsk3.json` (491 thẻ) với `schema: 3`, đồng thời sửa lỗi sót ký tự Hán trong nghĩa thẻ `x3268` (`Trợ từ (câu chữ bả)`).
+  - Xoá tệp tổng `data/hsk1-3.json` cũ để đảm bảo 1 nguồn chân lý duy nhất.
+- [x] **2.2. Nâng cấp `data/lessons.json` lên `schema: 3`**:
+  - Hợp nhất `ROADMAP_DATA` vào `levels` metadata (`vocab`, `readChars`, `writeChars`, `exam`, `grammarTotal`, `unitIds`) và gắn trường `week` trực tiếp vào từng bài trong 23 bài giảng (`h1_u1`..`h3_u7`).
+  - Đưa `speakingTopics`, `scrambleSentences` và `grammarPatterns` vào `data/lessons.json`; chuẩn hóa lại các câu/gợi ý từng chứa từ vượt cấp (`开会` ở HSK 1; `办法/重要/如果` ở HSK 2; `考虑/过程/结果/经验/尤其/印象` ở HSK 3) về đúng 100% từ vựng chuẩn HSK 1–3 (2025).
+- [x] **2.3. Thiết kế `CatalogStore` (`src/core/catalog.js`) & `State v3` (`src/core/state.js`)**:
+  - `CatalogStore`: Nạp song song `deck-hsk1..3.json`, `lessons.json`, `winddown.json`; lập chỉ mục `Map<cardId, Card>` và `Map<hanzi, Card>` truy xuất $O(1)$; hỗ trợ hàm `loadLevelDeck(level)` tải lười cho HSK 4+.
+  - `State v3`: Loại bỏ hoàn toàn `state.extraCards` khỏi RAM `state`, `localStorage` và file sao lưu `.json` (giảm dung lượng lưu từ ~230 KB xuống < 15 KB).
+  - Trình `migrateStateToV3`: Tự động ánh xạ `c1..c18` → ID chuẩn `x*` cho `srs`, `cardRatings`, `exampleOverrides`; lọc bỏ thẻ chuẩn `x1*..x9*` khỏi `extraCards` cũ nhưng bảo toàn mọi thẻ tự tạo bất kỳ chuyển sang `customCards`; dọn cờ `hsk30_extra_pack_v2/v3` cũ.
+  - Bọc debounce `150ms` cho `saveState()` kèm cơ chế `flushSaveState()` tức thì khi `pagehide` / `visibilitychange`.
 
-1. **`phonetics` (dành cho `h1_u1`, `h1_u2`)**:
+### Pha 3: Tách ES Modules Theo Miền Nghiệp Vụ (`src/`) & Cổng `index.html`
+- [x] **3.1. Tầng Core (`src/core/`)**:
+  - `dom.js`, `state.js`, `catalog.js`, `audio.js` (bộ điều phối TTS có sequence/session token chống xung đột khi bấm nghe thẻ lúc Chặng 4 đang chạy), `modal.js` (focus-trap, Esc, trả focus chuẩn cho cả `dim-oled-overlay`).
+- [x] **3.2. Tầng Domain (`src/domain/`) — Thuần logic không phụ thuộc DOM**:
+  - `srs.js`, `streak.js`, `csv-backup.js`, `quiz-engine.js` — tách biệt hoàn toàn để chạy unit test trực tiếp trên Node.js.
+- [x] **3.3. Tầng Features (`src/features/`) & Điều phối (`src/app.js`)**:
+  - Đóng gói toàn bộ biến trạng thái phiên cục bộ vào đúng module (`timer-view.js`, `flashcards-view.js`, `roadmap-view.js`, `stage-input.js`, `stage-output.js`, `stage-winddown.js`, `quiz-modal.js`, `handwriting-canvas.js`, `speaking-recorder.js`, `settings-view.js`, `heatmap-view.js`).
+  - Đảm bảo không tệp JS nào vượt quá 400 dòng và sử dụng event delegation chống rò rỉ bộ nhớ.
+- [x] **3.4. Chuyển đổi `index.html` & `hsk_3_nightly.html`**:
+  - Đưa giao diện chính về `index.html` gọn sạch (502 dòng HTML, nạp `<script type="module" src="src/app.js">`).
+  - Biến `hsk_3_nightly.html` thành trang chuyển hướng tức thì sang `index.html` và cập nhật `manifest.webmanifest`.
 
-   * Bảng 4 thanh điệu + vận mẫu đơn (`h1_u1`) hoặc cặp thanh mẫu dễ nhầm `j/q/x`, `z/c/s`, `zh/ch/sh` (`h1_u2`).
+### Pha 4: Biên Dịch CSS Tĩnh, Design Tokens & Kiểm Thử Toàn Diện
+- [x] **4.1. Chuẩn hóa Semantic Design Tokens & Biên dịch `assets/styles.css`**:
+  - Khai báo đầy đủ biến CSS cho Light & Dark mode (`--bg-outer`, `--bg-main`, `--bg-card`, `--bg-inset`, `--border-hair`, `--text-main`, `--text-muted`, `--accent-jade`, `--accent-gold`, `--status-danger`, `--status-freeze`, `--heatmap-empty`, `--ring-track`, `--ivory`) trong `src/styles/main.css`.
+  - Thay thế các mã màu hex trần rời rạc bằng utility class ngữ nghĩa trong `tailwind.config.mjs` (mỗi token trỏ về `var(--...)`, có cả mode light/dark qua `html.dark {}`).
+  - Biên dịch tĩnh `assets/styles.css` 21.7 KB minified bằng Tailwind CLI v3.4.17; không còn `<script src="https://cdn.tailwindcss.com/...">` nào trong `index.html`.
+- [x] **4.2. Cập nhật `sw.js`**:
+  - Đưa toàn bộ `index.html`, `assets/styles.css`, các module `src/**/*.js` (21 tệp), và `data/deck-hsk1..3.json` + `data/lessons.json` + `data/winddown.json` vào `APP_SHELL` để ứng dụng hoạt động offline 100% ngay từ lần mở đầu tiên. `scripts/build_dist.mjs` tự băm SHA-256 và thay `VERSION` trong `dist/sw.js`.
+- [x] **4.3. Viết bộ Unit Test `node --test` (`tests/*.test.mjs`) & Kiểm thử E2E Headless**:
+  - Hoàn thiện 4 bộ test: `srs.test.mjs` (10), `streak.test.mjs` (14), `csv.test.mjs` (16), `migration.test.mjs` (8) — tổng 48/48 pass.
+  - Chạy kiểm thử trình duyệt thực tế (Headless Chrome) kiểm tra luồng khởi chạy `index.html`, chuyển 4 tab, lật thẻ SRS, mở bài giảng Chặng 2, đặt câu/ghép câu/viết chữ Chặng 3, nghe Chặng 4 + Dim OLED, Mini-test, và khôi phục backup v2 → v3 không phát sinh bất kỳ lỗi Console nào. *(Mục con E2E này còn chờ nghiệm thu thủ công trên trình duyệt do môi trường CI tạm không có Chrome Headless.)*
+- [x] **4.4. Cập nhật tài liệu dự án (`plan.md`, `agent_context.md`)**:
+  - Đánh dấu hoàn thành 4 pha trong `plan.md` (bảng trạng thái và tiêu chí nghiệm thu).
+  - Cập nhật `agent_context.md` cho kiến trúc v4 (module map, multi-agent boundary, quy trình HSK4+).
 
-   * Nút nghe so sánh cặp tối thiểu (*minimal pairs*) bằng TTS (`zh-CN`, tốc độ `0.8x`) + mini-check 4 câu nghe chọn đúng âm.
+---
 
-2. **`radicals` (dành cho `h1_u3` và các mốc mở rộng chữ)**:
+## 3. Tiêu Chí Nghiệm Thu Tổng Thể (Definition of Done)
 
-   * Bảng **15 bộ thủ cơ bản** (hình dạng, tên Hán–Việt, ý nghĩa gốc, 2 chữ Hán ví dụ) + 6–8 từ thời gian/ngày tháng.
-
-3. **`standard` (cho các unit còn lại `h1_u4` … `h3_u7`)**:
-
-   * **Từ vựng trọng tâm (6–8 từ)**: tham chiếu `cardIds` có sẵn hoặc khai báo inline (`hanzi`, `pinyin`, `meaning`, `hanviet`, `example`) kèm nút loa từng từ.
-
-   * **Ngữ pháp cốt lõi (1–2 điểm/bài)**: gắn mã định danh thuộc bộ `66 / 141 / 237` điểm ngữ pháp HSK 1–3, hiển thị công thức + giải thích ngắn + 2 câu ví dụ.
-
-   * **Hội thoại mini (4–6 câu)**: có nút phát từng câu, nút phát cả đoạn và công tắc ẩn/hiện Pinyin đồng bộ với `state.hidePinyin`.
-
-   * **Danh sách chữ viết tay (`writeChars`)**: rỗng ở HSK 1 (`[]`), chứa 3–5 chữ trọng tâm ở HSK 2–3 để truyền thẳng sang Chặng 3.
-
-### 3.2. Tương tác & Liên kết 2 chiều
-
-* Bấm trực tiếp vào tên bất kỳ unit nào trong Tab *Lộ trình* (`#roadmap-units`) sẽ mở modal xem bài giảng (tách riêng thao tác tick checkbox hoàn thành).
-
-* Nút **"Đẩy từ bài này vào hàng đợi SRS"**: nạp từ mới vào `state.extraCards` (nếu chưa tồn tại) và đặt `dueDate = getTodayKey()` trong `state.srs`, đồng thời cập nhật ngay số lượng *"Cần ôn hôm nay"*.
-
-* Hiển thị thêm 1 dòng tiến độ nhỏ ở Tab *Lộ trình*: **Ngữ pháp đã học: X / 66** (HSK 1), **X / 141** (HSK 2), **X / 237** (HSK 3).
-
-## 4. Chặng 3 (15p — Đầu ra): Đặt câu, Nói 90s & Luyện viết chữ
-
-Chia thành 3 tab con gọn trong `#stage-workspace` khi ở Chặng 3:
-
-### 4.1. Tab "Gõ 3 câu" (Mặc định T2–T5)
-
-* Tự động gợi ý **3 từ mục tiêu** lấy từ `activeLessonId` (nếu chưa chọn bài, lấy 3 thẻ mới chấm `hard`/`good` gần nhất ở Chặng 1) kèm nút **Đổi từ gợi ý**.
-
-* Với HSK 2–3, hiện thêm 1 chip **Mẫu câu gợi ý** (ví dụ `虽然…但是…`, `因为…所以…`, câu chữ `把 / 被`) lấy từ ngữ pháp bài đang học.
-
-* Khi người dùng gõ vào `<textarea>`:
-
-  * Kiểm tra realtime: tự highlight xanh ngọc chip từ khóa ngay khi câu chứa đúng chữ Hán mục tiêu.
-
-  * Nút **Nghe lại câu** (`speechSynthesis` `zh-CN`) để tự kiểm tra nhịp điệu và thanh điệu.
-
-  * Nút **Lưu câu** (`0/3 → 3/3`): lưu vào `state.dailySentences[today]`, hiển thị tiến độ hoàn thành 3 câu của tối hôm đó.
-
-* Mục **Sổ câu đã đặt** (xem lại 7 ngày gần nhất, có nút *Gắn làm câu ví dụ cho thẻ SRS* nếu muốn dùng câu của chính mình khi ôn).
-
-### 4.2. Tab "Nói 90s" (Mặc định Thứ 6 & chuyên sâu HSK 3 `h3_u6`)
-
-* Đồng hồ đếm ngược độc lập **01:30** + 1 thẻ chủ đề gợi ý rút từ unit đang học (kèm 3–4 từ khóa gợi ý nói, tự ẩn Pinyin vào Thứ 6).
-
-* Tích hợp **Ghi âm cục bộ (`MediaRecorder`)**: bấm *Ghi âm* → nói 90 giây → bấm *Dừng* → hiện thanh phát `<audio>` để tự nghe lại lỗi thanh điệu và tốc độ nói (có fallback nếu trình duyệt không cấp quyền micro: vẫn chạy đồng hồ 90s + thẻ chủ đề bình thường).
-
-### 4.3. Tab "Viết chữ" (Tự hiện khi `activeLevel` là `hsk2` hoặc `hsk3`)
-
-* Khung `<canvas>` vuông (`240×240px`) vẽ bằng Pointer Events (tối ưu cảm ứng ngón tay/bút trên iPhone, đặt `touch-action: none` để không bị cuộn trang khi viết).
-
-* Nền vẽ sẵn lưới ô điền tự (`田`) nét đứt mờ + lớp chữ Hán mẫu mờ (`opacity: 0.18`) có nút bật/tắt để tập viết theo trí nhớ.
-
-* Thanh điều khiển 3 nút: *Ẩn/Hiện chữ mẫu*, *Xóa nét*, *Chữ tiếp theo* (đếm tiến độ `3–5 chữ/tối` lấy từ `writeChars` của bài hiện tại).
-
-## 5. Chặng 4 (15p / 8p — Nghe nhẹ): Trình phát Audio & TTS thả lỏng
-
-### 5.1. Hai chế độ nguồn phát
-
-1. **TTS Shadowing Playlist (Self-contained 100%, không cần tải MP3)**:
-
-   * Chọn nguồn phát: *Câu ví dụ hôm nay* (từ thẻ đã ôn + câu vừa gõ ở Chặng 3), *Hội thoại Chặng 2*, hoặc *Nghe chậm trước khi ngủ* (`data/winddown.json`).
-
-   * Điều khiển tối giản cho việc nghe nhại: Tốc độ (`0.75x / 0.85x / 1.0x`), Lặp mỗi câu (`1x / 2x / 3x`), Khoảng lặng nhại theo (`2s / 3s / 4s`).
-
-   * Hiển thị chữ Hán lớn + dòng dịch ẩn mặc định (chạm nhẹ mới hiện) để ưu tiên phản xạ nghe.
-
-2. **Trình phát tệp Audio cục bộ (Local MP3/M4A)**:
-
-   * Nút **Chọn file audio từ máy** (`<input type="file" accept="audio/*">`) phát qua thẻ `<audio>` chuẩn với tốc độ `0.75x–1.25x` và tua lùi `-5s` để nghe lại câu khó.
-
-   * Gắn `navigator.mediaSession` (tiêu đề bài nghe, nút Play/Pause/SeekBackward) để điều khiển ngay từ màn hình khóa iPhone.
-
-### 5.2. Tối ưu học trước khi ngủ & Lưu ý iOS Safari
-
-* **Đồng bộ Sleep Timer**: Khi đồng hồ Chặng 4 về `00:00`, hủy hàng đợi `speechSynthesis` và giảm âm lượng `<audio>` mượt trong 5 giây (fade-out) rồi dừng hẳn — **tắt chuông báo thức `playGentleChime()` riêng ở cuối Chặng 4** để không làm giật mình lúc sắp ngủ.
-
-* **Chế độ Màn hình ngủ (Dim OLED)**: Nút phủ toàn màn hình nền đen thuần `#000000`, chỉ hiện đồng hồ mờ, câu đang đọc mờ và 1 nút Tạm dừng lớn.
-
-* **Xử lý giới hạn iOS Safari**: Vì iOS Safari có thể tạm ngắt `speechSynthesis` khi khóa cứng màn hình, hiển thị 1 dòng ghi chú ngắn: dùng **TTS + Dim OLED** khi để máy sáng mờ cạnh gối, hoặc nạp **file MP3 cục bộ** nếu muốn khóa hẳn màn hình.
-
-## 6. Mini-test Thứ 7 & Kiểm tra chặng
-
-* Dùng chung 1 engine tạo bài kiểm tra nhanh (**10 câu** cho Mini-test Thứ 7, **15 câu** cho các mốc Kiểm tra chặng như `h1_u4`, `h1_u9`, `h2_u7`, `h3_u7`).
-
-* Tự động sinh 3 dạng câu hỏi từ chính tập thẻ đã học (`state.srs` + bài trong tuần):
-
-  1. **Nghe âm chọn chữ Hán / nghĩa** (phát TTS, 4 đáp án).
-
-  2. **Nhìn chữ Hán (ẩn Pinyin) chọn nghĩa đúng**.
-
-  3. **Sắp xếp cụm từ thành câu hoàn chỉnh** (tách từ câu `example` của thẻ).
-
-* Sau khi nộp bài: hiển thị điểm, danh sách câu sai, nút **"Đẩy từ sai về ôn lại ngay"** (đặt lại `interval = 0`, `dueDate = today` trong `state.srs`) và cộng `+20 XP` cho lần hoàn thành Mini-test tuần.
-
-## 7. Lộ trình triển khai 3 pha & Checklist nghiệm thu
-
-| Pha | Phạm vi thực hiện | Tệp tạo / sửa | Checklist nghiệm thu (DoD) | 
-| ----- | ----- | ----- | ----- | 
-| **Pha 1: Chặng 3 + Chặng 4 + Khung chặng** | Lắp `#stage-workspace` dưới Timer; nâng `state` lên v2 (tương thích v1); hoàn thiện **Chặng 3** (Gõ 3 câu + kiểm tra từ khóa + Sổ câu + **Tab Nói 90s** có `MediaRecorder`); hoàn thiện **Chặng 4** (TTS Shadowing Playlist + Dim OLED + Sleep Timer tự ngắt không kêu chuông) | `hsk_3_nightly.html` | Chuyển 4 chặng đổi đúng workspace; gõ câu khớp từ khóa sáng xanh và lưu qua F5; Nói 90s chạy được cả khi từ chối mic; Chặng 4 tự dừng êm khi hết giờ; Export/Import JSON giữ đủ dữ liệu mới | 
-| **Pha 2: Chặng 2 (Bài giảng) + Nhịp tuần 5+1+1** | Tạo `data/lessons.json` (hoàn thiện trước 9 bài HSK 1 gồm 2 bài `phonetics`, 1 bài `radicals`, 6 bài `standard`; khung dữ liệu HSK 2–3); UI đọc bài giảng trong Chặng 2 & modal từ Tab *Lộ trình*; nút đẩy từ vào SRS; đếm tiến độ ngữ pháp `66/141/237`; thanh Day Mode 5+1+1; nâng `sw.js` lên `v3` | `hsk_3_nightly.html`, `data/lessons.json`, `sw.js` | Bấm unit ở Tab Lộ trình mở đúng bài; nút đẩy SRS cập nhật đúng `due-today`; chế độ offline (tắt mạng) vẫn mở được bài giảng; Thứ 6 tự gợi ý Cai Pinyin + Nói 90s | 
-| **Pha 3: Viết tay HSK 2–3 + Mini-test T7 + Audio MP3** | Thêm tab **Viết chữ `<canvas>` ô điền tự** cho HSK 2–3; dựng engine **Mini-test Thứ 7 / Kiểm tra chặng** đẩy từ sai về SRS; bổ sung **Local Audio Player + Media Session API** và `data/winddown.json` cho Chặng 4 | `hsk_3_nightly.html`, `data/winddown.json`, `sw.js` | Vẽ mượt bằng ngón tay trên màn hình cảm ứng không bị trôi trang; Mini-test đẩy đúng từ sai về hàng đợi SRS hôm nay; phát MP3 cục bộ điều khiển được trên màn hình khóa | 
-
-## 8. Quy tắc an toàn khi chỉnh sửa mã nguồn hiện tại
-
-* **Không phá vỡ các bản vá trước**: giữ nguyên parser CSV RFC 4180, singleton `sharedAudioCtx`, mốc thời gian `Date.now()` cho Timer, `setDateMode()` đồng bộ XP/Freeze và cơ chế bẫy focus cho modal.
-
-* **Chống XSS tuyệt đối**: mọi câu người dùng gõ ở Chặng 3 (`dailySentences`) và dữ liệu nạp từ JSON đều render qua `.textContent` hoặc escape HTML trước khi chèn DOM.
-
-* **Kiểm soát kích thước & hiệu năng**: tách sự kiện khỏi các hàm `render*()` (gắn 1 lần trong `bindEvents()` hoặc dùng event delegation trên `#stage-workspace`) để tránh rò rỉ listener khi chuyển chặng nhiều lần.
+| # | Hạng mục kiểm tra | Lệnh kiểm chứng | Trạng thái |
+| :--- | :--- | :--- | :---: |
+| 1 | Toàn vẹn học liệu JSON, Hán-Việt, tham chiếu ID & từ vựng đúng cấp | `python3 scripts/validate_data.py` | ✅ Đạt (990 thẻ, 23 lessons, 0 lỗi) |
+| 2 | Toàn bộ Unit Tests cho SRS, Streak, CSV/Backup, Migration v1/v2→v3 | `node --test tests/*.test.mjs` | ✅ Đạt (48/48 pass) |
+| 3 | Giới hạn kích thước module: mọi tệp `src/**/*.js` đều `< 400` dòng | `wc -l src/**/*.js src/app.js` | ✅ Đạt (max 397 dòng / `stage-winddown.js`) |
+| 4 | Không phụ thuộc CDN Tailwind runtime; `assets/styles.css` tĩnh gọn nhẹ | Kiểm tra `index.html` & kích thước `assets/styles.css` | ✅ Đạt (21.7 KB, không còn thẻ Tailwind CDN) |
+| 5 | Dung lượng `localStorage` của `state` v3 (kể cả sau khi nạp đủ 990 thẻ) `< 15 KB` | Kiểm thử E2E trên Headless Chrome & Unit test | ✅ Theo thiết kế (`state.js` strip `extraCards`; `serializeBackupV3` đã có test che) — đo thực tế cần E2E trên trình duyệt |
+| 6 | Đóng gói `dist/` sạch + tự băm `VERSION` trong `dist/sw.js` + xuất bản portable | `node scripts/build_dist.mjs --single-file` | ✅ Đạt (34 files, `VERSION=hsk30-<hash>`, portable 601 KB) |
+| 7 | Không phát sinh lỗi Console / PageError khi duyệt đủ 4 Tab & các Modal trên trình duyệt | Kiểm thử tự động với Chrome Headless | ⏳ Chờ nghiệm thu trên trình duyệt thật (môi trường tạm không có Chrome Headless) |
