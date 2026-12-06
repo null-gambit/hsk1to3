@@ -180,7 +180,7 @@
       "pinyin": "kàn",
       "meaning": "Nhìn, xem",
       "hanviet": "Khán",
-      "example": "我正在看书,你也看吗？"
+      "example": "我正在看书，你也看吗？"
     },
     {
       "id": "x117",
@@ -189,7 +189,7 @@
       "pinyin": "tīng",
       "meaning": "Nghe",
       "hanviet": "Thính",
-      "example": "请听我说一下,好吗？"
+      "example": "请听我说一下。"
     },
     {
       "id": "x118",
@@ -207,7 +207,7 @@
       "pinyin": "chī",
       "meaning": "Ăn",
       "hanviet": "Cật",
-      "example": "我晚上吃米饭,好吗？"
+      "example": "我晚上吃米饭。"
     },
     {
       "id": "x120",
@@ -234,7 +234,7 @@
       "pinyin": "qù",
       "meaning": "Đi",
       "hanviet": "Khứ",
-      "example": "我们明天去中国,好吗？"
+      "example": "我们明天去中国。"
     },
     {
       "id": "x123",
@@ -288,7 +288,7 @@
       "pinyin": "rènshi",
       "meaning": "Nhận biết, quen",
       "hanviet": "Nhận Thức",
-      "example": "我也认识他,很好。"
+      "example": "我也认识他，很好。"
     },
     {
       "id": "x130",
@@ -314,7 +314,7 @@
       "hanzi": "吧",
       "pinyin": "ba",
       "hanviet": "Ba",
-      "meaning": "trọng từ ngữ khí đi",
+      "meaning": "trợ từ ngữ khí đi",
       "example": "我们吃一点儿吧。"
     },
     {
@@ -396,7 +396,7 @@
       "pinyin": "biān",
       "hanviet": "Biên",
       "meaning": "bên, cạnh",
-      "example": "书店在一边。"
+      "example": "书店在我这边。"
     },
     {
       "id": "x142",
@@ -405,7 +405,7 @@
       "pinyin": "bìng",
       "hanviet": "Bệnh",
       "meaning": "bệnh, ốm",
-      "example": "妹妹生病了,在医院。"
+      "example": "妹妹生病了，在医院。"
     },
     {
       "id": "x143",
@@ -414,7 +414,7 @@
       "pinyin": "búkèqi",
       "hanviet": "Bất Khách Khí",
       "meaning": "không có chi, đừng khách sáo",
-      "example": "不客气,再见。"
+      "example": "不客气，再见。"
     },
     {
       "id": "x144",
@@ -423,7 +423,7 @@
       "pinyin": "búyào",
       "hanviet": "Bất Yếu",
       "meaning": "đừng, không muốn",
-      "example": "不要看电视了,好吗？"
+      "example": "不要看电视了。"
     },
     {
       "id": "x145",
@@ -441,7 +441,7 @@
       "pinyin": "chá",
       "hanviet": "Trà",
       "meaning": "trà, chè",
-      "example": "爸爸喜欢喝茶,我也喝。"
+      "example": "爸爸喜欢喝茶，我也喝。"
     },
     {
       "id": "x147",
@@ -450,7 +450,7 @@
       "pinyin": "chàng",
       "hanviet": "Xướng",
       "meaning": "hát",
-      "example": "他唱歌,我听。"
+      "example": "他唱歌，我听。"
     },
     {
       "id": "x148",
@@ -495,7 +495,7 @@
       "pinyin": "dà",
       "hanviet": "Đại",
       "meaning": "to, lớn",
-      "example": "我的学校很大,也很好。"
+      "example": "我的学校很大，也很好。"
     },
     {
       "id": "x153",
@@ -513,7 +513,7 @@
       "pinyin": "dàjiā",
       "hanviet": "Đại Gia",
       "meaning": "mọi người",
-      "example": "大家请坐一下,好吗？"
+      "example": "大家请坐一下。"
     },
     {
       "id": "x155",
@@ -548,7 +548,7 @@
       "hanzi": "的",
       "pinyin": "de",
       "hanviet": "Đích",
-      "meaning": "trọng từ sở hữu, đích",
+      "meaning": "trợ từ sở hữu, đích",
       "example": "这是我的老师。"
     },
     {
@@ -576,7 +576,7 @@
       "pinyin": "diǎn",
       "hanviet": "Điểm",
       "meaning": "giờ, điểm, một chút",
-      "example": "现在三点,我去学校了。"
+      "example": "现在三点，我去学校了。"
     },
     {
       "id": "x162",
@@ -585,7 +585,7 @@
       "pinyin": "diànhuà",
       "hanviet": "Điện Thoại",
       "meaning": "điện thoại",
-      "example": "他正在打电话,没有时间。"
+      "example": "他正在打电话，没有时间。"
     },
     {
       "id": "x163",
@@ -603,7 +603,7 @@
       "pinyin": "diànshì",
       "hanviet": "Điện Thị",
       "meaning": "tivi",
-      "example": "我在看电视,你呢？"
+      "example": "我在看电视，你呢？"
     },
     {
       "id": "x165",
@@ -657,7 +657,7 @@
       "pinyin": "dú",
       "hanviet": "Đọc",
       "meaning": "đọc",
-      "example": "哥哥在读书,我也读书。"
+      "example": "哥哥在读书，我也读书。"
     },
     {
       "id": "x171",
@@ -666,7 +666,7 @@
       "pinyin": "duì",
       "hanviet": "Đối",
       "meaning": "đúng, đúng vậy",
-      "example": "这个对,那个不对,你说呢？"
+      "example": "这个对，那个不对，你说呢？"
     },
     {
       "id": "x172",
@@ -675,7 +675,7 @@
       "pinyin": "duìbuqǐ",
       "hanviet": "Đối Bất Khởi",
       "meaning": "xin lỗi",
-      "example": "对不起,我迟到了。"
+      "example": "对不起，我迟到了。"
     },
     {
       "id": "x173",
@@ -711,7 +711,7 @@
       "pinyin": "èr",
       "hanviet": "Nhị",
       "meaning": "số hai",
-      "example": "我吃二个鸡蛋,可以吗？"
+      "example": "我吃二个鸡蛋，可以吗？"
     },
     {
       "id": "x177",
@@ -765,7 +765,7 @@
       "pinyin": "fēijī",
       "hanviet": "Phi Cơ",
       "meaning": "máy bay",
-      "example": "我坐飞机去中国,好吗？"
+      "example": "我坐飞机去中国。"
     },
     {
       "id": "x183",
@@ -810,7 +810,7 @@
       "pinyin": "gē",
       "hanviet": "Ca",
       "meaning": "bài hát",
-      "example": "他唱歌,我喜欢歌。"
+      "example": "他唱歌，我喜欢歌。"
     },
     {
       "id": "x188",
@@ -864,7 +864,7 @@
       "pinyin": "guì",
       "hanviet": "Quý",
       "meaning": "đắt",
-      "example": "这些衣服太贵了,不买。"
+      "example": "这些衣服太贵了，不买。"
     },
     {
       "id": "x194",
@@ -909,7 +909,7 @@
       "pinyin": "hànzì",
       "hanviet": "Hán Tự",
       "meaning": "chữ Hán",
-      "example": "我喜欢写汉字,你看。"
+      "example": "我喜欢写汉字，你看。"
     },
     {
       "id": "x199",
@@ -936,7 +936,7 @@
       "pinyin": "hǎochī",
       "hanviet": "Hảo Cật",
       "meaning": "ngon",
-      "example": "鸡蛋很好吃,你也吃。"
+      "example": "鸡蛋很好吃，你也吃。"
     },
     {
       "id": "x1101",
@@ -981,7 +981,7 @@
       "pinyin": "hěn",
       "hanviet": "Ngận",
       "meaning": "lắm, rất",
-      "example": "我很喜欢猫,也喜欢狗。"
+      "example": "我很喜欢猫，也喜欢狗。"
     },
     {
       "id": "x1106",
@@ -990,7 +990,7 @@
       "pinyin": "hòu",
       "hanviet": "Hậu",
       "meaning": "sau, sau đó",
-      "example": "课后我去书店,好吗？"
+      "example": "课后我去书店。"
     },
     {
       "id": "x1107",
@@ -1035,7 +1035,7 @@
       "pinyin": "jiā",
       "hanviet": "Gia",
       "meaning": "nhà, gia đình",
-      "example": "我家有三人,你好吗？"
+      "example": "我家有三个人。"
     },
     {
       "id": "x1112",
@@ -1044,7 +1044,7 @@
       "pinyin": "jiàn",
       "hanviet": "Kiến",
       "meaning": "thấy, gặp",
-      "example": "明天我再见你,好吗？"
+      "example": "明天我再见你。"
     },
     {
       "id": "x1113",
@@ -1053,7 +1053,7 @@
       "pinyin": "jiàn",
       "hanviet": "Kiện",
       "meaning": "trợ từ (áo)",
-      "example": "我买了一件衣服,好看。"
+      "example": "我买了一件衣服，好看。"
     },
     {
       "id": "x1114",
@@ -1107,7 +1107,7 @@
       "pinyin": "jiǔ",
       "hanviet": "Cửu",
       "meaning": "số chín",
-      "example": "我今年九岁了,你好。"
+      "example": "我今年九岁了，你好。"
     },
     {
       "id": "x1120",
@@ -1134,7 +1134,7 @@
       "pinyin": "kànbìng",
       "hanviet": "Khán Bệnh",
       "meaning": "khám bệnh",
-      "example": "妈妈生病了,去看病。"
+      "example": "妈妈生病了，去看病。"
     },
     {
       "id": "x1123",
@@ -1152,7 +1152,7 @@
       "pinyin": "kè",
       "hanviet": "Khoá",
       "meaning": "tiết học, bài học",
-      "example": "上课,一节课。"
+      "example": "我们今天有两节课。"
     },
     {
       "id": "x1125",
@@ -1161,7 +1161,7 @@
       "pinyin": "kǒu",
       "hanviet": "Khẩu",
       "meaning": "miệng, khẩu",
-      "example": "我们一家四口人,对吗？"
+      "example": "我们一家四口人，对吗？"
     },
     {
       "id": "x1126",
@@ -1179,7 +1179,7 @@
       "pinyin": "lǎoshī",
       "hanviet": "Lão Sư",
       "meaning": "giáo viên",
-      "example": "老师正在看书,你好。"
+      "example": "老师正在看书，你好。"
     },
     {
       "id": "x1128",
@@ -1188,7 +1188,7 @@
       "pinyin": "le",
       "hanviet": "Liễu",
       "meaning": "trợ từ",
-      "example": "他去买东西了,再见。"
+      "example": "他去买东西了，再见。"
     },
     {
       "id": "x1129",
@@ -1197,7 +1197,7 @@
       "pinyin": "lěng",
       "hanviet": "Lãnh",
       "meaning": "lạnh",
-      "example": "今天的天气很冷,对吗？"
+      "example": "今天的天气很冷，对吗？"
     },
     {
       "id": "x1130",
@@ -1215,7 +1215,7 @@
       "pinyin": "liǎng",
       "hanviet": "Lưỡng",
       "meaning": "hai, cả hai",
-      "example": "我有两个朋友,你呢？"
+      "example": "我有两个朋友，你呢？"
     },
     {
       "id": "x1132",
@@ -1233,7 +1233,7 @@
       "pinyin": "liù",
       "hanviet": "Lục",
       "meaning": "số sáu",
-      "example": "我六点起床,你呢？"
+      "example": "我六点起床，你呢？"
     },
     {
       "id": "x1134",
@@ -1241,8 +1241,8 @@
       "hanzi": "吗",
       "pinyin": "ma",
       "hanviet": "Ma",
-      "meaning": "trọng từ nghi vấn",
-      "example": "你在中国吗,你好吗？"
+      "meaning": "trợ từ nghi vấn",
+      "example": "你在中国吗？"
     },
     {
       "id": "x1135",
@@ -1269,7 +1269,7 @@
       "pinyin": "máng",
       "hanviet": "Mang",
       "meaning": "bận",
-      "example": "爸爸现在很忙,你说呢？"
+      "example": "爸爸现在很忙，你说呢？"
     },
     {
       "id": "x1138",
@@ -1287,7 +1287,7 @@
       "pinyin": "méiguānxi",
       "hanviet": "Một Quan Hệ",
       "meaning": "không sao",
-      "example": "没关系,谢谢。"
+      "example": "没关系，谢谢。"
     },
     {
       "id": "x1140",
@@ -1305,7 +1305,7 @@
       "pinyin": "méishì",
       "hanviet": "Một Sự",
       "meaning": "không có chuyện gì",
-      "example": "没事,我没事。"
+      "example": "没事，我没事。"
     },
     {
       "id": "x1142",
@@ -1314,7 +1314,7 @@
       "pinyin": "méiyǒu",
       "hanviet": "Một Hữu",
       "meaning": "không có",
-      "example": "我没有手机,你呢？"
+      "example": "我没有手机，你呢？"
     },
     {
       "id": "x1143",
@@ -1323,7 +1323,7 @@
       "pinyin": "men",
       "hanviet": "Môn",
       "meaning": "trợ từ số nhiều",
-      "example": "我们,他们,学生们。"
+      "example": "我们，他们，学生们。"
     },
     {
       "id": "x1144",
@@ -1332,7 +1332,7 @@
       "pinyin": "miànbāo",
       "hanviet": "Diện Bao",
       "meaning": "bánh mì",
-      "example": "早上我吃面包,好吗？"
+      "example": "早上我吃面包。"
     },
     {
       "id": "x1145",
@@ -1386,7 +1386,7 @@
       "pinyin": "nàbiān",
       "hanviet": "Na Biên",
       "meaning": "kia, bên kia",
-      "example": "我们去那边,好吗？"
+      "example": "我们去那边。"
     },
     {
       "id": "x1151",
@@ -1422,7 +1422,7 @@
       "pinyin": "nǎlǐ",
       "hanviet": "Nả Lý",
       "meaning": "ở đâu",
-      "example": "你家在哪里,你好吗？"
+      "example": "你家在哪里？"
     },
     {
       "id": "x1155",
@@ -1475,8 +1475,8 @@
       "hanzi": "呢",
       "pinyin": "ne",
       "hanviet": "Ni",
-      "meaning": "trọng từ câu hỏi",
-      "example": "你在哪里呢,你知道吗？"
+      "meaning": "trợ từ câu hỏi",
+      "example": "你在哪里呢，你知道吗？"
     },
     {
       "id": "x1161",
@@ -1494,7 +1494,7 @@
       "pinyin": "nǐhǎo",
       "hanviet": "Nễ Hảo",
       "meaning": "xin chào",
-      "example": "你好,请问是老师吗？"
+      "example": "你好，请问是老师吗？"
     },
     {
       "id": "x1163",
@@ -1503,7 +1503,7 @@
       "pinyin": "nián",
       "hanviet": "Niên",
       "meaning": "năm",
-      "example": "今年,明年,去年。"
+      "example": "今年，明年，去年。"
     },
     {
       "id": "x1164",
@@ -1521,7 +1521,7 @@
       "pinyin": "nín",
       "hanviet": "Nâm",
       "meaning": "ngài, đằng ấy",
-      "example": "老师您好,您早,再见。"
+      "example": "老师您好，您早，再见。"
     },
     {
       "id": "x1166",
@@ -1530,7 +1530,7 @@
       "pinyin": "niúnǎi",
       "hanviet": "Ngưu Nãi",
       "meaning": "sữa bò",
-      "example": "早上喝牛奶好吗,你呢？"
+      "example": "早上我喝牛奶。"
     },
     {
       "id": "x1167",
@@ -1539,7 +1539,7 @@
       "pinyin": "nǚ",
       "hanviet": "Nữ",
       "meaning": "nữ, con gái",
-      "example": "女学生,女老师。"
+      "example": "女学生，女老师。"
     },
     {
       "id": "x1168",
@@ -1566,7 +1566,7 @@
       "pinyin": "nǚshì",
       "hanviet": "Nữ Sĩ",
       "meaning": "quý bà, phu nhân",
-      "example": "女士您好,请坐这儿,好吗？"
+      "example": "女士您好，请坐这儿。"
     },
     {
       "id": "x1171",
@@ -1602,7 +1602,7 @@
       "pinyin": "píngguǒ",
       "hanviet": "Bình Quả",
       "meaning": "quả táo",
-      "example": "我买三个苹果,好吗？"
+      "example": "我买三个苹果。"
     },
     {
       "id": "x1175",
@@ -1611,7 +1611,7 @@
       "pinyin": "qī",
       "hanviet": "Thất",
       "meaning": "số bảy",
-      "example": "七点去学校,可以吗？"
+      "example": "七点去学校，可以吗？"
     },
     {
       "id": "x1176",
@@ -1629,7 +1629,7 @@
       "pinyin": "qián",
       "hanviet": "Tiền",
       "meaning": "tiền",
-      "example": "这个卖多少钱,你知道吗？"
+      "example": "这个卖多少钱，你知道吗？"
     },
     {
       "id": "x1178",
@@ -1656,7 +1656,7 @@
       "pinyin": "qǐng",
       "hanviet": "Thỉnh",
       "meaning": "mời, xin",
-      "example": "请坐,这个很好看。"
+      "example": "请坐，这个很好看。"
     },
     {
       "id": "x1181",
@@ -1665,7 +1665,7 @@
       "pinyin": "qǐngwèn",
       "hanviet": "Thỉnh Vấn",
       "meaning": "xin hỏi, cho hỏi",
-      "example": "请问,多少钱?"
+      "example": "请问，多少钱?"
     },
     {
       "id": "x1182",
@@ -1683,7 +1683,7 @@
       "pinyin": "rè",
       "hanviet": "Nhiệt",
       "meaning": "nóng (trời)",
-      "example": "今天天气太热了,你知道吗？"
+      "example": "今天天气太热了，你知道吗？"
     },
     {
       "id": "x1184",
@@ -1692,7 +1692,7 @@
       "pinyin": "rén",
       "hanviet": "Nhân",
       "meaning": "người",
-      "example": "那里有十人吗,你呢？"
+      "example": "那里有十人吗，你呢？"
     },
     {
       "id": "x1185",
@@ -1701,7 +1701,7 @@
       "pinyin": "rì",
       "hanviet": "Nhật",
       "meaning": "ngày, mặt trời",
-      "example": "一号,星期日。"
+      "example": "一号，星期日。"
     },
     {
       "id": "x1186",
@@ -1710,7 +1710,7 @@
       "pinyin": "sān",
       "hanviet": "Tam",
       "meaning": "số ba",
-      "example": "我买三个鸡蛋,好吗？"
+      "example": "我买三个鸡蛋。"
     },
     {
       "id": "x1187",
@@ -1719,7 +1719,7 @@
       "pinyin": "shàng",
       "hanviet": "Thượng",
       "meaning": "trên, đi, lên",
-      "example": "去上学,上楼。"
+      "example": "去上学，上楼。"
     },
     {
       "id": "x1188",
@@ -1728,7 +1728,7 @@
       "pinyin": "shàngbān",
       "hanviet": "Thượng Ban",
       "meaning": "đi làm",
-      "example": "我们上班,不上班。"
+      "example": "我们上班，不上班。"
     },
     {
       "id": "x1189",
@@ -1746,7 +1746,7 @@
       "pinyin": "shàngkè",
       "hanviet": "Thượng Khoá",
       "meaning": "đi học, vào lớp",
-      "example": "我们正在上课呢,好吗？"
+      "example": "我们正在上课呢。"
     },
     {
       "id": "x1191",
@@ -1773,7 +1773,7 @@
       "pinyin": "shǎo",
       "hanviet": "Thiểu",
       "meaning": "ít, ít đi",
-      "example": "我的钱很少,不去买。"
+      "example": "我的钱很少，不去买。"
     },
     {
       "id": "x1194",
@@ -1782,7 +1782,7 @@
       "pinyin": "shēngbìng",
       "hanviet": "Sinh Bệnh",
       "meaning": "mắc bệnh, ốm",
-      "example": "爸爸生病了,在医院。"
+      "example": "爸爸生病了，在医院。"
     },
     {
       "id": "x1195",
@@ -1791,7 +1791,7 @@
       "pinyin": "shí",
       "hanviet": "Thập",
       "meaning": "số mười",
-      "example": "我有十块钱,你呢？"
+      "example": "我有十块钱，你呢？"
     },
     {
       "id": "x1196",
@@ -1809,7 +1809,7 @@
       "pinyin": "shíjiān",
       "hanviet": "Thời Gian",
       "meaning": "thời gian",
-      "example": "我有时间,我们再见好吗？"
+      "example": "我有时间，我们再见。"
     },
     {
       "id": "x1198",
@@ -1827,7 +1827,7 @@
       "pinyin": "shū",
       "hanviet": "Thư",
       "meaning": "sách",
-      "example": "那本书是谁的,你知道吗？"
+      "example": "那本书是谁的，你知道吗？"
     },
     {
       "id": "x1200",
@@ -1845,7 +1845,7 @@
       "pinyin": "shuì",
       "hanviet": "Thuỵ",
       "meaning": "ngủ",
-      "example": "大家都睡了吗,你呢？"
+      "example": "大家都睡了吗，你呢？"
     },
     {
       "id": "x1202",
@@ -1854,7 +1854,7 @@
       "pinyin": "shuǐ",
       "hanviet": "Thuỷ",
       "meaning": "nước",
-      "example": "我也想喝一点儿水,好吗？"
+      "example": "我也想喝一点儿水。"
     },
     {
       "id": "x1203",
@@ -1881,7 +1881,7 @@
       "pinyin": "shuōhuà",
       "hanviet": "Thuyết Thoại",
       "meaning": "nói chuyện",
-      "example": "他正在说话呢,你听。"
+      "example": "他正在说话呢，你听。"
     },
     {
       "id": "x1206",
@@ -1926,7 +1926,7 @@
       "pinyin": "tài",
       "hanviet": "Thái",
       "meaning": "quá, lắm",
-      "example": "太贵了,太好了。"
+      "example": "太贵了，太好了。"
     },
     {
       "id": "x1211",
@@ -1962,7 +1962,7 @@
       "pinyin": "tiān",
       "hanviet": "Thiên",
       "meaning": "ngày, trời",
-      "example": "明天天气怎么样,你知道吗？"
+      "example": "明天天气怎么样，你知道吗？"
     },
     {
       "id": "x1215",
@@ -1971,7 +1971,7 @@
       "pinyin": "tiānqì",
       "hanviet": "Thiên Khí",
       "meaning": "thời tiết",
-      "example": "今天天气好吗,你呢？"
+      "example": "今天天气好吗？"
     },
     {
       "id": "x1216",
@@ -1980,7 +1980,7 @@
       "pinyin": "tīngjiàn",
       "hanviet": "Thính Kiến",
       "meaning": "nghe thấy",
-      "example": "我听见有人说话,你知道吗？"
+      "example": "我听见有人说话，你知道吗？"
     },
     {
       "id": "x1217",
@@ -1998,7 +1998,7 @@
       "pinyin": "wài",
       "hanviet": "Ngoại",
       "meaning": "ngoài, bên ngoài",
-      "example": "我们去外边玩儿,好吗？"
+      "example": "我们去外边玩儿。"
     },
     {
       "id": "x1219",
@@ -2007,7 +2007,7 @@
       "pinyin": "wàibiān",
       "hanviet": "Ngoại Biên",
       "meaning": "bên ngoài",
-      "example": "我们在外边玩儿,好吗？"
+      "example": "我们在外边玩儿。"
     },
     {
       "id": "x1220",
@@ -2016,7 +2016,7 @@
       "pinyin": "wán",
       "hanviet": "Ngoạn",
       "meaning": "chơi",
-      "example": "我也喜欢玩儿,你呢？"
+      "example": "我也喜欢玩儿，你呢？"
     },
     {
       "id": "x1221",
@@ -2025,7 +2025,7 @@
       "pinyin": "wǎn",
       "hanviet": "Vãn",
       "meaning": "tối, muộn",
-      "example": "今天太晚了,再见好吗？"
+      "example": "今天太晚了，再见。"
     },
     {
       "id": "x1222",
@@ -2052,7 +2052,7 @@
       "pinyin": "wèi",
       "hanviet": "Uý",
       "meaning": "ạ, alo",
-      "example": "喂您好,是老师吗？"
+      "example": "喂您好，是老师吗？"
     },
     {
       "id": "x1225",
@@ -2061,7 +2061,7 @@
       "pinyin": "wèn",
       "hanviet": "Vấn",
       "meaning": "hỏi",
-      "example": "我问老师一个事,好吗？"
+      "example": "我问老师一件事。"
     },
     {
       "id": "x1226",
@@ -2079,7 +2079,7 @@
       "pinyin": "wǔ",
       "hanviet": "Ngũ",
       "meaning": "số năm",
-      "example": "我五点下班,你呢？"
+      "example": "我五点下班，你呢？"
     },
     {
       "id": "x1228",
@@ -2088,7 +2088,7 @@
       "pinyin": "wǔfàn",
       "hanviet": "Ngọ Phạn",
       "meaning": "bữa trưa",
-      "example": "中午吃午饭吗,你呢？"
+      "example": "中午吃午饭吗，你呢？"
     },
     {
       "id": "x1229",
@@ -2097,7 +2097,7 @@
       "pinyin": "xià",
       "hanviet": "Hạ",
       "meaning": "dưới, xuống",
-      "example": "我下班后回家,好吗？"
+      "example": "我下班后回家。"
     },
     {
       "id": "x1230",
@@ -2106,7 +2106,7 @@
       "pinyin": "xiàyǔ",
       "hanviet": "Hạ Vũ",
       "meaning": "mưa",
-      "example": "现在下雨了吗,你呢？"
+      "example": "现在下雨了吗，你呢？"
     },
     {
       "id": "x1231",
@@ -2115,7 +2115,7 @@
       "pinyin": "xiàbān",
       "hanviet": "Hạ Ban",
       "meaning": "tan làm",
-      "example": "爸爸下班回家,你好。"
+      "example": "爸爸下班回家，你好。"
     },
     {
       "id": "x1232",
@@ -2142,7 +2142,7 @@
       "pinyin": "xiānsheng",
       "hanviet": "Tiên Sinh",
       "meaning": "ngài, ông",
-      "example": "李先生,你好。"
+      "example": "李先生，你好。"
     },
     {
       "id": "x1235",
@@ -2151,7 +2151,7 @@
       "pinyin": "xiǎo",
       "hanviet": "Tiểu",
       "meaning": "nhỏ, bé",
-      "example": "你的衣服小吗,可以吗？"
+      "example": "你的衣服小吗，可以吗？"
     },
     {
       "id": "x1236",
@@ -2169,7 +2169,7 @@
       "pinyin": "xiǎoshí",
       "hanviet": "Tiểu Thời",
       "meaning": "giờ đồng hồ",
-      "example": "玩儿一个小时,可以吗？"
+      "example": "玩儿一个小时，可以吗？"
     },
     {
       "id": "x1238",
@@ -2205,7 +2205,7 @@
       "pinyin": "xiě",
       "hanviet": "Tả",
       "meaning": "viết",
-      "example": "请你写一个汉字,好吗？"
+      "example": "请你写一个汉字。"
     },
     {
       "id": "x1242",
@@ -2223,7 +2223,7 @@
       "pinyin": "xièxie",
       "hanviet": "Tạ Tạ",
       "meaning": "cảm ơn",
-      "example": "谢谢你的书,再见。"
+      "example": "谢谢你的书，再见。"
     },
     {
       "id": "x1244",
@@ -2241,7 +2241,7 @@
       "pinyin": "xīn",
       "hanviet": "Tân",
       "meaning": "mới",
-      "example": "这本书很新吗,你呢？"
+      "example": "这本书很新吗，你呢？"
     },
     {
       "id": "x1246",
@@ -2250,7 +2250,7 @@
       "pinyin": "xīngqī",
       "hanviet": "Tinh Kỳ",
       "meaning": "tuần, ngày trong tuần",
-      "example": "这个星期很忙,你呢？"
+      "example": "这个星期很忙，你呢？"
     },
     {
       "id": "x1247",
@@ -2286,7 +2286,7 @@
       "pinyin": "xué",
       "hanviet": "Học",
       "meaning": "học",
-      "example": "我学中文,也学汉语。"
+      "example": "我学中文，也学汉语。"
     },
     {
       "id": "x1251",
@@ -2304,7 +2304,7 @@
       "pinyin": "xuésheng",
       "hanviet": "Học Sinh",
       "meaning": "học sinh, sinh viên",
-      "example": "这些学生都很好吗？"
+      "example": "这些学生都很好。"
     },
     {
       "id": "x1253",
@@ -2313,7 +2313,7 @@
       "pinyin": "xuéxiào",
       "hanviet": "Học Hiệu",
       "meaning": "trường học",
-      "example": "我们坐车去学校,好吗？"
+      "example": "我们坐车去学校。"
     },
     {
       "id": "x1254",
@@ -2322,7 +2322,7 @@
       "pinyin": "yě",
       "hanviet": "Dã",
       "meaning": "cũng",
-      "example": "我也喜欢上学校。"
+      "example": "我也很喜欢。"
     },
     {
       "id": "x1255",
@@ -2331,7 +2331,7 @@
       "pinyin": "yī",
       "hanviet": "Nhất",
       "meaning": "số một",
-      "example": "我是一个学生,你好。"
+      "example": "我是一个学生，你好。"
     },
     {
       "id": "x1256",
@@ -2349,7 +2349,7 @@
       "pinyin": "yìdiǎnr",
       "hanviet": "Nhất Điểm",
       "meaning": "một chút",
-      "example": "我也吃一点儿,好吗？"
+      "example": "我也吃一点儿。"
     },
     {
       "id": "x1258",
@@ -2358,7 +2358,7 @@
       "pinyin": "yīfu",
       "hanviet": "Y Phục",
       "meaning": "quần áo",
-      "example": "这件衣服很贵,不买。"
+      "example": "这件衣服很贵，不买。"
     },
     {
       "id": "x1259",
@@ -2376,7 +2376,7 @@
       "pinyin": "yíxià",
       "hanviet": "Nhất Hạ",
       "meaning": "một chút, một lát",
-      "example": "请你看一下这个,好吗？"
+      "example": "请你看一下这个。"
     },
     {
       "id": "x1261",
@@ -2403,7 +2403,7 @@
       "pinyin": "yǐzi",
       "hanviet": "Ỷ Tử",
       "meaning": "cái ghế",
-      "example": "这儿有椅子吗,你坐。"
+      "example": "这儿有椅子吗，你坐。"
     },
     {
       "id": "x1264",
@@ -2439,7 +2439,7 @@
       "pinyin": "yǒudiǎnr",
       "hanviet": "Hữu Điểm",
       "meaning": "có một chút",
-      "example": "这个有点儿贵,你知道吗？"
+      "example": "这个有点儿贵，你知道吗？"
     },
     {
       "id": "x1268",
@@ -2448,7 +2448,7 @@
       "pinyin": "yǔ",
       "hanviet": "Vũ",
       "meaning": "mưa",
-      "example": "今天有雨吗,你呢？"
+      "example": "今天有雨吗，你呢？"
     },
     {
       "id": "x1269",
@@ -2457,7 +2457,7 @@
       "pinyin": "yuán",
       "hanviet": "Nguyên",
       "meaning": "đồng (tiền)",
-      "example": "这个苹果二元吗,好吗？"
+      "example": "这个苹果二元。"
     },
     {
       "id": "x1270",
@@ -2466,7 +2466,7 @@
       "pinyin": "yuè",
       "hanviet": "Nguyệt",
       "meaning": "tháng, mặt trăng",
-      "example": "这个月我们休息,好吗？"
+      "example": "这个月我们休息。"
     },
     {
       "id": "x1271",
@@ -2475,7 +2475,7 @@
       "pinyin": "zài",
       "hanviet": "Tái",
       "meaning": "lại, nữa",
-      "example": "我再吃一点儿,好吗？"
+      "example": "我再吃一点儿。"
     },
     {
       "id": "x1272",
@@ -2484,7 +2484,7 @@
       "pinyin": "zài",
       "hanviet": "Tại",
       "meaning": "ở, đang",
-      "example": "我现在在哪里,你知道吗？"
+      "example": "我现在在哪里，你知道吗？"
     },
     {
       "id": "x1273",
@@ -2502,7 +2502,7 @@
       "pinyin": "zǎo",
       "hanviet": "Tảo",
       "meaning": "sớm",
-      "example": "明天早上见,你早。"
+      "example": "明天早上见，你早。"
     },
     {
       "id": "x1275",
@@ -2511,7 +2511,7 @@
       "pinyin": "zǎofàn",
       "hanviet": "Tảo Phạn",
       "meaning": "bữa sáng",
-      "example": "我喝牛奶吃早饭,好吗？"
+      "example": "我喝牛奶吃早饭。"
     },
     {
       "id": "x1276",
@@ -2520,7 +2520,7 @@
       "pinyin": "zǎoshang",
       "hanviet": "Tảo Thượng",
       "meaning": "buổi sáng",
-      "example": "今天早上我上班,你呢？"
+      "example": "今天早上我上班，你呢？"
     },
     {
       "id": "x1277",
@@ -2538,7 +2538,7 @@
       "pinyin": "zhǎo",
       "hanviet": "Trảo",
       "meaning": "tìm kiếm",
-      "example": "我要找朋友,你好。"
+      "example": "我要找朋友，你好。"
     },
     {
       "id": "x1279",
@@ -2547,7 +2547,7 @@
       "pinyin": "zhèbiān",
       "hanviet": "Giá Biên",
       "meaning": "đây, bên này",
-      "example": "我们都在这边,你知道吗？"
+      "example": "我们都在这边，你知道吗？"
     },
     {
       "id": "x1280",
@@ -2556,7 +2556,7 @@
       "pinyin": "zhège",
       "hanviet": "Giá Cá",
       "meaning": "cái này",
-      "example": "这个好看吗,你呢？"
+      "example": "这个好看吗，你呢？"
     },
     {
       "id": "x1281",
@@ -2565,7 +2565,7 @@
       "pinyin": "zhèlǐ",
       "hanviet": "Giá Lý",
       "meaning": "ở đây",
-      "example": "我住在这里,你好。"
+      "example": "我住在这里，你好。"
     },
     {
       "id": "x1282",
@@ -2574,7 +2574,7 @@
       "pinyin": "zhēn",
       "hanviet": "Chân",
       "meaning": "thật, thật sự",
-      "example": "真好,真漂亮。"
+      "example": "真好，真漂亮。"
     },
     {
       "id": "x1283",
@@ -2619,7 +2619,7 @@
       "pinyin": "zhīdào",
       "hanviet": "Tri Đạo",
       "meaning": "biết",
-      "example": "我也知道这件事,好吗？"
+      "example": "我也知道这件事。"
     },
     {
       "id": "x1288",
@@ -2628,7 +2628,7 @@
       "pinyin": "Zhōngguó",
       "hanviet": "Trung Quốc",
       "meaning": "Trung Quốc",
-      "example": "中国学生很多,你呢？"
+      "example": "中国学生很多，你呢？"
     },
     {
       "id": "x1289",
@@ -2637,7 +2637,7 @@
       "pinyin": "Zhōngwén",
       "hanviet": "Trung Văn",
       "meaning": "tiếng Trung",
-      "example": "中文歌好听吗,你说呢？"
+      "example": "中文歌好听吗，你说呢？"
     },
     {
       "id": "x1290",
@@ -2700,7 +2700,7 @@
       "pinyin": "zuò",
       "hanviet": "Toạ",
       "meaning": "ngồi, đi (xe)",
-      "example": "请坐,坐出租车。"
+      "example": "请坐，坐出租车。"
     },
     {
       "id": "x1297",
@@ -2709,7 +2709,7 @@
       "pinyin": "zuò",
       "hanviet": "Tố",
       "meaning": "làm",
-      "example": "我做晚饭了,你呢？"
+      "example": "我做晚饭了，你呢？"
     },
     {
       "id": "x1298",
@@ -2718,7 +2718,7 @@
       "pinyin": "zuòfàn",
       "hanviet": "Tố Phạn",
       "meaning": "nấu cơm",
-      "example": "妈妈正在做饭,你好。"
+      "example": "妈妈正在做饭，你好。"
     },
     {
       "id": "x25",
@@ -2916,7 +2916,7 @@
       "pinyin": "bùhǎoyìsi",
       "hanviet": "Bất Hảo Ý Tư",
       "meaning": "ngại, xin lỗi",
-      "example": "不好意思,我不知道。"
+      "example": "不好意思，我不知道。"
     },
     {
       "id": "x237",
@@ -4869,7 +4869,7 @@
       "pinyin": "bùdàn",
       "hanviet": "Bất Đãn",
       "meaning": "không những",
-      "example": "不但我去,他也去。"
+      "example": "不但我去，他也去。"
     },
     {
       "id": "x354",
@@ -5220,7 +5220,7 @@
       "pinyin": "guān",
       "hanviet": "Quan",
       "meaning": "đóng, tắt",
-      "example": "出门请关灯，好吗？"
+      "example": "出门请关灯。"
     },
     {
       "id": "x393",
@@ -5229,7 +5229,7 @@
       "pinyin": "guānyú",
       "hanviet": "Quan Vu",
       "meaning": "về, liên quan",
-      "example": "关于他,我不知道。"
+      "example": "关于他，我不知道。"
     },
     {
       "id": "x394",
@@ -5436,7 +5436,7 @@
       "pinyin": "shuā",
       "hanviet": "Xoát",
       "meaning": "cọ, quẹt",
-      "example": "早上他先刷牙齿。"
+      "example": "早上他先刷牙。"
     },
     {
       "id": "x3117",
@@ -5715,7 +5715,7 @@
       "pinyin": "jù",
       "hanviet": "Câu",
       "meaning": "câu (lượng từ)",
-      "example": "他给我说一句话。"
+      "example": "他跟我说一句话。"
     },
     {
       "id": "x3148",
@@ -8901,7 +8901,7 @@
       "pinyin": "huángsè",
       "hanviet": "Hoàng Sắc",
       "meaning": "màu vàng",
-      "example": "叶子是黄色。"
+      "example": "叶子是黄色的。"
     },
     {
       "id": "x3502",
