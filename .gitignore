@@ -12,3 +12,8 @@ REVIEW_PROMPT.md
 .DS_Store
 Thumbs.db
 node_modules/
+
+# Playwright E2E artifacts (regenerated on every run)
+/test-results/
+/playwright-report/
+/playwright/.cache/

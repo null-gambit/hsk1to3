@@ -286,6 +286,21 @@ PHASE 5: WRITE BACK + COMMIT
 - [ ] `dist/sw.js` có `APP_SHELL` đầy đủ tự sinh và `VERSION='hsk30-<sha256-10>'`
 - [ ] `dist/hsk_nightly_portable.html` (~600 KB) chạy được qua `file://`
 
+**Cổng E2E (Playwright chromium)** — `npm run test:e2e` (13 smoke tests, criterion #7):
+- [ ] test 01 — boot: app khởi động không lỗi Console
+- [ ] test 02 — chuyển vòng 4 tab không lỗi
+- [ ] test 03 — điểm danh 60p + click heatmap
+- [ ] test 04 — mở/đóng 4 modal (Settings / Import / Reset / Quiz)
+- [ ] test 05 — flashcard lật + rate `good`
+- [ ] test 06 — phím tắt rate `2` (Khó)
+- [ ] test 07 — chuyển 3 study stage (input / output / winddown)
+- [ ] test 08 — import CSV bằng dán → `customCards` được lưu
+- [ ] test 09 — export JSON backup chứa `__version: 3` và không có `extraCards`
+- [ ] test 10 — restore v2 backup → migration v3 chạy không lỗi (`c1`→`x136`, `myCustom` được giữ)
+- [ ] test 11 — Dim OLED mở/đóng
+- [ ] test 12 — reset tiến độ
+- [ ] test 13 — Service Worker đăng ký thành công
+
 Script reference (chỉ dùng khi audit Hán-Việt mở rộng HSK4+):
 - `/tmp/hsk_work/verify_hv.py` — đối chiếu HV từng char với ph0ngp
 - `/tmp/hsk_work/audit_conflicts.py` — report 59 conflicts giữa 2 nguồn
@@ -315,6 +330,7 @@ Script reference (chỉ dùng khi audit Hán-Việt mở rộng HSK4+):
 | Pha 1-2 (commits trước Pha 4) | Tách `data/deck-hsk1..3.json` (schema v3), gộp metadata vào `data/lessons.json`, nâng cấp `State v3` + `CatalogStore` (`src/core/state.js`, `src/core/catalog.js`) |
 | Pha 3 (commits trước Pha 4) | Tách ES Modules: `src/core/*`, `src/domain/*`, `src/features/*`, `src/app.js`; `index.html` dùng `<script type="module">` |
 | Pha 4 (2026-12-06) | Tailwind static CSS (`tailwind.config.mjs` + `src/styles/main.css` → `assets/styles.css` 21.7 KB), `npm ci` + `npm run build:css` vào CI, `sw.js` root dùng APP_SHELL đầy đủ, `tests/*.test.mjs` 48 test pass, `build_dist.mjs --single-file` sinh portable 601 KB |
+| Pha 4 + E2E (2026-12-06) | `playwright.config.mjs` + `tests/e2e/smoke.spec.mjs` (13 test smoke — 4 tab + 5 modal + SRS + CSV import + export/restore v2→v3 + Dim OLED + reset + SW), `npm run test:e2e` vào CI sau `node --test`. Hoàn tất 7/7 tiêu chí nghiệm thu trong plan.md |
 
 Backup files: `data/*.bak.pre-fix` (pre-phase-1), `data/*.bak.pre-hvfix` (pre-phase-4).
 
@@ -338,7 +354,7 @@ Sau refactor v4, mọi `BUILTIN_*` inline đã bị gỡ khỏi `hsk_3_nightly.h
 | Core/store (state v3, catalog, audio, modal, dom) | `src/core/*.js` + `tests/migration.test.mjs` (cho state) | `src/domain/*`, `src/features/*`, `data/*` |
 | Feature UI (timer/flashcards/stage/quiz) | `src/features/*.js` tương ứng, có thể thêm `index.html` markup | `src/domain/*`, `src/core/*`, `data/*` |
 | CSS/Design tokens | `tailwind.config.mjs`, `src/styles/main.css`, `assets/styles.css` (output) | mọi tệp JS, mọi tệp data |
-| Build/CI/Service Worker | `scripts/build_dist.mjs`, `sw.js`, `.github/workflows/deploy.yml`, `package.json` | `src/*`, `data/*`, `index.html` |
+| Build/CI/Service Worker | `scripts/build_dist.mjs`, `sw.js`, `.github/workflows/deploy.yml`, `package.json`, `playwright.config.mjs`, `tests/e2e/*` | `src/*`, `data/*`, `index.html` |
 | Review/Cleanup | chỉ ghi audit reports, KHÔNG sửa file | (tất cả) |
 
 ### 11.2. Quy ước phối hợp khi sửa cùng module
@@ -367,9 +383,10 @@ Chốt hạ trước commit:
 python3 scripts/validate_data.py && \
 node --test tests/*.test.mjs && \
 npm run build:css && \
-node scripts/build_dist.mjs --single-file
+node scripts/build_dist.mjs --single-file && \
+npm run test:e2e
 ```
-Lệnh này chính là cổng CI trong `.github/workflows/deploy.yml`.
+Lệnh này chính là cổng CI trong `.github/workflows/deploy.yml` (Playwright E2E chạy sau `node --test`).
 
 ### 11.4. User vẫn đóng vai merge coordinator
 

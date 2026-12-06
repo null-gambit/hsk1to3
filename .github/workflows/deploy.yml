@@ -43,6 +43,12 @@ jobs:
       - name: Run domain & state migration unit tests
         run: node --test tests/*.test.mjs
 
+      - name: Install Playwright browser (chromium only)
+        run: npx playwright install --with-deps chromium
+
+      - name: Run Playwright E2E smoke (criterion #7 — no Console errors across 4 tabs + modals)
+        run: npm run test:e2e
+
       - name: Compile static Tailwind CSS (assets/styles.css)
         run: npm run build:css
 

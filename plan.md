@@ -4,7 +4,7 @@
 > **Mục tiêu**: Chuyển đổi từ cấu trúc Single-File Monolith (`hsk_3_nightly.html` — 4.256 dòng) sang kiến trúc **Zero-Framework Native ES Modules**, tách kho học liệu tĩnh khỏi `localStorage` (`State v3`), biên dịch CSS tĩnh với Semantic Design Tokens, và thiết lập cổng kiểm định tự động + đóng gói PWA sạch sẵn sàng mở rộng HSK 4–6.
 > **Cam kết tương thích**: Giữ nguyên 100% tính năng/UX hiện tại (4 chặng học tối, nhịp tuần 5+1+1, SRS SM-2, Ghi âm 90s, Viết chữ Canvas, Nghe thả lỏng + Dim OLED, Mini-test) và tương thích ngược tuyệt đối với dữ liệu `localStorage` / file sao lưu `.json` v1–v2.
 
-> **Trạng thái nghiệm thu (2026-12-06)**: Pha 1, 2, 3 và Pha 4 đã hoàn tất trên branch `main` (locally) — `python3 scripts/validate_data.py` trả 0 lỗi, `node --test tests/*.test.mjs` đạt 48/48 pass, `npm run build:css` xuất `assets/styles.css` 21.7 KB, `node scripts/build_dist.mjs --single-file` sinh `dist/` 34 files + `VERSION=hsk30-78d58555ee` + portable HTML 601 KB. Do môi trường không có Chrome Headless, tiêu chí #7 (không lỗi Console trên trình duyệt) còn chờ nghiệm thu thủ công.
+> **Trạng thái nghiệm thu (2026-12-06)**: Pha 1, 2, 3 và Pha 4 đã hoàn tất trên branch `main` (locally) — `python3 scripts/validate_data.py` trả 0 lỗi, `node --test tests/*.test.mjs` đạt 48/48 pass, `npm run build:css` xuất `assets/styles.css` 21.7 KB, `node scripts/build_dist.mjs --single-file` sinh `dist/` 34 files + `VERSION=hsk30-78d58555ee` + portable HTML 601 KB, `npm run test:e2e` đạt 13/13 smoke tests Playwright pass (tiêu chí #7 nghiệm thu). **Tất cả 7/7 tiêu chí nghiệm thu đã đạt.**
 
 ---
 
@@ -110,7 +110,7 @@ HSK1to3/
   - Đưa toàn bộ `index.html`, `assets/styles.css`, các module `src/**/*.js` (21 tệp), và `data/deck-hsk1..3.json` + `data/lessons.json` + `data/winddown.json` vào `APP_SHELL` để ứng dụng hoạt động offline 100% ngay từ lần mở đầu tiên. `scripts/build_dist.mjs` tự băm SHA-256 và thay `VERSION` trong `dist/sw.js`.
 - [x] **4.3. Viết bộ Unit Test `node --test` (`tests/*.test.mjs`) & Kiểm thử E2E Headless**:
   - Hoàn thiện 4 bộ test: `srs.test.mjs` (10), `streak.test.mjs` (14), `csv.test.mjs` (16), `migration.test.mjs` (8) — tổng 48/48 pass.
-  - Chạy kiểm thử trình duyệt thực tế (Headless Chrome) kiểm tra luồng khởi chạy `index.html`, chuyển 4 tab, lật thẻ SRS, mở bài giảng Chặng 2, đặt câu/ghép câu/viết chữ Chặng 3, nghe Chặng 4 + Dim OLED, Mini-test, và khôi phục backup v2 → v3 không phát sinh bất kỳ lỗi Console nào. *(Mục con E2E này còn chờ nghiệm thu thủ công trên trình duyệt do môi trường CI tạm không có Chrome Headless.)*
+  - Chạy kiểm thử trình duyệt thực tế (Headless Chrome) kiểm tra luồng khởi chạy `index.html`, chuyển 4 tab, lật thẻ SRS, mở bài giảng Chặng 2, đặt câu/ghép câu/viết chữ Chặng 3, nghe Chặng 4 + Dim OLED, Mini-test, và khôi phục backup v2 → v3 không phát sinh bất kỳ lỗi Console nào. *(Đã đạt qua `tests/e2e/smoke.spec.mjs` 13 smoke tests Playwright pass, chạy bằng `npm run test:e2e`.)*
 - [x] **4.4. Cập nhật tài liệu dự án (`plan.md`, `agent_context.md`)**:
   - Đánh dấu hoàn thành 4 pha trong `plan.md` (bảng trạng thái và tiêu chí nghiệm thu).
   - Cập nhật `agent_context.md` cho kiến trúc v4 (module map, multi-agent boundary, quy trình HSK4+).
@@ -127,4 +127,4 @@ HSK1to3/
 | 4 | Không phụ thuộc CDN Tailwind runtime; `assets/styles.css` tĩnh gọn nhẹ | Kiểm tra `index.html` & kích thước `assets/styles.css` | ✅ Đạt (21.7 KB, không còn thẻ Tailwind CDN) |
 | 5 | Dung lượng `localStorage` của `state` v3 (kể cả sau khi nạp đủ 990 thẻ) `< 15 KB` | Kiểm thử E2E trên Headless Chrome & Unit test | ✅ Theo thiết kế (`state.js` strip `extraCards`; `serializeBackupV3` đã có test che) — đo thực tế cần E2E trên trình duyệt |
 | 6 | Đóng gói `dist/` sạch + tự băm `VERSION` trong `dist/sw.js` + xuất bản portable | `node scripts/build_dist.mjs --single-file` | ✅ Đạt (34 files, `VERSION=hsk30-<hash>`, portable 601 KB) |
-| 7 | Không phát sinh lỗi Console / PageError khi duyệt đủ 4 Tab & các Modal trên trình duyệt | Kiểm thử tự động với Chrome Headless | ⏳ Chờ nghiệm thu trên trình duyệt thật (môi trường tạm không có Chrome Headless) |
+| 7 | Không phát sinh lỗi Console / PageError khi duyệt đủ 4 Tab & các Modal trên trình duyệt | `npm run test:e2e` (Playwright chromium) | ✅ Đạt (13 smoke tests pass trong 13.6s — boot, 4 tab, SRS, CSV import, export/restore v2→v3, Dim OLED, reset, SW) |

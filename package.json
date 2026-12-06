@@ -7,10 +7,13 @@
   "scripts": {
     "build:css": "tailwindcss -i ./src/styles/main.css -o ./assets/styles.css --minify",
     "test": "node --test tests/*.test.mjs",
+    "test:e2e": "playwright test --project=chromium",
     "build:dist": "node scripts/build_dist.mjs",
     "validate": "python3 scripts/validate_data.py"
   },
   "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "http-server": "^14.1.1",
     "tailwindcss": "3.4.17"
   }
 }
