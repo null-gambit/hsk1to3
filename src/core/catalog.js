@@ -241,21 +241,32 @@ export async function loadWinddownCatalog() {
 
 export async function initCatalog(initialLevels = null) {
   // Lazy-by-default: hydrate the slim lessons index, winddown, and only the
-  // active level's deck + per-level lessons at boot. Other levels load on
-  // demand via loadLevelDeck (e.g. when the user switches level in the Roadmap
-  // or Flashcards tab). Pass an explicit array to force-load more levels.
-  const initial = Array.isArray(initialLevels)
-    ? initialLevels
-    : (state && state.activeLevel ? [state.activeLevel] : ['hsk1']);
+  // levels actually needed right now (activeLevel + any level with SRS history,
+  // or all levels if booting directly into Flashcards 'all').
   await Promise.all([
     loadLessonsCatalog(),
-    loadWinddownCatalog(),
-    ...initial.map(lv => loadLevelDeck(lv))
+    loadWinddownCatalog()
   ]);
   const available = getAvailableLevels();
-  if (state && state.activeLevel && !initial.includes(state.activeLevel) && available.includes(state.activeLevel)) {
-    await loadLevelDeck(state.activeLevel);
+  let levelsToLoad;
+  if (Array.isArray(initialLevels)) {
+    levelsToLoad = initialLevels;
+  } else {
+    const needed = new Set([state && state.activeLevel ? state.activeLevel : 'hsk1']);
+    if (state && state.activeTab === 'flashcards' && state.flashcardLevel === 'all') {
+      available.forEach(lv => needed.add(lv));
+    } else if (state && isPlainObj(state.srs)) {
+      for (const cid of Object.keys(state.srs)) {
+        const m = cid.match(/^x([1-9])\d*$/);
+        if (m) {
+          const lv = `hsk${m[1]}`;
+          if (available.includes(lv)) needed.add(lv);
+        }
+      }
+    }
+    levelsToLoad = Array.from(needed);
   }
+  await Promise.all(levelsToLoad.map(lv => loadLevelDeck(lv)));
 }
 
 export async function loadAllAvailableDecks() {

@@ -166,10 +166,15 @@ function bindAppShellEvents() {
   });
 
   document.querySelectorAll('.tab-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
+    btn.addEventListener('click', async () => {
       state.activeTab = btn.dataset.tab;
       if (state.activeTab === 'flashcards') {
         resetFlashcardSession();
+        if (state.flashcardLevel === 'all') {
+          await loadAllAvailableDecks();
+        } else {
+          await loadLevelDeck(state.flashcardLevel);
+        }
         renderFlashcards();
       }
       saveState();
@@ -303,19 +308,6 @@ async function bootApp() {
   renderTimer();
   renderStageWorkspace(true);
   refreshIcons();
-
-  // Hydrate remaining HSK levels during browser idle time so `countDueToday('all')`
-  // and Flashcards `'all'` filter include due cards from every level without blocking boot.
-  const scheduleIdle = typeof window.requestIdleCallback === 'function'
-    ? cb => window.requestIdleCallback(cb, { timeout: 1200 })
-    : cb => setTimeout(cb, 120);
-  scheduleIdle(async () => {
-    if (await loadAllAvailableDecks()) {
-      renderFlashcards();
-      renderTimer();
-      refreshIcons();
-    }
-  });
 
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     const registerSw = () => {
