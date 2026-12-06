@@ -1,0 +1,1952 @@
+{
+  "schema": 4,
+  "level": "hsk1",
+  "lessons": {
+    "h1_u1": {
+      "id": "h1_u1",
+      "level": "hsk1",
+      "type": "phonetics",
+      "title": "4 thanh điệu, vận mẫu đơn & chào hỏi",
+      "pairs": [
+        {
+          "label": "Thanh 1 (ngang cao)",
+          "hanzi": "妈",
+          "pinyin": "mā",
+          "meaning": "mẹ"
+        },
+        {
+          "label": "Thanh 2 (lên dứt khoát)",
+          "hanzi": "麻",
+          "pinyin": "má",
+          "meaning": "tê / cây gai"
+        },
+        {
+          "label": "Thanh 3 (xuống rồi lên)",
+          "hanzi": "马",
+          "pinyin": "mǎ",
+          "meaning": "con ngựa"
+        },
+        {
+          "label": "Thanh 4 (rơi mạnh ngắn)",
+          "hanzi": "骂",
+          "pinyin": "mà",
+          "meaning": "mắng"
+        }
+      ],
+      "miniCheck": [
+        {
+          "prompt": "Nghe và chọn đúng thanh điệu của 'mǎ' (con ngựa)",
+          "speak": "马",
+          "options": [
+            "mā",
+            "má",
+            "mǎ",
+            "mà"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Nghe và chọn đúng thanh điệu của 'mā' (mẹ)",
+          "speak": "妈",
+          "options": [
+            "mā",
+            "má",
+            "mǎ",
+            "mà"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Nghe và chọn đúng thanh điệu của 'mà' (mắng)",
+          "speak": "骂",
+          "options": [
+            "mā",
+            "má",
+            "mǎ",
+            "mà"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "Nghe và chọn đúng từ 'nǐ hǎo' (xin chào)",
+          "speak": "你好",
+          "options": [
+            "nǐ hǎo",
+            "ní háo",
+            "nì hào",
+            "nī hāo"
+          ],
+          "answer": 0
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g1_01",
+          "title": "Biến điệu hai thanh 3 đi liền nhau",
+          "formula": "3 + 3 → 2 + 3 (nǐ hǎo → ní hǎo)",
+          "note": "Chữ viết Pinyin giữ nguyên thanh 3, nhưng khi đọc thanh đầu chuyển thành thanh 2.",
+          "examples": [
+            {
+              "zh": "你好！",
+              "py": "Nǐ hǎo!",
+              "vi": "Xin chào!"
+            }
+          ]
+        },
+        {
+          "id": "g1_02",
+          "title": "Câu phán đoán với 是 (shì)",
+          "formula": "Chủ ngữ + 是 + Danh từ",
+          "note": "Phủ định dùng 不是 (bú shì — biến điệu của 不 trước thanh 4).",
+          "examples": [
+            {
+              "zh": "我是老师。",
+              "py": "Wǒ shì lǎoshī.",
+              "vi": "Tôi là giáo viên."
+            }
+          ]
+        },
+        {
+          "id": "g1_13",
+          "title": "Tiền tố 小— / 第—",
+          "formula": "小—、第—",
+          "note": "小— ghép trước tên gọi thân mật (小明, 小王); 第— ghép trước số chỉ thứ tự (第一, 第二).",
+          "examples": [
+            {
+              "zh": "小明是第一个。",
+              "py": "Xiǎo Míng shì dì yī gè.",
+              "vi": "Tiểu Minh là người đầu tiên."
+            }
+          ]
+        },
+        {
+          "id": "g1_22",
+          "title": "Đại từ chỉ thị (HSK1)",
+          "formula": "这、那、这儿、那儿、这里、那里、这些、那些、有的、这个、那个、有些",
+          "note": "Đại từ chỉ thị trỏ người, vật hoặc nơi chốn: 这/那/这儿/那儿/这里/那里/这些/那些/有的/这个/那个.",
+          "examples": [
+            {
+              "zh": "这个是我的。",
+              "py": "Zhège shì wǒ de.",
+              "vi": "Cái này là của tôi."
+            }
+          ]
+        },
+        {
+          "id": "g1_31",
+          "title": "Phó từ liên kết 还 (1) / 也",
+          "formula": "还1、也",
+          "note": "还/也 chỉ thêm (vẫn, cũng) vào thông tin.",
+          "examples": [
+            {
+              "zh": "我也是学生。",
+              "py": "Wǒ yě shì xuésheng.",
+              "vi": "Tôi cũng là học sinh."
+            }
+          ]
+        },
+        {
+          "id": "g1_40",
+          "title": "Cụm liên hợp (đẳng lập)",
+          "formula": "（1）联合短语",
+          "note": "Liên hợp hai thành phần ngang vai (我和你, 老师和学生).",
+          "examples": [
+            {
+              "zh": "我和老师都去。",
+              "py": "Wǒ hé lǎoshī dōu qù.",
+              "vi": "Tôi và thầy đều đi."
+            }
+          ]
+        },
+        {
+          "id": "g1_49",
+          "title": "Vị ngữ: động/tính từ",
+          "formula": "动词或动词性短语、形容词或形容词性短语作谓语",
+          "note": "Vị ngữ có thể là động từ, tính từ hoặc cụm của chúng.",
+          "examples": [
+            {
+              "zh": "他学习很努力。",
+              "py": "Tā xuéxí hěn nǔlì.",
+              "vi": "Anh ấy học rất chăm."
+            }
+          ]
+        },
+        {
+          "id": "g1_58",
+          "title": "Câu trần thuật",
+          "formula": "陈述句",
+          "note": "Câu dùng để thông báo/kể tả.",
+          "examples": [
+            {
+              "zh": "今天我学习。",
+              "py": "Jīntiān wǒ xuéxí.",
+              "vi": "Hôm nay tôi học."
+            }
+          ]
+        },
+        {
+          "id": "g1_67",
+          "title": "Câu tồn hiện 1(2): nơi + 有 + số-lượng + danh",
+          "formula": "（2）处所+有+数量短语+名词",
+          "note": "Nơi chốn + 有 + (số lượng) + danh từ (桌上有两本书).",
+          "examples": [
+            {
+              "zh": "桌上有两本书。",
+              "py": "Zhuō shàng yǒu liǎng běn shū.",
+              "vi": "Trên bàn có hai quyển sách."
+            }
+          ]
+        },
+        {
+          "id": "g1_76",
+          "title": "Thể tiến hành (1): 在/正在 + V",
+          "formula": "（1）……在/正在+动词",
+          "note": "在/正在 trước động từ chỉ hành động đang diễn ra.",
+          "examples": [
+            {
+              "zh": "他正在吃饭呢。",
+              "py": "Tā zhèngzài chī fàn ne.",
+              "vi": "Anh ấy đang ăn cơm."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "你好！你叫什么名字？",
+          "py": "Nǐ hǎo! Nǐ jiào shénme míngzi?",
+          "vi": "Xin chào! Bạn tên là gì?"
+        },
+        {
+          "speaker": "B",
+          "zh": "你好！我叫小明。你是老师吗？",
+          "py": "Nǐ hǎo! Wǒ jiào Xiǎomíng. Nǐ shì lǎoshī ma?",
+          "vi": "Chào bạn! Mình tên Tiểu Minh. Bạn là giáo viên à?"
+        },
+        {
+          "speaker": "A",
+          "zh": "不是，我是公司职员。认识你很高兴。",
+          "py": "Bú shì, wǒ shì gōngsī zhíyuán. Rènshi nǐ hěn gāoxìng.",
+          "vi": "Không phải, mình là nhân viên công ty. Rất vui được quen bạn."
+        },
+        {
+          "speaker": "B",
+          "zh": "认识你我也很高兴！",
+          "py": "Rènshi nǐ wǒ yě hěn gāoxìng!",
+          "vi": "Mình cũng rất vui được quen bạn!"
+        }
+      ],
+      "writeChars": [],
+      "week": "Tuần 1",
+      "vocabIds": [
+        "x1139",
+        "x1162",
+        "x1165",
+        "x1181",
+        "x1209",
+        "x1224",
+        "x130",
+        "x16",
+        "x11",
+        "x1134",
+        "x1160",
+        "x1164",
+        "x1211",
+        "x1212",
+        "x1213"
+      ]
+    },
+    "h1_u2": {
+      "id": "h1_u2",
+      "level": "hsk1",
+      "type": "phonetics",
+      "title": "Thanh mẫu khó (j/q/x, z/c/s, zh/ch/sh)",
+      "pairs": [
+        {
+          "label": "z vs zh (đầu lưỡi thẳng vs cong)",
+          "hanzi": "早 / 找",
+          "pinyin": "zǎo / zhǎo",
+          "meaning": "sớm / tìm"
+        },
+        {
+          "label": "s vs sh (xát thẳng vs cong lưỡi)",
+          "hanzi": "四 / 十",
+          "pinyin": "sì / shí",
+          "meaning": "số 4 / số 10"
+        },
+        {
+          "label": "j vs q (không bật hơi vs bật hơi)",
+          "hanzi": "七 / 鸡",
+          "pinyin": "qī / jī",
+          "meaning": "số 7 / con gà"
+        },
+        {
+          "label": "c vs ch (bật hơi thẳng vs cong)",
+          "hanzi": "菜 / 吃",
+          "pinyin": "cài / chī",
+          "meaning": "món ăn / ăn"
+        }
+      ],
+      "miniCheck": [
+        {
+          "prompt": "Nghe và phân biệt 'sì' (4) hay 'shí' (10)",
+          "speak": "十",
+          "options": [
+            "sì (四)",
+            "shí (十)"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Nghe và phân biệt 'zǎo' (sớm) hay 'zhǎo' (tìm)",
+          "speak": "早",
+          "options": [
+            "zǎo (早)",
+            "zhǎo (找)"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Nghe và chọn đúng âm bật hơi 'qī' (số 7)",
+          "speak": "七",
+          "options": [
+            "jī (鸡)",
+            "qī (七)",
+            "xī (西)"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Nghe và chọn đúng từ 'chī' (ăn)",
+          "speak": "吃",
+          "options": [
+            "cài (菜)",
+            "chī (吃)",
+            "shì (是)"
+          ],
+          "answer": 1
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g1_03",
+          "title": "Câu hỏi với đại từ nghi vấn 什么 / 怎么",
+          "formula": "Chủ ngữ + Động từ + 什么？",
+          "note": "Trật tự câu hỏi trong tiếng Trung giữ nguyên như câu trần thuật, chỉ thay từ cần hỏi vào đúng vị trí.",
+          "examples": [
+            {
+              "zh": "这是什么？",
+              "py": "Zhè shì shénme?",
+              "vi": "Đây là cái gì?"
+            }
+          ]
+        },
+        {
+          "id": "g1_14",
+          "title": "Hậu tố —们 / —边",
+          "formula": "—们、—边",
+          "note": "—们 chỉ số nhiều sau nhân xưng (我们, 他们); —边 ghép sau phương vị tạo cụm (上边, 里边).",
+          "examples": [
+            {
+              "zh": "我们坐在这边。",
+              "py": "Wǒmen zuò zài zhèbiān.",
+              "vi": "Chúng tôi ngồi ở bên này."
+            }
+          ]
+        },
+        {
+          "id": "g1_23",
+          "title": "Số từ cơ bản (HSK1)",
+          "formula": "一、二/两、三、四、五、六、七、八、九、零、十、百、半、千",
+          "note": "Hệ thống số: 一/二(两)/三/…/九/零/十/百/半/千.",
+          "examples": [
+            {
+              "zh": "我三百块钱。",
+              "py": "Wǒ sān bǎi kuài qián.",
+              "vi": "Tôi có 300 đồng."
+            }
+          ]
+        },
+        {
+          "id": "g1_32",
+          "title": "Phó từ phủ định 不 / 没(有) / 不要",
+          "formula": "不、没（有）、不要",
+          "note": "不 phủ định hiện tại/tương lai; 没(有) phủ định quá khứ/“có”; 不要 dạng cầu khiến phủ định.",
+          "examples": [
+            {
+              "zh": "我今天不太饿。",
+              "py": "Wǒ jīntiān bú tài è.",
+              "vi": "Hôm nay tôi không quá đói."
+            }
+          ]
+        },
+        {
+          "id": "g1_41",
+          "title": "Cụm thiên chính (định-trung)",
+          "formula": "（2）偏正短语",
+          "note": "Trung tâm được định/trạng ngữ bổ nghĩa (我的书, 大桌子).",
+          "examples": [
+            {
+              "zh": "这是一朵红色的花。",
+              "py": "Zhè shì yì duǒ hóngsè de huā.",
+              "vi": "Đây là một bông hoa đỏ."
+            }
+          ]
+        },
+        {
+          "id": "g1_50",
+          "title": "Tân ngữ: danh/đại/cụm danh-từ",
+          "formula": "名词、代词或名词性短语作宾语",
+          "note": "Sau động từ có thể là danh từ, đại từ hoặc cụm danh từ.",
+          "examples": [
+            {
+              "zh": "我在看书呢。",
+              "py": "Wǒ zài kàn shū ne.",
+              "vi": "Tôi đang đọc sách."
+            }
+          ]
+        },
+        {
+          "id": "g1_59",
+          "title": "Câu hỏi đúng-sai (có 吗)",
+          "formula": "（1）是非问句",
+          "note": "Trần thuật + 吗 → câu hỏi đúng-sai.",
+          "examples": [
+            {
+              "zh": "你是老师吗？",
+              "py": "Nǐ shì lǎoshī ma?",
+              "vi": "Bạn là giáo viên à?"
+            }
+          ]
+        },
+        {
+          "id": "g1_68",
+          "title": "Câu liên động 1(1): V₂ mục đích của V₁",
+          "formula": "（1）前后动作先后发生，后一动作是前一动作的目的",
+          "note": "Hành động sau là mục đích (去吃饭, 来上学).",
+          "examples": [
+            {
+              "zh": "我去食堂吃饭。",
+              "py": "Wǒ qù shítáng chī fàn.",
+              "vi": "Tôi đi căng tin ăn cơm."
+            }
+          ]
+        },
+        {
+          "id": "g1_77",
+          "title": "Thể tiến hành (2): 在/正在 + V + ……呢",
+          "formula": "（2）……在/正在+动词……+呢",
+          "note": "Thêm 呢 cuối câu nhấn mạnh tiếp diễn (我正做作业呢).",
+          "examples": [
+            {
+              "zh": "我正做作业呢。",
+              "py": "Wǒ zhèng zuò zuòyè ne.",
+              "vi": "Tôi đang làm bài tập."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "早上好！这是什么？",
+          "py": "Zǎoshang hǎo! Zhè shì shénme?",
+          "vi": "Chào buổi sáng! Đây là cái gì thế?"
+        },
+        {
+          "speaker": "B",
+          "zh": "这是包子，很好吃。",
+          "py": "Zhè shì bāozi, hěn hǎochī.",
+          "vi": "Đây là bánh bao, rất ngon."
+        },
+        {
+          "speaker": "A",
+          "zh": "这个字怎么读？",
+          "py": "Zhège zì zěnme dú?",
+          "vi": "Chữ này đọc như thế nào?"
+        },
+        {
+          "speaker": "B",
+          "zh": "读 bāozi，你跟我说一遍。",
+          "py": "Dú bāozi, nǐ gēn wǒ shuō yí biàn.",
+          "vi": "Đọc là bāozi, bạn nói theo mình một lần nhé."
+        }
+      ],
+      "writeChars": [],
+      "week": "Tuần 2",
+      "vocabIds": [
+        "x1142",
+        "x1151",
+        "x1152",
+        "x1153",
+        "x1158",
+        "x110",
+        "x1110",
+        "x1150",
+        "x1157",
+        "x1159",
+        "x124",
+        "x1264",
+        "x1277",
+        "x1279",
+        "x1280",
+        "x1281",
+        "x1282",
+        "x1283",
+        "x1284",
+        "x1285"
+      ]
+    },
+    "h1_u3": {
+      "id": "h1_u3",
+      "level": "hsk1",
+      "type": "radicals",
+      "title": "Thời gian, ngày tháng & 15 bộ thủ cơ bản",
+      "radicals": [
+        {
+          "char": "亻",
+          "hv": "Nhân đứng",
+          "meaning": "Người",
+          "ex": "你, 他"
+        },
+        {
+          "char": "口",
+          "hv": "Khẩu",
+          "meaning": "Miệng",
+          "ex": "吃, 喝"
+        },
+        {
+          "char": "女",
+          "hv": "Nữ",
+          "meaning": "Phụ nữ",
+          "ex": "好, 妈"
+        },
+        {
+          "char": "日",
+          "hv": "Nhật",
+          "meaning": "Mặt trời / Ngày",
+          "ex": "明, 时"
+        },
+        {
+          "char": "月",
+          "hv": "Nguyệt",
+          "meaning": "Mặt trăng / Tháng",
+          "ex": "明, 朋"
+        },
+        {
+          "char": "木",
+          "hv": "Mộc",
+          "meaning": "Cây cối",
+          "ex": "本, 桌"
+        },
+        {
+          "char": "氵",
+          "hv": "Chấm thủy",
+          "meaning": "Nước",
+          "ex": "汉, 没"
+        },
+        {
+          "char": "火",
+          "hv": "Hỏa",
+          "meaning": "Lửa",
+          "ex": "热, 点"
+        },
+        {
+          "char": "土",
+          "hv": "Thổ",
+          "meaning": "Đất",
+          "ex": "在, 坐"
+        },
+        {
+          "char": "忄",
+          "hv": "Tâm đứng",
+          "meaning": "Tâm trạng",
+          "ex": "忙, 慢"
+        },
+        {
+          "char": "扌",
+          "hv": "Tài gẩy",
+          "meaning": "Tay / Hành động",
+          "ex": "打, 找"
+        },
+        {
+          "char": "讠",
+          "hv": "Ngôn",
+          "meaning": "Lời nói",
+          "ex": "说, 话"
+        },
+        {
+          "char": "足",
+          "hv": "Túc",
+          "meaning": "Chân",
+          "ex": "跑, 路"
+        },
+        {
+          "char": "目",
+          "hv": "Mục",
+          "meaning": "Mắt",
+          "ex": "看, 睡"
+        },
+        {
+          "char": "门",
+          "hv": "Môn",
+          "meaning": "Cửa",
+          "ex": "问, 间"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g1_04",
+          "title": "Trật tự thời gian: Từ LỚN đến NHỎ",
+          "formula": "Năm + 月 (tháng) + 号/日 (ngày) + 星期 (thứ) + Giờ",
+          "note": "Ngược với tiếng Việt: luôn đặt đơn vị thời gian lớn đứng trước.",
+          "examples": [
+            {
+              "zh": "今天十月五号，星期六。",
+              "py": "Jīntiān shí yuè wǔ hào, xīngqīliù.",
+              "vi": "Hôm nay là thứ Bảy, ngày 5 tháng 10."
+            }
+          ]
+        },
+        {
+          "id": "g1_05",
+          "title": "Vị trí trạng ngữ chỉ thời gian",
+          "formula": "Chủ ngữ + Thời gian + Động từ (hoặc Thời gian + Chủ ngữ + Động từ)",
+          "note": "Không bao giờ đặt thời gian ở cuối câu như tiếng Anh.",
+          "examples": [
+            {
+              "zh": "我明天八点上班。",
+              "py": "Wǒ míngtiān bā diǎn shàngbān.",
+              "vi": "Ngày mai tôi đi làm lúc 8 giờ."
+            }
+          ]
+        },
+        {
+          "id": "g1_15",
+          "title": "Phương vị: 上/下/里/外/前/后",
+          "formula": "上、下、里、外、前、后",
+          "note": "Sáu phương vị cơ bản chỉ vị trí: trên/dưới/trong/ngoài/trước/sau, ghép sau danh từ chỉ nơi chốn.",
+          "examples": [
+            {
+              "zh": "书在桌子上。",
+              "py": "Shū zài zhuōzi shàng.",
+              "vi": "Sách ở trên bàn."
+            }
+          ]
+        },
+        {
+          "id": "g1_24",
+          "title": "Danh lượng từ chuyên dụng: 本/个/家/口/块/件/只/元",
+          "formula": "（1）专用名量词：本、个、家、口、块、件、只、元",
+          "note": "Mỗi lượng từ đi với nhóm danh từ phù hợp (一本书, 一个人, 一家店).",
+          "examples": [
+            {
+              "zh": "这是一本书。",
+              "py": "Zhè shì yì běn shū.",
+              "vi": "Đây là một quyển sách."
+            }
+          ]
+        },
+        {
+          "id": "g1_33",
+          "title": "Giới từ 在 dẫn ra nơi chốn/thời gian",
+          "formula": "在",
+          "note": "在 + nơi chốn làm trạng ngữ địa điểm (我在家吃饭).",
+          "examples": [
+            {
+              "zh": "我在家学习。",
+              "py": "Wǒ zài jiā xuéxí.",
+              "vi": "Tôi học ở nhà."
+            }
+          ]
+        },
+        {
+          "id": "g1_42",
+          "title": "Cụm động-tân (V-O)",
+          "formula": "（3）动宾短语",
+          "note": "Động từ + tân ngữ (吃饭, 看书).",
+          "examples": [
+            {
+              "zh": "我喜欢看书。",
+              "py": "Wǒ xǐhuan kàn shū.",
+              "vi": "Tôi thích đọc sách."
+            }
+          ]
+        },
+        {
+          "id": "g1_51",
+          "title": "Định ngữ + 的 + trung tâm",
+          "formula": "名词性词语、形容词性短语、数量短语作定语",
+          "note": "Định ngữ có thể là cụm danh, tính từ, hoặc cụm số lượng.",
+          "examples": [
+            {
+              "zh": "这是我的书。",
+              "py": "Zhè shì wǒ de shū.",
+              "vi": "Đây là sách của tôi."
+            }
+          ]
+        },
+        {
+          "id": "g1_60",
+          "title": "Câu hỏi đặc chỉ (đại từ nghi vấn)",
+          "formula": "（2）特指问句",
+          "note": "Dùng đại từ nghi vấn đặt tại vị trí nghi vấn (谁/什么/哪儿/怎么…).",
+          "examples": [
+            {
+              "zh": "今天你去哪儿？",
+              "py": "Jīntiān nǐ qù nǎr?",
+              "vi": "Hôm nay bạn đi đâu?"
+            }
+          ]
+        },
+        {
+          "id": "g1_69",
+          "title": "Câu liên động 1(2): V₁ là phương thức của V₂",
+          "formula": "（2）前一动作是后一动作的方式",
+          "note": "Hành động trước chỉ phương thức (用笔写字).",
+          "examples": [
+            {
+              "zh": "我用笔写字。",
+              "py": "Wǒ yòng bǐ xiě zì.",
+              "vi": "Tôi dùng bút viết chữ."
+            }
+          ]
+        },
+        {
+          "id": "g1_78",
+          "title": "Thể tiến hành (3): ……呢",
+          "formula": "（3）……呢",
+          "note": "呢 cuối câu chỉ hành động đang tiếp diễn (他看电视呢).",
+          "examples": [
+            {
+              "zh": "我看电视呢。",
+              "py": "Wǒ kàn diànshì ne.",
+              "vi": "Tôi đang xem TV."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "请问，现在几点了？",
+          "py": "Qǐngwèn, xiànzài jǐ diǎn le?",
+          "vi": "Xin hỏi bây giờ mấy giờ rồi?"
+        },
+        {
+          "speaker": "B",
+          "zh": "现在晚上九点半。",
+          "py": "Xiànzài wǎnshang jiǔ diǎn bàn.",
+          "vi": "Bây giờ là 9 giờ rưỡi tối."
+        },
+        {
+          "speaker": "A",
+          "zh": "你明天几点上班？",
+          "py": "Nǐ míngtiān jǐ diǎn shàngbān?",
+          "vi": "Ngày mai mấy giờ bạn đi làm?"
+        },
+        {
+          "speaker": "B",
+          "zh": "明天星期六，我不上班！",
+          "py": "Míngtiān xīngqīliù, wǒ bù shàngbān!",
+          "vi": "Ngày mai thứ Bảy, mình không đi làm!"
+        }
+      ],
+      "writeChars": [],
+      "week": "Tuần 3",
+      "vocabIds": [
+        "x161",
+        "x1246",
+        "x199",
+        "x1270",
+        "x137",
+        "x1106",
+        "x1118",
+        "x1119",
+        "x112",
+        "x113",
+        "x1131",
+        "x1132",
+        "x1133",
+        "x114",
+        "x1147",
+        "x115",
+        "x1175",
+        "x1176",
+        "x1178",
+        "x1182",
+        "x1185",
+        "x1186",
+        "x1191",
+        "x1195",
+        "x1197"
+      ]
+    },
+    "h1_u4": {
+      "id": "h1_u4",
+      "level": "hsk1",
+      "type": "standard",
+      "title": "Ăn uống, hỏi giá + Kiểm tra chặng 1",
+      "grammar": [
+        {
+          "id": "g1_06",
+          "title": "Hỏi giá tiền với 多少钱",
+          "formula": "Danh từ + 多少钱？",
+          "note": "Thường đi kèm đơn vị tiền tệ 块 (kuài — tệ/đồng, văn nói).",
+          "examples": [
+            {
+              "zh": "一杯茶十块钱。",
+              "py": "Yì bēi chá shí kuài qián.",
+              "vi": "Một cốc trà 10 tệ."
+            }
+          ]
+        },
+        {
+          "id": "g1_07",
+          "title": "Động từ năng nguyện 想 (muốn)",
+          "formula": "Chủ ngữ + 想 + Động từ + Tân ngữ",
+          "note": "Dùng khi diễn đạt mong muốn lịch sự (muốn ăn, muốn mua).",
+          "examples": [
+            {
+              "zh": "我想吃包子。",
+              "py": "Wǒ xiǎng chī bāozi.",
+              "vi": "Tôi muốn ăn bánh bao."
+            }
+          ]
+        },
+        {
+          "id": "g1_16",
+          "title": "Động từ năng nguyện 会 / 能",
+          "formula": "会、能",
+          "note": "会 chỉ kỹ năng đã học được hoặc phán đoán; 能 chỉ khả năng khách quan.",
+          "examples": [
+            {
+              "zh": "我很会游泳。",
+              "py": "Wǒ hěn huì yóuyǒng.",
+              "vi": "Tôi bơi rất giỏi."
+            }
+          ]
+        },
+        {
+          "id": "g1_25",
+          "title": "Danh lượng từ mượn: 杯",
+          "formula": "（2）借用名量词：杯",
+          "note": "杯 mượn làm lượng từ cho đồ uống (一杯茶).",
+          "examples": [
+            {
+              "zh": "我要一杯茶。",
+              "py": "Wǒ yào yì bēi chá.",
+              "vi": "Tôi muốn một cốc trà."
+            }
+          ]
+        },
+        {
+          "id": "g1_34",
+          "title": "Giới từ 和 / 对 dẫn ra đối tượng",
+          "formula": "和1、对",
+          "note": "和 — “cùng với”; 对 — “hướng về phía”.",
+          "examples": [
+            {
+              "zh": "我对他说了。",
+              "py": "Wǒ duì tā shuō le.",
+              "vi": "Tôi đã nói với anh ấy."
+            }
+          ]
+        },
+        {
+          "id": "g1_43",
+          "title": "Cụm chủ-vị (S-P)",
+          "formula": "（4）主谓短语",
+          "note": "Chủ ngữ + vị ngữ (我们学习, 他高兴).",
+          "examples": [
+            {
+              "zh": "他学习很努力。",
+              "py": "Tā xuéxí hěn nǔlì.",
+              "vi": "Anh ấy học rất chăm."
+            }
+          ]
+        },
+        {
+          "id": "g1_52",
+          "title": "Trạng ngữ: phó/tính/thời gian/nơi chốn + V",
+          "formula": "副词、形容词作状语表示时间、处所的词语作状语",
+          "note": "Trạng ngữ bổ nghĩa cho động/tính từ (很努力, 明天去, 在家吃).",
+          "examples": [
+            {
+              "zh": "明天我去学校。",
+              "py": "Míngtiān wǒ qù xuéxiào.",
+              "vi": "Ngày mai tôi đi tới trường."
+            }
+          ]
+        },
+        {
+          "id": "g1_61",
+          "title": "Câu hỏi chính phản (V不V / V没V)",
+          "formula": "（3）正反问句",
+          "note": "Động từ trùng lặp phủ định (去不去, 是不是).",
+          "examples": [
+            {
+              "zh": "今天你去不去？",
+              "py": "Jīntiān nǐ qù bu qù?",
+              "vi": "Hôm nay bạn có đi không?"
+            }
+          ]
+        },
+        {
+          "id": "g1_70",
+          "title": "Câu hai tân ngữ: 主 + V + T₁ + T₂",
+          "formula": "主语+动词+宾语1+宾语2",
+          "note": "Động từ cho/nhận có thể mang hai tân ngữ (我给他一本书).",
+          "examples": [
+            {
+              "zh": "我给他一本书。",
+              "py": "Wǒ gěi tā yì běn shū.",
+              "vi": "Tôi cho anh ấy một quyển sách."
+            }
+          ]
+        },
+        {
+          "id": "g1_79",
+          "title": "Cách biểu đạt số tiền",
+          "formula": "钱数表示法",
+          "note": "Biểu đạt tiền: số + 块 + (角/分) — 三块五.",
+          "examples": [
+            {
+              "zh": "这本书三块五。",
+              "py": "Zhè běn shū sān kuài wǔ.",
+              "vi": "Cuốn sách này giá 3 đồng 5."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "你好，你想吃什么？",
+          "py": "Nǐ hǎo, nǐ xiǎng chī shénme?",
+          "vi": "Xin chào, bạn muốn ăn gì?"
+        },
+        {
+          "speaker": "B",
+          "zh": "我想买两个包子和一杯热茶。",
+          "py": "Wǒ xiǎng mǎi liǎng gè bāozi hé yì bēi rè chá.",
+          "vi": "Tôi muốn mua 2 cái bánh bao và 1 cốc trà nóng."
+        },
+        {
+          "speaker": "A",
+          "zh": "一共十五块钱。",
+          "py": "Yígòng shíwǔ kuài qián.",
+          "vi": "Tổng cộng 15 tệ."
+        },
+        {
+          "speaker": "B",
+          "zh": "好的，给你钱，谢谢！",
+          "py": "Hǎo de, gěi nǐ qián, xièxie!",
+          "vi": "Vâng, gửi bạn tiền, cảm ơn!"
+        }
+      ],
+      "writeChars": [
+        "吃",
+        "喝",
+        "水",
+        "茶",
+        "钱"
+      ],
+      "week": "Tuần 4",
+      "vocabIds": [
+        "x119",
+        "x120",
+        "x178",
+        "x1275",
+        "x1228",
+        "x1222",
+        "x1146",
+        "x1298",
+        "x145",
+        "x138",
+        "x1114",
+        "x1145",
+        "x1144",
+        "x1116",
+        "x1203",
+        "x1174",
+        "x1202",
+        "x146",
+        "x1166",
+        "x139",
+        "x179",
+        "x1100",
+        "x1177",
+        "x128",
+        "x174",
+        "x1126",
+        "x1269",
+        "x193",
+        "x1172",
+        "x27",
+        "x1257",
+        "x1267",
+        "x1256",
+        "x1260",
+        "x1261",
+        "x1266",
+        "x173",
+        "x1193",
+        "x1271",
+        "x186"
+      ]
+    },
+    "h1_u5": {
+      "id": "h1_u5",
+      "level": "hsk1",
+      "type": "standard",
+      "title": "Gia đình, nhà ở & phương hướng",
+      "grammar": [
+        {
+          "id": "g1_08",
+          "title": "Động từ 在 chỉ vị trí",
+          "formula": "Chủ ngữ + 在 + Địa điểm",
+          "note": "Khi dùng làm giới từ: Chủ ngữ + 在 + Địa điểm + Động từ.",
+          "examples": [
+            {
+              "zh": "我在家看书。",
+              "py": "Wǒ zài jiā kànshū.",
+              "vi": "Tôi đọc sách ở nhà."
+            }
+          ]
+        },
+        {
+          "id": "g1_17",
+          "title": "Động từ năng nguyện 想 / 要",
+          "formula": "想、要",
+          "note": "想 = muốn (ý muốn); 要 = định/sắp/đòi hỏi. Vị trí trước động từ chính.",
+          "examples": [
+            {
+              "zh": "我要喝水了。",
+              "py": "Wǒ yào hē shuǐ le.",
+              "vi": "Tôi muốn uống nước rồi."
+            }
+          ]
+        },
+        {
+          "id": "g1_26",
+          "title": "Thời lượng từ: 日/号/岁/点/分/年/天",
+          "formula": "日、号、岁、点、分、年、天",
+          "note": "日/号 — ngày tháng; 岁 — tuổi; 点/分 — giờ/phút; 年 — năm; 天 — ngày (khoảng).",
+          "examples": [
+            {
+              "zh": "今天二十五号。",
+              "py": "Jīntiān èr shí wǔ hào.",
+              "vi": "Hôm nay là ngày 25."
+            }
+          ]
+        },
+        {
+          "id": "g1_35",
+          "title": "Liên từ 和 nối từ/cụm",
+          "formula": "和2",
+          "note": "和 nối hai thành phần đẳng lập (我和你, 苹果和香蕉).",
+          "examples": [
+            {
+              "zh": "我和你一起。",
+              "py": "Wǒ hé nǐ yìqǐ.",
+              "vi": "Tôi và bạn cùng nhau."
+            }
+          ]
+        },
+        {
+          "id": "g1_44",
+          "title": "Cụm số lượng",
+          "formula": "（1）数量短语",
+          "note": "Số từ + lượng từ tạo cụm (三个人, 五块钱).",
+          "examples": [
+            {
+              "zh": "三个人在那儿。",
+              "py": "Sān ge rén zài nàr.",
+              "vi": "Ba người ở đằng kia."
+            }
+          ]
+        },
+        {
+          "id": "g1_53",
+          "title": "Bổ ngữ động lượng",
+          "formula": "动词+动量补语",
+          "note": "Động từ + động lượng (看一下, 看一次) chỉ số lần/thời lượng.",
+          "examples": [
+            {
+              "zh": "我看了一下。",
+              "py": "Wǒ kàn le yí xià.",
+              "vi": "Tôi đã xem một lát."
+            }
+          ]
+        },
+        {
+          "id": "g1_62",
+          "title": "Câu cầu khiến",
+          "formula": "祈使句",
+          "note": "Dùng để yêu cầu/ra lệnh (请坐, 别走).",
+          "examples": [
+            {
+              "zh": "请你坐下来。",
+              "py": "Qǐng nǐ zuò xiàlái.",
+              "vi": "Bạn cứ ngồi xuống đi."
+            }
+          ]
+        },
+        {
+          "id": "g1_71",
+          "title": "Câu phức không liên từ",
+          "formula": "不用关联词语的复句",
+          "note": "Hai vế không có liên từ nhưng quan hệ ngữ nghĩa rõ (下雨了, 我不去).",
+          "examples": [
+            {
+              "zh": "下雨了，我不去。",
+              "py": "Xiàyǔ le, wǒ bú qù.",
+              "vi": "Trời mưa rồi, tôi không đi."
+            }
+          ]
+        },
+        {
+          "id": "g1_80",
+          "title": "Biểu đạt thứ tự: 第 + số từ",
+          "formula": "序数表达法1：第+数词",
+          "note": "序数 bằng 第 trước số từ (第一, 第二).",
+          "examples": [
+            {
+              "zh": "这是第一个。",
+              "py": "Zhè shì dì yī gè.",
+              "vi": "Đây là cái đầu tiên."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "你家在哪儿？",
+          "py": "Nǐ jiā zài nǎr?",
+          "vi": "Nhà bạn ở đâu?"
+        },
+        {
+          "speaker": "B",
+          "zh": "我家在公司后面，很近。",
+          "py": "Wǒ jiā zài gōngsī hòumiàn, hěn jìn.",
+          "vi": "Nhà mình ở phía sau công ty, rất gần."
+        },
+        {
+          "speaker": "A",
+          "zh": "周末我可以来你家玩吗？",
+          "py": "Zhōumò wǒ kěyǐ lái nǐ jiā wán ma?",
+          "vi": "Cuối tuần mình qua nhà bạn chơi được không?"
+        },
+        {
+          "speaker": "B",
+          "zh": "当然可以，欢迎你来！",
+          "py": "Dāngrán kěyǐ, huānyíng nǐ lái!",
+          "vi": "Tất nhiên rồi, chào mừng bạn đến!"
+        }
+      ],
+      "writeChars": [
+        "家",
+        "人",
+        "上",
+        "下",
+        "来"
+      ],
+      "week": "Tuần 5–6",
+      "vocabIds": [
+        "x1111",
+        "x1115",
+        "x134",
+        "x1136",
+        "x188",
+        "x1117",
+        "x167",
+        "x1140",
+        "x177",
+        "x1168",
+        "x196",
+        "x1155",
+        "x1167",
+        "x1156",
+        "x1169",
+        "x1171",
+        "x1236",
+        "x1234",
+        "x1170",
+        "x154",
+        "x1184",
+        "x1138",
+        "x192",
+        "x180",
+        "x1294",
+        "x1263",
+        "x1293",
+        "x1272",
+        "x1187",
+        "x1229",
+        "x1130",
+        "x1218",
+        "x1219",
+        "x141",
+        "x121",
+        "x122",
+        "x1107",
+        "x158",
+        "x127",
+        "x111"
+      ]
+    },
+    "h1_u6": {
+      "id": "h1_u6",
+      "level": "hsk1",
+      "type": "standard",
+      "title": "Công ty, lịch đi làm & phương tiện",
+      "grammar": [
+        {
+          "id": "g1_09",
+          "title": "Hỏi cách thức / phương tiện với 怎么",
+          "formula": "Chủ ngữ + 怎么 + 去 + Địa điểm？",
+          "note": "Trả lời bằng 坐 (ngồi xe/tàu) hoặc 骑 (đi xe máy/đạp).",
+          "examples": [
+            {
+              "zh": "我每天坐地铁去公司。",
+              "py": "Wǒ měitiān zuò dìtiě qù gōngsī.",
+              "vi": "Mỗi ngày tôi đi tàu điện ngầm đến công ty."
+            }
+          ]
+        },
+        {
+          "id": "g1_18",
+          "title": "Động từ năng nguyện 可以",
+          "formula": "可以",
+          "note": "可以 chỉ có thể / được phép (có khả năng hoặc sự cho phép).",
+          "examples": [
+            {
+              "zh": "我可以进来吗？",
+              "py": "Wǒ kěyǐ jìnlái ma?",
+              "vi": "Tôi vào được không?"
+            }
+          ]
+        },
+        {
+          "id": "g1_27",
+          "title": "Phó từ trình độ: 非常/很/太/真/有(一)点儿",
+          "formula": "非常、很、太、真、有（一）点儿",
+          "note": "Trước tính từ chỉ mức độ. 很/非常 — rất; 太/真 — cảm thán; 有点儿 — hơi/khá (thường kèm nghĩa tiêu cực).",
+          "examples": [
+            {
+              "zh": "我今天很高兴。",
+              "py": "Wǒ jīntiān hěn gāoxìng.",
+              "vi": "Hôm nay tôi rất vui."
+            }
+          ]
+        },
+        {
+          "id": "g1_36",
+          "title": "Trợ từ kết cấu 的",
+          "formula": "的1",
+          "note": "的 nối định ngữ với trung tâm (我的书, 红色的花).",
+          "examples": [
+            {
+              "zh": "这是我的书。",
+              "py": "Zhè shì wǒ de shū.",
+              "vi": "Đây là sách của tôi."
+            }
+          ]
+        },
+        {
+          "id": "g1_45",
+          "title": "Cụm giới-tân",
+          "formula": "（2）介宾短语",
+          "note": "Giới từ + tân ngữ (在家里, 跟我).",
+          "examples": [
+            {
+              "zh": "在家里吃饭。",
+              "py": "Zài jiālǐ chī fàn.",
+              "vi": "Ăn cơm ở trong nhà."
+            }
+          ]
+        },
+        {
+          "id": "g1_54",
+          "title": "Câu S-P với vị ngữ động từ",
+          "formula": "主谓句1：动词谓语句",
+          "note": "Vị ngữ là động từ — dạng phổ biến nhất HSK 1.",
+          "examples": [
+            {
+              "zh": "他学习汉语。",
+              "py": "Tā xuéxí Hànyǔ.",
+              "vi": "Anh ấy học Hán ngữ."
+            }
+          ]
+        },
+        {
+          "id": "g1_63",
+          "title": "Câu cảm thán",
+          "formula": "感叹句",
+          "note": "Thường dùng 太…了！ hoặc 真…！",
+          "examples": [
+            {
+              "zh": "这里真是太美了！",
+              "py": "Zhèlǐ zhēnshi tài měi le!",
+              "vi": "Nơi đây quả thật đẹp quá!"
+            }
+          ]
+        },
+        {
+          "id": "g1_72",
+          "title": "Câu phức song song: ……，也……",
+          "formula": "……，也……",
+          "note": "Hai vế song song với 也.",
+          "examples": [
+            {
+              "zh": "他也想去吗？",
+              "py": "Tā yě xiǎng qù ma?",
+              "vi": "Anh ấy cũng muốn đi à?"
+            }
+          ]
+        },
+        {
+          "id": "g1_81",
+          "title": "Biểu đạt năm/tháng/ngày/thứ",
+          "formula": "（1）年、月、日、星期表示法",
+          "note": "Thứ tự: năm → tháng → ngày → thứ, từ lớn đến nhỏ.",
+          "examples": [
+            {
+              "zh": "二〇二四年一月一日。",
+              "py": "Èr líng èr sì nián yī yuè yī rì.",
+              "vi": "Ngày 1 tháng 1 năm 2024."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "你每天怎么去公司？",
+          "py": "Nǐ měitiān zěnme qù gōngsī?",
+          "vi": "Mỗi ngày bạn đi làm bằng gì?"
+        },
+        {
+          "speaker": "B",
+          "zh": "我的公司离家很近，我骑车去。",
+          "py": "Wǒ de gōngsī lí jiā hěn jìn, wǒ qíchē qù.",
+          "vi": "Công ty mình gần nhà lắm, mình đi xe đến."
+        },
+        {
+          "speaker": "A",
+          "zh": "你白天忙不忙？",
+          "py": "Nǐ báitiān máng bu máng?",
+          "vi": "Ban ngày bạn có bận không?"
+        },
+        {
+          "speaker": "B",
+          "zh": "有点儿忙，晚上我学习汉语。",
+          "py": "Yǒudiǎnr máng, wǎnshang wǒ xuéxí Hànyǔ.",
+          "vi": "Hơi bận chút, buổi tối mình học tiếng Trung."
+        }
+      ],
+      "writeChars": [
+        "车",
+        "书",
+        "学",
+        "字",
+        "中"
+      ],
+      "week": "Tuần 7–8",
+      "vocabIds": [
+        "x190",
+        "x191",
+        "x1188",
+        "x1231",
+        "x1137",
+        "x136",
+        "x1296",
+        "x149",
+        "x151",
+        "x1109",
+        "x182",
+        "x1121",
+        "x155",
+        "x1192",
+        "x1190",
+        "x1232",
+        "x1124",
+        "x1253",
+        "x1238",
+        "x1239",
+        "x1291",
+        "x1292",
+        "x156",
+        "x157",
+        "x1252",
+        "x1127",
+        "x1217",
+        "x1199",
+        "x1200",
+        "x175",
+        "x140",
+        "x194",
+        "x1288",
+        "x1289",
+        "x197",
+        "x198",
+        "x1295",
+        "x1250",
+        "x21",
+        "x1287"
+      ]
+    },
+    "h1_u7": {
+      "id": "h1_u7",
+      "level": "hsk1",
+      "type": "standard",
+      "title": "Mua sắm, thời tiết & sức khỏe",
+      "grammar": [
+        {
+          "id": "g1_10",
+          "title": "Cấu trúc cảm thán 太…了",
+          "formula": "太 + Tính từ + 了！",
+          "note": "Diễn đạt mức độ cao (quá… rồi).",
+          "examples": [
+            {
+              "zh": "今天太热了！",
+              "py": "Jīntiān tài rè le!",
+              "vi": "Hôm nay nóng quá!"
+            }
+          ]
+        },
+        {
+          "id": "g1_19",
+          "title": "Từ tách hợp HSK1: 看病/睡觉/说话/上课…",
+          "formula": "看病、睡觉、说话、上课、下课、上班、下班、生病",
+          "note": "Từ tách hợp có thể chèn thành phần ở giữa (上了一节课, 睡了一个觉).",
+          "examples": [
+            {
+              "zh": "我上了一节课。",
+              "py": "Wǒ shàng le yì jié kè.",
+              "vi": "Tôi đã học một tiết."
+            }
+          ]
+        },
+        {
+          "id": "g1_28",
+          "title": "Phó từ phạm vi 都",
+          "formula": "都1",
+          "note": "都 — “tất cả đều”, sau chủ ngữ, trước động từ.",
+          "examples": [
+            {
+              "zh": "我们都要去。",
+              "py": "Wǒmen dōu yào qù.",
+              "vi": "Chúng tôi đều phải đi."
+            }
+          ]
+        },
+        {
+          "id": "g1_37",
+          "title": "Trợ từ động thái 了₁",
+          "formula": "了1",
+          "note": "了 ngay sau động từ chỉ hành động đã hoàn thành (吃/看了).",
+          "examples": [
+            {
+              "zh": "我吃了晚饭。",
+              "py": "Wǒ chī le wǎnfàn.",
+              "vi": "Tôi đã ăn tối."
+            }
+          ]
+        },
+        {
+          "id": "g1_46",
+          "title": "Cụm phương vị",
+          "formula": "（3）方位短语",
+          "note": "Danh từ + phương vị (桌子上面, 房间里).",
+          "examples": [
+            {
+              "zh": "桌子里有书。",
+              "py": "Zhuōzi lǐ yǒu shū.",
+              "vi": "Trong bàn có sách."
+            }
+          ]
+        },
+        {
+          "id": "g1_55",
+          "title": "Câu S-P với vị ngữ tính từ",
+          "formula": "主谓句2：形容词谓语句",
+          "note": "Vị ngữ là tính từ.",
+          "examples": [
+            {
+              "zh": "今天天气很好。",
+              "py": "Jīntiān tiānqì hěn hǎo.",
+              "vi": "Hôm nay thời tiết rất đẹp."
+            }
+          ]
+        },
+        {
+          "id": "g1_64",
+          "title": "Câu chữ 是₁ (đồng đẳng / loại thuộc)",
+          "formula": "表示等同或类属",
+          "note": "是 đặt giữa chủ-tân chỉ đồng đẳng hoặc loại thuộc (我是学生).",
+          "examples": [
+            {
+              "zh": "我是一个学生。",
+              "py": "Wǒ shì yí ge xuésheng.",
+              "vi": "Tôi là một học sinh."
+            }
+          ]
+        },
+        {
+          "id": "g1_73",
+          "title": "Câu phức song song: ……，还……",
+          "formula": "……，还……",
+          "note": "Hai vế song song thêm với 还.",
+          "examples": [
+            {
+              "zh": "我还吃水果。",
+              "py": "Wǒ hái chī shuǐguǒ.",
+              "vi": "Tôi còn ăn trái cây nữa."
+            }
+          ]
+        },
+        {
+          "id": "g1_82",
+          "title": "Biểu đạt giờ: 点 / 分",
+          "formula": "（2）钟点表示法",
+          "note": "Giờ = 点, phút = 分, nửa = 半 (两点三分, 三点半).",
+          "examples": [
+            {
+              "zh": "现在两点三分。",
+              "py": "Xiànzài liǎng diǎn sān fēn.",
+              "vi": "Bây giờ là 2 giờ 3 phút."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "今天天气怎么样？",
+          "py": "Jīntiān tiānqì zěnmeyàng?",
+          "vi": "Thời tiết hôm nay thế nào?"
+        },
+        {
+          "speaker": "B",
+          "zh": "今天太热了，多喝水吧。",
+          "py": "Jīntiān tài rè le, duō hē shuǐ ba.",
+          "vi": "Hôm nay nóng quá, uống nhiều nước vào nhé."
+        },
+        {
+          "speaker": "A",
+          "zh": "好，我晚上去买水果。",
+          "py": "Hǎo, wǒ wǎnshang qù mǎi shuǐguǒ.",
+          "vi": "Ừ, tối mình đi mua trái cây."
+        }
+      ],
+      "writeChars": [
+        "买",
+        "大",
+        "小",
+        "天",
+        "热"
+      ],
+      "week": "Tuần 9–10",
+      "vocabIds": [
+        "x123",
+        "x1135",
+        "x1189",
+        "x148",
+        "x160",
+        "x168",
+        "x1258",
+        "x150",
+        "x1113",
+        "x152",
+        "x1235",
+        "x1245",
+        "x1173",
+        "x1101",
+        "x1215",
+        "x1214",
+        "x1129",
+        "x1183",
+        "x1268",
+        "x1230",
+        "x1251",
+        "x142",
+        "x1194",
+        "x1122",
+        "x1262",
+        "x1259",
+        "x1201",
+        "x1204",
+        "x1179",
+        "x1249",
+        "x1274",
+        "x1276",
+        "x1290",
+        "x1240",
+        "x1221",
+        "x1223",
+        "x1237",
+        "x183",
+        "x184",
+        "x181"
+      ]
+    },
+    "h1_u8": {
+      "id": "h1_u8",
+      "level": "hsk1",
+      "type": "standard",
+      "title": "Sở thích, điện thoại & đủ 300 từ",
+      "grammar": [
+        {
+          "id": "g1_11",
+          "title": "Trợ từ ngữ khí 了 biểu thị thay đổi",
+          "formula": "Câu + 了",
+          "note": "Dùng ở cuối câu báo hiệu tình huống mới xuất hiện.",
+          "examples": [
+            {
+              "zh": "十一点了，该睡觉了。",
+              "py": "Shíyī diǎn le, gāi shuìjiào le.",
+              "vi": "11 giờ rồi, đến lúc đi ngủ rồi."
+            }
+          ]
+        },
+        {
+          "id": "g1_20",
+          "title": "Đại từ nghi vấn (HSK1)",
+          "formula": "多、多少、几、哪、哪儿、哪里、哪些、什么、谁、怎么、怎么样",
+          "note": "Bộ hỏi: 多/多少/几/哪/哪儿/哪里/什么/谁/怎么/怎么样, đặt tại vị trí nghi vấn.",
+          "examples": [
+            {
+              "zh": "那个人是谁？",
+              "py": "Nà ge rén shì shuí?",
+              "vi": "Người kia là ai?"
+            }
+          ]
+        },
+        {
+          "id": "g1_29",
+          "title": "Phó từ thời gian 在 / 正在",
+          "formula": "在、正在",
+          "note": "在/正在 chỉ hành động đang tiến hành, đặt trước động từ.",
+          "examples": [
+            {
+              "zh": "他正在吃饭呢。",
+              "py": "Tā zhèngzài chī fàn ne.",
+              "vi": "Anh ấy đang ăn cơm."
+            }
+          ]
+        },
+        {
+          "id": "g1_38",
+          "title": "Trợ từ ngữ khí 吧/了₂/吗/呢",
+          "formula": "吧1、了2 、吗、呢1、呢2、呢3",
+          "note": "吧 đoán, 了₂ biến đổi, 吗 hỏi đúng-sai, 呢 hỏi nghi vấn/tiếp ý.",
+          "examples": [
+            {
+              "zh": "今天你去吗？",
+              "py": "Jīntiān nǐ qù ma?",
+              "vi": "Hôm nay bạn đi không?"
+            }
+          ]
+        },
+        {
+          "id": "g1_47",
+          "title": "Chủ ngữ: danh/đại/cụm danh-từ",
+          "formula": "名词、代词或名词性短语作主语",
+          "note": "Chủ ngữ có thể là danh từ, đại từ hoặc cụm danh từ.",
+          "examples": [
+            {
+              "zh": "老师今天很忙。",
+              "py": "Lǎoshī jīntiān hěn máng.",
+              "vi": "Thầy hôm nay rất bận."
+            }
+          ]
+        },
+        {
+          "id": "g1_56",
+          "title": "Câu S-P với vị ngữ danh từ",
+          "formula": "主谓句3：名词谓语句",
+          "note": "Vị ngữ là danh từ / cụm số lượng.",
+          "examples": [
+            {
+              "zh": "今天星期一。",
+              "py": "Jīntiān xīngqīyī.",
+              "vi": "Hôm nay là thứ Hai."
+            }
+          ]
+        },
+        {
+          "id": "g1_65",
+          "title": "Câu chữ 有₁ (sở hữu)",
+          "formula": "表示领有",
+          "note": "有 chỉ sự sở hữu/quyền lĩnh (我有书).",
+          "examples": [
+            {
+              "zh": "我有一本好书。",
+              "py": "Wǒ yǒu yì běn hǎo shū.",
+              "vi": "Tôi có một quyển sách hay."
+            }
+          ]
+        },
+        {
+          "id": "g1_74",
+          "title": "Thể hoàn thành (了₁)",
+          "formula": "用动态助词“了1”表示",
+          "note": "了₁ sau động từ chỉ hành động đã hoàn thành.",
+          "examples": [
+            {
+              "zh": "你吃饭了吗？",
+              "py": "Nǐ chī fàn le ma?",
+              "vi": "Bạn ăn cơm chưa?"
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "你晚上有什么爱好？",
+          "py": "Nǐ wǎnshang yǒu shénme àihào?",
+          "vi": "Buổi tối bạn có sở thích gì?"
+        },
+        {
+          "speaker": "B",
+          "zh": "我喜欢听汉语，睡觉前不看手机。",
+          "py": "Wǒ xǐhuan tīng Hànyǔ, shuìjiào qián bú kàn shǒujī.",
+          "vi": "Mình thích nghe tiếng Trung, trước khi ngủ không xem điện thoại."
+        }
+      ],
+      "writeChars": [
+        "爱",
+        "看",
+        "听",
+        "说",
+        "写"
+      ],
+      "week": "Tuần 11–12",
+      "vocabIds": [
+        "x1244",
+        "x131",
+        "x1220",
+        "x1103",
+        "x147",
+        "x187",
+        "x1102",
+        "x165",
+        "x166",
+        "x164",
+        "x163",
+        "x162",
+        "x153",
+        "x1198",
+        "x116",
+        "x1123",
+        "x117",
+        "x1216",
+        "x118",
+        "x1205",
+        "x170",
+        "x1241",
+        "x1297",
+        "x185",
+        "x24",
+        "x1233",
+        "x1108",
+        "x1161",
+        "x28",
+        "x129",
+        "x1112",
+        "x1278",
+        "x1225",
+        "x223",
+        "x189",
+        "x1104",
+        "x1254",
+        "x169",
+        "x1105",
+        "x1210"
+      ]
+    },
+    "h1_u9": {
+      "id": "h1_u9",
+      "level": "hsk1",
+      "type": "standard",
+      "title": "Ôn 70 ngữ pháp & Thi thử HSK 1",
+      "grammar": [
+        {
+          "id": "g1_12",
+          "title": "Tổng ôn 4 mẫu câu cốt lõi HSK 1",
+          "formula": "是 / 有 / 在 / Động từ + 了",
+          "note": "Rà soát câu hỏi chính phản (忙不忙) và trật tự thời gian – địa điểm – hành động.",
+          "examples": [
+            {
+              "zh": "我每天晚上在家学习一小时汉语。",
+              "py": "Wǒ měitiān wǎnshang zài jiā xuéxí yì xiǎoshí Hànyǔ.",
+              "vi": "Mỗi tối tôi học tiếng Trung 1 tiếng ở nhà."
+            }
+          ]
+        },
+        {
+          "id": "g1_21",
+          "title": "Đại từ nhân xưng (HSK1)",
+          "formula": "我、你、您、他、她、我们、你们、他们、她们、它、它们、大家",
+          "note": "Nhân xưng: 我/你/您/他/她/我们/你们/他们/大家.",
+          "examples": [
+            {
+              "zh": "我们是大家。",
+              "py": "Wǒmen shì dàjiā.",
+              "vi": "Chúng tôi là mọi người."
+            }
+          ]
+        },
+        {
+          "id": "g1_30",
+          "title": "Phó từ tần suất 再 (1)",
+          "formula": "再1",
+          "note": "再 chỉ hành động lặp lại trong tương lai (明天再来).",
+          "examples": [
+            {
+              "zh": "明天再来看看。",
+              "py": "Míngtiān zài lái kànkan.",
+              "vi": "Ngày mai lại đến xem."
+            }
+          ]
+        },
+        {
+          "id": "g1_39",
+          "title": "Thán từ 喂",
+          "formula": "喂",
+          "note": "喂 — gọi điện thoại hoặc để gọi chú ý.",
+          "examples": [
+            {
+              "zh": "喂，我是小明。",
+              "py": "Wèi, wǒ shì Xiǎomíng.",
+              "vi": "A-lô, tôi là Tiểu Minh."
+            }
+          ]
+        },
+        {
+          "id": "g1_48",
+          "title": "Vị ngữ: danh/đại/số lượng",
+          "formula": "名词、代词、数词或数量短语作谓语",
+          "note": "Vị ngữ có thể là cụm danh/số lượng (今天星期天, 我二十岁).",
+          "examples": [
+            {
+              "zh": "今天星期天。",
+              "py": "Jīntiān xīngqītiān.",
+              "vi": "Hôm nay là Chủ nhật."
+            }
+          ]
+        },
+        {
+          "id": "g1_57",
+          "title": "Câu phi chủ-vị",
+          "formula": "非主谓句",
+          "note": "Câu không có chủ ngữ rõ ràng (下雨了, 出太阳了).",
+          "examples": [
+            {
+              "zh": "今天下雨了。",
+              "py": "Jīntiān xiàyǔ le.",
+              "vi": "Hôm nay trời đã mưa."
+            }
+          ]
+        },
+        {
+          "id": "g1_66",
+          "title": "Câu tồn hiện 1(1): nơi + 是 + danh",
+          "formula": "（1）所处+是+名词",
+          "note": "Cấu trúc nơi chốn + 是 + danh từ chỉ tồn tại (桌子上是书).",
+          "examples": [
+            {
+              "zh": "桌上有一本书。",
+              "py": "Zhuō shàng yǒu yì běn shū.",
+              "vi": "Trên bàn có một quyển sách."
+            }
+          ]
+        },
+        {
+          "id": "g1_75",
+          "title": "Thể biến đổi (了₂)",
+          "formula": "用动态助词“了2”表示",
+          "note": "了₂ cuối câu chỉ sự thay đổi trạng thái (下雨了).",
+          "examples": [
+            {
+              "zh": "已经下雨了。",
+              "py": "Yǐjīng xiàyǔ le.",
+              "vi": "Đã mưa rồi."
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "zh": "你准备好考 HSK 一级了吗？",
+          "py": "Nǐ zhǔnbèi hǎo kǎo HSK yī jí le ma?",
+          "vi": "Bạn sẵn sàng thi HSK 1 chưa?"
+        },
+        {
+          "speaker": "B",
+          "zh": "准备好了！每天坚持一小时很有用。",
+          "py": "Zhǔnbèi hǎo le! Měitiān jiānchí yì xiǎoshí hěn yǒuyòng.",
+          "vi": "Sẵn sàng rồi! Kiên trì mỗi ngày một tiếng rất hiệu quả."
+        }
+      ],
+      "writeChars": [
+        "好",
+        "不",
+        "是",
+        "们",
+        "谢"
+      ],
+      "week": "Tuần 13–14",
+      "vocabIds": [
+        "x132",
+        "x1265",
+        "x1255",
+        "x1273",
+        "x1286",
+        "x13",
+        "x133",
+        "x135",
+        "x14",
+        "x143",
+        "x144",
+        "x15",
+        "x159",
+        "x17",
+        "x171",
+        "x172",
+        "x176",
+        "x18",
+        "x19",
+        "x195",
+        "x1120",
+        "x1125",
+        "x1128",
+        "x1141",
+        "x1143",
+        "x1148",
+        "x1149",
+        "x1154",
+        "x1163",
+        "x1180",
+        "x1196",
+        "x12",
+        "x1206",
+        "x1207",
+        "x1208",
+        "x1226",
+        "x1227",
+        "x1242",
+        "x1243",
+        "x1247",
+        "x1248",
+        "x125"
+      ]
+    }
+  }
+}

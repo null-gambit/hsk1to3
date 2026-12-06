@@ -2,17 +2,17 @@
  * Stage 3 (Thực hành — Output): Sentence Writing, Phrase Scramble & Subtab Coordinator.
  */
 
-import { state, saveState } from '../core/state.js';
+import { state, saveState, notifyState, TOPICS } from '../core/state.js';
 import {
   getAllCards,
   getCardById,
   getCardByHanzi,
   getActiveUnitInfo,
   getLessonById,
+  getLessonVocabCards,
   getScrambleSentences,
   getGrammarPatterns
 } from '../core/catalog.js';
-import { renderFlashcards } from './flashcards-view.js';
 import {
   resetHandwritingSession,
   bindHandwritingCanvas,
@@ -56,15 +56,7 @@ function pickOutputTargetCards(forceShuffle) {
   const all = getAllCards();
   const info = getActiveUnitInfo();
   const lesson = getLessonById(info.unit.id);
-  const lessonCards = ((lesson && lesson.vocab) || []).map(v => getCardById(v.id) || {
-    id: v.id || `l_${info.unit.id}_${v.hanzi}`,
-    level: info.level,
-    hanzi: v.hanzi,
-    pinyin: v.pinyin || '',
-    meaning: v.meaning || '',
-    hanviet: v.hanviet || '',
-    example: v.example || ''
-  });
+  const lessonCards = lesson ? getLessonVocabCards(lesson) : [];
   const today = getTodayKey();
   const usedToday = new Set(
     (Array.isArray(state.dailySentences[today]) ? state.dailySentences[today] : [])
@@ -349,7 +341,7 @@ export function handleStageOutputClick(act, btn, requestRender) {
       state.exampleOverrides = isPlainObj(state.exampleOverrides) ? state.exampleOverrides : {};
       state.exampleOverrides[card.id] = txt;
       saveState();
-      renderFlashcards();
+      notifyState(TOPICS.SRS);
       showToast(`Đã gắn câu ví dụ cho thẻ "${word}".`);
     } else showToast('Không tìm thấy thẻ tương ứng.');
     return true;

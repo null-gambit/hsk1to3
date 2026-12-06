@@ -8,12 +8,16 @@
     "build:css": "tailwindcss -i ./src/styles/main.css -o ./assets/styles.css --minify",
     "test": "node --test tests/*.test.mjs",
     "test:e2e": "playwright test --project=chromium",
-    "build:dist": "node scripts/build_dist.mjs",
+    "split:lessons": "node scripts/split_lessons.mjs",
+    "build:dist": "node scripts/split_lessons.mjs && node scripts/build_dist.mjs",
     "validate": "python3 scripts/validate_data.py"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.2",
+    "canvas-confetti": "^1.9.3",
+    "esbuild": "^0.23.1",
     "http-server": "^14.1.1",
+    "lucide-static": "^0.460.0",
     "tailwindcss": "3.4.17"
   }
 }

@@ -3,7 +3,8 @@
  * Static vocabulary cards live exclusively in CatalogStore (RAM + SW Cache), never in localStorage.
  */
 
-import { isPlainObj, getTodayKey } from './dom.js';
+import { isPlainObj } from './dom.js';
+import { getTodayKey, getMonthKey, isValidMonthKey } from './date.js';
 
 export const STORAGE_KEY = 'hsk30_nightly_studio_v1';
 export const STATE_SCHEMA_VERSION = 3;
@@ -51,9 +52,14 @@ export function createDefaultState() {
     hidePinyin: false,
     cardRatings: {},
     srs: {},
+    dailyNewLimit: 15,
+    dailyNewCount: 0,
+    dailyNewBonus: 0,
+    dailyNewDate: '',
     customCards: [],
     exampleOverrides: {},
     freezesRemaining: 2,
+    freezeQuotaMonth: '',
     xp: 0,
     activeLessonId: 'h1_u1',
     lessonGrammarDone: {},
@@ -153,6 +159,9 @@ export function migrateStateToV3(rawInput) {
   merged.flashcardIndex = Number.isInteger(merged.flashcardIndex) && merged.flashcardIndex >= 0 ? merged.flashcardIndex : 0;
   merged.xp = Number.isFinite(Number(merged.xp)) && Number(merged.xp) >= 0 ? Number(merged.xp) : 0;
   merged.freezesRemaining = Number.isInteger(merged.freezesRemaining) && merged.freezesRemaining >= 0 ? merged.freezesRemaining : 2;
+  merged.freezeQuotaMonth = (typeof merged.freezeQuotaMonth === 'string' && isValidMonthKey(merged.freezeQuotaMonth))
+    ? merged.freezeQuotaMonth
+    : '';
 
   if (!merged.activeLessonId || typeof merged.activeLessonId !== 'string') merged.activeLessonId = 'h1_u1';
   if (!isPlainObj(merged.checkedDates)) merged.checkedDates = {};
@@ -164,6 +173,12 @@ export function migrateStateToV3(rawInput) {
   if (!isPlainObj(merged.dailySentences)) merged.dailySentences = {};
   if (!isPlainObj(merged.speakingLogs)) merged.speakingLogs = {};
   if (!Array.isArray(merged.quizHistory)) merged.quizHistory = [];
+  merged.dailyNewLimit = Number.isFinite(Number(merged.dailyNewLimit)) && Number(merged.dailyNewLimit) > 0
+    ? Math.min(200, Math.floor(Number(merged.dailyNewLimit)))
+    : 15;
+  merged.dailyNewCount = Number.isInteger(merged.dailyNewCount) && merged.dailyNewCount >= 0 ? merged.dailyNewCount : 0;
+  merged.dailyNewBonus = Number.isInteger(merged.dailyNewBonus) && merged.dailyNewBonus >= 0 ? merged.dailyNewBonus : 0;
+  merged.dailyNewDate = typeof merged.dailyNewDate === 'string' ? merged.dailyNewDate : '';
 
   const rawWp = isPlainObj(merged.winddownPrefs) ? merged.winddownPrefs : {};
   merged.winddownPrefs = {
@@ -225,14 +240,50 @@ export function saveState(customStorage) {
   }, 150);
 }
 
+export const FREEZE_MONTHLY_QUOTA = 2;
+export const TOPICS = Object.freeze({
+  CHANGE: 'change',
+  STATS: 'stats',
+  SRS: 'srs',
+  LESSON: 'lesson',
+  ROADMAP: 'roadmap',
+  THEME: 'theme',
+  PINYIN: 'pinyin',
+  TIMER: 'timer',
+  FREEZE: 'freeze'
+});
+
 export function ensureTodayTasksFresh(today = getTodayKey()) {
+  let changed = false;
   if (state.todayTasksDate !== today) {
     state.todayTasks = {};
     state.todayTasksDate = today;
-    saveState();
-    return true;
+    changed = true;
   }
-  return false;
+  // Refill monthly freeze quota whenever the calendar month advances.
+  // On first-ever boot (freezeQuotaMonth === ''), seed it to this month WITHOUT
+  // altering any leftover freezesRemaining carried over from a prior install.
+  const thisMonth = getMonthKey(today);
+  if (state.freezeQuotaMonth !== thisMonth) {
+    if (state.freezeQuotaMonth === '') {
+      state.freezeQuotaMonth = thisMonth;
+    } else {
+      state.freezeQuotaMonth = thisMonth;
+      state.freezesRemaining = FREEZE_MONTHLY_QUOTA;
+    }
+    changed = true;
+  }
+  // Reset the daily new-card consumption tracker whenever the calendar day rolls
+  // over. The counter guards getTodaySessionQueue() to surface only N brand-new
+  // cards per night so learners don't get a wall of 990 unfamiliar cards.
+  if (state.dailyNewDate !== today) {
+    state.dailyNewDate = today;
+    state.dailyNewCount = 0;
+    state.dailyNewBonus = 0;
+    changed = true;
+  }
+  if (changed) saveState();
+  return changed;
 }
 
 export function loadState(customStorage) {
@@ -271,7 +322,8 @@ export function resetUserProgress() {
   state.srs = {};
   state.customCards = [];
   state.exampleOverrides = {};
-  state.freezesRemaining = 2;
+  state.freezesRemaining = FREEZE_MONTHLY_QUOTA;
+  state.freezeQuotaMonth = getMonthKey(getTodayKey());
   state.xp = 0;
   state.activeLessonId = 'h1_u1';
   state.lessonGrammarDone = {};
@@ -279,6 +331,9 @@ export function resetUserProgress() {
   state.dailySentences = {};
   state.speakingLogs = {};
   state.quizHistory = [];
+  state.dailyNewDate = getTodayKey();
+  state.dailyNewCount = 0;
+  state.dailyNewBonus = 0;
   flushSaveState();
 }
 

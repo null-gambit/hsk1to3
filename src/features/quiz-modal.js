@@ -2,10 +2,9 @@
  * Saturday Mini-test & Milestone Quiz Modal UI (src/features/quiz-modal.js).
  */
 
-import { state, saveState, notifyState } from '../core/state.js';
+import { state, saveState, notifyState, TOPICS } from '../core/state.js';
 import { getAllCards } from '../core/catalog.js';
 import { generateMiniTestQuestions, pushWrongCardsToSrs } from '../domain/quiz-engine.js';
-import { renderFlashcards } from './flashcards-view.js';
 import { speakZh } from '../core/audio.js';
 import { openModal, closeModal } from '../core/modal.js';
 import { escapeHtml, getTodayKey, showToast, refreshIcons } from '../core/dom.js';
@@ -148,7 +147,7 @@ export function bindQuizModalEvents() {
     if (act === 'push-wrong-srs') {
       state.srs = pushWrongCardsToSrs(quizWrongCards, state.srs, getTodayKey());
       saveState();
-      renderFlashcards();
+      notifyState(TOPICS.SRS);
       showToast(`Đã đẩy ${quizWrongCards.length} từ sai về hàng đợi SRS hôm nay!`);
       closeModal('quiz-modal');
       return;

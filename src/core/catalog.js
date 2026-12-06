@@ -27,6 +27,8 @@ const catalog = {
   cardByHanzi: new Map(),
   loadedLevels: new Set(),
   pendingDeckLoads: new Map(),
+  loadedLessonsLevels: new Set(),
+  pendingLessonsLevelLoads: new Map(),
   lessonsDoc: null,
   winddownDoc: null
 };
@@ -44,6 +46,8 @@ export function resetCatalogForTests() {
   catalog.cardByHanzi.clear();
   catalog.loadedLevels.clear();
   catalog.pendingDeckLoads.clear();
+  catalog.loadedLessonsLevels.clear();
+  catalog.pendingLessonsLevelLoads.clear();
   catalog.lessonsDoc = null;
   catalog.winddownDoc = null;
 }
@@ -78,22 +82,85 @@ export function ingestDeckCards(cards, defaultLevel = 'hsk1') {
 }
 
 export function setLessonsCatalog(doc) {
-  if (doc && isPlainObj(doc.lessons)) {
+  if (!doc) return;
+  // Accept either a slim `lessons-index.json` (aliased doc.lessons) or a full
+  // legacy `lessons.json` doc carrying everything inline. We normalise to a
+  // unified `lessonsDoc` that downstream getters can query uniformly.
+  if (isPlainObj(doc.lessons)) {
     catalog.lessonsDoc = doc;
+    return;
+  }
+  if (doc && isPlainObj(doc.levels)) {
+    catalog.lessonsDoc = doc;
+    return;
   }
 }
 
-export function setWinddownCatalog(doc) {
-  if (doc && Array.isArray(doc.passages)) {
-    catalog.winddownDoc = doc;
+function mergeLessonsForLevel(level, levelDoc) {
+  if (!levelDoc || !isPlainObj(levelDoc.lessons)) return false;
+  if (!catalog.lessonsDoc || !isPlainObj(catalog.lessonsDoc.lessons)) {
+    // Defensive: callers should have loaded the slim index first. If they
+    // somehow call this earlier, we still install the level slice so the
+    // feature views can render that level's content.
+    catalog.lessonsDoc = catalog.lessonsDoc || { lessons: {}, levels: levelDoc.levels || {} };
   }
+  for (const [uid, lesson] of Object.entries(levelDoc.lessons)) {
+    catalog.lessonsDoc.lessons[uid] = lesson;
+  }
+  catalog.loadedLessonsLevels.add(level);
+  return true;
+}
+
+export async function loadLessonsForLevel(level) {
+  if (!level || catalog.loadedLessonsLevels.has(level)) return true;
+  if (catalog.pendingLessonsLevelLoads.has(level)) return catalog.pendingLessonsLevelLoads.get(level);
+  const task = (async () => {
+    try {
+      const embedded = getEmbeddedData();
+      if (embedded && embedded.lessonsPerLevel && embedded.lessonsPerLevel[level]) {
+        return mergeLessonsForLevel(level, embedded.lessonsPerLevel[level]);
+      }
+      if (typeof fetch !== 'function') return false;
+      const res = await fetch(`data/lessons-${level}.json`, { cache: 'force-cache' });
+      if (!res.ok) return false;
+      const data = await res.json();
+      return mergeLessonsForLevel(level, data);
+    } catch (e) {
+      return false;
+    }
+  })().finally(() => {
+    catalog.pendingLessonsLevelLoads.delete(level);
+  });
+  catalog.pendingLessonsLevelLoads.set(level, task);
+  return task;
 }
 
 export async function loadLevelDeck(level) {
-  if (!level || catalog.loadedLevels.has(level)) return true;
-  if (catalog.pendingDeckLoads.has(level)) return catalog.pendingDeckLoads.get(level);
+  if (!level || catalog.loadedLevels.has(level)) {
+    // Even if the deck is already in memory, ensure the matching per-level
+    // lessons file is also hydrated — loadLevelDeck is the one place where the
+    // app decides "I now need HSK N content" so we keep the deck/lesson files
+    // in lock-step regardless of which call site arrives first.
+    if (level && !catalog.loadedLessonsLevels.has(level)) {
+      await loadLessonsForLevel(level);
+    }
+    return true;
+  }
+  if (catalog.pendingDeckLoads.has(level)) {
+    const pendingDeck = catalog.pendingDeckLoads.get(level);
+    // Mirror a parallel lessons file load so callers that await this deck load
+    // also get the lessons hydrated by the time it resolves.
+    if (level && !catalog.loadedLessonsLevels.has(level) && !catalog.pendingLessonsLevelLoads.has(level)) {
+      await Promise.all([pendingDeck, loadLessonsForLevel(level)]);
+    } else {
+      await pendingDeck;
+    }
+    return true;
+  }
 
-  const task = (async () => {
+  // Kick off deck + per-level lessons in parallel — both must succeed for the
+  // Stage Input / Stage Output views of this level to be fully functional.
+  const deckTask = (async () => {
     try {
       const embedded = getEmbeddedData();
       if (embedded && embedded.decks && embedded.decks[level]) {
@@ -116,8 +183,16 @@ export async function loadLevelDeck(level) {
     catalog.pendingDeckLoads.delete(level);
   });
 
-  catalog.pendingDeckLoads.set(level, task);
-  return task;
+  catalog.pendingDeckLoads.set(level, deckTask);
+
+  // Load the per-level lessons file alongside; failures fall back to the slim
+  // index entry already in `catalog.lessonsDoc.lessons[uid]`.
+  const lessonsTask = (catalog.pendingLessonsLevelLoads.has(level)
+    ? catalog.pendingLessonsLevelLoads.get(level)
+    : loadLessonsForLevel(level).catch(() => false));
+
+  const [deckOk] = await Promise.all([deckTask, lessonsTask]);
+  return deckOk;
 }
 
 export async function loadLessonsCatalog() {
@@ -127,15 +202,23 @@ export async function loadLessonsCatalog() {
     return true;
   }
   if (typeof fetch !== 'function') return false;
+  // Prefer the slim runtime index (P1.3). Fall back to the legacy monolith
+  // if the index is missing so existing installs keep booting during rollout.
+  try {
+    const res = await fetch('data/lessons-index.json', { cache: 'force-cache' });
+    if (res && res.ok) {
+      setLessonsCatalog(await res.json());
+      return true;
+    }
+  } catch (e) {}
   try {
     const res = await fetch('data/lessons.json', { cache: 'force-cache' });
-    if (!res.ok) return false;
-    const data = await res.json();
-    setLessonsCatalog(data);
-    return true;
-  } catch (e) {
-    return false;
-  }
+    if (res && res.ok) {
+      setLessonsCatalog(await res.json());
+      return true;
+    }
+  } catch (e) {}
+  return false;
 }
 
 export async function loadWinddownCatalog() {
@@ -156,16 +239,32 @@ export async function loadWinddownCatalog() {
   }
 }
 
-export async function initCatalog(initialLevels = ['hsk1', 'hsk2', 'hsk3']) {
+export async function initCatalog(initialLevels = null) {
+  // Lazy-by-default: hydrate the slim lessons index, winddown, and only the
+  // active level's deck + per-level lessons at boot. Other levels load on
+  // demand via loadLevelDeck (e.g. when the user switches level in the Roadmap
+  // or Flashcards tab). Pass an explicit array to force-load more levels.
+  const initial = Array.isArray(initialLevels)
+    ? initialLevels
+    : (state && state.activeLevel ? [state.activeLevel] : ['hsk1']);
   await Promise.all([
     loadLessonsCatalog(),
     loadWinddownCatalog(),
-    ...initialLevels.map(lv => loadLevelDeck(lv))
+    ...initial.map(lv => loadLevelDeck(lv))
   ]);
-  const extraLevels = getAvailableLevels().filter(lv => !initialLevels.includes(lv));
-  if (extraLevels.includes(state.activeLevel)) {
+  const available = getAvailableLevels();
+  if (state && state.activeLevel && !initial.includes(state.activeLevel) && available.includes(state.activeLevel)) {
     await loadLevelDeck(state.activeLevel);
   }
+}
+
+export async function loadAllAvailableDecks() {
+  const missing = getAvailableLevels().filter(
+    lv => !catalog.loadedLevels.has(lv) || !catalog.loadedLessonsLevels.has(lv)
+  );
+  if (missing.length === 0) return false;
+  await Promise.all(missing.map(lv => loadLevelDeck(lv)));
+  return true;
 }
 
 export function getCardById(cardId) {
@@ -206,11 +305,40 @@ export function getGrammarTotals() {
 }
 
 export function getLessonById(unitId) {
-  return (catalog.lessonsDoc && catalog.lessonsDoc.lessons && catalog.lessonsDoc.lessons[unitId]) || null;
+  const lessons = catalog.lessonsDoc && catalog.lessonsDoc.lessons;
+  return (lessons && lessons[unitId]) || null;
 }
 
 export function getLessonsMap() {
   return (catalog.lessonsDoc && catalog.lessonsDoc.lessons) || {};
+}
+
+export function getLessonVocabIds(lesson) {
+  if (!lesson) return [];
+  if (Array.isArray(lesson.vocabIds)) return lesson.vocabIds;
+  if (Array.isArray(lesson.vocab)) {
+    const ids = [];
+    for (const v of lesson.vocab) {
+      if (v && typeof v === 'object' && v.id) ids.push(v.id);
+    }
+    return ids;
+  }
+  return [];
+}
+
+export function getLessonVocabCount(lesson) {
+  if (!lesson) return 0;
+  if (Array.isArray(lesson.vocabIds)) return lesson.vocabIds.length;
+  if (Array.isArray(lesson.vocab)) return lesson.vocab.length;
+  if (Number.isInteger(lesson.vocabCount)) return lesson.vocabCount;
+  return 0;
+}
+
+export function getLessonVocabCards(lesson) {
+  if (!lesson) return [];
+  return getLessonVocabIds(lesson)
+    .map(id => getCardById(id))
+    .filter(Boolean);
 }
 
 export function getUnitsForLevel(level) {

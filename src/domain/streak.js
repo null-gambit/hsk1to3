@@ -3,9 +3,9 @@
  * Pure/DOM-free domain module — directly testable with `node --test`.
  */
 
-import { formatDateKey } from '../core/dom.js';
+import { formatDateKey } from '../core/date.js';
 import { state } from '../core/state.js';
-import { getLessonById } from '../core/catalog.js';
+import { getLessonById, getLessonVocabCount } from '../core/catalog.js';
 
 export const MODE_XP = { full60: 50, tired15: 20, freeze: 0 };
 export const MODE_MINS = { full60: 60, tired15: 15, freeze: 0 };
@@ -150,18 +150,29 @@ export function getLessonCompletionStatus(unitId, targetState = state, lessonObj
     return { doneCount: alreadyDone ? 1 : 0, totalCount: 1, allMet: alreadyDone, steps: [] };
   }
   const steps = [];
-  if (Array.isArray(lessonObj.vocab) && lessonObj.vocab.length) {
+  const vocabCount = getLessonVocabCount(lessonObj);
+  if (vocabCount > 0) {
     steps.push({ key: 'srs', label: 'Đẩy từ vào SRS', done: alreadyDone || !!prog.pushedSrs });
   }
   const gList = Array.isArray(lessonObj.grammar) ? lessonObj.grammar : [];
   if (gList.length) {
     const doneG = gList.filter(g => targetState.lessonGrammarDone && targetState.lessonGrammarDone[g.id]).length;
     steps.push({ key: 'grammar', label: `Nắm ngữ pháp (${doneG}/${gList.length})`, done: alreadyDone || doneG === gList.length });
+  } else if (Array.isArray(lessonObj.grammarIds) && lessonObj.grammarIds.length) {
+    // Slim index entry fallback: derive progress straight from the slim
+    // grammarIds list so the Roadmap badge math stays accurate even when the
+    // per-level lessons file hasn't hydrated `lesson.grammar` yet.
+    const doneG = lessonObj.grammarIds.filter(id => targetState.lessonGrammarDone && targetState.lessonGrammarDone[id]).length;
+    const total = lessonObj.grammarIds.length;
+    steps.push({ key: 'grammar', label: `Nắm ngữ pháp (${doneG}/${total})`, done: alreadyDone || doneG === total });
   }
-  if (lessonObj.type === 'phonetics' && Array.isArray(lessonObj.miniCheck) && lessonObj.miniCheck.length) {
+  const isPhonetics = lessonObj.type === 'phonetics';
+  const hasPhonetics = isPhonetics && (Array.isArray(lessonObj.miniCheck) ? lessonObj.miniCheck.length : (Number.isInteger(lessonObj.miniCheckCount) ? lessonObj.miniCheckCount : 0)) > 0;
+  if (hasPhonetics) {
     steps.push({ key: 'phonetics', label: 'Đạt Phân biệt nhanh Tự Âm', done: alreadyDone || !!prog.phoneticsPassed });
   }
-  if (Array.isArray(lessonObj.dialogue) && lessonObj.dialogue.length) {
+  const dialogueCount = Array.isArray(lessonObj.dialogue) ? lessonObj.dialogue.length : (Number.isInteger(lessonObj.dialogueCount) ? lessonObj.dialogueCount : 0);
+  if (dialogueCount > 0) {
     steps.push({ key: 'dialogue', label: 'Nghe hội thoại mẫu', done: alreadyDone || !!prog.dialogueListened });
   }
   const doneCount = steps.filter(s => s.done).length;

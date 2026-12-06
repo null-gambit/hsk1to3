@@ -2,18 +2,19 @@
  * Stage 2 (Bài mới — Input): Phonetics, Radicals & Standard Lesson Renderer (src/features/stage-input.js).
  */
 
-import { state, saveState } from '../core/state.js';
+import { state, saveState, notifyState, TOPICS } from '../core/state.js';
 import {
   getActiveUnitInfo,
   getLessonById,
   getAllUnitsOrdered,
   getCardById,
+  getLessonVocabCards,
+  getLessonVocabIds,
   loadLevelDeck
 } from '../core/catalog.js';
 import { defaultSrs } from '../domain/srs.js';
 import { getLessonCompletionStatus } from '../domain/streak.js';
-import { checkAndAutoCompleteLesson, renderRoadmap } from './roadmap-view.js';
-import { renderFlashcards } from './flashcards-view.js';
+import { checkAndAutoCompleteLesson } from './roadmap-view.js';
 import { speakZh, registerSpeechChannelPreempt } from '../core/audio.js';
 import { escapeHtml, getTodayKey, showToast } from '../core/dom.js';
 
@@ -108,7 +109,7 @@ export function buildStageInputHtml() {
     `;
   }
 
-  const vocabList = lesson && Array.isArray(lesson.vocab) ? lesson.vocab : [];
+  const vocabList = lesson ? getLessonVocabCards(lesson) : [];
   const grammarList = lesson && Array.isArray(lesson.grammar) ? lesson.grammar : [];
   const dialogueList = lesson && Array.isArray(lesson.dialogue) ? lesson.dialogue : [];
   const st = getLessonCompletionStatus(info.unit.id);
@@ -225,7 +226,7 @@ export function handleStageInputChange(e, requestRender) {
   saveState();
   const info = getActiveUnitInfo();
   checkAndAutoCompleteLesson(info.unit.id);
-  renderRoadmap();
+  notifyState(TOPICS.ROADMAP);
   requestRender(true);
   return true;
 }
@@ -247,7 +248,7 @@ export async function handleStageInputClick(act, btn, requestRender, onUnitNavig
         if (listenedDlgLines[info.unit.id].size >= dlgLen && !(state.lessonProgress[info.unit.id] && state.lessonProgress[info.unit.id].dialogueListened)) {
           state.lessonProgress[info.unit.id] = Object.assign({}, state.lessonProgress[info.unit.id], { dialogueListened: true });
           saveState();
-          renderRoadmap();
+          notifyState(TOPICS.ROADMAP);
           checkAndAutoCompleteLesson(info.unit.id);
           requestRender(true);
         }
@@ -269,7 +270,7 @@ export async function handleStageInputClick(act, btn, requestRender, onUnitNavig
           state.lessonProgress = state.lessonProgress || {};
           state.lessonProgress[info.unit.id] = Object.assign({}, state.lessonProgress[info.unit.id], { phoneticsPassed: true });
           saveState();
-          renderRoadmap();
+          notifyState(TOPICS.ROADMAP);
           checkAndAutoCompleteLesson(info.unit.id);
         }
       }
@@ -289,7 +290,7 @@ export async function handleStageInputClick(act, btn, requestRender, onUnitNavig
       await loadLevelDeck(next.lv);
       if (typeof onUnitNavigated === 'function') onUnitNavigated();
       saveState();
-      renderRoadmap();
+      notifyState(TOPICS.ROADMAP);
       requestRender(true);
     }
     return true;
@@ -298,21 +299,28 @@ export async function handleStageInputClick(act, btn, requestRender, onUnitNavig
   if (act === 'push-lesson-srs') {
     const info = getActiveUnitInfo();
     const lesson = getLessonById(info.unit.id);
-    if (!lesson || !Array.isArray(lesson.vocab) || !lesson.vocab.length) return true;
+    const vocabIds = lesson ? getLessonVocabIds(lesson) : [];
+    if (!vocabIds.length) return true;
     const today = getTodayKey();
     state.srs = state.srs || {};
-    lesson.vocab.forEach(v => {
-      const cid = v.id || `l_${info.unit.id}_${v.hanzi}`;
+    state.customCards = state.customCards || [];
+    vocabIds.forEach(cid => {
+      // Single Source of Truth: the card lives in CatalogStore; only fall back
+      // to customCards if a malformed lesson referenced an id missing from
+      // every deck (defensive for hand-edited curricula).
       if (!getCardById(cid)) {
-        state.customCards.push({
-          id: cid,
-          level: info.level,
-          hanzi: v.hanzi,
-          pinyin: v.pinyin || '',
-          meaning: v.meaning || '',
-          hanviet: v.hanviet || '',
-          example: v.example || ''
-        });
+        const inline = (lesson.vocab || []).find(v => v && v.id === cid);
+        if (inline && inline.hanzi) {
+          state.customCards.push({
+            id: cid,
+            level: info.level,
+            hanzi: String(inline.hanzi),
+            pinyin: String(inline.pinyin || ''),
+            meaning: String(inline.meaning || ''),
+            hanviet: String(inline.hanviet || ''),
+            example: String(inline.example || '')
+          });
+        }
       }
       const cur = state.srs[cid] || defaultSrs(today);
       cur.dueDate = today;
@@ -321,10 +329,10 @@ export async function handleStageInputClick(act, btn, requestRender, onUnitNavig
     state.lessonProgress = state.lessonProgress || {};
     state.lessonProgress[info.unit.id] = Object.assign({}, state.lessonProgress[info.unit.id], { pushedSrs: true });
     saveState();
-    renderFlashcards();
-    renderRoadmap();
+    notifyState(TOPICS.SRS);
+    notifyState(TOPICS.ROADMAP);
     if (!checkAndAutoCompleteLesson(info.unit.id)) {
-      showToast(`Đã đẩy ${lesson.vocab.length} từ bài này vào hàng đợi SRS hôm nay!`);
+      showToast(`Đã đẩy ${vocabIds.length} từ bài này vào hàng đợi SRS hôm nay!`);
     }
     requestRender(true);
     return true;
@@ -352,7 +360,7 @@ export async function handleStageInputClick(act, btn, requestRender, onUnitNavig
       state.lessonProgress = state.lessonProgress || {};
       state.lessonProgress[info.unit.id] = Object.assign({}, state.lessonProgress[info.unit.id], { dialogueListened: true });
       saveState();
-      renderRoadmap();
+      notifyState(TOPICS.ROADMAP);
       checkAndAutoCompleteLesson(info.unit.id);
       requestRender(true);
     }

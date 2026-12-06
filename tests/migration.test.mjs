@@ -10,7 +10,10 @@ import {
   migrateStateToV3,
   STATE_SCHEMA_VERSION,
   LEGACY_FLASHCARD_ID_MAP,
-  STORAGE_KEY
+  STORAGE_KEY,
+  FREEZE_MONTHLY_QUOTA,
+  ensureTodayTasksFresh,
+  state as sharedState
 } from '../src/core/state.js';
 
 function legacyV1() {
@@ -170,4 +173,61 @@ test('migrateStateToV3 coerces speakingLogs/quizHistory fields to safe defaults'
 test('STORAGE_KEY matches the legacy app key used in v1/v2 localStorage to enable in-place upgrade', () => {
   assert.equal(typeof STORAGE_KEY, 'string');
   assert.ok(STORAGE_KEY.startsWith('hsk30_'));
+});
+
+test('createDefaultState ships freezeQuotaMonth as empty string and freezesRemaining = quota', () => {
+  const s = createDefaultState();
+  assert.equal(s.freezeQuotaMonth, '');
+  assert.equal(s.freezesRemaining, FREEZE_MONTHLY_QUOTA);
+});
+
+test('ensureTodayTasksFresh refills freeze quota when the calendar month advances', () => {
+  const before = { freezeQuotaMonth: '2026-11', freezesRemaining: 0 };
+  Object.assign(sharedState, before);
+  const changed = ensureTodayTasksFresh('2026-12-15');
+  assert.equal(changed, true);
+  assert.equal(sharedState.freezeQuotaMonth, '2026-12');
+  assert.equal(sharedState.freezesRemaining, FREEZE_MONTHLY_QUOTA);
+  assert.equal(sharedState.todayTasksDate, '2026-12-15');
+});
+
+test('ensureTodayTasksFresh seeds freezeQuotaMonth on first boot WITHOUT touching freezesRemaining', () => {
+  const before = { freezeQuotaMonth: '', freezesRemaining: 0 };
+  Object.assign(sharedState, before);
+  ensureTodayTasksFresh('2026-12-15');
+  assert.equal(sharedState.freezeQuotaMonth, '2026-12');
+  assert.equal(sharedState.freezesRemaining, 0); // untouched on first boot
+});
+
+test('ensureTodayTasksFresh is a no-op within the same calendar month', () => {
+  sharedState.freezeQuotaMonth = '2026-12';
+  sharedState.freezesRemaining = 1;
+  sharedState.todayTasksDate = '2026-12-15';
+  const changed = ensureTodayTasksFresh('2026-12-15');
+  assert.equal(changed, false);
+  assert.equal(sharedState.freezesRemaining, 1);
+});
+
+test('migrateStateToV3 rejects malformed freezeQuotaMonth and defaults to empty', () => {
+  assert.equal(migrateStateToV3({ freezeQuotaMonth: 'banana' }).freezeQuotaMonth, '');
+  assert.equal(migrateStateToV3({ freezeQuotaMonth: 202612 }).freezeQuotaMonth, '');
+  assert.equal(migrateStateToV3({ freezeQuotaMonth: '2026-13' }).freezeQuotaMonth, ''); // month 13 invalid
+  assert.equal(migrateStateToV3({ freezeQuotaMonth: '2026-12' }).freezeQuotaMonth, '2026-12');
+});
+
+test('ensureTodayTasksFresh resets dailyNewCount and dailyNewBonus on calendar rollover while keeping dailyNewLimit', () => {
+  Object.assign(sharedState, {
+    todayTasksDate: '2026-12-15',
+    freezeQuotaMonth: '2026-12',
+    dailyNewDate: '2026-12-15',
+    dailyNewLimit: 15,
+    dailyNewCount: 15,
+    dailyNewBonus: 10
+  });
+  const changed = ensureTodayTasksFresh('2026-12-16');
+  assert.equal(changed, true);
+  assert.equal(sharedState.dailyNewDate, '2026-12-16');
+  assert.equal(sharedState.dailyNewCount, 0);
+  assert.equal(sharedState.dailyNewBonus, 0);
+  assert.equal(sharedState.dailyNewLimit, 15);
 });

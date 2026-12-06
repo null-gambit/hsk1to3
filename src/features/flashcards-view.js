@@ -2,8 +2,8 @@
  * SRS Flashcards View, Keyboard Shortcuts & CSV Import Modal (src/features/flashcards-view.js).
  */
 
-import { state, TIMER_MODES, saveState, notifyState } from '../core/state.js';
-import { getAvailableLevels, loadLevelDeck } from '../core/catalog.js';
+import { state, TIMER_MODES, ensureTodayTasksFresh, saveState, notifyState } from '../core/state.js';
+import { getAvailableLevels, loadLevelDeck, loadAllAvailableDecks, getAllCards } from '../core/catalog.js';
 import { applySrs, countDueToday, countNewCards, getFilteredCards } from '../domain/srs.js';
 import { parseCsvLines } from '../domain/csv-backup.js';
 import { speakZh } from '../core/audio.js';
@@ -50,13 +50,44 @@ export function renderFlashcards() {
 
   const deck = getFilteredCards();
   if (deck.length === 0) {
-    document.getElementById('fc-badge').textContent = state.flashcardLevel.toUpperCase();
+    const lv = state.flashcardLevel;
+    const totalForLevel = getAllCards().filter(c => lv === 'all' || c.level === lv).length;
+    const sessionComplete = totalForLevel > 0;
+    document.getElementById('fc-badge').textContent = lv.toUpperCase();
     document.getElementById('fc-counter').textContent = '0 / 0';
-    document.getElementById('fc-hanzi').textContent = '—';
-    document.getElementById('fc-pinyin').textContent = 'Chưa có thẻ ở cấp này — bấm + CSV';
     document.getElementById('fc-back').classList.add('hidden');
-    document.getElementById('fc-tap-hint').classList.add('hidden');
     document.getElementById('fc-reviewed-count').textContent = sessionReviewed;
+    if (sessionComplete) {
+      document.getElementById('fc-hanzi').textContent = '✓';
+      document.getElementById('fc-pinyin').textContent = 'Hoàn thành phiên SRS tối nay!';
+      document.getElementById('fc-pinyin').className = 'text-base font-semibold text-jade mt-1';
+      const hint = document.getElementById('fc-tap-hint');
+      hint.classList.remove('hidden');
+      hint.innerHTML = `
+        <div class="space-y-2">
+          <div> Bạn đã học hết hạn mức thẻ mới hôm nay.</div>
+          <button type="button" id="btn-extend-session" class="px-3 py-1.5 rounded-lg bg-gold/15 border border-gold/35 text-gold text-[11px] font-semibold active:scale-95 transition">
+            Học thêm 10 thẻ mới
+          </button>
+        </div>`;
+      const extBtn = document.getElementById('btn-extend-session');
+      if (extBtn) {
+        extBtn.addEventListener('click', e => {
+          e.stopPropagation();
+          ensureTodayTasksFresh();
+          state.dailyNewBonus = (state.dailyNewBonus || 0) + 10;
+          state.flashcardFlipped = false;
+          saveState();
+          renderFlashcards();
+          showToast('Đã mở thêm 10 thẻ — ôn tiếp nhé!');
+        });
+      }
+    } else {
+      document.getElementById('fc-hanzi').textContent = '—';
+      document.getElementById('fc-pinyin').textContent = 'Chưa có thẻ ở cấp này — bấm + CSV';
+      document.getElementById('fc-pinyin').className = 'text-sm font-mono text-muted mt-1';
+      document.getElementById('fc-tap-hint').classList.add('hidden');
+    }
     return;
   }
 
@@ -80,7 +111,9 @@ export function renderFlashcards() {
   document.getElementById('fc-hanviet').textContent = `Hán–Việt: ${card.hanviet}`;
   document.getElementById('fc-example').textContent = card.example;
   document.getElementById('fc-back').classList.toggle('hidden', !state.flashcardFlipped);
-  document.getElementById('fc-tap-hint').classList.toggle('hidden', state.flashcardFlipped);
+  const tapHintEl = document.getElementById('fc-tap-hint');
+  tapHintEl.textContent = 'Chạm thẻ để xem nghĩa';
+  tapHintEl.classList.toggle('hidden', state.flashcardFlipped);
   document.getElementById('fc-reviewed-count').textContent = sessionReviewed;
 
   const dueFc = countDueToday(state.flashcardLevel);
@@ -129,7 +162,9 @@ export function bindFlashcardsEvents() {
       const btn = e.target.closest('.fc-level-btn');
       if (!btn || !btn.dataset.fcLevel) return;
       state.flashcardLevel = btn.dataset.fcLevel;
-      if (state.flashcardLevel !== 'all') {
+      if (state.flashcardLevel === 'all') {
+        await loadAllAvailableDecks();
+      } else {
         await loadLevelDeck(state.flashcardLevel);
       }
       state.flashcardIndex = 0;

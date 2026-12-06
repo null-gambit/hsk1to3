@@ -10,8 +10,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
+import esbuild from 'esbuild';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -68,61 +68,67 @@ function listFilesRelative(dir, base = dir) {
 }
 
 function bundleEsModules(entryAbsPath) {
-  const visited = new Set();
-  const chunks = [];
-
-  function visit(modPath) {
-    const resolved = path.resolve(modPath);
-    if (visited.has(resolved)) return;
-    visited.add(resolved);
-
-    const raw = fs.readFileSync(resolved, 'utf8');
-    const importRegex = /^\s*import\s+(?:[\s\S]*?\s+from\s+)?['"]([^'"]+)['"]\s*;?\s*$/gm;
-    let match;
-    while ((match = importRegex.exec(raw)) !== null) {
-      const spec = match[1];
-      if (spec.startsWith('.')) {
-        const depPath = path.resolve(path.dirname(resolved), spec);
-        visit(depPath);
-      }
-    }
-
-    const transformed = raw
-      .replace(/^\s*import\s+(?:[\s\S]*?\s+from\s+)?['"][^'"]+['"]\s*;?\s*$/gm, '')
-      .replace(/^\s*export\s+(async\s+function|function|const|let|class)\s+/gm, '$1 ')
-      .replace(/^\s*export\s*\{[^}]*\}\s*;?\s*$/gm, '');
-
-    const relLabel = path.relative(ROOT, resolved).split(path.sep).join('/');
-    chunks.push(`/* === Module: ${relLabel} === */\n${transformed.trim()}`);
+  // esbuild replaces the hand-rolled Regex IIFE bundler. The previous script
+  // concatenated every src/*.js into a single scope (`Identifier has already
+  // been declared` waiting to bite the next dev who re-uses a top-level name);
+  // esbuild minifies+tree-shakes into a safe IIFE in ~20ms.
+  const result = esbuild.buildSync({
+    entryPoints: [entryAbsPath],
+    bundle: true,
+    format: 'iife',
+    platform: 'browser',
+    target: 'es2020',
+    minify: true,
+    minifyIdentifiers: true,
+    minifySyntax: true,
+    minifyWhitespace: true,
+    write: false,
+    logLevel: 'silent',
+    legalComments: 'none'
+  });
+  if (result.errors && result.errors.length) {
+    throw new Error('esbuild bundle failed: ' + JSON.stringify(result.errors));
   }
-
-  visit(entryAbsPath);
-  const iife = `(function() {\n'use strict';\n${chunks.join('\n\n')}\n})();`;
-  // Syntax check bundled output immediately
-  new vm.Script(iife, { filename: 'hsk_nightly_portable.bundle.js' });
-  return iife;
+  const out = result.outputFiles && result.outputFiles[0];
+  if (!out || !out.text) {
+    throw new Error('esbuild bundle produced no output');
+  }
+  return out.text;
 }
 
 function generatePortableHtml() {
   const indexHtml = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
   const cssPath = path.join(DIST, 'assets', 'styles.css');
   const cssText = fs.existsSync(cssPath) ? fs.readFileSync(cssPath, 'utf8') : '';
+  // Inline confetti.js too — without it, opening the portable HTML via file://
+  // throws a 404 and the celebratory animation (and any code that touches
+  // window.confetti) silently fails.
+  const confettiPath = path.join(DIST, 'assets', 'confetti.js');
+  const confettiText = fs.existsSync(confettiPath) ? fs.readFileSync(confettiPath, 'utf8').replace(/<\/script/gi, '<\\/script') : '';
 
+  const dataDir = path.join(DIST, 'data');
   const decks = {};
-  for (const name of fs.readdirSync(path.join(DIST, 'data')).sort()) {
-    const m = name.match(/^deck-(hsk\d+)\.json$/);
-    if (m) {
-      decks[m[1]] = JSON.parse(fs.readFileSync(path.join(DIST, 'data', name), 'utf8'));
+  const lessonsPerLevel = {};
+  for (const name of fs.readdirSync(dataDir).sort()) {
+    let m;
+    if ((m = name.match(/^deck-(hsk\d+)\.json$/))) {
+      decks[m[1]] = JSON.parse(fs.readFileSync(path.join(dataDir, name), 'utf8'));
+    } else if ((m = name.match(/^lessons-(hsk\d+)\.json$/))) {
+      lessonsPerLevel[m[1]] = JSON.parse(fs.readFileSync(path.join(dataDir, name), 'utf8'));
     }
   }
-  const lessons = JSON.parse(fs.readFileSync(path.join(DIST, 'data', 'lessons.json'), 'utf8'));
-  const winddown = JSON.parse(fs.readFileSync(path.join(DIST, 'data', 'winddown.json'), 'utf8'));
-  const embeddedJson = JSON.stringify({ decks, lessons, winddown }).replace(/<\//g, '<\\/');
+  const lessons = JSON.parse(fs.readFileSync(path.join(dataDir, 'lessons-index.json'), 'utf8'));
+  const winddown = JSON.parse(fs.readFileSync(path.join(dataDir, 'winddown.json'), 'utf8'));
+  const embeddedJson = JSON.stringify({ decks, lessons, lessonsPerLevel, winddown }).replace(/<\//g, '<\\/');
 
   const bundledJs = bundleEsModules(path.join(DIST, 'src', 'app.js')).replace(/<\/script/gi, '<\\/script');
 
   let portable = indexHtml
     .replace(/<link\s+rel=["']stylesheet["']\s+href=["']assets\/styles\.css["']\s*\/?>/i, `<style>\n${cssText}\n</style>`)
+    .replace(
+      /<script\s+src=["']assets\/confetti\.js["']\s+defer\s*><\/script>/i,
+      `<script>\n${confettiText}\n</script>`
+    )
     .replace(
       /<script\s+type=["']module["']\s+src=["']src\/app\.js["']\s*><\/script>/i,
       `<script>window.__HSK_EMBEDDED_DATA__ = ${embeddedJson};</script>\n<script>\n${bundledJs}\n</script>`
@@ -162,13 +168,14 @@ function main() {
     }
   );
 
-  // 4. Copy canonical JSON data files only
+  // 4. Copy canonical JSON data files only — exclude the authoring master
+  //    `lessons.json` (387 KB) because runtime serves the slim split files instead.
   copyDirFiltered(
     path.join(ROOT, 'data'),
     path.join(DIST, 'data'),
     (_p, entry) => {
       if (!entry.isFile()) return false;
-      return /^(deck-hsk\d+|lessons|winddown)\.json$/.test(entry.name);
+      return /^(deck-hsk\d+|lessons-index|lessons-hsk\d+|winddown)\.json$/.test(entry.name);
     }
   );
 

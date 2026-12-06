@@ -43,17 +43,19 @@ jobs:
       - name: Run domain & state migration unit tests
         run: node --test tests/*.test.mjs
 
-      - name: Install Playwright browser (chromium only)
-        run: npx playwright install --with-deps chromium
-
-      - name: Run Playwright E2E smoke (criterion #7 — no Console errors across 4 tabs + modals)
-        run: npm run test:e2e
-
       - name: Compile static Tailwind CSS (assets/styles.css)
         run: npm run build:css
 
       - name: Build clean dist/ bundle & hash Service Worker
-        run: node scripts/build_dist.mjs
+        run: npm run build:dist
+
+      - name: Install Playwright browser (chromium only)
+        run: npx playwright install --with-deps chromium
+
+      - name: Run Playwright E2E smoke against dist/ (catch SW & packaging bugs)
+        run: npm run test:e2e
+        env:
+          PLAYWRIGHT_DIST: '1'
 
       - name: Configure GitHub Pages
         if: github.event_name != 'pull_request'

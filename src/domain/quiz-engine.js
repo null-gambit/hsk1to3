@@ -4,7 +4,7 @@
  */
 
 import { defaultSrs } from './srs.js';
-import { getTodayKey } from '../core/dom.js';
+import { getTodayKey } from '../core/date.js';
 
 function shuffleCopy(arr) {
   const out = arr.slice();

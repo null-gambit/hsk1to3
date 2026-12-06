@@ -58,6 +58,15 @@ test('hard decays ease by 0.15 and stretches interval by 1.2x', () => {
   assert.equal(next.reps, 5);
 });
 
+test('hard on a fresh card keeps it due today — distinct from good (no day-1 preview)', () => {
+  const fresh = defaultSrs('2026-12-06');
+  const next = computeNextSrs(fresh, 'hard', FIXED);
+  assert.equal(next.interval, 0);
+  assert.equal(next.dueDate, '2026-12-06');
+  assert.equal(next.ease, 2.35);
+  assert.equal(next.reps, 1);
+});
+
 test('hard never lets ease drop below 1.3 floor', () => {
   const prev = { interval: 5, ease: 1.31, reps: 2, dueDate: '2026-11-01' };
   const next = computeNextSrs(prev, 'hard', FIXED);
@@ -116,7 +125,9 @@ test('sortAndFilterCards orders due, then active-lesson new, then other new, the
     today: '2026-12-06'
   });
   const ids = sorted.map(c => c.id);
-  assert.deepEqual(ids, ['x2', 'x4', 'x3', 'x1']);
+  // Session queue surfaces due + new cards only; notDue cards stay out of the
+  // queue until the SRS algorithm advances their dueDate.
+  assert.deepEqual(ids, ['x2', 'x4', 'x3']);
 });
 
 test('sortAndFilterCards honours level filter (excludes other HSK levels)', () => {
@@ -132,4 +143,65 @@ test('sortAndFilterCards honours level filter (excludes other HSK levels)', () =
     today: '2026-12-06'
   });
   assert.deepEqual(sorted.map(c => c.id), ['x1']);
+});
+
+test('sortAndFilterCards caps new cards per dailyNewLimit (active-lesson first, then others)', () => {
+  const cards = [
+    { id: 'a1', level: 'hsk1' }, // active-lesson new
+    { id: 'a2', level: 'hsk1' }, // active-lesson new
+    { id: 'b1', level: 'hsk1' }, // other new
+    { id: 'b2', level: 'hsk1' }  // other new
+  ];
+  const sorted = sortAndFilterCards({
+    cards,
+    levelFilter: 'all',
+    srsMap: {},
+    activeLesson: { vocabIds: ['a1', 'a2'] },
+    today: '2026-12-06',
+    dailyNewLimit: 1,
+    dailyNewCount: 0
+  });
+  // Only one new card allowed today: a1 wins (active-lesson priority). The other
+  // new cards are withheld from the session queue until tomorrow's reset.
+  assert.deepEqual(sorted.map(c => c.id), ['a1']);
+});
+
+test('sortAndFilterCards with dailyNewCount exhausted holds back all new cards after due', () => {
+  const cards = [
+    { id: 'd1', level: 'hsk1' }, // due today
+    { id: 'n1', level: 'hsk1' }, // new (active lesson)
+    { id: 'n2', level: 'hsk1' }  // new (other)
+  ];
+  const srsMap = { d1: { dueDate: '2026-12-06', interval: 1, ease: 2.5, reps: 1 } };
+  const sorted = sortAndFilterCards({
+    cards,
+    levelFilter: 'all',
+    srsMap,
+    activeLesson: { vocabIds: ['n1'] },
+    today: '2026-12-06',
+    dailyNewLimit: 5,
+    dailyNewCount: 5
+  });
+  // Quota exhausted → only the due card surfaces; new cards stay deferred.
+  assert.deepEqual(sorted.map(c => c.id), ['d1']);
+});
+
+test('sortAndFilterCards honours dailyNewBonus on top of dailyNewLimit without mutating base limit', () => {
+  const cards = [
+    { id: 'n1', level: 'hsk1' },
+    { id: 'n2', level: 'hsk1' },
+    { id: 'n3', level: 'hsk1' }
+  ];
+  const sorted = sortAndFilterCards({
+    cards,
+    levelFilter: 'all',
+    srsMap: {},
+    activeLesson: null,
+    today: '2026-12-06',
+    dailyNewLimit: 1,
+    dailyNewBonus: 1,
+    dailyNewCount: 1
+  });
+  // Limit (1) + Bonus (1) - Count (1) = 1 remaining new card today
+  assert.deepEqual(sorted.map(c => c.id), ['n1']);
 });

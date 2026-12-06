@@ -29,7 +29,13 @@ export default defineConfig({
     }
   ],
   webServer: {
-    command: 'npx http-server . -p 4173 -c-1 --silent',
+    // Locally we serve the source root (faster iterate loop, hot fetch of ESM
+    // modules). In CI we run e2e against the EXACT dist/ payload that will
+    // ship to GitHub Pages — this catches SW bundling or asset packaging bugs
+    // that the source-root test pass would silently miss (#P3.8).
+    command: process.env.PLAYWRIGHT_DIST === '1'
+      ? 'npx http-server dist -p 4173 -c-1 --silent'
+      : 'npx http-server . -p 4173 -c-1 --silent',
     port: 4173,
     reuseExistingServer: !process.env.CI,
     timeout: 15000

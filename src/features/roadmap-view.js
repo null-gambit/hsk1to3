@@ -52,8 +52,10 @@ export function renderRoadmap() {
   const gPrefix = `g${lvNum}_`;
   const lessonsMap = getLessonsMap();
   const gLessonTotal = Object.values(lessonsMap).reduce((acc, l) => {
-    if (!l || l.level !== state.activeLevel || !Array.isArray(l.grammar)) return acc;
-    return acc + l.grammar.length;
+    if (!l || l.level !== state.activeLevel) return acc;
+    if (Array.isArray(l.grammar)) return acc + l.grammar.length;
+    if (Array.isArray(l.grammarIds)) return acc + l.grammarIds.length;
+    return acc;
   }, 0) || 1;
   const gDone = Object.keys(state.lessonGrammarDone || {})
     .filter(k => k.startsWith(gPrefix) && state.lessonGrammarDone[k]).length;

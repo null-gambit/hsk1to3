@@ -8,9 +8,10 @@ import {
   loadState,
   saveState,
   subscribeState,
-  bindStateLifecycle
+  bindStateLifecycle,
+  TOPICS
 } from './core/state.js';
-import { initCatalog, getLessonById, loadLevelDeck } from './core/catalog.js';
+import { initCatalog, getLessonById, loadLevelDeck, loadAllAvailableDecks } from './core/catalog.js';
 import { unlockAudio } from './core/audio.js';
 import { handleModalKeydown, bindModalBackdrops } from './core/modal.js';
 import { applyTheme, showToast, refreshIcons } from './core/dom.js';
@@ -122,12 +123,21 @@ function bindAppShellEvents() {
   });
 
   subscribeState((_st, topic) => {
-    if (topic === 'stats') {
+    if (topic === TOPICS.STATS) {
       renderHeaderAndStats();
       refreshIcons();
-    } else if (topic === 'pinyin') {
+    } else if (topic === TOPICS.PINYIN) {
       renderDayModePill();
       renderStageWorkspace(true);
+    } else if (topic === TOPICS.SRS) {
+      renderFlashcards();
+      refreshIcons();
+    } else if (topic === TOPICS.ROADMAP || topic === TOPICS.LESSON) {
+      renderRoadmap();
+      if (topic === TOPICS.LESSON) renderStageWorkspace(true);
+      refreshIcons();
+    } else if (topic === TOPICS.TIMER) {
+      renderTimer();
     }
   });
 
@@ -294,10 +304,28 @@ async function bootApp() {
   renderStageWorkspace(true);
   refreshIcons();
 
+  // Hydrate remaining HSK levels during browser idle time so `countDueToday('all')`
+  // and Flashcards `'all'` filter include due cards from every level without blocking boot.
+  const scheduleIdle = typeof window.requestIdleCallback === 'function'
+    ? cb => window.requestIdleCallback(cb, { timeout: 1200 })
+    : cb => setTimeout(cb, 120);
+  scheduleIdle(async () => {
+    if (await loadAllAvailableDecks()) {
+      renderFlashcards();
+      renderTimer();
+      refreshIcons();
+    }
+  });
+
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-    window.addEventListener('load', () => {
+    const registerSw = () => {
       navigator.serviceWorker.register('sw.js').catch(() => {});
-    });
+    };
+    if (document.readyState === 'complete') {
+      registerSw();
+    } else {
+      window.addEventListener('load', registerSw, { once: true });
+    }
   }
 }
 

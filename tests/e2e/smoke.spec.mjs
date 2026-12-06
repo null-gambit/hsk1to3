@@ -244,3 +244,36 @@ test('13 Service Worker đăng ký thành công', async ({ page }) => {
   });
   expect(ok).toBe(true);
 });
+
+test('14 hoàn thành hạn mức SRS + bấm Học thêm 10 thẻ mới khôi phục đúng tap-hint và giữ nguyên dailyNewLimit', async ({ page }) => {
+  await page.addInitScript(() => {
+    try { localStorage.clear(); } catch (e) {}
+    localStorage.setItem('hsk30_nightly_studio_v1', JSON.stringify({
+      __version: 3,
+      dailyNewLimit: 1
+    }));
+  });
+  await page.reload();
+  await page.waitForSelector('#panel-today', { state: 'visible' });
+
+  await page.click('#tab-flashcards');
+  await expect(page.locator('#fc-counter')).toHaveText('1 / 1');
+  await page.click('[data-rate="good"]');
+
+  await expect(page.locator('#btn-extend-session')).toBeVisible();
+  await page.click('#btn-extend-session');
+
+  await expect(page.locator('#fc-counter')).toHaveText('1 / 10');
+  await expect(page.locator('#fc-tap-hint')).toHaveText('Chạm thẻ để xem nghĩa');
+  await expect(page.locator('#fc-back')).toBeHidden();
+
+  await page.waitForFunction(() => {
+    try {
+      const s = JSON.parse(localStorage.getItem('hsk30_nightly_studio_v1') || '{}');
+      return s.dailyNewBonus === 10;
+    } catch (e) { return false; }
+  }, { timeout: 3000 });
+  const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('hsk30_nightly_studio_v1') || '{}'));
+  expect(stored.dailyNewLimit).toBe(1);
+  expect(stored.dailyNewBonus).toBe(10);
+});

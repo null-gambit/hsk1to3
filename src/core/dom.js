@@ -1,7 +1,15 @@
 /**
  * Core DOM, formatting, theme, toast, and icon helpers.
  * Safe to import in Node.js unit tests (guards browser globals).
+ *
+ * Date helpers (`formatDateKey`, `getTodayKey`) now live in `core/date.js` and
+ * are re-exported here so existing call-sites keep working without re-wiring.
  */
+
+import { formatDateKey, getTodayKey } from './date.js';
+import { refreshIcons as refreshLocalIcons } from './icon.js';
+
+export { formatDateKey, getTodayKey };
 
 let toastTimeout = null;
 
@@ -18,14 +26,6 @@ export function isPlainObj(v) {
   return Boolean(v && typeof v === 'object' && !Array.isArray(v));
 }
 
-export function formatDateKey(d) {
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-}
-
-export function getTodayKey(now = new Date()) {
-  return formatDateKey(now);
-}
-
 export function showToast(msg) {
   if (typeof document === 'undefined') return;
   const el = document.getElementById('toast');
@@ -40,10 +40,12 @@ export function showToast(msg) {
   }, 2400);
 }
 
-export function refreshIcons() {
-  if (typeof window !== 'undefined' && window.lucide && typeof window.lucide.createIcons === 'function') {
-    window.lucide.createIcons();
-  }
+export function refreshIcons(root) {
+  // Locally bundling icons means no CDN dependency and no post-render DOM
+  // scan from the lucide UMD library. We just walk the freshly-mutated
+  // subtree once and hydrate any <i data-lucide="X"> placeholders.
+  if (typeof document === 'undefined') return;
+  refreshLocalIcons(root || document.body);
 }
 
 export function applyTheme(theme) {

@@ -14,10 +14,14 @@ const APP_SHELL = [
   'maskable-icon.svg',
   'apple-touch-icon.png',
   'assets/styles.css',
+  'assets/confetti.js',
   'data/deck-hsk1.json',
   'data/deck-hsk2.json',
   'data/deck-hsk3.json',
-  'data/lessons.json',
+  'data/lessons-index.json',
+  'data/lessons-hsk1.json',
+  'data/lessons-hsk2.json',
+  'data/lessons-hsk3.json',
   'data/winddown.json',
   'src/app.js',
   'src/core/dom.js',
@@ -25,6 +29,8 @@ const APP_SHELL = [
   'src/core/catalog.js',
   'src/core/audio.js',
   'src/core/modal.js',
+  'src/core/date.js',
+  'src/core/icon.js',
   'src/domain/srs.js',
   'src/domain/streak.js',
   'src/domain/csv-backup.js',
@@ -72,12 +78,14 @@ self.addEventListener('fetch', e => {
     const isRootOrIndex = url.pathname.endsWith('/') || url.pathname.endsWith('/index.html');
     e.respondWith(
       fetch(req).then(r => {
-        if (r && r.ok && !isRootOrIndex) {
+        // Cache any navigation response as the offline fallback for index.html.
+        // Avoid storing redirect stubs (hsk_3_nightly.html) — they cause infinite loops offline.
+        if (r && r.ok && isRootOrIndex) {
           const copy = r.clone();
-          caches.open(VERSION).then(cache => cache.put('hsk_3_nightly.html', copy));
+          caches.open(VERSION).then(cache => cache.put('index.html', copy));
         }
         return r;
-      }).catch(() => caches.match('hsk_3_nightly.html'))
+      }).catch(() => caches.match('index.html'))
     );
     return;
   }
