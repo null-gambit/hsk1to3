@@ -746,21 +746,66 @@
     return changed;
   }
 
+  // Legacy SRS migration: c1-c18 → corresponding deck id (by hanzi).
+  // Fix for P0 review-loss bug from commit 4844f10: deletion of FLASHCARDS c1-c18
+  // orphaned localStorage SRS keys for those 18 cards. This re-attaches them to
+  // the matching deck id so learners don't lose progress.
+  const LEGACY_FLASHCARD_ID_MAP = {
+    c1:'x136', c2:'x138', c3:'x190', c4:'x191', c5:'x1198', c6:'x131',
+    c7:'x2125', c8:'x285', c9:'x2165', c10:'x2133', c11:'x2127', c12:'x264',
+    c13:'x3211', c14:'x3210', c15:'x3342', c16:'x3374', c17:'x369', c18:'x3476'
+  };
+  function migrateLegacySrsIds() {
+    let moved = 0;
+    if (state.srs && typeof state.srs === 'object') {
+      for (const oldId in LEGACY_FLASHCARD_ID_MAP) {
+        if (oldId in state.srs && !(LEGACY_FLASHCARD_ID_MAP[oldId] in state.srs)) {
+          state.srs[LEGACY_FLASHCARD_ID_MAP[oldId]] = state.srs[oldId];
+          delete state.srs[oldId];
+          moved += 1;
+        } else if (oldId in state.srs) {
+          delete state.srs[oldId];
+          moved += 1;
+        }
+      }
+    }
+    if (state.cardRatings && typeof state.cardRatings === 'object') {
+      for (const oldId in LEGACY_FLASHCARD_ID_MAP) {
+        if (oldId in state.cardRatings && !(LEGACY_FLASHCARD_ID_MAP[oldId] in state.cardRatings)) {
+          state.cardRatings[LEGACY_FLASHCARD_ID_MAP[oldId]] = state.cardRatings[oldId];
+        }
+        if (oldId in state.cardRatings) delete state.cardRatings[oldId];
+      }
+    }
+    if (moved > 0) {
+      try { saveState(); } catch (e) {}
+      console.log('[migrate] moved', moved, 'legacy SRS entries to deck ids');
+    }
+  }
+
   async function ensureExtraCards() {
-    const EXTRA_PACK_KEY = 'hsk30_extra_pack_v2';
+    // P0 fix: bumped v2→v3. Old users had v2 set with only 80 cards and the
+    // guard `>= BUILTIN_EXTRA_CARDS.length` (=80) returned early, so they
+    // never loaded the deck of 990 cards. v3 forces re-fetch.
+    const EXTRA_PACK_KEY = 'hsk30_extra_pack_v3';
     const alreadySynced = localStorage.getItem(EXTRA_PACK_KEY) === '1';
-    if (alreadySynced && Array.isArray(state.extraCards) && state.extraCards.length >= BUILTIN_EXTRA_CARDS.length) return;
+    // Always migrate legacy c1-c18 SRS state on first load of this version.
+    migrateLegacySrsIds();
+    // Skip only if user already has the full 990-card deck in state.
+    if (alreadySynced && Array.isArray(state.extraCards) && state.extraCards.length >= 990) return;
     let cards = BUILTIN_EXTRA_CARDS;
     try {
       const res = await fetch('data/hsk1-3.json', { cache: 'force-cache' });
       if (res.ok) {
         const data = await res.json();
-        if (data && Array.isArray(data.cards) && data.cards.length) cards = data.cards;
+        if (data && Array.isArray(data.cards) && data.cards.length >= 990) cards = data.cards;
       }
     } catch (e) {}
     const changed = mergeExtraCards(cards, !alreadySynced);
     if (changed > 0 || !alreadySynced) {
       try { localStorage.setItem(EXTRA_PACK_KEY, '1'); } catch (e) {}
+      // Clean up stale v2 flag (old users had it set with only 80 cards)
+      try { localStorage.removeItem('hsk30_extra_pack_v2'); } catch (e) {}
       saveState();
     }
   }
